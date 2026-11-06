@@ -71,6 +71,17 @@ export const sfx = {
     tone({ freq: 392, type: 'square', dur: 0.18, vol: 0.08 });
     tone({ freq: 262, type: 'square', dur: 0.35, vol: 0.08, at: 0.2 });
   },
+  // Impact on a correct answer: a low punch, then a bright sparkle that grows with rarity.
+  hit: (rarity) => {
+    tone({ freq: 140, type: 'sine', dur: 0.25, vol: 0.22, slideTo: 50 });
+    tone({ freq: 2400, type: 'triangle', dur: 0.05, vol: 0.05 });
+    for (let i = 0; i <= rarity; i++) tone({ freq: 1400 + i * 260, type: 'square', dur: 0.05, vol: 0.025, at: 0.06 + i * 0.045 });
+  },
+  // Points landing in the SCORE box.
+  coin: (rarity) => {
+    tone({ freq: 988, type: 'square', dur: 0.06, vol: 0.05 });
+    tone({ freq: 1319, type: 'square', dur: rarity >= 4 ? 0.3 : 0.16, vol: 0.05, at: 0.07 });
+  },
   landmark: () => [3, 5].forEach((i, k) => bell(PEAL[i], k * 0.09, 0.05)),
   start: () => [0, 2, 3].forEach((i, k) => bell(PEAL[i], k * 0.12, 0.08)),
 };

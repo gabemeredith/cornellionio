@@ -1,11 +1,41 @@
 // Krillion-style journey UI: top HUD, a step ruler with landmarks, and "you passed X" banners.
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
+import { FLY_MS } from './Celebrate.jsx';
 import { TOWER_STEPS } from '../scoring/tiers.js';
 import { stepToWorldY } from '../scene/camera.js';
 import { LANDMARKS, SPIRE_NOTE } from '../scene/landmarks.js';
 import { TOWER } from '../scene/layout.js';
 
 export function Hud({ steps, total, results, idx, count }) {
+  // The score waits for the flying "+points" to land, then counts up and pops.
+  const [shown, setShown] = useState(total);
+  const [pop, setPop] = useState(0);
+  const from = useRef(total);
+  useEffect(() => {
+    if (total <= from.current) {
+      from.current = total;
+      setShown(total);
+      return;
+    }
+    const start = from.current;
+    from.current = total;
+    let raf, t0;
+    const wait = setTimeout(() => {
+      setPop((p) => p + 1);
+      const step = (t) => {
+        t0 ??= t;
+        const k = Math.min(1, (t - t0) / 450);
+        setShown(Math.round(start + (total - start) * k));
+        if (k < 1) raf = requestAnimationFrame(step);
+      };
+      raf = requestAnimationFrame(step);
+    }, FLY_MS);
+    return () => {
+      clearTimeout(wait);
+      cancelAnimationFrame(raf);
+    };
+  }, [total]);
+
   return (
     <div className="hud-top">
       <div className="hud-box">
@@ -22,9 +52,9 @@ export function Hud({ steps, total, results, idx, count }) {
           return <span key={i} className={`pip ${cls}`} />;
         })}
       </div>
-      <div className="hud-box right">
+      <div key={pop} className={`hud-box right ${pop ? 'pop' : ''}`}>
         <span className="hud-label">SCORE</span>
-        <span className="hud-value">{total}</span>
+        <span className="hud-value">{shown}</span>
       </div>
     </div>
   );

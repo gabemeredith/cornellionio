@@ -3,6 +3,7 @@ import Scene from './scene/Scene.jsx';
 import { useViewport, computeCamera, panelPlacement, travelSeconds } from './scene/camera.js';
 import { crossed } from './scene/landmarks.js';
 import { Hud, Ruler, LandmarkToast } from './ui/Hud.jsx';
+import Celebrate, { TIER_COLOR } from './ui/Celebrate.jsx';
 import { useGame } from './game/useGame.js';
 import { DAY } from './data/bank.js';
 import { isAcceptable } from './scoring/index.js';
@@ -60,6 +61,7 @@ export default function App() {
         sfx.timeout();
         emit('timeout');
       } else {
+        sfx.hit(rarity);
         sfx.reveal(rarity);
         emit('reveal', { rarity, points: pending.points, tierId: pending.tier.id });
       }
@@ -132,12 +134,13 @@ export default function App() {
   return (
     <div id="app">
       <Scene steps={steps} phase={phase} cheer={cheer} fx={fx} cam={cam} dur={dur.current} />
-      {(inPlay || phase === 'results') && (
+      {(inPlay || (phase === 'results' && cam.wide)) && (
         <Hud steps={steps} total={total} results={state.results} idx={state.idx} count={state.day.prompts.length} />
       )}
       {inPlay && <Ruler cam={cam} steps={steps} dur={dur.current} wide={cam.wide} />}
       <LandmarkToast toast={toast} />
-      <MuteButton />
+      <Celebrate fx={fx} />
+      {!(phase === 'results' && !cam.wide) && <MuteButton />}
       <div
         className={`panel-wrap ${phase === 'results' ? 'results-wrap' : ''}`}
         ref={wrapRef}
@@ -250,6 +253,15 @@ function Play({ state, dispatch, steps, emit }) {
     bump(panel.current, [{ borderColor: '#ff5a5a', boxShadow: '0 0 0 3px #ff5a5a66, 6px 8px 0 #7a1010' }, {}], 700);
   }, [state.missKey]);
 
+  // Correct answer: the whole panel pops and glows in the tier color.
+  useEffect(() => {
+    if (phase !== 'reveal' || !pending?.accepted) return;
+    const c = TIER_COLOR[pending.tier.id];
+    const big = 1.03 + rarityOf(pending.tier) * 0.008;
+    bump(panel.current, [{ transform: 'scale(1)' }, { transform: `scale(${big})`, offset: 0.25 }, { transform: 'scale(0.995)', offset: 0.6 }, { transform: 'scale(1)' }], 520);
+    bump(panel.current, [{ borderColor: c, boxShadow: `0 0 0 4px ${c}88, 0 0 40px ${c}aa` }, {}], 1400);
+  }, [phase, idx]);
+
   // Repeat guess: a small "nuh-uh" wiggle on the input.
   useEffect(() => {
     if (!state.nudgeKey) return;
@@ -280,6 +292,7 @@ function Play({ state, dispatch, steps, emit }) {
       <div className={`timebar ${urgent ? 'danger' : ''}`}>
         <div style={{ width: `${(remaining / SECONDS_PER_PROMPT) * 100}%` }} />
       </div>
+      <div className={`play-body ${phase === 'suspense' || phase === 'reveal' ? 'overlaid' : ''}`}>
       <h2 className="prompt-text">{prompt.text}</h2>
 
       <div className="stage">
@@ -309,10 +322,12 @@ function Play({ state, dispatch, steps, emit }) {
             <button disabled={phase === 'checking'}>{phase === 'checking' ? '...' : 'Go'}</button>
           </form>
           <div className="feedback">
-            {note && (
+            {note ? (
               <p key={note.key} className={`note-line ${note.kind}`}>
                 {note.text}
               </p>
+            ) : (
+              <p className="note-line hint-line">Any real answer counts. Rarer answers climb higher.</p>
             )}
             <ul className="misses" aria-label="wrong guesses">
               {[...misses].reverse().map((m, i) => (
@@ -323,6 +338,8 @@ function Play({ state, dispatch, steps, emit }) {
         </>
       )}
 
+
+      </div>
       {phase === 'suspense' && <Suspense guess={pending.guess} />}
       {phase === 'reveal' && <Reveal r={pending} />}
       </div>
@@ -386,11 +403,15 @@ function Reveal({ r }) {
       </div>
     );
   return (
-    <div className={`verdict tier-${r.tier.id} rarity-${rarityOf(r.tier)}`}>
-      <p className="guess">{r.answer}</p>
-      {r.corrected && <p className="corrected">autocorrected from “{r.guess}”</p>}
+    <div className={`verdict hit tier-${r.tier.id} rarity-${rarityOf(r.tier)}`} style={{ '--tc': TIER_COLOR[r.tier.id] }}>
+      <div className="sunburst" />
+      <div className="shockwave" />
+      <p className="guess">
+        {r.answer}
+        {r.corrected && <span className="corrected"> (from “{r.guess}”)</span>}
+      </p>
       <p className="stamp">{r.tier.name}</p>
-      <p className="points">+{shown}</p>
+      <p className={`points ${shown === r.points ? 'done' : ''}`}>+{shown}</p>
       <p className="line">{line}</p>
     </div>
   );
@@ -407,7 +428,7 @@ function Results({ state, steps, onAgain, save, account }) {
   const r = results[tab];
   const prompt = day.prompts[tab];
   const vp = useViewport();
-  const slots = vp.w >= 700 ? 4 : 2; // same count on every tab, so the table never changes size
+  const slots = vp.w >= 700 ? 4 : 3; // same count on every tab, so the table never changes size
 
   const share = async () => {
     const row = results.map((x) => (x.accepted ? SHARE_EMOJI[x.tier.id] : '⬛')).join('');
@@ -533,7 +554,7 @@ function TierRow({ tier, answers, mineId, k }) {
 
 // One fixed-height line that says what happened to your score.
 function SaveLine({ save, total, account }) {
-  if (isGuestMode) return <p className="save-line" />;
+  if (isGuestMode) return <div className="compare-card empty" />;
   const text = {
     idle: '',
     saving: 'Saving your climb...',
@@ -541,15 +562,27 @@ function SaveLine({ save, total, account }) {
     already: 'You already climbed today. Only your first climb counts.',
     error: `Couldn't save: ${save.msg}`,
   }[save.status];
-  return (
-    <p className={`save-line ${save.status}`}>
-      {save.status === 'signin' ? (
-        <button className="link" onClick={account.onSignIn}>
-          Sign in with your Cornell email to put {total} pts on the leaderboard
+  if (save.status === 'signin')
+    return (
+      <div className="compare-card">
+        <div>
+          <b>See how you stack up</b>
+          <span>Sign in with your Cornell email to put {total} pts on today's leaderboard.</span>
+        </div>
+        <button className="gold" onClick={account.onSignIn}>
+          Sign in
         </button>
-      ) : (
-        text
-      )}
-    </p>
+      </div>
+    );
+  return (
+    <div className={`compare-card ${save.status}`}>
+      <div>
+        <b>{save.status === 'saved' ? `#${save.rank} today` : save.status === 'already' ? 'Already on the board' : 'Leaderboard'}</b>
+        <span className="save-line">{text}</span>
+      </div>
+      <button className="secondary" onClick={account.onLeaderboard}>
+        View
+      </button>
+    </div>
   );
 }

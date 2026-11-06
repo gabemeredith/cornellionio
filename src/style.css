@@ -627,3 +627,114 @@ button.link:active { transform: none; }
 .podium.p1 .lb-rank { color: var(--gold); opacity: 1; }
 .podium.p2 .lb-rank { color: #d6d6d6; opacity: 1; }
 .podium.p3 .lb-rank { color: #e0a070; opacity: 1; }
+
+/* ---------- play panel fit ---------- */
+.prompt-text { display: flex; align-items: center; height: 2.7em; margin: 8px 0 6px; -webkit-line-clamp: unset; }
+.stage { height: 136px; }
+.stage form { margin-top: 2px; align-items: stretch; }
+.stage input { height: 52px; box-shadow: 0 4px 0 #000; }
+.stage form button { height: 52px; min-width: 64px; }
+.feedback { height: 60px; margin-top: 12px; }
+.hint-line { opacity: 0.5; font-size: 13px; }
+.hud .low, .hud span:last-child { font-variant-numeric: tabular-nums; }
+
+/* ---------- the payoff ---------- */
+.verdict.hit { position: relative; isolation: isolate; height: 136px; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 0; }
+.verdict.hit .guess { font-size: 17px; font-weight: 700; margin: 0 0 6px; color: var(--tc); }
+.verdict.hit .corrected { font-size: 12px; font-weight: 500; color: var(--paper); opacity: 0.6; }
+.verdict.hit .stamp { font-size: 22px; color: var(--tc); text-shadow: 2px 2px 0 #000, 3px 3px 0 #000, 0 0 18px var(--tc); animation: slam 0.42s cubic-bezier(0.15, 1.7, 0.4, 1) both; }
+.verdict.hit.rarity-5 .stamp { font-size: 24px; }
+@keyframes slam {
+  0% { transform: scale(3.4) rotate(-10deg); opacity: 0; filter: blur(3px); }
+  55% { transform: scale(0.9) rotate(-1deg); opacity: 1; filter: none; }
+  100% { transform: scale(1) rotate(-2deg); }
+}
+.verdict.hit .points { font-size: 30px; margin: 8px 0 0; color: var(--gold); text-shadow: 3px 3px 0 #000; font-variant-numeric: tabular-nums; }
+.verdict.hit .points.done { animation: points-pop 0.35s cubic-bezier(0.2, 1.8, 0.4, 1); }
+@keyframes points-pop { 50% { transform: scale(1.35); } }
+.verdict.hit .line { font-size: 13px; margin-top: 6px; }
+.sunburst {
+  position: absolute; z-index: -1; left: 50%; top: 50%; width: 360px; height: 360px; margin: -180px 0 0 -180px;
+  background: repeating-conic-gradient(from 0deg, color-mix(in srgb, var(--tc) 28%, transparent) 0 10deg, transparent 10deg 22deg);
+  mask-image: radial-gradient(circle, #000 15%, transparent 62%);
+  -webkit-mask-image: radial-gradient(circle, #000 15%, transparent 62%);
+  animation: spin 9s linear infinite, burst-in 0.5s ease-out both;
+  opacity: 0.35;
+}
+.rarity-3 .sunburst, .rarity-4 .sunburst { opacity: 0.7; }
+.rarity-5 .sunburst { opacity: 1; animation-duration: 5s, 0.5s; }
+@keyframes spin { to { rotate: 360deg; } }
+@keyframes burst-in { from { transform: scale(0.2); opacity: 0; } }
+.shockwave {
+  position: absolute; z-index: -1; left: 50%; top: 50%; width: 60px; height: 60px; margin: -30px 0 0 -30px;
+  border: 4px solid var(--tc); border-radius: 50%;
+  animation: shock 0.7s 0.12s cubic-bezier(0.1, 0.8, 0.3, 1) both;
+}
+@keyframes shock { from { transform: scale(0.3); opacity: 1; } to { transform: scale(6); opacity: 0; border-width: 1px; } }
+
+.celebrate { position: fixed; inset: 0; z-index: 20; pointer-events: none; overflow: hidden; }
+.confetti { position: absolute; animation: confetti 1.4s cubic-bezier(0.2, 0.6, 0.4, 1) forwards; }
+@keyframes confetti {
+  0% { transform: translate(-50%, -50%) rotate(0); opacity: 1; }
+  35% { transform: translate(calc(-50% + var(--dx) * 0.7), calc(-50% + var(--up))) rotate(calc(var(--rot) * 0.4)); opacity: 1; }
+  100% { transform: translate(calc(-50% + var(--dx)), calc(-50% + var(--up) + var(--fall))) rotate(var(--rot)); opacity: 0; }
+}
+.flyer {
+  position: absolute; font-family: var(--pixel); font-size: 20px; text-shadow: 2px 2px 0 #000, 0 0 12px currentColor;
+  animation: fly-to-score 0.95s cubic-bezier(0.5, 0, 0.75, 0) 0.15s both;
+}
+@keyframes fly-to-score {
+  0% { transform: translate(-50%, -50%) scale(1.4); opacity: 0; }
+  15% { transform: translate(-50%, calc(-50% - 30px)) scale(1.6); opacity: 1; }
+  88% { opacity: 1; }
+  100% { transform: translate(calc(-50% + var(--tx)), calc(-50% + var(--ty))) scale(0.4); opacity: 0; }
+}
+.flash { position: absolute; inset: 0; animation: flash 0.45s ease-out forwards; mix-blend-mode: screen; }
+@keyframes flash { from { opacity: 0.35; } to { opacity: 0; } }
+.hud-box.pop { animation: score-pop 0.45s cubic-bezier(0.2, 1.8, 0.4, 1); }
+.hud-box.pop .hud-value { animation: score-glow 0.9s ease-out; }
+@keyframes score-pop { 40% { transform: scale(1.22); border-color: var(--gold); } }
+@keyframes score-glow { 0% { color: #fff; text-shadow: 0 0 14px var(--gold); } }
+
+/* ---------- results: compare card ---------- */
+.compare-card { display: flex; align-items: center; justify-content: space-between; gap: 12px; height: 64px; margin-top: 12px; padding: 0 12px; background: #2c2a27; border: 2px solid #4a4640; }
+.compare-card.empty { visibility: hidden; }
+.compare-card > div { display: flex; flex-direction: column; min-width: 0; }
+.compare-card b { font-size: 15px; color: var(--gold); }
+.compare-card span { font-size: 12px; opacity: 0.8; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.compare-card .save-line { height: auto; margin: 0; font-size: 12px; }
+.compare-card.saved b { color: #8fe08f; }
+.compare-card button { flex: none; min-height: 40px; padding: 0 16px; }
+button.gold { background: var(--gold); color: #1d1b19; box-shadow: 0 4px 0 #8a6d16, 0 5px 0 #000; }
+@media (prefers-reduced-motion: reduce) {
+  .confetti, .flyer, .flash, .sunburst, .shockwave { display: none; }
+}
+
+/* ---------- play panel: fit v2 ----------
+   The question + input share one fixed-height body. Suspense and the reveal take over the
+   WHOLE body (question included), so the input area only needs to fit the input. */
+.play-body { position: relative; height: 158px; }
+.play-body .stage { height: auto; overflow: visible; }
+.play-body.overlaid .prompt-text, .play-body.overlaid .stage { visibility: hidden; }
+.play-body > .verdict { position: absolute; inset: 0; height: auto; margin: 0; }
+.play-body > .verdict.suspense { display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.feedback { display: flex; align-items: center; gap: 10px; height: 30px; margin-top: 12px; overflow: hidden; }
+.feedback .note-line { flex: none; height: auto; margin: 0; }
+.feedback .misses { flex: 1; min-width: 0; height: 26px; align-items: center; }
+
+/* ---------- results fit ---------- */
+.result-body h3 { display: flex; align-items: center; height: 2.9em; margin: 6px 0 2px; -webkit-line-clamp: unset; }
+.you-said { margin-bottom: 4px; }
+.misses.small { height: 22px; }
+@media (max-width: 699px) {
+  /* Phones: tier name sits above its row, so all the width goes to 3 answer slots. */
+  .tier-table { gap: 8px; }
+  .tier-row { grid-template-columns: repeat(var(--slots), minmax(0, 1fr)); grid-template-rows: 16px 34px; height: 56px; row-gap: 4px; }
+  .tier-label { grid-column: 1 / -1; flex-direction: row; align-items: baseline; gap: 6px; font-size: 12px; }
+  .tier-label small { font-size: 11px; }
+  .tier-row .achip { height: 34px; font-size: 11px; padding: 0 7px; }
+  .results-actions { gap: 8px; }
+  .results-actions button { font-size: 13px; padding: 0 6px; white-space: nowrap; }
+  .panel.results { padding: 14px; }
+}
+@media (max-width: 699px) { .tier-label { justify-content: flex-start; } }

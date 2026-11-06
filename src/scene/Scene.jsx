@@ -98,7 +98,7 @@ export default function Scene({ steps, phase, cheer, fx, cam, dur = 1.2 }) {
       add([{ id: `f${fx.n}`, type: 'float', text: 'time!', cls: 'miss' }], 1400);
     }
     if (fx.kind === 'reveal') {
-      const items = [{ id: `f${fx.n}`, type: 'float', text: `+${fx.points}`, cls: `tier-${fx.tierId}` }];
+      const items = []; // the "+points" now fly from the panel to the SCORE box (Celebrate.jsx)
       if (fx.rarity >= 3) {
         const count = fx.rarity >= 5 ? 22 : 12;
         for (let i = 0; i < count; i++) {
