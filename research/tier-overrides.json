@@ -1,0 +1,56 @@
+{
+  "_about": "Editorial adjustments applied on top of research/answers.json (by src/data/prepare.js and the seed script). One in a Cornellian is capped at about 5% of each prompt: any CORNELLIAN answer not listed in cornellian_keep becomes TOUCHDOWN. National chains count but only as BEARLY.",
+  "cornellian_keep": {
+    "libraries": [
+      "Frank A. Lee Library"
+    ],
+    "dining": [
+      "McCormick's at Moakley House",
+      "College of Veterinary Medicine Café"
+    ],
+    "gorges": [
+      "Shindagin Hollow State Forest"
+    ],
+    "artsquad": [],
+    "acappella": [
+      "Baraka Kwa Wimbo"
+    ],
+    "food": [
+      "Tian Jin Foods",
+      "Bickering Twins",
+      "Hound & Mare",
+      "Ling Ling Garden",
+      "Lansing Pizzeria",
+      "Capital Corner Restaurant",
+      "Ooy's Cafe and Deli"
+    ],
+    "reshalls": [
+      "Prospect of Whitby",
+      "Wari Cooperative"
+    ],
+    "alumni": [
+      "Wilson Greatbatch",
+      "Samuel Pierce"
+    ]
+  },
+  "tier": {
+    "food": {
+      "Denny's": "BEARLY",
+      "Dairy Queen": "BEARLY",
+      "Kung Fu Tea": "BEARLY",
+      "Firehouse Subs": "BEARLY",
+      "Moe's Southwest Grill": "BEARLY",
+      "Chipotle": "BEARLY",
+      "Five Guys": "BEARLY",
+      "Texas Roadhouse": "BEARLY",
+      "Panera Bread": "BEARLY",
+      "Domino's": "BEARLY",
+      "Jimmy John's": "BEARLY",
+      "Dunkin'": "BEARLY",
+      "McDonald's": "BEARLY",
+      "Chili's": "BEARLY",
+      "Taco Bell": "BEARLY",
+      "Cold Stone Creamery": "BEARLY"
+    }
+  }
+}
