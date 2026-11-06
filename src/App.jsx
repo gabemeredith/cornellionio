@@ -11,6 +11,7 @@ import { TIERS, pointsToSteps, TOWER_STEPS, SECONDS_PER_PROMPT } from './scoring
 import { isGuestMode, currentUser, onAuthChange, signOut } from './auth/auth.js';
 import { SignIn, Leaderboard, AccountLine } from './ui/Account.jsx';
 import { submitGame, toSubmission, cornellDay } from './data/api.js';
+import { track } from './data/track.js';
 import { sfx, isMuted, setMuted } from './audio/sfx.js';
 import { TIER_LINES, MISS_LINES, pick } from './game/copy.js';
 
@@ -118,7 +119,14 @@ export default function App() {
       .catch((e) => setSave({ status: 'error', msg: e.message }));
   }, [phase, user?.id]);
 
+  // Funnel: one 'visit' per page load, one 'finish' each time the results screen appears.
+  useEffect(() => track('visit'), []);
+  useEffect(() => {
+    if (phase === 'results') track('finish', total);
+  }, [phase]);
+
   const start = () => {
+    track('start');
     sfx.start();
     setSave({ status: 'idle' });
     setModal(null);
@@ -160,6 +168,7 @@ export default function App() {
               onClose={() => setModal(null)}
               onDone={(u) => {
                 setUser(u);
+                track('signin');
                 setModal(phase === 'results' ? 'leaderboard' : null);
               }}
             />
@@ -202,6 +211,7 @@ function Title({ onStart, account }) {
         )}
       </div>
       {!isGuestMode && <AccountLine {...account} />}
+      <p className="disclaimer">Fan-made game. Not affiliated with Cornell University.</p>
     </section>
   );
 }
@@ -431,6 +441,7 @@ function Results({ state, steps, onAgain, save, account }) {
   const slots = vp.w >= 700 ? 4 : 3; // same count on every tab, so the table never changes size
 
   const share = async () => {
+    track('share');
     const row = results.map((x) => (x.accepted ? SHARE_EMOJI[x.tier.id] : '⬛')).join('');
     const text = `Cornellion ${steps >= TOWER_STEPS ? '🔔' : '🐻'} ${total} pts · ${steps}/${TOWER_STEPS} steps\n${row}`;
     try {

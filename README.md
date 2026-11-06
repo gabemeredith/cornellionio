@@ -4,6 +4,8 @@ A daily Cornell trivia game inspired by Krillion. You get 7 prompts like "Name a
 library." Obvious answers score a little. Niche answers score a lot. Your points move a
 pixel-art bear up the 161 steps of McGraw Tower. A perfect day rings the chimes.
 
+_Fan-made game. Not affiliated with Cornell University._
+
 ## Run it
 
 ```sh
@@ -20,3 +22,4 @@ To turn on Cornell sign-in and the leaderboard, follow [docs/SETUP-SUPABASE.md](
 
 - [How scoring works](docs/SCORING.md), including how Krillion does it
 - [Architecture](docs/ARCHITECTURE.md)
+- [Launch checklist: funnel and error queries](docs/LAUNCH.md)

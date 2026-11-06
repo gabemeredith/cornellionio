@@ -738,3 +738,9 @@ button.gold { background: var(--gold); color: #1d1b19; box-shadow: 0 4px 0 #8a6d
   .panel.results { padding: 14px; }
 }
 @media (max-width: 699px) { .tier-label { justify-content: flex-start; } }
+
+/* Small print at the bottom of the title panel. */
+.disclaimer { margin: 8px 0 0; font-size: 11px; line-height: 1.4; opacity: 0.55; text-align: center; }
+
+/* Crash fallback: fixed size so it never jumps around. */
+.panel.crash { width: min(360px, 100%); height: 200px; display: flex; flex-direction: column; justify-content: center; text-align: center; }
