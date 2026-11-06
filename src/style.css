@@ -2,7 +2,9 @@
   --red: #b31b1b;
   --ink: #1d1b19;
   --paper: #f6f1e4;
-  --gold: #c9a227;
+  --gold: #e8c547;
+  --sky-top: #2c5799;
+  --grass: #4f8434;
   --font: 'Press Start 2P', ui-monospace, monospace;
 }
 
@@ -11,6 +13,7 @@
 html, body {
   margin: 0;
   height: 100%;
+  overflow: hidden;
   background: var(--ink);
   color: var(--paper);
   font-family: var(--font);
@@ -18,38 +21,69 @@ html, body {
   line-height: 1.6;
 }
 
-/* Full-height layout that respects phone notches and the on-screen keyboard. */
-#app {
-  position: relative;
-  height: 100dvh;
-  max-width: 520px;
-  margin: 0 auto;
-  overflow: hidden;
-}
+#app { position: relative; height: 100dvh; overflow: hidden; }
 
-#scene {
+/* ---------- scene ---------- */
+.scene {
   position: absolute;
   inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+  /* Fills any space outside the art with matching sky above and grass below. */
+  background: linear-gradient(var(--sky-top) 0 55%, var(--grass) 55% 100%);
+  overflow: hidden;
+}
+.world {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform-origin: 0 0;
+  overflow: hidden;
+  transition: transform 1.2s ease-in-out;
   image-rendering: pixelated;
 }
+.world img, .world div { position: absolute; image-rendering: pixelated; }
+.layer { display: block; }
 
-.panel {
+.cloud { left: -60px; animation: drift 90s linear infinite; }
+.drift-b { animation-duration: 140s; animation-delay: -60s; }
+.drift-c { animation-duration: 110s; animation-delay: -30s; opacity: 0.85; }
+@keyframes drift { from { transform: translateX(0); } to { transform: translateX(720px); } }
+
+/* Clock hands: 8-frame sheet. Slow normally, spinning during suspense. */
+.clock-hands { background-repeat: no-repeat; animation: hands 64s steps(8) infinite; }
+.clock-hands.fast { animation-duration: 0.5s; }
+@keyframes hands { from { background-position: 0 0; } to { background-position: -168px 0; } }
+
+.bear { background-repeat: no-repeat; transition: top 1.2s ease-in-out; }
+.bear.climbing { animation: climb 0.36s steps(4) infinite; }
+@keyframes climb { from { background-position: 0 0; } to { background-position: -96px 0; } }
+
+.note { animation: float 1.6s ease-out infinite; opacity: 0; }
+@keyframes float {
+  0% { transform: translate(0, 0); opacity: 0; }
+  20% { opacity: 1; }
+  100% { transform: translate(8px, -28px); opacity: 0; }
+}
+
+/* ---------- panels ---------- */
+.panel-wrap {
   position: absolute;
   left: 16px;
   right: 16px;
   bottom: max(16px, env(safe-area-inset-bottom));
+}
+@media (min-width: 768px) and (orientation: landscape) {
+  .panel-wrap { right: auto; width: 420px; left: 32px; top: 50%; bottom: auto; transform: translateY(-50%); }
+}
+
+.panel {
   padding: 16px;
-  background: rgba(29, 27, 25, 0.88);
+  background: rgba(29, 27, 25, 0.9);
   border: 4px solid var(--paper);
   box-shadow: 4px 4px 0 var(--red);
 }
-.panel[hidden] { display: none; }
 
 h1 { color: var(--red); font-size: 22px; margin: 0 0 12px; text-shadow: 2px 2px 0 var(--paper); }
-h2 { font-size: 13px; margin: 8px 0; }
+h2 { font-size: 13px; margin: 10px 0; line-height: 1.7; }
 .sub { font-size: 9px; opacity: 0.85; }
 
 button, input {
@@ -69,17 +103,44 @@ form { display: flex; gap: 8px; margin-top: 8px; }
 form input { flex: 1; min-width: 0; }
 
 .hud { display: flex; justify-content: space-between; font-size: 9px; }
-#timer.low { color: var(--red); }
+.hud .low { color: #ff6b6b; }
+.timebar { height: 4px; background: #3a3632; margin-top: 6px; }
+.timebar div { height: 100%; background: var(--gold); transition: width 1s linear; }
 
-.flash { min-height: 1.6em; font-size: 10px; margin: 4px 0; }
-.flash.miss { color: #e07a7a; }
-.tier-FRESHMAN { color: #cfcfcf; }
-.tier-BEARLY { color: #e9b872; }
-.tier-SCHOOLER { color: #8fd18f; }
-.tier-GRIZZLY { color: #7fb7ff; }
-.tier-TOUCHDOWN { color: #d39bff; }
-.tier-CORNELLIAN { color: var(--gold); }
+/* ---------- suspense + verdict ---------- */
+.verdict { min-height: 92px; text-align: center; padding-top: 4px; }
+.verdict .guess { font-size: 11px; margin: 4px 0 8px; opacity: 0.9; }
+.ticking { font-size: 9px; opacity: 0.8; }
+.dots::after { content: ''; animation: dots 1.2s steps(4) infinite; }
+@keyframes dots { 0% { content: ''; } 25% { content: '.'; } 50% { content: '..'; } 75% { content: '...'; } }
+.suspense .guess { animation: pulse 0.55s ease-in-out infinite alternate; }
+@keyframes pulse { from { transform: scale(1); } to { transform: scale(1.06); } }
 
-#recap { font-size: 9px; padding-left: 18px; max-height: 40dvh; overflow-y: auto; }
-#recap li { margin-bottom: 8px; }
-#login { margin-top: 12px; }
+.stamp {
+  font-size: 15px;
+  margin: 0;
+  animation: stamp 0.35s cubic-bezier(0.2, 1.6, 0.4, 1) both;
+  text-shadow: 2px 2px 0 #000;
+}
+@keyframes stamp { from { transform: scale(2.6) rotate(-6deg); opacity: 0; } to { transform: scale(1) rotate(-2deg); opacity: 1; } }
+.points { font-size: 18px; margin: 8px 0 0; color: var(--gold); }
+.miss .stamp { color: #ff8a8a; animation: shake 0.4s both; }
+@keyframes shake { 0%, 100% { transform: translateX(0); } 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
+
+.tier-FRESHMAN, .tier-FRESHMAN .stamp { color: #d6d6d6; }
+.tier-BEARLY, .tier-BEARLY .stamp { color: #f0b46a; }
+.tier-SCHOOLER, .tier-SCHOOLER .stamp { color: #8fe08f; }
+.tier-GRIZZLY, .tier-GRIZZLY .stamp { color: #86bdff; }
+.tier-TOUCHDOWN, .tier-TOUCHDOWN .stamp { color: #d9a3ff; }
+.tier-CORNELLIAN, .tier-CORNELLIAN .stamp { color: var(--gold); }
+.verdict.tier-CORNELLIAN .stamp { animation: stamp 0.35s cubic-bezier(0.2, 1.6, 0.4, 1) both, glow 0.8s 0.35s ease-in-out infinite alternate; }
+@keyframes glow { to { text-shadow: 2px 2px 0 #000, 0 0 12px var(--gold); } }
+
+.recap { font-size: 9px; padding-left: 18px; max-height: 40dvh; overflow-y: auto; }
+.recap li { margin-bottom: 8px; }
+.login { margin-top: 12px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .world, .bear { transition: none; }
+  .cloud, .note, .stamp, .suspense .guess { animation: none; }
+}

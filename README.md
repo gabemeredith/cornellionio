@@ -9,7 +9,8 @@ pixel-art bear up the 161 steps of McGraw Tower. A perfect day rings the chimes.
 ```sh
 npm install
 npm run dev      # http://localhost:5173 (also on your LAN, so you can test on a phone)
-npm test         # scoring unit tests
+npm test         # scoring + game-flow tests
+npm run sprites  # redraw the PNG art in public/sprites
 ```
 
 No setup needed to play locally. It runs in guest mode with a bundled sample day.
