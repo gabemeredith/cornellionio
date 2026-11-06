@@ -497,6 +497,7 @@ function Results({ state, steps, onAgain, save, account }) {
   const [shareMsg, setShareMsg] = useState('');
   const share = async () => {
     const how = await shareResult(shareText({ dayKey: cornellDay(), total, steps, results }));
+    if (how === 'shared' || how === 'copied') track('share'); // counts real shares, not cancelled ones
     if (how === 'shared' || how === 'cancelled') return;
     setShareMsg(how === 'copied' ? 'Copied! Paste it in your group chat' : "Couldn't copy. Screenshot it instead");
     setTimeout(() => setShareMsg(''), 2600);
