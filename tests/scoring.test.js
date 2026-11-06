@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { normalize, matchAnswer } from '../src/scoring/match.js';
+import { normalize, matchAnswer, matchGuess } from '../src/scoring/match.js';
 import { resolveTier, tierFromFrequency, pointsToSteps, TIERS } from '../src/scoring/tiers.js';
 import { scoreGuess } from '../src/scoring/index.js';
 
@@ -46,5 +46,48 @@ describe('scoreGuess', () => {
     const p = { answers: libs };
     expect(scoreGuess('math library', p).points).toBe(85);
     expect(scoreGuess('nope', p)).toMatchObject({ accepted: false, points: 0 });
+  });
+});
+
+describe('autocorrect', () => {
+  const gorges = [
+    { id: 'taughannock', canonical: 'Taughannock Falls', tier: 'SCHOOLER' },
+    { id: 'ithacafalls', canonical: 'Ithaca Falls', tier: 'SCHOOLER' },
+    { id: 'sixmile', canonical: 'Six Mile Creek', tier: 'TOUCHDOWN' },
+  ];
+  const groups = [{ id: 'waiters', canonical: "Cayuga's Waiters", aliases: ['The Waiters'], tier: 'FRESHMAN' }];
+  const dining = [
+    { id: 'becker', canonical: 'Becker House Dining', tier: 'SCHOOLER' },
+    { id: 'risley', canonical: 'Risley Dining', tier: 'GRIZZLY', status: 'closed', note: 'closed' },
+  ];
+  const alumni = [
+    { id: 'nye', canonical: 'Bill Nye', tier: 'FRESHMAN' },
+    { id: 'sagan', canonical: 'Carl Sagan', tier: 'FRESHMAN', kind: 'faculty_not_alum' },
+  ];
+  const m = (q, list) => matchGuess(q, list);
+
+  it('accepts the name without the generic word, flagged as corrected', () => {
+    expect(m('africana', libs.concat([{ id: 'af', canonical: 'Africana Library', tier: 'CORNELLIAN' }]))).toMatchObject({ answer: { id: 'af' }, corrected: true });
+    expect(m('taughannock', gorges).answer.id).toBe('taughannock');
+    expect(m('becker', dining).answer.id).toBe('becker');
+  });
+  it('fixes typos in the short form too', () => expect(m('taughanock', gorges).answer.id).toBe('taughannock'));
+  it('handles apostrophes and spacing', () => {
+    expect(m('cayugas waiters', groups).answer.id).toBe('waiters');
+    expect(m('olinlibrary', libs).answer.id).toBe('olin');
+  });
+  it('exact alias match is not marked corrected', () => expect(m('Olin', libs).corrected).toBe(false));
+  it('typo match is marked corrected', () => expect(m('Mathmatics Library', libs).corrected).toBe(true));
+  it('does not over-match unrelated words', () => {
+    expect(m('library', libs)).toBeNull();
+    expect(m('falls', gorges)).toBeNull();
+    expect(m('ithaca bakery', gorges)).toBeNull();
+  });
+  it('closed places are not accepted but are recognized', () => {
+    expect(scoreGuess('risley', { answers: dining })).toMatchObject({ accepted: false, closed: true, answer: 'Risley Dining' });
+  });
+  it('faculty are recognized as not alumni', () => {
+    expect(scoreGuess('carl sagan', { answers: alumni })).toMatchObject({ accepted: false, notAlum: true });
+    expect(scoreGuess('bill nye', { answers: alumni }).accepted).toBe(true);
   });
 });

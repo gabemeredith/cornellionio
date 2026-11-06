@@ -71,6 +71,7 @@ export const sfx = {
     tone({ freq: 392, type: 'square', dur: 0.18, vol: 0.08 });
     tone({ freq: 262, type: 'square', dur: 0.35, vol: 0.08, at: 0.2 });
   },
+  landmark: () => [3, 5].forEach((i, k) => bell(PEAL[i], k * 0.09, 0.05)),
   start: () => [0, 2, 3].forEach((i, k) => bell(PEAL[i], k * 0.12, 0.08)),
 };
 

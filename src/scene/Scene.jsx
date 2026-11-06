@@ -50,7 +50,7 @@ function useParallax(ref) {
 
 const layer = (depth) => ({ '--k': 1 - depth });
 
-export default function Scene({ steps, phase, cheer, fx, cam }) {
+export default function Scene({ steps, phase, cheer, fx, cam, dur = 1.2 }) {
   const worldRef = useRef(null);
   useParallax(worldRef);
   const { wide, scale, tx, ty, camY, y } = cam;
@@ -64,7 +64,7 @@ export default function Scene({ steps, phase, cheer, fx, cam }) {
   const [climbing, setClimbing] = useState(false);
   useEffect(() => {
     setClimbing(true);
-    const id = setTimeout(() => setClimbing(false), 1300);
+    const id = setTimeout(() => setClimbing(false), dur * 1000 + 100);
     return () => clearTimeout(id);
   }, [steps]);
 
@@ -147,9 +147,16 @@ export default function Scene({ steps, phase, cheer, fx, cam }) {
         <div
           ref={worldRef}
           className="world"
-          style={{ width: WORLD.w, height: WORLD.h, transform: `translate(${tx}px, ${ty}px) scale(${scale})`, '--cam': camY }}
+          style={{ width: WORLD.w, height: WORLD.h, transform: `translate(${tx}px, ${ty}px) scale(${scale})`, '--cam': camY, transitionDuration: `${dur}s, ${dur}s` }}
         >
           <img className="layer px" src={S + 'sky.png'} alt="" style={{ left: 0, top: -SKY_EXTRA, ...layer(DEPTH.sky) }} />
+          {/* Sunset sky fades in with height: the higher you climb, the more golden the light. */}
+          <img
+            className="layer px sunset"
+            src={S + 'sky-sunset.png'}
+            alt=""
+            style={{ left: 0, top: -SKY_EXTRA, opacity: Math.pow(steps / TOWER_STEPS, 1.3) * 0.95, ...layer(DEPTH.sky) }}
+          />
           <div className="px" style={{ inset: 0, ...layer(DEPTH.clouds) }}>
             <img className="cloud drift-a" src={S + 'cloud-a.png'} alt="" style={{ top: 40 }} />
             <img className="cloud drift-b" src={S + 'cloud-b.png'} alt="" style={{ top: 92 }} />
@@ -184,7 +191,7 @@ export default function Scene({ steps, phase, cheer, fx, cam }) {
             />
           ))}
           <GroundLife />
-          <div className="bear-pos" style={{ left: BEAR_X, top: y, width: BEAR.w, height: BEAR.h }}>
+          <div className="bear-pos" style={{ left: BEAR_X, top: y, width: BEAR.w, height: BEAR.h, transitionDuration: `${dur}s` }}>
             <div ref={bearRef} className={`bear ${state}`} style={{ backgroundImage: `url(${S}bear.png)` }} />
           </div>
           {(atTop || ringing) &&

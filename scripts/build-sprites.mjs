@@ -246,6 +246,28 @@ function sky() {
   return S;
 }
 
+// Sunset sky, cross-faded in as the bear climbs (the "world changes with height" cue).
+function skySunset() {
+  const S = new Img(WORLD.w, WORLD.h + SKY_EXTRA);
+  const stops = ['#2a2160', '#3d2a72', '#6a3a80', '#a3497f', '#d8607a', '#f08a5d', '#ffb870'];
+  const horizon = 225 + SKY_EXTRA;
+  for (let y = 0; y < S.h; y++)
+    for (let x = 0; x < S.w; x++) {
+      const f = Math.min(1, y / horizon) * (stops.length - 1);
+      const i = Math.min(stops.length - 2, Math.floor(f));
+      S.px(x, y, dither(x, y, f - i) ? stops[i + 1] : stops[i]);
+    }
+  // a low pixel sun with a soft glow ring, sitting over the far hills
+  S.ellipse(150, horizon - 8, 26, 26, '#ffcf86');
+  for (let y = horizon - 40; y < horizon + 20; y++)
+    for (let x = 110; x < 190; x++) {
+      const d = Math.hypot(x - 150, y - (horizon - 8));
+      if (d > 26 && d < 34 && dither(x, y, 0.5)) S.px(x, y, '#ffcf86');
+    }
+  S.ellipse(150, horizon - 8, 14, 14, '#fff0c2');
+  return S;
+}
+
 // Far layer: hills across Cayuga Lake. Hazy and low-contrast = reads as far away.
 function hills() {
   const S = new Img(WORLD.w + 40, WORLD.h);
@@ -562,6 +584,7 @@ const assets = {
   'tower.png': tower(),
   'library.png': library(),
   'sky.png': sky(),
+  'sky-sunset.png': skySunset(),
   'hills.png': hills(),
   'foreground.png': foreground(),
   'ground.png': ground(),

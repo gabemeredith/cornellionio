@@ -1,6 +1,8 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import Scene from './scene/Scene.jsx';
-import { useViewport, computeCamera, panelPlacement } from './scene/camera.js';
+import { useViewport, computeCamera, panelPlacement, travelSeconds } from './scene/camera.js';
+import { crossed } from './scene/landmarks.js';
+import { Hud, Ruler, LandmarkToast } from './ui/Hud.jsx';
 import { useGame } from './game/useGame.js';
 import { SAMPLE_DAY } from './data/sample-daily.js';
 import { TIERS, pointsToSteps, TOWER_STEPS, SECONDS_PER_PROMPT } from './scoring/tiers.js';
@@ -68,11 +70,43 @@ export default function App() {
   const cam = computeCamera({ vp, phase, steps, occlude });
   const place = panelPlacement(cam);
 
+  // Travel time scales with how far the bear climbs. Computed during render so the camera,
+  // bear, and ruler all start moving in the same frame with the same duration.
+  const lastSteps = useRef(steps);
+  const dur = useRef(1.5);
+  if (steps !== lastSteps.current) {
+    dur.current = travelSeconds(steps - lastSteps.current);
+    lastSteps.current = steps;
+  }
+
+  // Landmark banner: shown as the bear arrives past it.
+  const [toast, setToast] = useState(null);
+  const prevForToast = useRef(steps);
+  useEffect(() => {
+    const hit = crossed(prevForToast.current, steps);
+    prevForToast.current = steps;
+    if (hit) {
+      const delay = dur.current * 650;
+      setToast({ ...hit, n: Date.now(), delay });
+      setTimeout(() => sfx.landmark(), delay);
+    }
+  }, [steps]);
+  const inPlay = ['answering', 'checking', 'suspense', 'reveal'].includes(phase);
+
   return (
     <div id="app">
-      <Scene steps={steps} phase={phase} cheer={cheer} fx={fx} cam={cam} />
+      <Scene steps={steps} phase={phase} cheer={cheer} fx={fx} cam={cam} dur={dur.current} />
+      {(inPlay || phase === 'results') && (
+        <Hud steps={steps} total={total} results={state.results} idx={state.idx} count={state.day.prompts.length} />
+      )}
+      {inPlay && <Ruler cam={cam} steps={steps} dur={dur.current} wide={cam.wide} />}
+      <LandmarkToast toast={toast} />
       <MuteButton />
-      <div className="panel-wrap" ref={wrapRef} style={place ? { left: place.left, width: place.width } : undefined}>
+      <div
+        className={`panel-wrap ${phase === 'results' ? 'results-wrap' : ''}`}
+        ref={wrapRef}
+        style={place && phase !== 'results' ? { left: place.left, width: place.width } : undefined}
+      >
         {phase === 'title' && (
           <Title
             onStart={() => {
@@ -139,7 +173,13 @@ function Play({ state, dispatch, steps, emit }) {
   useEffect(() => {
     if (!state.missKey) return;
     setGuess('');
-    setNote({ text: pick(MISS_LINES), kind: 'miss', key: state.missKey });
+    const lm = state.lastMiss;
+    const text = lm?.closed
+      ? `RIP ${lm.answer}. It closed.`
+      : lm?.notAlum
+        ? `${lm.answer} taught here, but isn't an alum`
+        : pick(MISS_LINES);
+    setNote({ text, kind: 'miss', key: state.missKey });
     input.current?.focus();
     bump(
       panel.current,
@@ -181,10 +221,7 @@ function Play({ state, dispatch, steps, emit }) {
   return (
     <section ref={panel} className={`panel play ${urgent ? 'urgent' : ''}`}>
       <div className="hud">
-        <span>{idx + 1}/{day.prompts.length}</span>
-        <span className="score">
-          {total} pts · {steps}/{TOWER_STEPS} steps
-        </span>
+        <span>PROMPT {idx + 1} OF {day.prompts.length}</span>
         <span className={urgent ? 'low' : ''}>{guessing ? remaining : '·'}</span>
       </div>
       <div className={`timebar ${urgent ? 'danger' : ''}`}>
@@ -298,6 +335,7 @@ function Reveal({ r }) {
   return (
     <div className={`verdict tier-${r.tier.id} rarity-${rarityOf(r.tier)}`}>
       <p className="guess">{r.answer}</p>
+      {r.corrected && <p className="corrected">autocorrected from “{r.guess}”</p>}
       <p className="stamp">{r.tier.name}</p>
       <p className="points">+{shown}</p>
       <p className="line">{line}</p>
@@ -305,30 +343,103 @@ function Reveal({ r }) {
   );
 }
 
+// Krillion-style ending: score, a tier-colored row you can share, and EVERY answer per prompt.
+const TIER_ORDER = ['CORNELLIAN', 'TOUCHDOWN', 'GRIZZLY', 'SCHOOLER', 'FRESHMAN', 'BEARLY'];
+const SHARE_EMOJI = { CORNELLIAN: '🟨', TOUCHDOWN: '🟪', GRIZZLY: '🟦', SCHOOLER: '🟩', FRESHMAN: '⬜', BEARLY: '🟧' };
+
 function Results({ state, steps, onAgain }) {
+  const [tab, setTab] = useState(0);
+  const [copied, setCopied] = useState(false);
+  const { results, day, total } = state;
+  const r = results[tab];
+  const prompt = day.prompts[tab];
+  const grouped = TIER_ORDER.map((t) => ({
+    tier: TIERS[t],
+    answers: prompt.answers.filter((a) => a.tier === t && a.status !== 'closed' && a.kind !== 'faculty_not_alum'),
+  })).filter((g) => g.answers.length);
+
+  const share = async () => {
+    const row = results.map((x) => (x.accepted ? SHARE_EMOJI[x.tier.id] : '⬛')).join('');
+    const text = `Cornellion ${steps >= TOWER_STEPS ? '🔔' : '🐻'} ${total} pts · ${steps}/${TOWER_STEPS} steps\n${row}`;
+    try {
+      await navigator.clipboard.writeText(text);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 1800);
+    } catch {}
+  };
+
   return (
-    <section className="panel pop-in">
-      <h2>{steps >= TOWER_STEPS ? 'You rang the chimes!' : 'Summit report'}</h2>
-      <p>
-        {state.total} pts · {steps} of {TOWER_STEPS} steps up McGraw Tower
-      </p>
-      <ol className="recap">
-        {state.results.map((r, i) => (
-          <li key={i}>
-            <b>{r.prompt}</b>
-            <br />
-            {r.timedOut ? (
-              <span className="miss-text">time's up{r.suggestion ? ` (try ${r.suggestion})` : ''}</span>
-            ) : (
-              <>
-                {r.guess} → <span className={`tier-${r.tier.id}`}>{r.tier.name} +{r.points}</span>
-              </>
-            )}
-            {r.misses?.length > 0 && <span className="miss-count"> · {r.misses.length} miss{r.misses.length > 1 ? 'es' : ''}</span>}
-          </li>
+    <section className="panel results pop-in">
+      <div className="results-head">
+        <div>
+          <h2>{steps >= TOWER_STEPS ? 'You rang the chimes!' : 'Summit report'}</h2>
+          <p className="sub">
+            {steps} of {TOWER_STEPS} steps up McGraw Tower
+          </p>
+        </div>
+        <div className="big-score">
+          {total}
+          <small>pts</small>
+        </div>
+      </div>
+
+      <div className="result-tabs" role="tablist">
+        {results.map((x, i) => (
+          <button
+            key={i}
+            role="tab"
+            aria-selected={tab === i}
+            className={`rtab ${tab === i ? 'on' : ''} ${x.accepted ? `tier-bg-${x.tier.id}` : 'missed'}`}
+            onClick={() => setTab(i)}
+          >
+            {i + 1}
+          </button>
         ))}
-      </ol>
-      <button onClick={onAgain}>Climb again</button>
+      </div>
+
+      <div className="result-body" key={tab}>
+        <h3>{prompt.text}</h3>
+        <p className="you-said">
+          {r.accepted ? (
+            <>
+              You said <b className={`tier-${r.tier.id}`}>{r.answer}</b> · {r.tier.name} +{r.points}
+            </>
+          ) : (
+            <span className="miss-text">Time's up, no answer</span>
+          )}
+        </p>
+        {r.misses?.length > 0 && (
+          <ul className="misses small">
+            {r.misses.map((m, i) => (
+              <li key={i}>{m}</li>
+            ))}
+          </ul>
+        )}
+        <div className="all-answers">
+          {grouped.map((g) => (
+            <div key={g.tier.id} className="answer-group">
+              <div className={`group-name tier-${g.tier.id}`}>
+                {g.tier.name} <span>+{g.tier.points}</span>
+              </div>
+              <div className="chips">
+                {g.answers.map((a) => (
+                  <span key={a.id} className={`achip ${r.answerId === a.id ? `mine tier-bg-${g.tier.id}` : ''}`}>
+                    {r.answerId === a.id && '★ '}
+                    {a.canonical}
+                  </span>
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <div className="results-actions">
+        <button onClick={onAgain}>Climb again</button>
+        <button className="secondary" onClick={share}>
+          {copied ? 'Copied!' : 'Share result'}
+        </button>
+      </div>
     </section>
   );
 }

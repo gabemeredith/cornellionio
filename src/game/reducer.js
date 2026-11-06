@@ -26,12 +26,13 @@ export const initialState = (day) => ({
   misses: [], // wrong guesses on the current prompt
   missKey: 0, // bumps on every wrong guess (drives the slam animation)
   nudgeKey: 0, // bumps when a guess repeats a miss
+  lastMiss: null, // the most recent wrong guess's result (closed place? faculty, not alum?)
 });
 
 // The niche answer we show when time runs out.
 export function suggestion(prompt) {
   const best = [...prompt.answers]
-    .filter((a) => a.tier !== 'BEARLY')
+    .filter((a) => a.tier !== 'BEARLY' && a.status !== 'closed' && a.kind !== 'faculty_not_alum')
     .sort((a, b) => RARITY.indexOf(b.tier) - RARITY.indexOf(a.tier))[0];
   return best?.canonical ?? null;
 }
@@ -80,7 +81,7 @@ export function reducer(state, action) {
       if (state.pending.accepted) return { ...state, phase: 'suspense' };
       const misses = [...state.misses, state.pending.guess];
       if (state.remaining <= 0) return timeUp({ ...state, misses });
-      return { ...state, phase: 'answering', pending: null, misses, missKey: state.missKey + 1 };
+      return { ...state, phase: 'answering', pending: null, misses, missKey: state.missKey + 1, lastMiss: state.pending };
     }
 
     case 'REVEAL': {
