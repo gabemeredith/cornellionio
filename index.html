@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#b31b1b" />
+    <title>Cornellion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="scene" aria-hidden="true"></canvas>
+
+      <section data-screen="title" class="panel">
+        <h1>CORNELLION</h1>
+        <p class="sub">The nicher your answer, the higher the bear climbs McGraw Tower.</p>
+        <p class="sub">7 prompts · 25 seconds each · 161 steps to the chimes</p>
+        <button id="start">Climb</button>
+        <div id="login">
+          <form id="login-form">
+            <input id="netid" placeholder="NetID (abc123)" autocomplete="username" autocapitalize="off" />
+            <button>Log in</button>
+          </form>
+          <p id="login-msg" class="sub"></p>
+        </div>
+      </section>
+
+      <section data-screen="play" class="panel play" hidden>
+        <div class="hud"><span id="progress"></span><span id="score">0 pts</span><span id="timer">25</span></div>
+        <h2 id="prompt"></h2>
+        <p id="flash" class="flash"></p>
+        <form id="answer-form">
+          <input id="guess" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="go" placeholder="Your answer" />
+          <button>Go</button>
+        </form>
+      </section>
+
+      <section data-screen="results" class="panel" hidden>
+        <h2>Summit report</h2>
+        <p id="final"></p>
+        <ol id="recap"></ol>
+        <button id="again">Climb again</button>
+      </section>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
