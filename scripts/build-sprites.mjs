@@ -3,7 +3,7 @@
 // Anyone can later open these PNGs in a pixel editor (Piskel, Aseprite) and redraw them.
 import fs from 'node:fs';
 import { Img, rng, mix, dither } from './art/raster.mjs';
-import { WORLD, GROUND_Y, TOWER, LIBRARY, BEAR, CLOCK_HANDS } from '../src/scene/layout.js';
+import { WORLD, GROUND_Y, TOWER, LIBRARY, BEAR, BIRD, CLOCK_HANDS } from '../src/scene/layout.js';
 
 const OUT = new URL('../public/sprites/', import.meta.url).pathname;
 fs.mkdirSync(OUT, { recursive: true });
@@ -31,67 +31,134 @@ function stone(img, x0, y0, x1, y1, seed, { rowH = 5, blockW = 8, litL = 3, shad
     }
 }
 
-// ---------- McGraw Tower ----------
+// ---------- helpers for shading existing pixels ----------
+const toHex = (p) => '#' + [p[0], p[1], p[2]].map((v) => v.toString(16).padStart(2, '0')).join('');
+function tint(img, x0, y0, x1, y1, toward, t, test = () => true) {
+  for (let y = y0; y < y1; y++)
+    for (let x = x0; x < x1; x++) {
+      const p = img.get(x, y);
+      if (p && p[3] && test(x, y)) img.px(x, y, mix(toHex(p), toward, t));
+    }
+}
+function insideTri(x, y, [a, b, c]) {
+  const s = (p, q, r) => (p[0] - r[0]) * (q[1] - r[1]) - (q[0] - r[0]) * (p[1] - r[1]);
+  const pt = [x + 0.5, y + 0.5];
+  const d1 = s(pt, a, b), d2 = s(pt, b, c), d3 = s(pt, c, a);
+  return !((d1 < 0 || d2 < 0 || d3 < 0) && (d1 > 0 || d2 > 0 || d3 > 0));
+}
+
+// ---------- McGraw Tower (three-quarter view: lit front face + shaded side face) ----------
+const SIDE_W = 12; // depth of the side face in pixels
+const RISE = 0.5; // side face recedes up-right, 1px up per 2px across
+
+function towerSide() {
+  const { top, bottom } = TOWER.shaft;
+  const sd = new Img(SIDE_W + 2, TOWER.h);
+  const W = SIDE_W;
+  stone(sd, 0, 60, W, bottom, 31, { blockW: 6, litL: 0, shadeR: 0 });
+  // cornice + dentils
+  sd.rect(0, 54, W + 2, 1, STONE.light);
+  sd.rect(0, 55, W + 2, 2, STONE.base);
+  for (let x = 0; x < W + 2; x++) sd.px(x, 57, x % 2 ? STONE.deep : STONE.base);
+  sd.rect(0, 58, W + 2, 1, STONE.dark);
+  // one belfry arch
+  sd.ellipse(6, 67, 3, 3, STONE.light);
+  sd.rect(3, 67, 6, 16, STONE.light);
+  sd.ellipse(6, 67, 2, 2, VOID);
+  sd.rect(4, 67, 4, 15, VOID);
+  sd.poly([[4.5, 76], [7, 76], [6.6, 72], [5, 72]], GOLD.dark);
+  sd.rect(0, 82, W, 1, STONE.light);
+  sd.rect(0, 83, W, 1, STONE.deep);
+  // foreshortened clock: a squashed oval reads instantly as "round thing seen at an angle"
+  const cy = TOWER.clock.cy + 0.5;
+  sd.ellipse(6, cy, 4.6, 11.6, STONE.light);
+  sd.ellipse(6, cy, 3.6, 10.6, INK);
+  sd.ellipse(6, cy, 2.6, 9.6, '#ddd5c0');
+  sd.px(5, cy - 8, INK); sd.px(5, cy + 7, INK);
+  sd.rect(5, cy - 6, 1, 6, INK);
+  // string course
+  sd.rect(0, 110, W + 1, 1, STONE.light);
+  sd.rect(0, 111, W + 1, 1, STONE.base);
+  sd.rect(0, 112, W, 1, STONE.deep);
+  // slits
+  for (let y = top + 10; y < bottom - 44; y += 24) sd.rect(5, y, 2, 8, VOID);
+  // plinth
+  sd.rect(0, bottom, W + 2, 1, STONE.light);
+  stone(sd, 0, bottom + 1, W + 2, TOWER.h, 33, { rowH: 4, blockW: 6, litL: 0, shadeR: 0 });
+  // the side faces away from the light
+  tint(sd, 0, 0, sd.w, sd.h, STONE.deep, 0.42);
+  return sd;
+}
+
 function tower() {
   const t = new Img(TOWER.w, TOWER.h);
   const { x0, x1, top, bottom } = TOWER.shaft;
   const cx = 22;
 
-  // Spire: steep slate pyramid with shingle rows, lit left face, ridge line.
-  const apex = 6, base = 54;
-  for (let y = apex; y < base; y++) {
-    const half = ((y - apex) / (base - apex)) * 16.5;
-    for (let x = Math.floor(cx - half); x <= Math.ceil(cx + half) - 1; x++) {
-      const row = Math.floor((base - y) / 3);
-      const seam = (x + (row % 2) * 2) % 4 === 0;
-      let c = x < cx ? SLATE.hi : SLATE.base;
-      if (x < cx && dither(x, y, (cx - x) / 18)) c = SLATE.base;
-      if (x >= cx && dither(x, y, (x - cx) / 14)) c = SLATE.dark;
-      if (seam || (base - y) % 3 === 0) c = mix(c, SLATE.deep, 0.45);
-      t.px(x, y, c);
+  // 1) Side face, sheared so its horizontal lines rise as they recede.
+  const sd = towerSide();
+  for (let sx = 0; sx < sd.w; sx++) {
+    const off = Math.round(sx * RISE);
+    for (let y = 0; y < sd.h; y++) {
+      const p = sd.get(sx, y);
+      if (p[3] && y - off >= 0) t.d.set(p, ((y - off) * t.w + x1 + sx) * 4);
     }
   }
-  t.line(cx, apex, cx, base - 1, mix(SLATE.hi, '#ffffff', 0.2)); // ridge
-  // Little gablet (lucarne) at the spire's foot, like the real tower.
+
+  // 2) Spire: a pyramid whose apex sits over the middle of the square, so we see two faces.
+  const apex = 6, base = 54;
+  const backX = x1 + SIDE_W + 1, backY = base - Math.round(SIDE_W * RISE);
+  const apexX = Math.round(cx + (SIDE_W * 0.5) + 0.5);
+  const front = [[6, base], [x1 + 1, base], [apexX, apex]];
+  const right = [[x1 + 1, base], [backX, backY], [apexX, apex]];
+  for (let y = apex; y <= base; y++)
+    for (let x = 4; x < TOWER.w; x++) {
+      const row = Math.floor((base - y) / 3);
+      const seam = (x + (row % 2) * 2) % 4 === 0 || (base - y) % 3 === 0;
+      if (insideTri(x, y, front)) {
+        let c = dither(x, y, (x - 6) / 40) ? SLATE.base : SLATE.hi;
+        t.px(x, y, seam ? mix(c, SLATE.deep, 0.4) : c);
+      } else if (insideTri(x, y, right)) {
+        const c = dither(x, y, 0.3) ? SLATE.deep : SLATE.dark;
+        t.px(x, y, seam ? mix(c, '#000000', 0.25) : c);
+      }
+    }
+  t.line(x1 + 1, base, apexX, apex, mix(SLATE.hi, '#ffffff', 0.35)); // lit hip ridge
+  // gablet (lucarne) on the front face
   t.poly([[16, base], [28, base], [22, base - 12]], STONE.light);
   t.poly([[18, base], [26, base], [22, base - 8]], STONE.base);
   t.rect(21, base - 6, 2, 6, VOID);
-  // Finial.
-  t.rect(cx, 0, 1, apex, SLATE.deep);
-  t.ellipse(cx + 0.5, 3, 1.5, 1.5, GOLD.dark);
-  t.px(cx, 2, GOLD.hi);
+  // finial
+  t.rect(apexX, 0, 1, apex, SLATE.deep);
+  t.ellipse(apexX + 0.5, 3, 1.5, 1.5, GOLD.dark);
+  t.px(apexX, 2, GOLD.hi);
 
-  // Cornice with dentils.
+  // 3) Front face (lit).
   t.rect(5, 54, 34, 1, STONE.hi);
   t.rect(5, 55, 34, 2, STONE.light);
   for (let x = 5; x < 39; x++) t.px(x, 57, x % 2 ? STONE.dark : STONE.light);
   t.rect(5, 58, 34, 1, STONE.mid);
   t.rect(x0, 59, x1 - x0, 1, STONE.deep);
+  stone(t, x0, 60, x1, bottom, 3, { shadeR: 2 });
 
-  // Belfry and clock stages + shaft share the stone texture.
-  stone(t, x0, 60, x1, bottom, 3);
-
-  // Belfry: three tall arched openings with bells inside.
   for (const ax of [13, 21, 29]) {
-    t.ellipse(ax + 1.5, 67, 3.5, 3.5, STONE.hi); // voussoir ring
+    t.ellipse(ax + 1.5, 67, 3.5, 3.5, STONE.hi);
     t.rect(ax - 2, 67, 7, 16, STONE.light);
     t.ellipse(ax + 1.5, 67, 2.5, 2.5, VOID);
     t.rect(ax - 1, 67, 5, 15, VOID);
     t.rect(ax - 1, 67, 1, 15, '#3a302a');
-    // bell
     t.poly([[ax, 76], [ax + 3, 76], [ax + 2.4, 71], [ax + 0.6, 71]], GOLD.base);
     t.px(ax + 1, 72, GOLD.hi);
     t.rect(ax, 76, 4, 1, GOLD.dark);
   }
-  t.rect(x0, 82, x1 - x0, 1, STONE.hi); // sill
+  t.rect(x0, 82, x1 - x0, 1, STONE.hi);
   t.rect(x0, 83, x1 - x0, 1, STONE.dark);
 
-  // Clock face (hands are a separate animated sprite).
   const { cy, r } = TOWER.clock;
   t.ellipse(cx + 0.5, cy + 0.5, r + 1.5, r + 1.5, STONE.hi);
   t.ellipse(cx + 0.5, cy + 0.5, r + 0.5, r + 0.5, INK);
   t.ellipse(cx + 0.5, cy + 0.5, r - 0.5, r - 0.5, '#f6f1e2');
-  t.ellipse(cx + 1.5, cy + 1.5, r - 2.5, r - 2.5, '#ece4cf'); // soft inner shade
+  t.ellipse(cx + 1.5, cy + 1.5, r - 2.5, r - 2.5, '#ece4cf');
   t.ellipse(cx + 0.5, cy + 0.5, r - 2.5, r - 2.5, '#f6f1e2');
   for (let i = 0; i < 12; i++) {
     const a = (i / 12) * Math.PI * 2;
@@ -100,12 +167,10 @@ function tower() {
     if (i % 3 === 0) t.px(cx + Math.sin(a) * (rr - 1) + 0.5, cy - Math.cos(a) * (rr - 1) + 0.5, INK);
   }
 
-  // String course below the clock.
   t.rect(6, 110, 32, 1, STONE.hi);
   t.rect(6, 111, 32, 1, STONE.light);
   t.rect(x0, 112, x1 - x0, 1, STONE.deep);
 
-  // Narrow slit windows up the shaft, plus the cluster near the base.
   for (let y = top + 10; y < bottom - 44; y += 24) {
     t.rect(cx - 1, y, 2, 8, VOID);
     t.rect(cx - 2, y + 8, 4, 1, STONE.hi);
@@ -115,9 +180,8 @@ function tower() {
     t.rect(wx - 1, bottom - 21, 4, 1, STONE.hi);
   }
 
-  // Plinth.
   t.rect(5, bottom, 34, 1, STONE.hi);
-  stone(t, 5, bottom + 1, 39, TOWER.h, 9, { rowH: 4, blockW: 6, litL: 2, shadeR: 4 });
+  stone(t, 5, bottom + 1, 39, TOWER.h, 9, { rowH: 4, blockW: 6, litL: 2, shadeR: 1 });
   t.outline(INK);
   return t;
 }
@@ -168,27 +232,62 @@ function library() {
 }
 
 // ---------- sky, hills, Cayuga Lake ----------
+const SKY_EXTRA = 100;
 function sky() {
-  const S = new Img(WORLD.w, WORLD.h);
-  const stops = ['#2c5799', '#3a6ab0', '#4f84c6', '#6b9fd6', '#8fbce4', '#b8daf1'];
-  const horizon = 225;
-  for (let y = 0; y < WORLD.h; y++)
-    for (let x = 0; x < WORLD.w; x++) {
+  const S = new Img(WORLD.w, WORLD.h + SKY_EXTRA);
+  const stops = ['#24498a', '#2c5799', '#3a6ab0', '#4f84c6', '#6b9fd6', '#8fbce4', '#b8daf1'];
+  const horizon = 225 + SKY_EXTRA;
+  for (let y = 0; y < S.h; y++)
+    for (let x = 0; x < S.w; x++) {
       const f = Math.min(1, y / horizon) * (stops.length - 1);
       const i = Math.min(stops.length - 2, Math.floor(f));
       S.px(x, y, dither(x, y, f - i) ? stops[i + 1] : stops[i]);
     }
-  // Far shore hills, hazy.
-  for (let x = 0; x < WORLD.w; x++) {
+  return S;
+}
+
+// Far layer: hills across Cayuga Lake. Hazy and low-contrast = reads as far away.
+function hills() {
+  const S = new Img(WORLD.w + 40, WORLD.h);
+  for (let x = 0; x < S.w; x++) {
     const top = Math.round(206 + 7 * Math.sin(x / 57) + 4 * Math.sin(x / 19 + 1));
     for (let y = top; y < 240; y++) S.px(x, y, y === top ? '#a9bccb' : dither(x, y, (y - top) / 30) ? '#6f8aa0' : '#869db1');
   }
-  // Cayuga Lake.
   const r = rng(5);
-  for (let y = 236; y < 252; y++) for (let x = 0; x < WORLD.w; x++) S.px(x, y, y < 238 ? '#7fa9cf' : '#4d7cad');
-  for (let k = 0; k < 90; k++) S.rect(Math.floor(r() * WORLD.w), 239 + Math.floor(r() * 12), 2 + Math.floor(r() * 6), 1, '#9cc3e4');
-  S.rect(0, 252, WORLD.w, WORLD.h - 252, '#5b8a45');
+  for (let y = 236; y < 252; y++) for (let x = 0; x < S.w; x++) S.px(x, y, y < 238 ? '#7fa9cf' : '#4d7cad');
+  for (let k = 0; k < 90; k++) S.rect(Math.floor(r() * S.w), 239 + Math.floor(r() * 12), 2 + Math.floor(r() * 6), 1, '#9cc3e4');
+  for (let y = 252; y < WORLD.h; y++) for (let x = 0; x < S.w; x++) S.px(x, y, dither(x, y, (y - 252) / 40) ? '#5b8a45' : '#6e9a58');
   return S;
+}
+
+// Near layer: a branch framing the top-left and grass tufts along the bottom.
+// It moves MORE than the tower when the camera moves, which sells the depth.
+function foreground() {
+  const F = new Img(WORLD.w + 40, WORLD.h + 20);
+  const r = rng(77);
+  // branch
+  F.limb(-6, 14, 70, 34, 3, '#3b2716');
+  F.limb(-6, 13, 70, 33, 1.5, '#5a3d24');
+  F.limb(40, 26, 92, 18, 1.6, '#3b2716');
+  F.limb(28, 22, 50, 50, 1.4, '#3b2716');
+  const leaves = ['#7e2a17', '#b5401f', '#d9692a', '#eea24a'];
+  for (let k = 0; k < 70; k++) {
+    const t = r();
+    const [bx, by] = k % 3 === 0 ? [40 + t * 52, 26 - t * 8] : k % 3 === 1 ? [t * 70, 14 + t * 20] : [28 + t * 22, 22 + t * 28];
+    const cx = bx + (r() * 16 - 8), cy = by + (r() * 12 - 4);
+    const rr = 2 + r() * 3;
+    F.ellipse(cx + 1, cy + 1, rr, rr, leaves[0]);
+    F.ellipse(cx, cy, rr, rr, leaves[1 + Math.floor(r() * 2)]);
+    F.px(cx - 1, cy - 1, leaves[3]);
+  }
+  // grass tufts along the bottom edge
+  for (let x = 0; x < F.w; x += 2 + Math.floor(r() * 3)) {
+    const h = 4 + Math.floor(r() * 9);
+    const lean = r() * 2 - 1;
+    F.line(x, F.h, x + lean * 3, F.h - h, r() < 0.5 ? '#3f6e2a' : '#5a9440');
+    if (r() < 0.3) F.line(x + 1, F.h, x + 1 + lean * 2, F.h - h + 3, '#7fb85a');
+  }
+  return F;
 }
 
 function cloud(w, h, seed) {
@@ -264,6 +363,18 @@ function ground() {
       G.px(x, y, c);
     }
   }
+  // Cast shadows (light comes from the upper left, so shadows fall right and back).
+  const tx1 = TOWER.x + TOWER.shaft.x1 + SIDE_W + 1;
+  for (let y = GROUND_Y; y < GROUND_Y + 14; y++)
+    for (let x = TOWER.x + 30; x < tx1 + 110; x++) {
+      const k = (y - GROUND_Y) / 14;
+      const xs = tx1 - 10 + k * 18, xe = tx1 + 96 - k * 30;
+      if (x >= xs && x < xe && G.get(x, y)?.[3] && dither(x, y, 0.85 - k * 0.5)) G.px(x, y, mix(toHex(G.get(x, y)), '#1d3a17', 0.45));
+    }
+  for (const [x, s] of [[40, 22], [110, 28], [180, 20], [520, 24], [600, 30], [340, 18], [380, 22]]) {
+    const gy = groundTop(x) + 2;
+    tint(G, x - s, gy - 2, x + s + 8, gy + 4, '#1d3a17', 0.4, (px, py) => ((px - x - 4) / (s * 0.75)) ** 2 + ((py - gy - 0.5) / 2.4) ** 2 <= 1);
+  }
   // Trees: fall color on the plateau and slope, the pine by the library.
   for (const [x, s, seed] of [[40, 22, 1], [110, 28, 2], [180, 20, 3], [520, 24, 4], [600, 30, 5]])
     tree(G, x, groundTop(x) + 2, s, seed);
@@ -284,6 +395,7 @@ const POSES = {
   climb2: { fa: 10, ba: 3, fl: 17, bl: 21, bob: 0, tail: 2 },
   climb3: { fa: 7, ba: 6, fl: 19, bl: 19, bob: -1, tail: 1 },
   idle: { fa: 8, ba: 8, fl: 20, bl: 20, bob: 0, tail: 0 },
+  blink: { fa: 8, ba: 8, fl: 20, bl: 20, bob: 0, tail: 0, blink: true },
   cheer: { fa: 6, ba: 8, fl: 20, bl: 20, bob: -1, tail: 2, cheer: true },
 };
 
@@ -329,8 +441,11 @@ function bearFrame(p) {
   b.rect(13, 7.5 + o, 2, 1, BR.E); // nose
   b.px(14, 9 + o, BR.MUd); // mouth
   for (const ex of [11, 17]) {
-    b.rect(ex, 5 + o, 1, 2, BR.E);
-    b.px(ex, 5 + o, '#3b3030');
+    if (p.blink) b.rect(ex - (ex === 11 ? 1 : 0), 6 + o, 2, 1, BR.D);
+    else {
+      b.rect(ex, 5 + o, 1, 2, BR.E);
+      b.px(ex, 5 + o, '#3b3030');
+    }
   }
   b.px(10, 8 + o, '#c9786a'); // cheeks
   b.px(18, 8 + o, '#c9786a');
@@ -374,10 +489,25 @@ function note() {
   return n;
 }
 
+// Bird: 2-frame flap.
+function birdSheet() {
+  const sheet = new Img(BIRD.w * BIRD.frames, BIRD.h);
+  const c = '#2b2b36';
+  // wings up
+  sheet.line(0, 1, 3, 3, c); sheet.line(4, 3, 4, 3, c); sheet.line(5, 3, 8, 1, c); sheet.px(4, 4, c);
+  // wings down
+  const o = BIRD.w;
+  sheet.line(o + 0, 4, o + 3, 2, c); sheet.px(o + 4, 2, c); sheet.line(o + 5, 2, o + 8, 4, c); sheet.px(o + 4, 3, c);
+  return sheet;
+}
+
 const assets = {
+  'bird.png': birdSheet(),
   'tower.png': tower(),
   'library.png': library(),
   'sky.png': sky(),
+  'hills.png': hills(),
+  'foreground.png': foreground(),
   'ground.png': ground(),
   'cloud-a.png': cloud(46, 16, 11),
   'cloud-b.png': cloud(30, 12, 12),

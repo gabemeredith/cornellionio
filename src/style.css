@@ -1,12 +1,16 @@
 :root {
   --red: #b31b1b;
+  --red-dark: #7a1010;
   --ink: #1d1b19;
   --paper: #f6f1e4;
   --gold: #e8c547;
-  --sky-top: #2c5799;
+  --sky-top: #24498a;
   --grass: #4f8434;
   --font: 'Press Start 2P', ui-monospace, monospace;
 }
+
+/* Lets the camera offset animate smoothly so far layers glide instead of jumping. */
+@property --cam { syntax: '<number>'; inherits: true; initial-value: 0; }
 
 * { box-sizing: border-box; }
 
@@ -27,34 +31,81 @@ html, body {
 .scene {
   position: absolute;
   inset: 0;
-  /* Fills any space outside the art with matching sky above and grass below. */
   background: linear-gradient(var(--sky-top) 0 55%, var(--grass) 55% 100%);
   overflow: hidden;
 }
+.shaker { position: absolute; inset: 0; }
 .world {
+  --mx: 0;
+  --my: 0;
   position: absolute;
   left: 0;
   top: 0;
   transform-origin: 0 0;
-  overflow: hidden;
-  transition: transform 1.2s ease-in-out;
+  transition: transform 1.2s ease-in-out, --cam 1.2s ease-in-out;
   image-rendering: pixelated;
 }
 .world img, .world div { position: absolute; image-rendering: pixelated; }
 .layer { display: block; }
 
+/* Parallax: --k = 1 - depth. Far layers (k near 1) counter-move with the camera,
+   near layers (k < 0) move against it. The tower plane (k = 0) stays put. */
+.px {
+  translate: calc(var(--k) * var(--mx) * 1px) calc(var(--k) * (var(--my) + var(--cam) * 0.85) * 1px);
+  will-change: translate;
+}
+/* Near layer reacts to pointer/tilt only. Following the vertical camera would lift
+   ground-level grass into the sky on phones. */
+.px.near { translate: calc(var(--k) * var(--mx) * 1px) calc(var(--k) * var(--my) * 1px); }
+
 .cloud { left: -60px; animation: drift 90s linear infinite; }
 .drift-b { animation-duration: 140s; animation-delay: -60s; }
 .drift-c { animation-duration: 110s; animation-delay: -30s; opacity: 0.85; }
-@keyframes drift { from { transform: translateX(0); } to { transform: translateX(720px); } }
+@keyframes drift { from { transform: translateX(0); } to { transform: translateX(760px); } }
 
-/* Clock hands: 8-frame sheet. Slow normally, spinning during suspense. */
+.bird { left: -20px; background-repeat: no-repeat; animation: fly 40s linear infinite, flap 0.32s steps(2) infinite; }
+@keyframes fly {
+  0% { transform: translate(0, 0); }
+  25% { transform: translate(170px, -6px); }
+  50% { transform: translate(340px, 3px); }
+  75% { transform: translate(510px, -4px); }
+  100% { transform: translate(700px, 0); }
+}
+@keyframes flap { from { background-position: 0 0; } to { background-position: -18px 0; } }
+
+.leaf { width: 2px; height: 1px; animation: leaf-fall 9s linear infinite; opacity: 0; }
+@keyframes leaf-fall {
+  0% { transform: translate(0, 0) rotate(0); opacity: 0; }
+  10% { opacity: 1; }
+  30% { transform: translate(calc(var(--dx) * 0.3), 10px) rotate(120deg); }
+  60% { transform: translate(calc(var(--dx) * 0.55), 20px) rotate(240deg); }
+  90% { opacity: 1; }
+  100% { transform: translate(var(--dx), 34px) rotate(360deg); opacity: 0; }
+}
+
 .clock-hands { background-repeat: no-repeat; animation: hands 64s steps(8) infinite; }
 .clock-hands.fast { animation-duration: 0.5s; }
 @keyframes hands { from { background-position: 0 0; } to { background-position: -168px 0; } }
 
-.bear { background-repeat: no-repeat; transition: top 1.2s ease-in-out; }
+/* Bear: position glides; the sprite inside breathes, blinks, climbs, cheers.
+   drop-shadow paints a 1-2px shadow on the tower wall behind it (a depth cue). */
+.bear-pos { transition: top 1.2s ease-in-out; }
+.bear {
+  position: absolute;
+  inset: 0;
+  background-repeat: no-repeat;
+  filter: drop-shadow(-2px 1px 0 rgba(30, 18, 6, 0.38));
+  transform-origin: 50% 100%;
+}
+.bear.idle { animation: blink 4.2s step-end infinite, breathe 2.4s ease-in-out infinite; }
 .bear.climbing { animation: climb 0.36s steps(4) infinite; }
+.bear.cheer { background-position: -144px 0; animation: breathe 0.5s ease-in-out infinite; }
+@keyframes blink {
+  0%, 92% { background-position: -96px 0; }
+  93%, 96% { background-position: -120px 0; }
+  97%, 100% { background-position: -96px 0; }
+}
+@keyframes breathe { 0%, 100% { scale: 1 1; } 50% { scale: 1.03 0.97; } }
 @keyframes climb { from { background-position: 0 0; } to { background-position: -96px 0; } }
 
 .note { animation: float 1.6s ease-out infinite; opacity: 0; }
@@ -64,25 +115,68 @@ html, body {
   100% { transform: translate(8px, -28px); opacity: 0; }
 }
 
-/* ---------- panels ---------- */
+.float {
+  font-size: 8px;
+  line-height: 1;
+  white-space: nowrap;
+  translate: -50% 0;
+  text-shadow: 1px 1px 0 #000, 0 1px 0 #000;
+  animation: rise 1.4s cubic-bezier(.2,.8,.3,1) forwards;
+}
+@keyframes rise {
+  0% { transform: translateY(4px) scale(0.6); opacity: 0; }
+  15% { transform: translateY(-4px) scale(1.25); opacity: 1; }
+  100% { transform: translateY(-26px) scale(1); opacity: 0; }
+}
+.spark { width: 2px; height: 2px; animation: burst 0.9s cubic-bezier(.1,.8,.3,1) forwards; }
+@keyframes burst {
+  0% { transform: translate(0, 0); opacity: 1; }
+  100% { transform: translate(var(--dx), calc(var(--dy) + 10px)); opacity: 0; }
+}
+
+/* ---------- UI ---------- */
+.mute {
+  position: absolute;
+  top: max(12px, env(safe-area-inset-top));
+  right: 12px;
+  z-index: 5;
+  font-size: 8px;
+  padding: 8px 10px;
+  min-height: 0;
+  background: rgba(29, 27, 25, 0.75);
+  box-shadow: 0 3px 0 #000;
+}
+
 .panel-wrap {
   position: absolute;
   left: 16px;
   right: 16px;
   bottom: max(16px, env(safe-area-inset-bottom));
+  perspective: 700px; /* gives the slam and drop-in real 3D tilt */
 }
 @media (min-width: 768px) and (orientation: landscape) {
   .panel-wrap { right: auto; width: 420px; left: 32px; top: 50%; bottom: auto; transform: translateY(-50%); }
 }
 
+/* Extruded block: stacked hard shadows read as a physical slab with thickness. */
 .panel {
   padding: 16px;
-  background: rgba(29, 27, 25, 0.9);
+  background: rgba(29, 27, 25, 0.92);
   border: 4px solid var(--paper);
-  box-shadow: 4px 4px 0 var(--red);
+  box-shadow: 1px 1px 0 var(--red), 2px 2px 0 var(--red), 3px 3px 0 var(--red), 4px 4px 0 var(--red-dark),
+    5px 5px 0 var(--red-dark), 6px 6px 0 var(--red-dark), 8px 12px 18px rgba(0, 0, 0, 0.35);
+  transform-origin: 50% 100%;
 }
+.pop-in { animation: pop-in 0.45s cubic-bezier(.2,1.4,.4,1) both; }
+@keyframes pop-in { from { transform: translateY(20px) rotateX(25deg) scale(0.95); opacity: 0; } to { transform: none; opacity: 1; } }
+.panel.urgent { border-color: #ff8a8a; }
 
-h1 { color: var(--red); font-size: 22px; margin: 0 0 12px; text-shadow: 2px 2px 0 var(--paper); }
+h1 {
+  color: var(--red);
+  font-size: 22px;
+  margin: 0 0 12px;
+  text-shadow: 1px 1px 0 var(--paper), 2px 2px 0 var(--paper), 3px 3px 0 #000;
+}
 h2 { font-size: 13px; margin: 10px 0; line-height: 1.7; }
 .sub { font-size: 9px; opacity: 0.85; }
 
@@ -95,37 +189,85 @@ button, input {
   color: var(--paper);
   border-radius: 0;
 }
-input { font-size: 16px; } /* 16px stops iOS from zooming on focus */
-button { background: var(--red); cursor: pointer; min-height: 44px; }
-button:active { transform: translate(2px, 2px); }
+input { font-size: 16px; width: 100%; } /* 16px stops iOS from zooming on focus */
+input:focus { outline: none; border-color: var(--gold); box-shadow: 0 0 0 2px #e8c54755; }
+button {
+  background: var(--red);
+  cursor: pointer;
+  min-height: 44px;
+  box-shadow: 0 4px 0 var(--red-dark), 0 5px 0 #000;
+  transition: transform 0.06s, box-shadow 0.06s, filter 0.1s;
+}
+button:hover { filter: brightness(1.12); }
+button:active, button:disabled { transform: translateY(4px); box-shadow: 0 0 0 var(--red-dark), 0 1px 0 #000; }
+button:disabled { cursor: default; filter: saturate(0.6); }
 
-form { display: flex; gap: 8px; margin-top: 8px; }
-form input { flex: 1; min-width: 0; }
+form { display: flex; gap: 8px; margin-top: 8px; align-items: flex-start; }
+.field { position: relative; flex: 1; min-width: 0; }
+.field.checking input { color: #bdb6a6; border-color: var(--gold); }
+.field.checking::after {
+  content: '';
+  position: absolute;
+  left: 3px;
+  right: 3px;
+  bottom: 3px;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  background-size: 50% 100%;
+  background-repeat: no-repeat;
+  animation: scan 0.42s linear infinite;
+}
+@keyframes scan { from { background-position: -50% 0; } to { background-position: 150% 0; } }
 
 .hud { display: flex; justify-content: space-between; font-size: 9px; }
-.hud .low { color: #ff6b6b; }
-.timebar { height: 4px; background: #3a3632; margin-top: 6px; }
-.timebar div { height: 100%; background: var(--gold); transition: width 1s linear; }
+.hud .low { color: #ff6b6b; animation: throb 0.5s ease-in-out infinite alternate; }
+@keyframes throb { to { transform: scale(1.3); } }
+.timebar { height: 5px; background: #3a3632; margin-top: 6px; box-shadow: inset 0 1px 0 #000; }
+.timebar div { height: 100%; background: var(--gold); transition: width 1s linear; box-shadow: inset 0 -2px 0 #b8952a; }
+.timebar.danger div { background: #ff5a5a; box-shadow: inset 0 -2px 0 #a02020; animation: blinkbar 0.5s steps(2) infinite; }
+@keyframes blinkbar { 50% { opacity: 0.55; } }
+
+.feedback { min-height: 20px; margin-top: 8px; }
+.note-line { font-size: 9px; margin: 0 0 6px; animation: note-in 0.35s cubic-bezier(.2,1.6,.4,1) both; }
+.note-line.miss { color: #ff8a8a; }
+.note-line.dupe { color: #f0b46a; }
+@keyframes note-in { from { transform: translateY(-6px) scale(1.4); opacity: 0; } to { transform: none; opacity: 1; } }
+.misses { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.misses li {
+  font-size: 8px;
+  padding: 4px 6px;
+  background: #3a1d1d;
+  border: 2px solid #7a3434;
+  color: #e6a3a3;
+  text-decoration: line-through;
+  animation: chip-in 0.3s cubic-bezier(.2,1.6,.4,1) both;
+}
+@keyframes chip-in { from { transform: scale(0) rotate(-8deg); } to { transform: none; } }
 
 /* ---------- suspense + verdict ---------- */
-.verdict { min-height: 92px; text-align: center; padding-top: 4px; }
+.verdict { min-height: 110px; text-align: center; padding-top: 4px; }
 .verdict .guess { font-size: 11px; margin: 4px 0 8px; opacity: 0.9; }
-.ticking { font-size: 9px; opacity: 0.8; }
+.ticking { font-size: 8px; opacity: 0.7; margin: 8px 0 0; }
 .dots::after { content: ''; animation: dots 1.2s steps(4) infinite; }
 @keyframes dots { 0% { content: ''; } 25% { content: '.'; } 50% { content: '..'; } 75% { content: '...'; } }
 .suspense .guess { animation: pulse 0.55s ease-in-out infinite alternate; }
 @keyframes pulse { from { transform: scale(1); } to { transform: scale(1.06); } }
+.roll { font-size: 13px; margin: 0; opacity: 0.75; filter: blur(0.4px); }
 
 .stamp {
   font-size: 15px;
   margin: 0;
   animation: stamp 0.35s cubic-bezier(0.2, 1.6, 0.4, 1) both;
-  text-shadow: 2px 2px 0 #000;
+  text-shadow: 1px 1px 0 #000, 2px 2px 0 #000, 3px 3px 0 #000;
 }
 @keyframes stamp { from { transform: scale(2.6) rotate(-6deg); opacity: 0; } to { transform: scale(1) rotate(-2deg); opacity: 1; } }
-.points { font-size: 18px; margin: 8px 0 0; color: var(--gold); }
+.points { font-size: 18px; margin: 8px 0 0; color: var(--gold); text-shadow: 2px 2px 0 #000; }
+.line { font-size: 9px; margin: 8px 0 0; opacity: 0; animation: note-in 0.4s 0.45s cubic-bezier(.2,1.6,.4,1) forwards; }
+.hint { font-size: 9px; line-height: 1.8; margin-top: 10px; opacity: 0.9; }
+.hint b { color: var(--gold); }
 .miss .stamp { color: #ff8a8a; animation: shake 0.4s both; }
 @keyframes shake { 0%, 100% { transform: translateX(0); } 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
+.rarity-5 .stamp { font-size: 17px; }
 
 .tier-FRESHMAN, .tier-FRESHMAN .stamp { color: #d6d6d6; }
 .tier-BEARLY, .tier-BEARLY .stamp { color: #f0b46a; }
@@ -134,13 +276,16 @@ form input { flex: 1; min-width: 0; }
 .tier-TOUCHDOWN, .tier-TOUCHDOWN .stamp { color: #d9a3ff; }
 .tier-CORNELLIAN, .tier-CORNELLIAN .stamp { color: var(--gold); }
 .verdict.tier-CORNELLIAN .stamp { animation: stamp 0.35s cubic-bezier(0.2, 1.6, 0.4, 1) both, glow 0.8s 0.35s ease-in-out infinite alternate; }
-@keyframes glow { to { text-shadow: 2px 2px 0 #000, 0 0 12px var(--gold); } }
+@keyframes glow { to { text-shadow: 1px 1px 0 #000, 2px 2px 0 #000, 3px 3px 0 #000, 0 0 14px var(--gold); } }
 
 .recap { font-size: 9px; padding-left: 18px; max-height: 40dvh; overflow-y: auto; }
 .recap li { margin-bottom: 8px; }
+.miss-text { color: #ff8a8a; }
+.miss-count { opacity: 0.6; }
 .login { margin-top: 12px; }
 
 @media (prefers-reduced-motion: reduce) {
-  .world, .bear { transition: none; }
-  .cloud, .note, .stamp, .suspense .guess { animation: none; }
+  .world, .bear-pos { transition: none; }
+  .cloud, .note, .stamp, .suspense .guess, .leaf, .bird, .bear.idle, .bear.cheer { animation: none; }
+  .px { translate: none; }
 }

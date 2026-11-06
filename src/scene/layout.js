@@ -7,7 +7,7 @@ export const GROUND_Y = 300; // top of the plateau the tower stands on
 export const TOWER = {
   x: 398,
   y: 8,
-  w: 44,
+  w: 56, // front face 30px + shaded side face 12px + trim
   h: 292,
   shaft: { x0: 7, x1: 37, top: 112, bottom: 284 }, // inside the PNG
   clock: { cx: 22, cy: 97, r: 10 }, // inside the PNG
@@ -16,10 +16,10 @@ export const TOWER = {
 
 export const LIBRARY = { x: 226, y: 222, w: 176, h: 80 }; // Uris Library, left of the tower
 
-export const BEAR = { w: 24, h: 24, frames: ['climb0', 'climb1', 'climb2', 'climb3', 'idle', 'cheer'] };
+export const BEAR = { w: 24, h: 24, frames: ['climb0', 'climb1', 'climb2', 'climb3', 'idle', 'blink', 'cheer'] };
 
 // Bear hugs the tower's right face. steps 0 = ground, 161 = beside the bells.
-export const BEAR_X = TOWER.x + TOWER.shaft.x1 - 3;
+export const BEAR_X = TOWER.x + TOWER.shaft.x1 + 12 - 3; // on the side face's back edge
 export const BEAR_Y_BOTTOM = GROUND_Y - BEAR.h;
 export const BEAR_Y_TOP = TOWER.y + TOWER.belfryTop + 2;
 
@@ -27,3 +27,9 @@ export const CLOCK_HANDS = { size: 21, frames: 8 };
 
 // Phone view: crop to this many art pixels wide, centered on the tower.
 export const PHONE_VIEW_W = 120;
+
+export const BIRD = { w: 9, h: 6, frames: 2 };
+
+// Parallax depth per layer: 0 = infinitely far, 1 = the tower's plane, >1 = closer than the tower.
+export const DEPTH = { sky: 0.1, clouds: 0.25, hills: 0.45, world: 1, foreground: 1.6 };
+export const SKY_EXTRA = 100;

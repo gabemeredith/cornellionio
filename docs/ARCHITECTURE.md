@@ -29,10 +29,12 @@ with no game engine. We do the same:
 
 | Sprite | Size (art px) | Notes |
 |---|---|---|
-| tower.png | 44x292 | McGraw Tower: slate spire, 3-bell belfry, clock face, slit windows |
+| tower.png | 56x292 | McGraw Tower in three-quarter view: front + side face, spire, bells, clocks |
+| hills.png / foreground.png | world size | far and near parallax layers |
+| bird.png | 2 frames of 9x6 | ambient flapping birds |
 | library.png | 176x80 | Uris Library with its 3-window gable |
-| sky.png / ground.png | 640x360 | sky, Cayuga Lake, Libe Slope, walkway, fall trees |
-| bear.png | 6 frames of 24x24 | climb x4, idle, cheer |
+| sky.png / ground.png | 640x460 / 640x360 | sky; Libe Slope, walkway, trees, cast shadows |
+| bear.png | 7 frames of 24x24 | climb x4, idle, blink, cheer |
 | clock-hands.png | 8 frames of 21x21 | spins fast during suspense |
 
 ## Camera
@@ -42,11 +44,32 @@ with no game engine. We do the same:
 - **Phone:** cropped to about 120 art px around the tower, scaled by a whole number. The
   title screen shows the clock and spire. During play the camera follows the bear.
 
-## Game timing
+## Game flow
 
-answer (25s) -> **suspense 2.2s** (clock hands spin, guess pulses) -> **reveal 2s**
-(tier stamps in, points count up, bear climbs) -> next prompt. Timings live in
-`src/game/reducer.js`.
+answer (25s, guess as many times as you like) -> **check beat 0.4s** on every guess ->
+- wrong: the panel slams, the guess becomes a crossed-out tag, the timer keeps running
+- right: **suspense 1.7 to 2.6s** (random, tier names roll like a slot machine) -> **reveal 2.3s**
+- timer hits 0: "Time's up" plus a niche answer you could have given
+
+Pure logic and timings: `src/game/reducer.js`. Real-time wiring: `src/game/useGame.js`.
+
+## Making it feel alive
+
+- **Every input gets a reaction:** keystroke blips plus a bear hop, a slam and flinch on a miss,
+  a nudge on a repeat, and a heartbeat in the last 3 seconds.
+- **Sound** is synthesized with Web Audio (`src/audio/sfx.js`), so there are no audio files. Rarer tiers
+  ring more chime bells. There's a mute button, and the setting is saved per device.
+- **Randomness:** suspense length, reaction lines (`src/game/copy.js`), leaves, birds.
+
+## Pseudo-3D
+
+- **Parallax:** sky, clouds, hills, the tower plane, and the foreground sit at different depths
+  (`DEPTH` in layout.js). They slide by different amounts with the mouse, phone tilt (where allowed),
+  a slow idle sway, and the vertical camera on phones.
+- **Three-quarter tower:** a lit front face plus a sheared, shaded side face with a squashed
+  clock, and a two-faced spire.
+- **Cast shadows** on the grass, a drop shadow behind the bear, and extruded UI slabs
+  that tip in 3D when they slam.
 
 ## Other decisions
 

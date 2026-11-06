@@ -1,10 +1,19 @@
 // Pure game state machine. No timers or DOM here, so it's easy to test.
-//   title -> answering -> suspense -> reveal -> answering ... -> results
+//
+//   title -> answering -> checking -+-> (wrong)  back to answering, timer keeps running
+//                                   +-> (right)  suspense -> reveal -> next prompt
+//   timer hits 0 while still guessing -> reveal (time's up) -> next prompt
+//   after the last prompt -> results
 import { scoreGuess } from '../scoring/index.js';
-import { SECONDS_PER_PROMPT } from '../scoring/tiers.js';
+import { normalize } from '../scoring/match.js';
+import { SECONDS_PER_PROMPT, TIERS } from '../scoring/tiers.js';
 
-export const SUSPENSE_MS = 2200; // ticking clock before the verdict
-export const REVEAL_MS = 2000; // time to enjoy the verdict before the next prompt
+export const CHECK_MS = 420; // quick beat for every guess, so wrong answers feel "considered"
+export const SUSPENSE_MIN_MS = 1700; // right answers: tier roll before the verdict
+export const SUSPENSE_JITTER_MS = 900; // random extra, so it never feels rehearsed
+export const REVEAL_MS = 2300;
+
+const RARITY = Object.keys(TIERS); // FRESHMAN ... CORNELLIAN
 
 export const initialState = (day) => ({
   day,
@@ -14,39 +23,77 @@ export const initialState = (day) => ({
   results: [],
   remaining: SECONDS_PER_PROMPT,
   pending: null,
+  misses: [], // wrong guesses on the current prompt
+  missKey: 0, // bumps on every wrong guess (drives the slam animation)
+  nudgeKey: 0, // bumps when a guess repeats a miss
 });
+
+// The niche answer we show when time runs out.
+export function suggestion(prompt) {
+  const best = [...prompt.answers]
+    .filter((a) => a.tier !== 'BEARLY')
+    .sort((a, b) => RARITY.indexOf(b.tier) - RARITY.indexOf(a.tier))[0];
+  return best?.canonical ?? null;
+}
+
+function timeUp(state) {
+  const prompt = state.day.prompts[state.idx];
+  const pending = {
+    prompt: prompt.text,
+    guess: '',
+    accepted: false,
+    points: 0,
+    tier: null,
+    timedOut: true,
+    misses: state.misses,
+    suggestion: suggestion(prompt),
+  };
+  return { ...state, remaining: 0, phase: 'reveal', pending, results: [...state.results, pending] };
+}
 
 export function reducer(state, action) {
   switch (action.type) {
     case 'START':
       return { ...initialState(state.day), phase: 'answering' };
 
-    case 'TICK':
-      if (state.phase !== 'answering') return state;
-      if (state.remaining <= 1) return reducer({ ...state, remaining: 0 }, { type: 'SUBMIT', guess: '' });
-      return { ...state, remaining: state.remaining - 1 };
+    case 'TICK': {
+      if (state.phase !== 'answering' && state.phase !== 'checking') return state;
+      const remaining = state.remaining - 1;
+      if (remaining > 0) return { ...state, remaining };
+      // A right answer that is mid-check still counts. Anything else is time's up.
+      if (state.phase === 'checking' && state.pending.accepted) return { ...state, remaining: 0 };
+      return timeUp(state);
+    }
 
     case 'SUBMIT': {
       if (state.phase !== 'answering') return state;
+      const guess = action.guess.trim();
+      if (!guess) return state;
+      if (state.misses.some((m) => normalize(m) === normalize(guess))) return { ...state, nudgeKey: state.nudgeKey + 1 };
       const prompt = state.day.prompts[state.idx];
-      const result = scoreGuess(action.guess, prompt);
-      return { ...state, phase: 'suspense', pending: { prompt: prompt.text, guess: action.guess, ...result } };
+      const result = scoreGuess(guess, prompt);
+      return { ...state, phase: 'checking', pending: { prompt: prompt.text, guess, ...result } };
     }
 
-    case 'REVEAL':
+    case 'CHECKED': {
+      if (state.phase !== 'checking') return state;
+      if (state.pending.accepted) return { ...state, phase: 'suspense' };
+      const misses = [...state.misses, state.pending.guess];
+      if (state.remaining <= 0) return timeUp({ ...state, misses });
+      return { ...state, phase: 'answering', pending: null, misses, missKey: state.missKey + 1 };
+    }
+
+    case 'REVEAL': {
       if (state.phase !== 'suspense') return state;
-      return {
-        ...state,
-        phase: 'reveal',
-        total: state.total + state.pending.points,
-        results: [...state.results, state.pending],
-      };
+      const pending = { ...state.pending, misses: state.misses };
+      return { ...state, phase: 'reveal', pending, total: state.total + pending.points, results: [...state.results, pending] };
+    }
 
     case 'NEXT': {
       if (state.phase !== 'reveal') return state;
       const idx = state.idx + 1;
       if (idx >= state.day.prompts.length) return { ...state, phase: 'results', pending: null };
-      return { ...state, phase: 'answering', idx, remaining: SECONDS_PER_PROMPT, pending: null };
+      return { ...state, phase: 'answering', idx, remaining: SECONDS_PER_PROMPT, pending: null, misses: [] };
     }
 
     default:
