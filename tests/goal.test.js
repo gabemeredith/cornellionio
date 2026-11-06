@@ -23,12 +23,11 @@ describe('Cornell alumni players named actually count', () => {
   const alumni = [
     'bill nye', 'ruth bader ginsburg', 'rbg', 'toni morrison', 'eb white', 'kurt vonnegut', 'vonnegut', 'christopher reeve',
     'mae jemison', 'janet reno', 'bill maher', 'keith olbermann', 'ann coulter', 'huey lewis', 'ken dryden', 'sandy weill',
-    'pearl s buck', 'thomas pynchon', 'jimmy smits', 'barbara mcclintock', 'tsai ing-wen', 'ratan tata',
+    'pearl s buck', 'thomas pynchon', 'jimmy smits', 'barbara mcclintock', 'tsai ing-wen', 'ratan tata', 'harold bloom',
+    'pynchon', 'floyd abrams', 'kyle dake', 'hu shih', 'paul wolfowitz',
   ];
-  // PENDING: the alumni list refresh (several hundred people) was stopped before it saved.
-  it.todo('"harold bloom" counts (needs the bigger alumni list)');
   for (const name of alumni) it(`"${name}" counts`, () => expect(scoreGuess(name, P.alumni).accepted).toBe(true));
-  it.todo('has a big list, 250+ alumni (needs the alumni refresh)');
+  it('has a big list', () => expect(P.alumni.answers.filter(isAcceptable).length).toBeGreaterThanOrEqual(250));
   for (const name of ['carl sagan', 'vladimir nabokov', 'ezra cornell', 'andrew dickson white'])
     it(`"${name}" is recognized but not an alum`, () => expect(scoreGuess(name, P.alumni)).toMatchObject({ accepted: false, reject: 'faculty' }));
 });
