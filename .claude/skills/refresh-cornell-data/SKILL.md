@@ -59,6 +59,10 @@ Each answer: `{canonical, aliases, tier, status, kind?, note?, source}`.
    `source`, ideally a dated one.
 
 ### Rules for edge cases
+- **Local confirmation outranks search silence.** Entries with a `verified` field (for example
+  `"2026-11 owner (local knowledge)"`) were confirmed in person by the owner or players. Never downgrade
+  them to `unsure` just because no recent article turned up; only change them on real closure evidence.
+  When the owner confirms something, add `verified` with the month and who confirmed it.
 - **Announced future closures stay `open`** with a note like "Final day Nov 12, 2026. Flip to closed
   after." A student who types it today shouldn't get a RIP message. Search the notes for "Flip to
   closed" at the start of each refresh.

@@ -18364,8 +18364,9 @@
           ],
           "tier": "SCHOOLER",
           "status": "open",
-          "note": "Sister of CTB; supplies Glenwood Pines bread.",
-          "source": "https://purewow.com/food/best-ithaca-restaurants"
+          "note": "Confirmed open by the game owner, Nov 2026. Sister of CTB; supplies Glenwood Pines bread.",
+          "source": "https://purewow.com/food/best-ithaca-restaurants",
+          "verified": "2026-11 owner (local knowledge)"
         },
         {
           "canonical": "Shortstop Deli",
@@ -18397,7 +18398,9 @@
           ],
           "tier": "SCHOOLER",
           "status": "open",
-          "source": "https://conf.ling.cornell.edu/culc18/pdf/2024-Ithaca%20Guide.pdf"
+          "source": "https://conf.ling.cornell.edu/culc18/pdf/2024-Ithaca%20Guide.pdf",
+          "verified": "2026-11 owner (local knowledge)",
+          "note": "Confirmed open by the game owner, Nov 2026."
         },
         {
           "canonical": "Purity Ice Cream",
@@ -18406,7 +18409,9 @@
           ],
           "tier": "SCHOOLER",
           "status": "open",
-          "source": "https://stacker.com/stories/new-york/ithaca/highest-rated-cheap-eats-ithaca-diners"
+          "source": "https://stacker.com/stories/new-york/ithaca/highest-rated-cheap-eats-ithaca-diners",
+          "verified": "2026-11 owner (local knowledge)",
+          "note": "Confirmed open by the game owner, Nov 2026."
         },
         {
           "canonical": "Wings Over Ithaca",
@@ -18427,8 +18432,9 @@
           ],
           "tier": "SCHOOLER",
           "status": "open",
-          "note": "Now a co-op. Downtown (State St/Cayuga St) shops; no Collegetown shop confirmed.",
-          "source": "https://en.wikipedia.org/wiki/Gimme!_Coffee"
+          "note": "Confirmed open by the game owner, Nov 2026. Now a co-op. Downtown (State St/Cayuga St) shops; no Collegetown shop confirmed.",
+          "source": "https://en.wikipedia.org/wiki/Gimme!_Coffee",
+          "verified": "2026-11 owner (local knowledge)"
         },
         {
           "canonical": "Glenwood Pines",
@@ -19041,8 +19047,9 @@
           ],
           "tier": "GRIZZLY",
           "status": "open",
-          "note": "Japanese-American fried chicken and bubble tea, 114 Dryden Rd; opened June 2024.",
-          "source": "https://cornellsun.com/2024/09/10/eateries-new-off-campus-joints-gems/"
+          "note": "Confirmed open by the game owner, Nov 2026. Japanese-American fried chicken and bubble tea, 114 Dryden Rd; opened June 2024.",
+          "source": "https://cornellsun.com/2024/09/10/eateries-new-off-campus-joints-gems/",
+          "verified": "2026-11 owner (local knowledge)"
         },
         {
           "canonical": "Komonz Grill",
@@ -19052,8 +19059,9 @@
           ],
           "tier": "GRIZZLY",
           "status": "open",
-          "note": "Opened Aug 2024 in the old Waffle Frolic space, late-night hours.",
-          "source": "https://cornellsun.com/2024/09/10/eateries-new-off-campus-joints-gems/"
+          "note": "Confirmed open by the game owner, Nov 2026. Opened Aug 2024 in the old Waffle Frolic space, late-night hours.",
+          "source": "https://cornellsun.com/2024/09/10/eateries-new-off-campus-joints-gems/",
+          "verified": "2026-11 owner (local knowledge)"
         },
         {
           "canonical": "DE Mohka Coffee",
@@ -19128,8 +19136,9 @@
           ],
           "tier": "GRIZZLY",
           "status": "open",
-          "note": "Collegetown Mexican, College Ave; added breakfast hours.",
-          "source": "https://www.openstreetmap.org/node/9167259016"
+          "note": "Confirmed open by the game owner, Nov 2026. Collegetown Mexican, College Ave; added breakfast hours.",
+          "source": "https://www.openstreetmap.org/node/9167259016",
+          "verified": "2026-11 owner (local knowledge)"
         },
         {
           "canonical": "Gangnam Station",
@@ -19138,8 +19147,9 @@
           ],
           "tier": "GRIZZLY",
           "status": "open",
-          "note": "Korean, Dryden Rd.",
-          "source": "https://www.openstreetmap.org/node/9179809456"
+          "note": "Confirmed open by the game owner, Nov 2026. Korean, Dryden Rd.",
+          "source": "https://www.openstreetmap.org/node/9179809456",
+          "verified": "2026-11 owner (local knowledge)"
         },
         {
           "canonical": "De Tasty Hot Pot",
