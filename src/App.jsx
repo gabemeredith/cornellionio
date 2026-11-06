@@ -4,7 +4,8 @@ import { useViewport, computeCamera, panelPlacement, travelSeconds } from './sce
 import { crossed } from './scene/landmarks.js';
 import { Hud, Ruler, LandmarkToast } from './ui/Hud.jsx';
 import { useGame } from './game/useGame.js';
-import { SAMPLE_DAY } from './data/sample-daily.js';
+import { DAY } from './data/bank.js';
+import { isAcceptable } from './scoring/index.js';
 import { TIERS, pointsToSteps, TOWER_STEPS, SECONDS_PER_PROMPT } from './scoring/tiers.js';
 import { isGuestMode, sendLoginLink, currentUser } from './auth/auth.js';
 import { sfx, isMuted, setMuted } from './audio/sfx.js';
@@ -17,7 +18,7 @@ const rarityOf = (tier) => (tier ? RARITY.indexOf(tier.id) : -1);
 const bump = (el, frames, ms) => el?.animate(frames, { duration: ms, easing: 'cubic-bezier(.2,.8,.3,1)' });
 
 export default function App() {
-  const [state, dispatch] = useGame(SAMPLE_DAY);
+  const [state, dispatch] = useGame(DAY);
   const { phase, pending, total } = state;
   const steps = pointsToSteps(total);
   const rarity = rarityOf(pending?.tier);
@@ -174,11 +175,13 @@ function Play({ state, dispatch, steps, emit }) {
     if (!state.missKey) return;
     setGuess('');
     const lm = state.lastMiss;
-    const text = lm?.closed
-      ? `RIP ${lm.answer}. It closed.`
-      : lm?.notAlum
-        ? `${lm.answer} taught here, but isn't an alum`
-        : pick(MISS_LINES);
+    const text =
+      {
+        closed: `RIP ${lm?.answer}. It closed.`,
+        faculty: `${lm?.answer} taught here, but isn't an alum`,
+        wrong_school: `${lm?.answer}? Wrong school. Try again`,
+        not_building: `${lm?.answer} is on the quad, but isn't a building`,
+      }[lm?.reject] ?? pick(MISS_LINES);
     setNote({ text, kind: 'miss', key: state.missKey });
     input.current?.focus();
     bump(
@@ -227,8 +230,9 @@ function Play({ state, dispatch, steps, emit }) {
       <div className={`timebar ${urgent ? 'danger' : ''}`}>
         <div style={{ width: `${(remaining / SECONDS_PER_PROMPT) * 100}%` }} />
       </div>
-      <h2>{prompt.text}</h2>
+      <h2 className="prompt-text">{prompt.text}</h2>
 
+      <div className="stage">
       {guessing && (
         <>
           <form
@@ -260,19 +264,18 @@ function Play({ state, dispatch, steps, emit }) {
                 {note.text}
               </p>
             )}
-            {misses.length > 0 && (
-              <ul className="misses">
-                {misses.map((m, i) => (
-                  <li key={m + i}>{m}</li>
-                ))}
-              </ul>
-            )}
+            <ul className="misses" aria-label="wrong guesses">
+              {[...misses].reverse().map((m, i) => (
+                <li key={m + i}>{m}</li>
+              ))}
+            </ul>
           </div>
         </>
       )}
 
       {phase === 'suspense' && <Suspense guess={pending.guess} />}
       {phase === 'reveal' && <Reveal r={pending} />}
+      </div>
     </section>
   );
 }
@@ -353,10 +356,8 @@ function Results({ state, steps, onAgain }) {
   const { results, day, total } = state;
   const r = results[tab];
   const prompt = day.prompts[tab];
-  const grouped = TIER_ORDER.map((t) => ({
-    tier: TIERS[t],
-    answers: prompt.answers.filter((a) => a.tier === t && a.status !== 'closed' && a.kind !== 'faculty_not_alum'),
-  })).filter((g) => g.answers.length);
+  const vp = useViewport();
+  const slots = vp.w >= 700 ? 4 : 2; // same count on every tab, so the table never changes size
 
   const share = async () => {
     const row = results.map((x) => (x.accepted ? SHARE_EMOJI[x.tier.id] : '⬛')).join('');
@@ -397,7 +398,7 @@ function Results({ state, steps, onAgain }) {
         ))}
       </div>
 
-      <div className="result-body" key={tab}>
+      <div className="result-body" key={tab /* resets row pages per tab */}>
         <h3>{prompt.text}</h3>
         <p className="you-said">
           {r.accepted ? (
@@ -408,28 +409,20 @@ function Results({ state, steps, onAgain }) {
             <span className="miss-text">Time's up, no answer</span>
           )}
         </p>
-        {r.misses?.length > 0 && (
-          <ul className="misses small">
-            {r.misses.map((m, i) => (
-              <li key={i}>{m}</li>
-            ))}
-          </ul>
-        )}
-        <div className="all-answers">
-          {grouped.map((g) => (
-            <div key={g.tier.id} className="answer-group">
-              <div className={`group-name tier-${g.tier.id}`}>
-                {g.tier.name} <span>+{g.tier.points}</span>
-              </div>
-              <div className="chips">
-                {g.answers.map((a) => (
-                  <span key={a.id} className={`achip ${r.answerId === a.id ? `mine tier-bg-${g.tier.id}` : ''}`}>
-                    {r.answerId === a.id && '★ '}
-                    {a.canonical}
-                  </span>
-                ))}
-              </div>
-            </div>
+        <ul className="misses small" aria-label="wrong guesses">
+          {(r.misses ?? []).map((m, i) => (
+            <li key={i}>{m}</li>
+          ))}
+        </ul>
+        <div className="tier-table" style={{ '--slots': slots }}>
+          {TIER_ORDER.map((t) => (
+            <TierRow
+              key={t}
+              tier={TIERS[t]}
+              answers={prompt.answers.filter((a) => a.tier === t && isAcceptable(a))}
+              mineId={r.answerId}
+              k={slots}
+            />
           ))}
         </div>
       </div>
@@ -441,6 +434,43 @@ function Results({ state, steps, onAgain }) {
         </button>
       </div>
     </section>
+  );
+}
+
+// One tier = one fixed row: label + exactly k slots. Your answer goes first. If a tier has
+// more answers than fit, the last slot pages through them, so the row never grows.
+function TierRow({ tier, answers, mineId, k }) {
+  const [page, setPage] = useState(0);
+  const ordered = [...answers].sort((a, b) => (b.id === mineId) - (a.id === mineId));
+  const paged = ordered.length > k;
+  const per = paged ? k - 1 : k;
+  const pages = Math.max(1, Math.ceil(ordered.length / per));
+  const items = ordered.slice(page * per, page * per + per);
+  const cells = [...items, ...Array(per - items.length).fill(null)];
+  return (
+    <div className="tier-row">
+      <div className={`tier-label tier-${tier.id}`}>
+        <span>{tier.name}</span>
+        <small>
+          +{tier.points} · {answers.length}
+        </small>
+      </div>
+      {cells.map((a, i) =>
+        a ? (
+          <span key={a.id} title={a.canonical} className={`achip ${a.id === mineId ? `mine tier-bg-${tier.id}` : ''}`}>
+            {a.id === mineId && '★ '}
+            {a.canonical}
+          </span>
+        ) : (
+          <span key={`e${i}`} className="achip empty" aria-hidden="true" />
+        ),
+      )}
+      {paged && (
+        <button className="achip pager" onClick={() => setPage((page + 1) % pages)} aria-label={`more ${tier.name} answers`}>
+          {page + 1}/{pages} ▸
+        </button>
+      )}
+    </div>
   );
 }
 

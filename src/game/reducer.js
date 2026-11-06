@@ -4,7 +4,7 @@
 //                                   +-> (right)  suspense -> reveal -> next prompt
 //   timer hits 0 while still guessing -> reveal (time's up) -> next prompt
 //   after the last prompt -> results
-import { scoreGuess } from '../scoring/index.js';
+import { scoreGuess, isAcceptable } from '../scoring/index.js';
 import { normalize } from '../scoring/match.js';
 import { SECONDS_PER_PROMPT, TIERS } from '../scoring/tiers.js';
 
@@ -32,7 +32,7 @@ export const initialState = (day) => ({
 // The niche answer we show when time runs out.
 export function suggestion(prompt) {
   const best = [...prompt.answers]
-    .filter((a) => a.tier !== 'BEARLY' && a.status !== 'closed' && a.kind !== 'faculty_not_alum')
+    .filter((a) => a.tier !== 'BEARLY' && isAcceptable(a))
     .sort((a, b) => RARITY.indexOf(b.tier) - RARITY.indexOf(a.tier))[0];
   return best?.canonical ?? null;
 }
