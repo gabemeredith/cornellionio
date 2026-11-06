@@ -7,7 +7,9 @@ import { useGame } from './game/useGame.js';
 import { DAY } from './data/bank.js';
 import { isAcceptable } from './scoring/index.js';
 import { TIERS, pointsToSteps, TOWER_STEPS, SECONDS_PER_PROMPT } from './scoring/tiers.js';
-import { isGuestMode, sendLoginLink, currentUser } from './auth/auth.js';
+import { isGuestMode, currentUser, onAuthChange, signOut } from './auth/auth.js';
+import { SignIn, Leaderboard, AccountLine } from './ui/Account.jsx';
+import { submitGame, toSubmission, cornellDay } from './data/api.js';
 import { sfx, isMuted, setMuted } from './audio/sfx.js';
 import { TIER_LINES, MISS_LINES, pick } from './game/copy.js';
 
@@ -94,6 +96,39 @@ export default function App() {
   }, [steps]);
   const inPlay = ['answering', 'checking', 'suspense', 'reveal'].includes(phase);
 
+  // ---- account + leaderboard ----
+  const [user, setUser] = useState(null);
+  const [modal, setModal] = useState(null); // 'signin' | 'leaderboard' | null
+  const [save, setSave] = useState({ status: 'idle' }); // idle | saving | saved | already | signin | error
+  useEffect(() => {
+    currentUser().then(setUser);
+    return onAuthChange(setUser);
+  }, []);
+
+  // Save the finished game once (now, or right after the player signs in on the results screen).
+  useEffect(() => {
+    if (phase !== 'results' || isGuestMode) return;
+    if (!user) return setSave({ status: 'signin' });
+    if (['saving', 'saved', 'already'].includes(save.status)) return;
+    setSave({ status: 'saving' });
+    submitGame(cornellDay(), toSubmission(state.day, state.results))
+      .then((r) => setSave(r.alreadyPlayed ? { status: 'already' } : { status: 'saved', ...r }))
+      .catch((e) => setSave({ status: 'error', msg: e.message }));
+  }, [phase, user?.id]);
+
+  const start = () => {
+    sfx.start();
+    setSave({ status: 'idle' });
+    setModal(null);
+    dispatch({ type: 'START' });
+  };
+  const account = {
+    user,
+    onSignIn: () => setModal('signin'),
+    onSignOut: () => signOut(),
+    onLeaderboard: () => setModal('leaderboard'),
+  };
+
   return (
     <div id="app">
       <Scene steps={steps} phase={phase} cheer={cheer} fx={fx} cam={cam} dur={dur.current} />
@@ -108,19 +143,27 @@ export default function App() {
         ref={wrapRef}
         style={place && phase !== 'results' ? { left: place.left, width: place.width } : undefined}
       >
-        {phase === 'title' && (
-          <Title
-            onStart={() => {
-              sfx.start();
-              dispatch({ type: 'START' });
-            }}
-          />
-        )}
+        {phase === 'title' && <Title onStart={start} account={account} />}
         {['answering', 'checking', 'suspense', 'reveal'].includes(phase) && (
           <Play state={state} dispatch={dispatch} steps={steps} emit={emit} />
         )}
-        {phase === 'results' && <Results state={state} steps={steps} onAgain={() => dispatch({ type: 'START' })} />}
+        {phase === 'results' && <Results state={state} steps={steps} onAgain={start} save={save} account={account} />}
       </div>
+      {modal && (
+        <div className="modal-wrap" onClick={(e) => e.target === e.currentTarget && setModal(null)}>
+          {modal === 'signin' && (
+            <SignIn
+              reason={phase === 'results' ? `Sign in to put your ${total} points on the leaderboard.` : undefined}
+              onClose={() => setModal(null)}
+              onDone={(u) => {
+                setUser(u);
+                setModal(phase === 'results' ? 'leaderboard' : null);
+              }}
+            />
+          )}
+          {modal === 'leaderboard' && <Leaderboard user={user} onClose={() => setModal(null)} refreshKey={save.status} />}
+        </div>
+      )}
     </div>
   );
 }
@@ -141,14 +184,21 @@ function MuteButton() {
   );
 }
 
-function Title({ onStart }) {
+function Title({ onStart, account }) {
   return (
     <section className="panel pop-in">
       <h1>CORNELLION</h1>
       <p className="sub">The nicher your answer, the higher the bear climbs McGraw Tower.</p>
       <p className="sub">7 prompts · 25 seconds each · guess as many times as you want</p>
-      <button onClick={onStart}>Climb</button>
-      {!isGuestMode && <Login />}
+      <div className="title-actions">
+        <button onClick={onStart}>Climb</button>
+        {!isGuestMode && (
+          <button className="secondary" onClick={account.onLeaderboard}>
+            Leaderboard
+          </button>
+        )}
+      </div>
+      {!isGuestMode && <AccountLine {...account} />}
     </section>
   );
 }
@@ -350,7 +400,7 @@ function Reveal({ r }) {
 const TIER_ORDER = ['CORNELLIAN', 'TOUCHDOWN', 'GRIZZLY', 'SCHOOLER', 'FRESHMAN', 'BEARLY'];
 const SHARE_EMOJI = { CORNELLIAN: '🟨', TOUCHDOWN: '🟪', GRIZZLY: '🟦', SCHOOLER: '🟩', FRESHMAN: '⬜', BEARLY: '🟧' };
 
-function Results({ state, steps, onAgain }) {
+function Results({ state, steps, onAgain, save, account }) {
   const [tab, setTab] = useState(0);
   const [copied, setCopied] = useState(false);
   const { results, day, total } = state;
@@ -383,6 +433,8 @@ function Results({ state, steps, onAgain }) {
           <small>pts</small>
         </div>
       </div>
+
+      <SaveLine save={save} total={total} account={account} />
 
       <div className="result-tabs" role="tablist">
         {results.map((x, i) => (
@@ -429,6 +481,11 @@ function Results({ state, steps, onAgain }) {
 
       <div className="results-actions">
         <button onClick={onAgain}>Climb again</button>
+        {!isGuestMode && (
+          <button className="secondary" onClick={account.onLeaderboard}>
+            Leaderboard
+          </button>
+        )}
         <button className="secondary" onClick={share}>
           {copied ? 'Copied!' : 'Share result'}
         </button>
@@ -474,30 +531,25 @@ function TierRow({ tier, answers, mineId, k }) {
   );
 }
 
-function Login() {
-  const [user, setUser] = useState(null);
-  const [netid, setNetid] = useState('');
-  const [msg, setMsg] = useState('');
-  useEffect(() => {
-    currentUser().then(setUser);
-  }, []);
-  if (user) return <p className="sub">Signed in as {user.email}</p>;
+// One fixed-height line that says what happened to your score.
+function SaveLine({ save, total, account }) {
+  if (isGuestMode) return <p className="save-line" />;
+  const text = {
+    idle: '',
+    saving: 'Saving your climb...',
+    saved: `Saved to the leaderboard · #${save.rank} today`,
+    already: 'You already climbed today. Only your first climb counts.',
+    error: `Couldn't save: ${save.msg}`,
+  }[save.status];
   return (
-    <div className="login">
-      <form
-        onSubmit={async (e) => {
-          e.preventDefault();
-          try {
-            setMsg(`Check ${await sendLoginLink(netid)} for your login link.`);
-          } catch (err) {
-            setMsg(err.message);
-          }
-        }}
-      >
-        <input value={netid} onChange={(e) => setNetid(e.target.value)} placeholder="NetID (abc123)" autoCapitalize="off" />
-        <button>Log in</button>
-      </form>
-      <p className="sub">{msg}</p>
-    </div>
+    <p className={`save-line ${save.status}`}>
+      {save.status === 'signin' ? (
+        <button className="link" onClick={account.onSignIn}>
+          Sign in with your Cornell email to put {total} pts on the leaderboard
+        </button>
+      ) : (
+        text
+      )}
+    </p>
   );
 }

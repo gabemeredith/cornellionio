@@ -14,7 +14,7 @@ npm run sprites  # redraw the PNG art in public/sprites
 ```
 
 No setup needed to play locally. It runs in guest mode with a bundled sample day.
-To turn on Cornell login, copy `.env.example` to `.env` and add Supabase keys.
+To turn on Cornell sign-in and the leaderboard, follow [docs/SETUP-SUPABASE.md](docs/SETUP-SUPABASE.md).
 
 ## Docs
 
