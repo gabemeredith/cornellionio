@@ -61,11 +61,26 @@ export const sfx = {
   },
   roll: () => tone({ freq: 1400 + Math.random() * 400, type: 'square', dur: 0.02, vol: 0.02 }),
   tick: (urgent) => tone({ freq: urgent ? 1500 : 1100, type: 'triangle', dur: 0.05, vol: urgent ? 0.09 : 0.05 }),
-  // rarity 0 (Freshman) rings one low bell; rarity 5 (One in a Cornellian) rings the full peal.
+  // Freshman gets a sad trombone. Everything else rings bells, more for rarer tiers,
+  // and the top two get a full fanfare.
   reveal: (rarity) => {
+    if (rarity === 0) {
+      tone({ freq: 311, type: 'sawtooth', dur: 0.32, vol: 0.06, slideTo: 293 });
+      tone({ freq: 277, type: 'sawtooth', dur: 0.6, vol: 0.06, at: 0.34, slideTo: 196 });
+      return;
+    }
     const n = rarity + 1;
-    for (let i = 0; i < n; i++) bell(PEAL[i] / (rarity === 0 ? 2 : 1), i * 0.13, 0.11);
-    if (rarity >= 5) [PEAL[0], PEAL[2], PEAL[3]].forEach((f) => bell(f, n * 0.13 + 0.1, 0.08));
+    for (let i = 0; i < n; i++) bell(PEAL[i], i * 0.13, 0.11);
+    if (rarity >= 4) [PEAL[0], PEAL[2], PEAL[3]].forEach((f) => bell(f, n * 0.13 + 0.1, 0.09));
+    if (rarity >= 5) {
+      // rising sparkle run, then the full peal again an octave up
+      for (let i = 0; i < 12; i++) tone({ freq: 880 * Math.pow(2, i / 12), type: 'triangle', dur: 0.08, vol: 0.04, at: 1.0 + i * 0.04 });
+      PEAL.forEach((f, i) => bell(f * 2, 1.55 + i * 0.1, 0.06));
+    }
+  },
+  firework: () => {
+    tone({ freq: 220, type: 'square', dur: 0.08, vol: 0.06, slideTo: 60 });
+    for (let i = 0; i < 6; i++) tone({ freq: 2000 + Math.random() * 1500, type: 'square', dur: 0.03, vol: 0.02, at: 0.06 + i * 0.05 });
   },
   timeout: () => {
     tone({ freq: 392, type: 'square', dur: 0.18, vol: 0.08 });
@@ -73,12 +88,14 @@ export const sfx = {
   },
   // Impact on a correct answer: a low punch, then a bright sparkle that grows with rarity.
   hit: (rarity) => {
+    if (rarity === 0) return; // no impact for the obvious answer
     tone({ freq: 140, type: 'sine', dur: 0.25, vol: 0.22, slideTo: 50 });
     tone({ freq: 2400, type: 'triangle', dur: 0.05, vol: 0.05 });
     for (let i = 0; i <= rarity; i++) tone({ freq: 1400 + i * 260, type: 'square', dur: 0.05, vol: 0.025, at: 0.06 + i * 0.045 });
   },
   // Points landing in the SCORE box.
   coin: (rarity) => {
+    if (rarity === 0) return tone({ freq: 392, type: 'triangle', dur: 0.08, vol: 0.03 });
     tone({ freq: 988, type: 'square', dur: 0.06, vol: 0.05 });
     tone({ freq: 1319, type: 'square', dur: rarity >= 4 ? 0.3 : 0.16, vol: 0.05, at: 0.07 });
   },

@@ -108,7 +108,13 @@ export default function Scene({ steps, phase, cheer, fx, cam, dur = 1.2 }) {
         }
       }
       add(items, 1600);
-      bear?.animate([{ transform: 'translateY(0)' }, { transform: `translateY(-${2 + fx.rarity}px)`, offset: 0.35 }, { transform: 'translateY(0)' }], { duration: 500, easing: 'ease-out' });
+      if (fx.rarity === 0) {
+        bear?.animate([{ transform: 'translateY(0) rotate(0)' }, { transform: 'translateY(2px) rotate(6deg)', offset: 0.3 }, { transform: 'translateY(2px) rotate(6deg)', offset: 0.75 }, { transform: 'translateY(0) rotate(0)' }], { duration: 1200 });
+      } else if (fx.rarity >= 5) {
+        bear?.animate([{ transform: 'translateY(0) rotate(0)' }, { transform: 'translateY(-14px) rotate(-180deg)', offset: 0.45 }, { transform: 'translateY(-4px) rotate(-360deg)', offset: 0.8 }, { transform: 'translateY(0) rotate(-360deg)' }], { duration: 900, easing: 'ease-out' });
+      } else {
+        bear?.animate([{ transform: 'translateY(0)' }, { transform: `translateY(-${2 + fx.rarity * 1.5}px)`, offset: 0.35 }, { transform: 'translateY(0)' }], { duration: 500, easing: 'ease-out' });
+      }
       if (fx.rarity >= 4) {
         setRinging(true);
         setTimeout(() => setRinging(false), 2200);

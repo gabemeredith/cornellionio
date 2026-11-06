@@ -673,9 +673,10 @@ button.link:active { transform: none; }
 @keyframes shock { from { transform: scale(0.3); opacity: 1; } to { transform: scale(6); opacity: 0; border-width: 1px; } }
 
 .celebrate { position: fixed; inset: 0; z-index: 20; pointer-events: none; overflow: hidden; }
-.confetti { position: absolute; animation: confetti 1.4s cubic-bezier(0.2, 0.6, 0.4, 1) forwards; }
+.confetti { position: absolute; animation: confetti 1.4s cubic-bezier(0.2, 0.6, 0.4, 1) both; }
 @keyframes confetti {
-  0% { transform: translate(-50%, -50%) rotate(0); opacity: 1; }
+  0% { transform: translate(-50%, -50%) rotate(0); opacity: 0; }
+  4% { opacity: 1; }
   35% { transform: translate(calc(-50% + var(--dx) * 0.7), calc(-50% + var(--up))) rotate(calc(var(--rot) * 0.4)); opacity: 1; }
   100% { transform: translate(calc(-50% + var(--dx)), calc(-50% + var(--up) + var(--fall))) rotate(var(--rot)); opacity: 0; }
 }
@@ -744,3 +745,65 @@ button.gold { background: var(--gold); color: #1d1b19; box-shadow: 0 4px 0 #8a6d
 
 /* Crash fallback: fixed size so it never jumps around. */
 .panel.crash { width: min(360px, 100%); height: 200px; display: flex; flex-direction: column; justify-content: center; text-align: center; }
+
+/* ---------- tiers feel different ---------- */
+/* Freshman: deflating. Gray, no rays, the stamp flops over. */
+.verdict.hit.rarity-0 .sunburst, .verdict.hit.rarity-0 .shockwave { display: none; }
+.verdict.hit.rarity-0 .guess { color: #b5b5b5; }
+.verdict.hit.rarity-0 .stamp { font-size: 18px; color: #9a9a9a; text-shadow: 2px 2px 0 #000; animation: flop 0.9s cubic-bezier(0.3, 0, 0.4, 1) both; }
+@keyframes flop {
+  0% { transform: translateY(-14px) rotate(0); opacity: 0; }
+  30% { transform: translateY(0) rotate(0); opacity: 1; }
+  60% { transform: translateY(2px) rotate(-2deg); }
+  100% { transform: translateY(5px) rotate(7deg); opacity: 0.85; }
+}
+.verdict.hit.rarity-0 .points { font-size: 18px; color: #8a8a8a; text-shadow: 2px 2px 0 #000; }
+.verdict.hit.rarity-0 .points.done { animation: none; }
+.verdict.hit.rarity-0 .line { opacity: 0.6; }
+.flyer.meh { font-size: 13px; text-shadow: 1px 1px 0 #000; opacity: 0.7; }
+
+/* Touchdown (deep cut) and One in a Cornellian: bigger stamp, faster rays, double shockwave. */
+.verdict.hit.rarity-4 .stamp, .verdict.hit.rarity-5 .stamp { animation: slam 0.42s cubic-bezier(0.15, 1.7, 0.4, 1) both, wobble 1.6s 0.45s ease-in-out infinite; }
+.verdict.hit.rarity-4 .stamp { font-size: 24px; }
+.verdict.hit.rarity-5 .stamp { font-size: 26px; background: linear-gradient(90deg, #e8c547, #fff6c8, #e8c547, #ffb347, #e8c547); background-size: 300% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: slam 0.42s cubic-bezier(0.15, 1.7, 0.4, 1) both, shimmer 1.2s linear infinite; filter: drop-shadow(2px 2px 0 #000) drop-shadow(0 0 10px #e8c547); text-shadow: none; }
+@keyframes wobble { 50% { transform: scale(1.06) rotate(1deg); } }
+@keyframes shimmer { to { background-position: -300% 0; } }
+.rarity-4 .shockwave, .rarity-5 .shockwave { box-shadow: 0 0 0 10px color-mix(in srgb, var(--tc) 40%, transparent); }
+
+/* Full-screen banner for the top two tiers. */
+.dim { position: absolute; inset: 0; background: radial-gradient(circle, transparent 20%, rgba(5, 5, 15, 0.55) 80%); animation: dim 2.8s ease both; }
+.dim-CORNELLIAN { background: radial-gradient(circle, rgba(40, 30, 0, 0.15) 10%, rgba(5, 5, 15, 0.72) 75%); animation-duration: 3.6s; }
+@keyframes dim { 0% { opacity: 0; } 12%, 75% { opacity: 1; } 100% { opacity: 0; } }
+.banner {
+  position: absolute; left: 0; right: 0; top: 30%;
+  display: flex; flex-direction: column; align-items: center; gap: 10px;
+  padding: 22px 12px; text-align: center;
+  background: linear-gradient(90deg, transparent, rgba(20, 16, 40, 0.92) 15%, rgba(20, 16, 40, 0.92) 85%, transparent);
+  border-top: 4px solid var(--bc); border-bottom: 4px solid var(--bc);
+  animation: banner 2.8s cubic-bezier(0.2, 1.2, 0.4, 1) both;
+  overflow: hidden;
+}
+.banner-TOUCHDOWN { --bc: #d9a3ff; }
+.banner-CORNELLIAN { --bc: #e8c547; animation-duration: 3.6s; top: 26%; padding: 30px 12px; }
+.banner span { position: relative; font-family: var(--pixel); font-size: clamp(20px, 5vw, 44px); color: var(--bc); text-shadow: 3px 3px 0 #000, 0 0 24px var(--bc); letter-spacing: 0.04em; }
+.banner-CORNELLIAN span {
+  font-size: clamp(18px, 5.4vw, 52px);
+  background: linear-gradient(90deg, #e8c547, #fffbe0, #e8c547, #ff9f40, #e8c547); background-size: 300% 100%;
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  filter: drop-shadow(3px 3px 0 #000) drop-shadow(0 0 16px #e8c547); text-shadow: none;
+  animation: shimmer 1.1s linear infinite;
+}
+.banner small { position: relative; font-family: var(--pixel); font-size: clamp(14px, 3vw, 24px); color: #fff; text-shadow: 2px 2px 0 #000; }
+.banner-rays {
+  position: absolute; left: 50%; top: 50%; width: 1400px; height: 1400px; margin: -700px 0 0 -700px;
+  background: repeating-conic-gradient(color-mix(in srgb, var(--bc) 22%, transparent) 0 8deg, transparent 8deg 18deg);
+  animation: spin 6s linear infinite;
+}
+@keyframes banner {
+  0% { transform: scaleY(0) scaleX(1.3); opacity: 0; }
+  10% { transform: scaleY(1.15) scaleX(1); opacity: 1; }
+  16% { transform: scaleY(1); }
+  82% { transform: scaleY(1); opacity: 1; }
+  100% { transform: scaleY(0); opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) { .banner, .dim { animation: none; opacity: 0; } }

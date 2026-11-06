@@ -92,7 +92,9 @@ export default function App() {
     const hit = crossed(prevForToast.current, steps);
     prevForToast.current = steps;
     if (hit) {
-      const delay = dur.current * 650;
+      // Don't compete with the full-screen banner on the top two tiers: wait until it clears.
+      const bannerMs = { TOUCHDOWN: 3000, CORNELLIAN: 3900 }[pending?.tier?.id] ?? 0;
+      const delay = Math.max(dur.current * 650, bannerMs);
       setToast({ ...hit, n: Date.now(), delay });
       setTimeout(() => sfx.landmark(), delay);
     }
@@ -267,7 +269,12 @@ function Play({ state, dispatch, steps, emit }) {
   useEffect(() => {
     if (phase !== 'reveal' || !pending?.accepted) return;
     const c = TIER_COLOR[pending.tier.id];
-    const big = 1.03 + rarityOf(pending.tier) * 0.008;
+    if (pending.tier.id === 'FRESHMAN') {
+      // a little deflate: the box sags, no glow
+      bump(panel.current, [{ transform: 'scale(1)' }, { transform: 'scale(0.97) translateY(4px)', offset: 0.4 }, { transform: 'scale(1)' }], 700);
+      return;
+    }
+    const big = 1.03 + rarityOf(pending.tier) * 0.012;
     bump(panel.current, [{ transform: 'scale(1)' }, { transform: `scale(${big})`, offset: 0.25 }, { transform: 'scale(0.995)', offset: 0.6 }, { transform: 'scale(1)' }], 520);
     bump(panel.current, [{ borderColor: c, boxShadow: `0 0 0 4px ${c}88, 0 0 40px ${c}aa` }, {}], 1400);
   }, [phase, idx]);

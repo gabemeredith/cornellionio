@@ -1,5 +1,5 @@
 import { useEffect, useReducer } from 'react';
-import { reducer, initialState, CHECK_MS, SUSPENSE_MIN_MS, SUSPENSE_JITTER_MS, REVEAL_MS } from './reducer.js';
+import { reducer, initialState, CHECK_MS, SUSPENSE_MIN_MS, SUSPENSE_JITTER_MS, REVEAL_MS, REVEAL_MS_BY_TIER } from './reducer.js';
 
 // Wires the pure reducer to real time: countdown, the check beat, suspense, reveal.
 export function useGame(day) {
@@ -17,7 +17,7 @@ export function useGame(day) {
     const wait = {
       checking: CHECK_MS,
       suspense: SUSPENSE_MIN_MS + Math.random() * SUSPENSE_JITTER_MS,
-      reveal: REVEAL_MS,
+      reveal: REVEAL_MS_BY_TIER[state.pending?.tier?.id] ?? REVEAL_MS,
     }[state.phase];
     if (!wait) return;
     const next = { checking: 'CHECKED', suspense: 'REVEAL', reveal: 'NEXT' }[state.phase];
