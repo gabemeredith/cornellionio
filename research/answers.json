@@ -2181,8 +2181,8 @@
           ],
           "tier": "SCHOOLER",
           "status": "open",
-          "note": "Collegetown, Dryden Rd. Listed in a 2024 guide; no 2025 confirmation found.",
-          "source": "https://conf.ling.cornell.edu/culc18/pdf/2024-Ithaca%20Guide.pdf"
+          "note": "Collegetown, Dryden Rd. Named as a popular student spot in a Sun article from March 2026 and present in OSM.",
+          "source": "https://www.openstreetmap.org/node/9448536911"
         },
         {
           "canonical": "Gimme! Coffee",
@@ -2243,19 +2243,19 @@
             "Jack's Collegetown Grill"
           ],
           "tier": "GRIZZLY",
-          "status": "unsure",
-          "note": "Collegetown; last source 2019.",
-          "source": "https://cornellsun.com/2019/10/24/munchies-after-midnight-the-best-food-in-collegetown-after-12-a-m/"
+          "status": "closed",
+          "note": "Closed summer 2024 (Sun, Sept 2024).",
+          "source": "https://cornellsun.com/2024/09/10/eateries-new-off-campus-joints-gems/"
         },
         {
           "canonical": "Koko",
           "aliases": [
             "Koko Korean"
           ],
-          "tier": "SCHOOLER",
-          "status": "open",
-          "note": "Collegetown Korean; praised in Sun March 2025.",
-          "source": "https://conf.ling.cornell.edu/culc18/pdf/2024-Ithaca%20Guide.pdf"
+          "tier": "GRIZZLY",
+          "status": "unsure",
+          "note": "Sun Dec 2025 says Koko (321 College Ave) closed in spring 2025 and the developers of The Ivy (opens fall 2026) plan to reopen it there. No confirmation it has reopened.",
+          "source": "https://www.cornellsun.com/article/2025/12/the-ivy-to-establish-new-luxury-housing-in-collegetown-opens-fall-2026"
         },
         {
           "canonical": "Four Seasons",
@@ -2320,8 +2320,9 @@
             "Thompson and Bleecker"
           ],
           "tier": "TOUCHDOWN",
-          "status": "open",
-          "source": "https://conf.ling.cornell.edu/culc18/pdf/2024-Ithaca%20Guide.pdf"
+          "status": "unsure",
+          "source": "https://www.cornellsun.com/article/2026/03/chatty-cathy-rebrands-into-fresh-marche-in-collegetown",
+          "note": "ithaca.com says Fresh Marche took over its Commons space (Fresh Marche opened Oct 2024 per Sun Mar 2026), but OSM still lists it on E Seneca St. Likely closed; could not confirm."
         },
         {
           "canonical": "Paris Baguette",
@@ -2628,9 +2629,9 @@
             "Capital Corner"
           ],
           "tier": "CORNELLIAN",
-          "status": "unsure",
-          "note": "Only source is Stacker; could not identify.",
-          "source": "https://stacker.com/stories/new-york/ithaca/highest-rated-cheap-eats-ithaca-diners"
+          "status": "open",
+          "note": "Listed in OSM as fast food on W State St (possibly stale). Only other source is Stacker.",
+          "source": "https://www.openstreetmap.org/node/3683053646"
         },
         {
           "canonical": "Souvlaki House",
@@ -2779,9 +2780,933 @@
           "status": "closed",
           "note": "Closed 2020.",
           "source": "https://cornellsun.com/2020/02/06/dennys-unexpectedly-closes-after-four-years-leaving-ithaca-without-any-247-diners/"
+        },
+        {
+          "canonical": "Fresh Marché",
+          "aliases": [
+            "Fresh Marche",
+            "Chatty Cathy",
+            "Chatty Cathys"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "note": "Chatty Cathy rebranded as Fresh Marche; 304 College Ave (Collegetown) since 2026, plus a Commons location opened Oct 2024.",
+          "source": "https://www.cornellsun.com/article/2026/03/chatty-cathy-rebrands-into-fresh-marche-in-collegetown"
+        },
+        {
+          "canonical": "Ninja Chicken & Friends",
+          "aliases": [
+            "Ninja Chicken",
+            "Ninja"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "note": "Japanese-American fried chicken and bubble tea, 114 Dryden Rd; opened June 2024.",
+          "source": "https://cornellsun.com/2024/09/10/eateries-new-off-campus-joints-gems/"
+        },
+        {
+          "canonical": "Komonz Grill",
+          "aliases": [
+            "Komonz",
+            "Common Grill"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "note": "Opened Aug 2024 in the old Waffle Frolic space, late-night hours.",
+          "source": "https://cornellsun.com/2024/09/10/eateries-new-off-campus-joints-gems/"
+        },
+        {
+          "canonical": "DE Mohka Coffee",
+          "aliases": [
+            "Mohka",
+            "De Mocha",
+            "Mokha"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "Yemeni coffee shop, 210 Dryden Rd (Sun, Sept 2024). Not in OSM.",
+          "source": "https://cornellsun.com/2024/09/10/eateries-new-off-campus-joints-gems/"
+        },
+        {
+          "canonical": "Patsy's Pizzeria",
+          "aliases": [
+            "Patsys",
+            "Patsys Pizza",
+            "Patsy's Pizza"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "note": "Harlem pizzeria; first upstate location in the Ithaca Marriott Downtown, opened Aug 27, 2026.",
+          "source": "https://www.fingerlakes1.com/2026/08/24/patsys-pizzeria-to-open-first-upstate-location-in-downtown-ithaca/"
+        },
+        {
+          "canonical": "Dairy Queen",
+          "aliases": [
+            "DQ"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "note": "Returned to Ithaca Jan 2026 at 407 Elmira Rd.",
+          "source": "https://www.fingerlakes1.com/2026/01/06/new-dairy-queen-opens-in-ithaca/"
+        },
+        {
+          "canonical": "Steamy Dumpling",
+          "aliases": [
+            "Steamy"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "New 2026 dumpling and noodle spot on Restaurant Row (14850 Dining). Exact open date not seen.",
+          "source": "https://www.14850.com/082046809-steamy-dumpling-ithaca/"
+        },
+        {
+          "canonical": "Smart Tart Froyo",
+          "aliases": [
+            "Smart Tart",
+            "Smart Tart Frozen Yogurt"
+          ],
+          "tier": "CORNELLIAN",
+          "status": "open",
+          "note": "New frozen yogurt shop, 14850 Dining Oct 2026.",
+          "source": "https://www.14850.com/102747564-smart-tart-froyo-ithaca/"
+        },
+        {
+          "canonical": "Adelina's Pizza",
+          "aliases": [
+            "Adelinas",
+            "Adelina's"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "Roman-style pizza; 14850 Dining calendar lists final day Nov 12, 2026, so it closes days after this refresh.",
+          "source": "https://www.14850.com/dining/"
+        },
+        {
+          "canonical": "Dos Amigos",
+          "aliases": [
+            "Dos Amigos Mexican"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "note": "Collegetown Mexican, College Ave; added breakfast hours.",
+          "source": "https://www.openstreetmap.org/node/9167259016"
+        },
+        {
+          "canonical": "Gangnam Station",
+          "aliases": [
+            "Gangnam"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "note": "Korean, Dryden Rd.",
+          "source": "https://www.openstreetmap.org/node/9179809456"
+        },
+        {
+          "canonical": "De Tasty Hot Pot",
+          "aliases": [
+            "De Tasty",
+            "Detasty"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "note": "Collegetown hot pot, Eddy St.",
+          "source": "https://www.openstreetmap.org/node/9179793674"
+        },
+        {
+          "canonical": "Kung Fu Tea",
+          "aliases": [
+            "KFT"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "note": "Bubble tea, Dryden Rd.",
+          "source": "https://www.openstreetmap.org/node/7581419413"
+        },
+        {
+          "canonical": "Forty Weight Coffee Roasters",
+          "aliases": [
+            "Forty Weight",
+            "40 Weight",
+            "40 Weight Coffee"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "note": "Collegetown (College Ave) and Cascadilla St shops.",
+          "source": "https://www.openstreetmap.org/node/13604617431"
+        },
+        {
+          "canonical": "Maru Ramen",
+          "aliases": [
+            "Maru"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "note": "W State St.",
+          "source": "https://www.openstreetmap.org/way/106693723"
+        },
+        {
+          "canonical": "Maru Korea",
+          "aliases": [
+            "Maru Korean",
+            "Maru Korea BBQ"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "W State St.",
+          "source": "https://www.openstreetmap.org/node/8421842645"
+        },
+        {
+          "canonical": "Xi'an Street Food",
+          "aliases": [
+            "Xian",
+            "Xian Street Food",
+            "Xi'an"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "Dryden Rd.",
+          "source": "https://www.openstreetmap.org/node/7243574916"
+        },
+        {
+          "canonical": "BiBiBowl Asian Grill",
+          "aliases": [
+            "BiBiBowl",
+            "Bibibowl",
+            "Bibimbowl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "Dryden Rd.",
+          "source": "https://www.openstreetmap.org/node/8796640628"
+        },
+        {
+          "canonical": "Pokelava",
+          "aliases": [
+            "Poke Lava"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "Dryden Rd poke.",
+          "source": "https://www.openstreetmap.org/node/12065676277"
+        },
+        {
+          "canonical": "Plum Tree Restaurant",
+          "aliases": [
+            "Plum Tree"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "Japanese, Dryden Rd.",
+          "source": "https://www.openstreetmap.org/node/9178794925"
+        },
+        {
+          "canonical": "Shi Miao Dao",
+          "aliases": [
+            "Shi Miao Dao Yunnan Rice Noodle",
+            "Yunnan Rice Noodle"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "Eddy St.",
+          "source": "https://www.openstreetmap.org/node/8796633265"
+        },
+        {
+          "canonical": "Sangam",
+          "aliases": [
+            "Sangam Indian",
+            "Sangam Indian Curry"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "Indian; OSM has Eddy St and E State St nodes.",
+          "source": "https://www.openstreetmap.org/node/977202200"
+        },
+        {
+          "canonical": "Fusia Bento Bar",
+          "aliases": [
+            "Fusia",
+            "Fusia Bento"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "College Ave.",
+          "source": "https://www.openstreetmap.org/node/8557401130"
+        },
+        {
+          "canonical": "Hideaway",
+          "aliases": [
+            "Hideaway Bar",
+            "The Hideaway"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "Eddy St bar.",
+          "source": "https://www.openstreetmap.org/node/8796623652"
+        },
+        {
+          "canonical": "Bar Argos",
+          "aliases": [
+            "Argos"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "E State St bar.",
+          "source": "https://www.openstreetmap.org/node/12110836482"
+        },
+        {
+          "canonical": "Angelhearts Donuts",
+          "aliases": [
+            "Angel Hearts",
+            "Angelhearts"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "W Green St.",
+          "source": "https://www.openstreetmap.org/node/13186322101"
+        },
+        {
+          "canonical": "Hawi Ethiopian Cuisine",
+          "aliases": [
+            "Hawi",
+            "Hawi Ethiopian"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "note": "S Cayuga St; visited and described as student-popular in Sun, Mar 2026.",
+          "source": "https://www.openstreetmap.org/node/8796628426"
+        },
+        {
+          "canonical": "Maxie's Supper Club & Oyster Bar",
+          "aliases": [
+            "Maxies",
+            "Maxie's"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "note": "W State St.",
+          "source": "https://www.openstreetmap.org/way/545333364"
+        },
+        {
+          "canonical": "Milkstand",
+          "aliases": [
+            "Milkstand Breakfast & Lunch",
+            "Milk Stand"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "note": "N Meadow St breakfast spot.",
+          "source": "https://www.openstreetmap.org/way/542935937"
+        },
+        {
+          "canonical": "Cayuga Lake Creamery",
+          "aliases": [
+            "Cayuga Creamery"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "Ice cream, N Cayuga St.",
+          "source": "https://www.openstreetmap.org/node/13890207501"
+        },
+        {
+          "canonical": "Sweet Melissa's Ice Cream",
+          "aliases": [
+            "Sweet Melissas",
+            "Sweet Melissa"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "Ice cream, W Seneca St.",
+          "source": "https://www.openstreetmap.org/node/9116763789"
+        },
+        {
+          "canonical": "Yellow Deli",
+          "aliases": [
+            "Yellow Deli Ithaca"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "Commons.",
+          "source": "https://www.openstreetmap.org/node/3758970266"
+        },
+        {
+          "canonical": "Revelry Yards",
+          "aliases": [
+            "Revelry"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "Restaurant Row, N Aurora St.",
+          "source": "https://www.openstreetmap.org/node/6412467162"
+        },
+        {
+          "canonical": "Monks on the Commons",
+          "aliases": [
+            "Monks"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "unsure",
+          "note": "14850 Dining says a new neighbor is moving into Monks' space; OSM still lists it.",
+          "source": "https://www.openstreetmap.org/node/6412469013"
+        },
+        {
+          "canonical": "The Rook",
+          "aliases": [
+            "Rook"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "Reopened in a new Ithaca location (WHCU/Z95.5 report).",
+          "source": "https://z955.com/news/258852-the-rook-reopens-in-new-ithaca-location"
+        },
+        {
+          "canonical": "Tavern on the Commons",
+          "aliases": [
+            "Tavern"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "Opened Oct 2024.",
+          "source": "https://www.openstreetmap.org/node/1676946851"
+        },
+        {
+          "canonical": "Tamarind",
+          "aliases": [
+            "Tamarind Indian"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "N Meadow St Indian restaurant.",
+          "source": "https://www.openstreetmap.org/way/539357573"
+        },
+        {
+          "canonical": "Ithaca 5 & Dime",
+          "aliases": [
+            "5 and Dime",
+            "Five and Dime",
+            "Ithaca Five and Dime"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "W State St bar.",
+          "source": "https://www.openstreetmap.org/node/9167322999"
+        },
+        {
+          "canonical": "The Westy",
+          "aliases": [
+            "Westy",
+            "Westy Pub"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "W State St bar.",
+          "source": "https://www.openstreetmap.org/way/106297261"
+        },
+        {
+          "canonical": "Boatyard Grill",
+          "aliases": [
+            "The Boatyard",
+            "Boatyard"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "Taughannock Blvd, lakefront.",
+          "source": "https://www.openstreetmap.org/way/331165605"
+        },
+        {
+          "canonical": "FairPour Coffee Roasters",
+          "aliases": [
+            "FairPour",
+            "Fair Pour"
+          ],
+          "tier": "CORNELLIAN",
+          "status": "open",
+          "note": "W State St.",
+          "source": "https://www.openstreetmap.org/node/12580022534"
+        },
+        {
+          "canonical": "Bank Coffee",
+          "aliases": [
+            "Bank Coffee Ithaca"
+          ],
+          "tier": "CORNELLIAN",
+          "status": "open",
+          "note": "E State St.",
+          "source": "https://www.openstreetmap.org/node/12596448425"
+        },
+        {
+          "canonical": "Alley Cat Cafe",
+          "aliases": [
+            "Alley Cat"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "N Cayuga St.",
+          "source": "https://www.openstreetmap.org/node/8796639067"
+        },
+        {
+          "canonical": "Cafe Dewitt",
+          "aliases": [
+            "Dewitt Cafe",
+            "Cafe DeWitt"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "N Cayuga St.",
+          "source": "https://www.openstreetmap.org/node/9167217824"
+        },
+        {
+          "canonical": "Bickering Twins",
+          "aliases": [
+            "Bickering Twins Cafe"
+          ],
+          "tier": "CORNELLIAN",
+          "status": "open",
+          "note": "N Cayuga St.",
+          "source": "https://www.openstreetmap.org/node/8796630448"
+        },
+        {
+          "canonical": "Hound & Mare",
+          "aliases": [
+            "Hound and Mare"
+          ],
+          "tier": "CORNELLIAN",
+          "status": "open",
+          "note": "N Aurora St cafe.",
+          "source": "https://www.openstreetmap.org/node/8796628240"
+        },
+        {
+          "canonical": "Food Lab",
+          "aliases": [
+            "The Food Lab"
+          ],
+          "tier": "CORNELLIAN",
+          "status": "open",
+          "note": "N Aurora St.",
+          "source": "https://www.openstreetmap.org/node/8796636524"
+        },
+        {
+          "canonical": "Woodpepper",
+          "aliases": [
+            "Woodpepper Bakery"
+          ],
+          "tier": "CORNELLIAN",
+          "status": "open",
+          "note": "Press Bay Alley bakery.",
+          "source": "https://www.openstreetmap.org/node/13186318203"
+        },
+        {
+          "canonical": "Wide Awake Bakery",
+          "aliases": [
+            "Wide Awake"
+          ],
+          "tier": "CORNELLIAN",
+          "status": "open",
+          "note": "Franklin St.",
+          "source": "https://www.openstreetmap.org/node/13289358601"
+        },
+        {
+          "canonical": "Mama Said Hand Pies",
+          "aliases": [
+            "Mama Said"
+          ],
+          "tier": "GRIZZLY",
+          "status": "closed",
+          "note": "Asked for community support Jan 2026 and appears to have closed (14850 Dining, Feb 2026). OSM still lists it.",
+          "source": "https://www.14850.com/020744740-visit-ithaca-restaurants-2602/"
+        },
+        {
+          "canonical": "Eta Pie",
+          "aliases": [
+            "Eta Pie Ithaca"
+          ],
+          "tier": "CORNELLIAN",
+          "status": "open",
+          "note": "W Seneca St.",
+          "source": "https://www.openstreetmap.org/way/907062394"
+        },
+        {
+          "canonical": "Tibetan Momo Bar",
+          "aliases": [
+            "Momo Bar"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "E State St.",
+          "source": "https://www.openstreetmap.org/node/13186298601"
+        },
+        {
+          "canonical": "Lev Kitchen",
+          "aliases": [
+            "Lev"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "E State St.",
+          "source": "https://www.openstreetmap.org/node/12000048571"
+        },
+        {
+          "canonical": "Saigon Kitchen",
+          "aliases": [
+            "Saigon"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "W State St Vietnamese.",
+          "source": "https://www.openstreetmap.org/node/13058625042"
+        },
+        {
+          "canonical": "Thai Basil",
+          "aliases": [],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "W State St.",
+          "source": "https://www.openstreetmap.org/node/8570197875"
+        },
+        {
+          "canonical": "Sushi Osaka",
+          "aliases": [
+            "Osaka"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "E State St.",
+          "source": "https://www.openstreetmap.org/node/9178763771"
+        },
+        {
+          "canonical": "Marrakech Pizzeria & Mediterranean Cuisine",
+          "aliases": [
+            "Marrakech"
+          ],
+          "tier": "CORNELLIAN",
+          "status": "open",
+          "note": "E State St.",
+          "source": "https://www.openstreetmap.org/node/13186315701"
+        },
+        {
+          "canonical": "More than Pizza",
+          "aliases": [],
+          "tier": "CORNELLIAN",
+          "status": "open",
+          "note": "E State St.",
+          "source": "https://www.openstreetmap.org/node/14005628253"
+        },
+        {
+          "canonical": "Salt & Pepper",
+          "aliases": [
+            "Salt and Pepper"
+          ],
+          "tier": "CORNELLIAN",
+          "status": "open",
+          "note": "E State St.",
+          "source": "https://www.openstreetmap.org/node/11758870636"
+        },
+        {
+          "canonical": "Authentic Jerk Restaurant & Grill",
+          "aliases": [
+            "Authentic Jerk",
+            "Jerk"
+          ],
+          "tier": "CORNELLIAN",
+          "status": "open",
+          "note": "E State St.",
+          "source": "https://www.openstreetmap.org/node/13186298402"
+        },
+        {
+          "canonical": "Adam Grill",
+          "aliases": [],
+          "tier": "CORNELLIAN",
+          "status": "open",
+          "note": "E State St.",
+          "source": "https://www.openstreetmap.org/node/13186298501"
+        },
+        {
+          "canonical": "Asia Cuisine",
+          "aliases": [],
+          "tier": "CORNELLIAN",
+          "status": "open",
+          "note": "N Aurora St.",
+          "source": "https://www.openstreetmap.org/node/1219032966"
+        },
+        {
+          "canonical": "Ooy's Cafe and Deli",
+          "aliases": [
+            "Ooys",
+            "Ooy's"
+          ],
+          "tier": "CORNELLIAN",
+          "status": "open",
+          "note": "N Aurora St.",
+          "source": "https://www.openstreetmap.org/node/9167323000"
+        },
+        {
+          "canonical": "Agava",
+          "aliases": [],
+          "tier": "CORNELLIAN",
+          "status": "open",
+          "note": "Pine Tree Rd.",
+          "source": "https://www.openstreetmap.org/node/4444567489"
+        },
+        {
+          "canonical": "Old Mexico Express",
+          "aliases": [],
+          "tier": "CORNELLIAN",
+          "status": "open",
+          "note": "Dryden Rd branch.",
+          "source": "https://www.openstreetmap.org/node/8796632039"
+        },
+        {
+          "canonical": "Frida's Mexican Grill",
+          "aliases": [
+            "Fridas"
+          ],
+          "tier": "CORNELLIAN",
+          "status": "open",
+          "note": "Elmira Rd.",
+          "source": "https://www.openstreetmap.org/node/8796618255"
+        },
+        {
+          "canonical": "Pizza Aroma",
+          "aliases": [],
+          "tier": "CORNELLIAN",
+          "status": "open",
+          "note": "S Meadow St.",
+          "source": "https://www.openstreetmap.org/node/8796635045"
+        },
+        {
+          "canonical": "Pizza and Bones",
+          "aliases": [],
+          "tier": "CORNELLIAN",
+          "status": "open",
+          "note": "Cinema Dr.",
+          "source": "https://www.openstreetmap.org/node/3793459858"
+        },
+        {
+          "canonical": "Modern Ohana",
+          "aliases": [
+            "Mix Kitchen",
+            "Ohana"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "unsure",
+          "note": "Replaced MIX Kitchen & Bar on Elmira Rd (MIX closed Jan 2026); reopening as Modern Ohana was announced, OSM lists it, opening not confirmed.",
+          "source": "https://www.openstreetmap.org/way/207815669"
+        },
+        {
+          "canonical": "MIX Kitchen & Bar",
+          "aliases": [
+            "MIX",
+            "Mix Kitchen and Bar"
+          ],
+          "tier": "GRIZZLY",
+          "status": "closed",
+          "note": "Closed Jan 2026 after about a decade on Elmira Rd.",
+          "source": "https://www.fingerlakes1.com/2026/01/19/mix-closes-tropical-reboot-ahead/"
+        },
+        {
+          "canonical": "Asempe Kitchen",
+          "aliases": [
+            "Asempe"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "closed",
+          "note": "Ghanaian restaurant on Press Bay Alley; closed its storefront Jan/Feb 2026.",
+          "source": "https://1037qcountry.com/news/258852-asempe-kitchen-to-permanently-close-sunday-in-ithaca"
+        },
+        {
+          "canonical": "The Embassy",
+          "aliases": [
+            "Embassy"
+          ],
+          "tier": "GRIZZLY",
+          "status": "closed",
+          "note": "Dryden Rd brunch and late-night spot, opened Jan 2024, closed summer 2024.",
+          "source": "https://cornellsun.com/2024/09/10/eateries-new-off-campus-joints-gems/"
+        },
+        {
+          "canonical": "Royal Court Restaurant",
+          "aliases": [
+            "Royal Court"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "closed",
+          "note": "Closed fall 2025 after 53 years on S Meadow St.",
+          "source": "https://tompkinsweekly.com/?p=31643"
+        },
+        {
+          "canonical": "Kelly's Dock-Side Cafe",
+          "aliases": [
+            "Kellys Dockside",
+            "Kelly's Dockside"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "closed",
+          "note": "Closed fall 2025 when owner retired.",
+          "source": "https://www.14850.com/020744740-visit-ithaca-restaurants-2602/"
+        },
+        {
+          "canonical": "Kilpatrick's Publick House",
+          "aliases": [
+            "Kilpatricks",
+            "Kilpatrick's"
+          ],
+          "tier": "GRIZZLY",
+          "status": "closed",
+          "note": "Closed around early 2026 (14850 Dining, Feb 2026; OpenTable shows permanently closed).",
+          "source": "https://www.14850.com/020744740-visit-ithaca-restaurants-2602/"
+        },
+        {
+          "canonical": "Firehouse Subs",
+          "aliases": [
+            "Firehouse"
+          ],
+          "tier": "CORNELLIAN",
+          "status": "closed",
+          "note": "Closed Jan 2025.",
+          "source": "https://www.fingerlakes1.com/2025/01/29/firehouse-subs-in-ithaca-closes-permanently/"
+        },
+        {
+          "canonical": "Mango Mango",
+          "aliases": [],
+          "tier": "TOUCHDOWN",
+          "status": "closed",
+          "note": "Closed Jan 2024 (Sun).",
+          "source": "https://cornellsun.com/2024/09/10/eateries-new-off-campus-joints-gems/"
+        },
+        {
+          "canonical": "Moe's Southwest Grill",
+          "aliases": [
+            "Moes"
+          ],
+          "tier": "CORNELLIAN",
+          "status": "unsure",
+          "note": "Elmira Rd; a local radio report describes an abrupt permanent closure (undated), OSM still lists it.",
+          "source": "https://1037qcountry.com/news/025520-ithaca-loses-moes-after-abrupt-closure/"
+        },
+        {
+          "canonical": "Chipotle",
+          "aliases": [],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "note": "S Meadow St.",
+          "source": "https://www.openstreetmap.org/node/12065667244"
+        },
+        {
+          "canonical": "Five Guys",
+          "aliases": [],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "note": "Elmira Rd.",
+          "source": "https://www.openstreetmap.org/node/10298056383"
+        },
+        {
+          "canonical": "Texas Roadhouse",
+          "aliases": [],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "note": "S Meadow St.",
+          "source": "https://www.openstreetmap.org/way/106292518"
+        },
+        {
+          "canonical": "Panera Bread",
+          "aliases": [
+            "Panera"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "S Meadow St.",
+          "source": "https://www.openstreetmap.org/node/13357625403"
+        },
+        {
+          "canonical": "Domino's",
+          "aliases": [
+            "Dominos"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "E Green St.",
+          "source": "https://www.openstreetmap.org/node/8570097168"
+        },
+        {
+          "canonical": "Jimmy John's",
+          "aliases": [
+            "Jimmy Johns",
+            "JJs"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "N Aurora St.",
+          "source": "https://www.openstreetmap.org/node/8796635022"
+        },
+        {
+          "canonical": "Dunkin'",
+          "aliases": [
+            "Dunkin",
+            "Dunkin Donuts"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "Elmira Rd and S Meadow St.",
+          "source": "https://www.openstreetmap.org/way/106289642"
+        },
+        {
+          "canonical": "McDonald's",
+          "aliases": [
+            "McDonalds",
+            "Mickey Ds"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "Elmira Rd.",
+          "source": "https://www.openstreetmap.org/way/116421820"
+        },
+        {
+          "canonical": "Chili's",
+          "aliases": [
+            "Chilis"
+          ],
+          "tier": "CORNELLIAN",
+          "status": "open",
+          "note": "S Meadow St.",
+          "source": "https://www.openstreetmap.org/relation/21784183"
+        },
+        {
+          "canonical": "Taco Bell",
+          "aliases": [],
+          "tier": "CORNELLIAN",
+          "status": "open",
+          "note": "Elmira Rd.",
+          "source": "https://www.openstreetmap.org/node/10298039514"
+        },
+        {
+          "canonical": "Cold Stone Creamery",
+          "aliases": [
+            "Cold Stone"
+          ],
+          "tier": "CORNELLIAN",
+          "status": "open",
+          "note": "Elmira Rd.",
+          "source": "https://www.openstreetmap.org/node/8796617265"
+        },
+        {
+          "canonical": "Sunset Grill",
+          "aliases": [],
+          "tier": "CORNELLIAN",
+          "status": "open",
+          "note": "Taughannock area.",
+          "source": "https://www.openstreetmap.org/way/350406318"
+        },
+        {
+          "canonical": "Dream Tea & Poke",
+          "aliases": [
+            "Dream Tea"
+          ],
+          "tier": "CORNELLIAN",
+          "status": "open",
+          "note": "E Seneca St.",
+          "source": "https://www.openstreetmap.org/node/13295586901"
         }
       ],
-      "notes": "Status for restaurants is from 2024-2025 third-party lists (Stacker Sept 2025, PureWow Apr 2024, a 2024 Cornell conference guide) plus Sun reporting. Restaurant churn is high, so re-check before launch. Closed entries stay in the list so the game can say 'that closed'."
+      "notes": "Refreshed Nov 2026 from OpenStreetMap (research/osm-ithaca-food.json) plus Sun, 14850 Dining, FingerLakes1 and Ithaca.com reporting. See research/FOOD-REFRESH.md. Restaurant churn is high, so re-check before launch. Closed entries stay in the list so the game can say 'that closed'."
     }
   ],
   "replacement_prompts": [

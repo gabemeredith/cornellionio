@@ -48,3 +48,15 @@ describe('researched answer bank', () => {
     expect(scoreGuess('taughannock', P.gorges).accepted).toBe(true);
   });
 });
+
+describe('2026 food refresh', () => {
+  it('has a big, current restaurant list', () => {
+    expect(P.food.answers.filter(isAcceptable).length).toBeGreaterThanOrEqual(100);
+  });
+  it('knows new spots and closures', () => {
+    expect(scoreGuess("patsy's pizzeria", P.food).accepted).toBe(true);
+    expect(scoreGuess('dairy queen', P.food).accepted).toBe(true);
+    expect(scoreGuess("jack's grill", P.food)).toMatchObject({ accepted: false, reject: 'closed' });
+    expect(scoreGuess("red's place", P.food)).toMatchObject({ accepted: false, reject: 'closed' });
+  });
+});
