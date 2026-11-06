@@ -599,7 +599,7 @@ button.close { min-height: 0; width: 36px; height: 36px; padding: 0; background:
 .netid-field { position: relative; flex: 1; min-width: 0; }
 .netid-field input { padding-right: 120px; }
 .netid-field span { position: absolute; right: 12px; top: 50%; transform: translateY(-50%); opacity: 0.6; font-size: 14px; pointer-events: none; }
-.code-input { letter-spacing: 0.4em; font-weight: 700; text-align: center; }
+.code-input { letter-spacing: 0.25em; font-weight: 700; text-align: center; }
 .signin-msg { height: 44px; font-size: 13px; opacity: 0.85; margin-top: auto; line-height: 1.5; }
 .signin-msg.err { color: #ff8a8a; opacity: 1; }
 button.link { background: none; border: none; box-shadow: none; padding: 0; min-height: 0; color: var(--gold); text-decoration: underline; font: inherit; font-weight: 600; cursor: pointer; }

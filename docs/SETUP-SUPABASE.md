@@ -3,6 +3,12 @@
 The game runs without any of this (guest mode). These steps connect it to a real
 Supabase project (a hosted database plus email sign-in). The free tier is enough.
 
+## Status
+
+Live project `wzihjggnuocsebrwhkws` has the schema and 300 answers loaded (Nov 2026).
+End-to-end test passed against it: code sign-in, saving, ranking, one game per day, and
+every cheat attempt blocked. Codes from this project are 8 digits; the game accepts 6 to 8.
+
 ## 1. Create the project (about 5 minutes, one time)
 
 1. Go to https://supabase.com, sign in, click **New project**. Pick a region near Ithaca (US East).

@@ -1,4 +1,5 @@
-// Cornell sign-in: we email a 6-digit code (and a one-tap link) to your @cornell.edu address.
+// Cornell sign-in: we email a short code (and a one-tap link) to your @cornell.edu address.
+// Supabase sends 6 to 8 digits depending on project settings, so accept either.
 // Codes work better than links on phones, where a link often opens a different browser.
 // The database also rejects any non-Cornell email, so this check can't be skipped.
 import { createClient } from '@supabase/supabase-js';
@@ -32,7 +33,7 @@ export async function sendCode(netidOrEmail) {
 
 export async function verifyCode(email, code) {
   const token = String(code).replace(/\D/g, '');
-  if (token.length !== 6) throw new Error('The code is 6 digits');
+  if (token.length < 6 || token.length > 8) throw new Error('Type the code from your email');
   const { data, error } = await supabase.auth.verifyOtp({ email, token, type: 'email' });
   if (error) throw new Error(friendly(error.message));
   return data.user;

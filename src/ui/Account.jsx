@@ -69,13 +69,13 @@ export function SignIn({ onDone, onClose, reason }) {
             ref={input}
             className="code-input"
             value={code}
-            onChange={(e) => setCode(e.target.value.replace(/\D/g, '').slice(0, 6))}
-            placeholder="6-digit code"
+            onChange={(e) => setCode(e.target.value.replace(/\D/g, '').slice(0, 8))}
+            placeholder="Code from your email"
             inputMode="numeric"
             autoComplete="one-time-code"
-            aria-label="6-digit code"
+            aria-label="Sign-in code"
           />
-          <button disabled={busy || code.length !== 6}>{busy ? 'Checking...' : 'Sign in'}</button>
+          <button disabled={busy || code.length < 6}>{busy ? 'Checking...' : 'Sign in'}</button>
         </form>
       )}
       <p className={`signin-msg ${msg ? 'err' : ''}`}>
