@@ -32,4 +32,18 @@ export const BIRD = { w: 9, h: 6, frames: 2 };
 
 // Parallax depth per layer: 0 = infinitely far, 1 = the tower's plane, >1 = closer than the tower.
 export const DEPTH = { sky: 0.1, clouds: 0.25, hills: 0.45, world: 1, foreground: 1.6 };
+
+// Height of the grass at x (plateau, then Libe Slope falls away to the right).
+export function groundTop(x) {
+  if (x < 470) return GROUND_Y;
+  const t = (x - 470) / (WORLD.w - 470);
+  return Math.round(GROUND_Y + t * t * (3 - 2 * t) * 54);
+}
+
+// Trees baked into ground.png: [x, size]. Leaves fall from these canopies.
+export const TREES = [[40, 22], [110, 28], [180, 20], [520, 24], [600, 30], [340, 18]];
+export const STUDENT = { w: 10, h: 18, looks: 6 };
+// The path to the tower: half-width at the tower base and at the bottom of the world.
+export const WALKWAY = { cx: 421, halfTop: 17, halfBottom: 63 };
+
 export const SKY_EXTRA = 100;

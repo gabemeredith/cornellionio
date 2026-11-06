@@ -3,7 +3,7 @@
 // Anyone can later open these PNGs in a pixel editor (Piskel, Aseprite) and redraw them.
 import fs from 'node:fs';
 import { Img, rng, mix, dither } from './art/raster.mjs';
-import { WORLD, GROUND_Y, TOWER, LIBRARY, BEAR, BIRD, CLOCK_HANDS } from '../src/scene/layout.js';
+import { WORLD, GROUND_Y, TOWER, LIBRARY, BEAR, BIRD, CLOCK_HANDS, TREES, groundTop } from '../src/scene/layout.js';
 
 const OUT = new URL('../public/sprites/', import.meta.url).pathname;
 fs.mkdirSync(OUT, { recursive: true });
@@ -260,26 +260,11 @@ function hills() {
   return S;
 }
 
-// Near layer: a branch framing the top-left and grass tufts along the bottom.
+// Near layer: grass tufts along the bottom edge (ground-level only, nothing floating).
 // It moves MORE than the tower when the camera moves, which sells the depth.
 function foreground() {
   const F = new Img(WORLD.w + 40, WORLD.h + 20);
   const r = rng(77);
-  // branch
-  F.limb(-6, 14, 70, 34, 3, '#3b2716');
-  F.limb(-6, 13, 70, 33, 1.5, '#5a3d24');
-  F.limb(40, 26, 92, 18, 1.6, '#3b2716');
-  F.limb(28, 22, 50, 50, 1.4, '#3b2716');
-  const leaves = ['#7e2a17', '#b5401f', '#d9692a', '#eea24a'];
-  for (let k = 0; k < 70; k++) {
-    const t = r();
-    const [bx, by] = k % 3 === 0 ? [40 + t * 52, 26 - t * 8] : k % 3 === 1 ? [t * 70, 14 + t * 20] : [28 + t * 22, 22 + t * 28];
-    const cx = bx + (r() * 16 - 8), cy = by + (r() * 12 - 4);
-    const rr = 2 + r() * 3;
-    F.ellipse(cx + 1, cy + 1, rr, rr, leaves[0]);
-    F.ellipse(cx, cy, rr, rr, leaves[1 + Math.floor(r() * 2)]);
-    F.px(cx - 1, cy - 1, leaves[3]);
-  }
   // grass tufts along the bottom edge
   for (let x = 0; x < F.w; x += 2 + Math.floor(r() * 3)) {
     const h = 4 + Math.floor(r() * 9);
@@ -303,12 +288,6 @@ function cloud(w, h, seed) {
 }
 
 // ---------- ground: plateau, Libe Slope, walkway, trees ----------
-function groundTop(x) {
-  if (x < 470) return GROUND_Y;
-  const t = (x - 470) / (WORLD.w - 470);
-  return Math.round(GROUND_Y + (t * t * (3 - 2 * t)) * 54);
-}
-
 function tree(G, x, base, s, seed, fall = true) {
   const r = rng(seed);
   G.rect(x - 1, base - s, 3, s, '#4a3220');
@@ -376,8 +355,7 @@ function ground() {
     tint(G, x - s, gy - 2, x + s + 8, gy + 4, '#1d3a17', 0.4, (px, py) => ((px - x - 4) / (s * 0.75)) ** 2 + ((py - gy - 0.5) / 2.4) ** 2 <= 1);
   }
   // Trees: fall color on the plateau and slope, the pine by the library.
-  for (const [x, s, seed] of [[40, 22, 1], [110, 28, 2], [180, 20, 3], [520, 24, 4], [600, 30, 5]])
-    tree(G, x, groundTop(x) + 2, s, seed);
+  TREES.filter(([x]) => x !== 340).forEach(([x, s], i) => tree(G, x, groundTop(x) + 2, s, i + 1));
   pine(G, 380, GROUND_Y + 4, 30);
   tree(G, 340, GROUND_Y + 3, 18, 8);
   // Lamp post.
@@ -501,7 +479,85 @@ function birdSheet() {
   return sheet;
 }
 
+// ---------- students (5 frames of 10x18: back x2, front x2, sitting) ----------
+const P = { w: 10, h: 18 };
+const STUDENT_LOOKS = [
+  { shirt: '#b31b1b', hair: '#2a1a10', skin: '#f1c9a5', pack: '#2b2b33' },
+  { shirt: '#2d3e6e', hair: '#d9b46a', skin: '#f5d5b8', pack: '#7a4a2a' },
+  { shirt: '#3e7d4a', hair: '#111111', skin: '#8d5a3b', pack: '#c9a227' },
+  { shirt: '#e8e2d4', hair: '#6b4426', skin: '#c98e5f', pack: '#b31b1b' },
+  { shirt: '#d9a933', hair: '#111111', skin: '#f1c9a5', pack: '#2d3e6e' },
+  { shirt: '#7a7f8a', hair: '#3b2414', skin: '#8d5a3b', pack: '#3e7d4a' },
+];
+function student(look) {
+  const sheet = new Img(P.w * 5, P.h);
+  const pants = '#33384a', shoe = '#1a1410', shade = mix(look.shirt, '#000000', 0.25);
+  const frame = (f) => {
+    const o = f * P.w, im = new Img(P.w, P.h);
+    const back = f < 2, sit = f === 4, step = f % 2;
+    const top = sit ? 3 : 1;
+    // head
+    im.rect(3, top, 4, 2, look.hair);
+    im.rect(3, top + 2, 4, 3, back ? look.hair : look.skin);
+    if (!back) { im.px(4, top + 3, '#1a1410'); im.px(6, top + 3, '#1a1410'); im.rect(3, top + 2, 4, 1, look.hair); }
+    // torso + arms
+    im.rect(2, top + 5, 6, 5, look.shirt);
+    im.rect(2, top + 5, 1, 4, shade); im.rect(7, top + 5, 1, 4, shade);
+    im.px(2, top + 9, look.skin); im.px(7, top + 9, look.skin);
+    if (back) { im.rect(3, top + 5, 4, 4, look.pack); im.rect(3, top + 5, 4, 1, mix(look.pack, '#ffffff', 0.2)); }
+    if (sit) {
+      im.rect(2, top + 10, 6, 2, pants);
+      im.rect(1, top + 12, 3, 1, shoe); im.rect(6, top + 12, 3, 1, shoe);
+    } else {
+      // legs alternate for the walk cycle
+      im.rect(3, 11, 2, step ? 4 : 5, pants); im.rect(5, 11, 2, step ? 5 : 4, pants);
+      im.rect(3, step ? 15 : 16, 2, 1, shoe); im.rect(5, step ? 16 : 15, 2, 1, shoe);
+    }
+    im.outline('#1a1410');
+    sheet.blit(im, o, 0);
+  };
+  [0, 1, 2, 3, 4].forEach(frame);
+  return sheet;
+}
+
+// ---------- squirrel (2 frames of 9x7) ----------
+function squirrel() {
+  const sheet = new Img(18, 7);
+  for (let f = 0; f < 2; f++) {
+    const im = new Img(9, 7), fur = '#8a6a4a', dark = '#5a4430';
+    im.ellipse(1.5, 2 + f * 0.5, 1.8, 2.2, dark); // bushy tail
+    im.ellipse(4.5, 4.5, 2.6, 1.6, fur);
+    im.ellipse(7, 3.5, 1.4, 1.3, fur);
+    im.px(7, 3, '#111111');
+    im.px(f ? 3 : 4, 6, dark); im.px(f ? 6 : 5, 6, dark);
+    im.outline('#2a2018');
+    sheet.blit(im, f * 9, 0);
+  }
+  return sheet;
+}
+
+// ---------- swaying grass: world-size, 2 frames side by side (lean left / lean right) ----------
+function grassSway(seed) {
+  const sheet = new Img(WORLD.w * 2, WORLD.h);
+  const r = rng(seed);
+  const tufts = [];
+  for (let x = 2; x < WORLD.w; x += 5 + Math.floor(r() * 9)) {
+    if (x > 352 && x < 490) continue; // keep the walkway and tower base clean
+    tufts.push({ x, y: groundTop(x) + 1 + Math.floor(r() * 14), h: 3 + Math.floor(r() * 3), c: r() < 0.5 ? '#3f6e2a' : '#7fb85a' });
+  }
+  for (let f = 0; f < 2; f++)
+    for (const t of tufts) {
+      const lean = f ? 1 : -1;
+      sheet.line(f * WORLD.w + t.x, t.y, f * WORLD.w + t.x + lean, t.y - t.h, t.c);
+      sheet.line(f * WORLD.w + t.x + 1, t.y, f * WORLD.w + t.x + 1 + lean * 2, t.y - t.h + 1, '#5a9440');
+    }
+  return sheet;
+}
+
 const assets = {
+  'squirrel.png': squirrel(),
+  'grass-a.png': grassSway(41),
+  'grass-b.png': grassSway(42),
   'bird.png': birdSheet(),
   'tower.png': tower(),
   'library.png': library(),
@@ -515,6 +571,7 @@ const assets = {
   'clock-hands.png': clockHands(),
   'note.png': note(),
 };
+STUDENT_LOOKS.forEach((look, i) => (assets[`student-${i}.png`] = student(look)));
 for (const [name, img] of Object.entries(assets)) img.save(OUT + name);
 
 // Contact sheet at 4x so a human can eyeball every sprite in one image.

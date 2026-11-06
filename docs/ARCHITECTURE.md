@@ -8,6 +8,7 @@ src/game/useGame.js      connects the reducer to real time (25s countdown, suspe
 src/scoring/             PURE: normalize + fuzzy match, tiers, crowd blending (unit tested)
 src/scene/Scene.jsx      the pixel world: stacked PNG layers, camera, bear, clock hands
 src/scene/layout.js      world coordinates shared by the art script AND the scene
+src/scene/camera.js      camera math (shared by Scene and App, which places the panel by the tower)
 src/auth/auth.js         Cornell login (Supabase magic link to @cornell.edu)
 src/data/                dev-only sample day
 scripts/build-sprites.mjs  draws every PNG in public/sprites/ (npm run sprites)
@@ -39,8 +40,8 @@ with no game engine. We do the same:
 
 ## Camera
 
-- **Desktop / landscape tablet:** the whole world covers the screen, anchored to the
-  bottom-right so the tower and slope are always visible.
+- **Desktop / landscape tablet:** the world covers the screen, slid sideways so the question
+  panel plus the tower sit as one centered group (the panel is placed just left of the tower).
 - **Phone:** cropped to about 120 art px around the tower, scaled by a whole number. The
   title screen shows the clock and spire. During play the camera follows the bear.
 
@@ -60,6 +61,15 @@ Pure logic and timings: `src/game/reducer.js`. Real-time wiring: `src/game/useGa
 - **Sound** is synthesized with Web Audio (`src/audio/sfx.js`), so there are no audio files. Rarer tiers
   ring more chime bells. There's a mute button, and the setting is saved per device.
 - **Randomness:** suspense length, reaction lines (`src/game/copy.js`), leaves, birds.
+- **Ground life:** students walk the path to the tower (shrinking with distance), people sit
+  on Libe Slope, a frisbee game on the lawn, a squirrel, swaying grass, and leaves that fall from
+  their own tree's canopy onto its grass.
+
+## Layer order (back to front)
+
+sky, clouds and birds, hills and lake, Uris Library, McGraw Tower, clock hands, ground and trees,
+leaves, grass, people and squirrel, walkers, bear, notes, near grass, floating text. Everything is
+`position: absolute` with no z-index, so DOM order in `Scene.jsx` IS the paint order.
 
 ## Pseudo-3D
 

@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import Scene from './scene/Scene.jsx';
+import { useViewport, computeCamera, panelPlacement } from './scene/camera.js';
 import { useGame } from './game/useGame.js';
 import { SAMPLE_DAY } from './data/sample-daily.js';
 import { TIERS, pointsToSteps, TOWER_STEPS, SECONDS_PER_PROMPT } from './scoring/tiers.js';
@@ -63,11 +64,15 @@ export default function App() {
     if ((phase === 'answering' || phase === 'checking') && state.remaining <= 5 && state.remaining > 0) sfx.tick(state.remaining <= 3);
   }, [state.remaining]);
 
+  const vp = useViewport();
+  const cam = computeCamera({ vp, phase, steps, occlude });
+  const place = panelPlacement(cam);
+
   return (
     <div id="app">
-      <Scene steps={steps} phase={phase} cheer={cheer} fx={fx} occlude={occlude} />
+      <Scene steps={steps} phase={phase} cheer={cheer} fx={fx} cam={cam} />
       <MuteButton />
-      <div className="panel-wrap" ref={wrapRef}>
+      <div className="panel-wrap" ref={wrapRef} style={place ? { left: place.left, width: place.width } : undefined}>
         {phase === 'title' && (
           <Title
             onStart={() => {

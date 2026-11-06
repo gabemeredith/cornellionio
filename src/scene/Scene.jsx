@@ -3,27 +3,11 @@
 // Phones crop to McGraw Tower and the camera follows the bear.
 // `fx` is a stream of moments ({kind, n, ...}) the world reacts to: typing, misses, reveals.
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { WORLD, TOWER, LIBRARY, BEAR, BIRD, BEAR_X, BEAR_Y_BOTTOM, BEAR_Y_TOP, CLOCK_HANDS, PHONE_VIEW_W, DEPTH, SKY_EXTRA } from './layout.js';
+import { WORLD, GROUND_Y, TOWER, LIBRARY, BEAR, BIRD, BEAR_X, CLOCK_HANDS, DEPTH, SKY_EXTRA, TREES, STUDENT, WALKWAY, groundTop } from './layout.js';
 import { TOWER_STEPS } from '../scoring/tiers.js';
 
 const S = '/sprites/';
-const TREE_XS = [40, 110, 180, 340, 520, 600];
 const LEAF_COLORS = ['#c2471f', '#e0752b', '#f0a94a', '#8f2f1a'];
-
-function useViewport() {
-  const read = () => ({ w: window.innerWidth, h: window.innerHeight });
-  const [vp, setVp] = useState(read);
-  useEffect(() => {
-    const on = () => setVp(read());
-    window.addEventListener('resize', on);
-    return () => window.removeEventListener('resize', on);
-  }, []);
-  return vp;
-}
-
-export function bearY(steps) {
-  return BEAR_Y_BOTTOM - (steps / TOWER_STEPS) * (BEAR_Y_BOTTOM - BEAR_Y_TOP);
-}
 
 const shake = (el, px, ms) =>
   el?.animate(
@@ -66,12 +50,10 @@ function useParallax(ref) {
 
 const layer = (depth) => ({ '--k': 1 - depth });
 
-export default function Scene({ steps, phase, cheer, fx, occlude = 0 }) {
+export default function Scene({ steps, phase, cheer, fx, cam }) {
   const worldRef = useRef(null);
   useParallax(worldRef);
-  const vp = useViewport();
-  const wide = vp.w >= 768 && vp.w > vp.h;
-  const y = bearY(steps);
+  const { wide, scale, tx, ty, camY, y } = cam;
   const atTop = steps >= TOWER_STEPS;
   const sceneRef = useRef(null);
   const bearRef = useRef(null);
@@ -135,41 +117,25 @@ export default function Scene({ steps, phase, cheer, fx, occlude = 0 }) {
     }
   }, [fx?.n]);
 
-  // Ambient life: falling leaves and birds, randomized once.
+  // Ambient life. Each leaf starts inside a real tree canopy and lands on that tree's grass.
   const leaves = useMemo(
     () =>
-      Array.from({ length: 9 }, (_, i) => ({
-        x: TREE_XS[i % TREE_XS.length] + (Math.random() * 16 - 8),
-        y: 262 + Math.random() * 20,
-        dx: 10 + Math.random() * 30,
-        dur: 6 + Math.random() * 6,
-        delay: -Math.random() * 12,
-        c: LEAF_COLORS[i % LEAF_COLORS.length],
-      })),
+      Array.from({ length: 12 }, (_, i) => {
+        const [x, size] = TREES[i % TREES.length];
+        const base = groundTop(x) + 2;
+        const startY = base - size * 1.25 + (Math.random() * size * 0.5 - size * 0.25);
+        return {
+          x: x + (Math.random() * size - size / 2),
+          y: startY,
+          dx: 6 + Math.random() * 18,
+          fall: base + 2 + Math.random() * 6 - startY,
+          dur: 5 + Math.random() * 5,
+          delay: -Math.random() * 10,
+          c: LEAF_COLORS[i % LEAF_COLORS.length],
+        };
+      }),
     [],
   );
-
-  let scale, tx, ty;
-  if (wide) {
-    // Cover the whole screen (no empty bands). Anchor right + bottom so the slope,
-    // tower and ground always stay in view; extra width/height crops the far-left trees and sky.
-    scale = Math.max(vp.w / WORLD.w, vp.h / WORLD.h) * 1.04; // a little over-scan for parallax
-    tx = vp.w - WORLD.w * scale * 0.985;
-    ty = vp.h - WORLD.h * scale * 0.99;
-  } else {
-    scale = Math.max(2, Math.floor(vp.w / PHONE_VIEW_W));
-    const viewH = vp.h / scale;
-    const towerCx = TOWER.x + TOWER.w / 2;
-    tx = vp.w / 2 - towerCx * scale;
-    // Title screen shows the clock and spire. In play the camera keeps the bear in the
-    // strip of sky ABOVE the question panel (which covers the bottom of the phone).
-    const occ = Math.min(occlude, vp.h * 0.6) / scale;
-    const usable = viewH - occ;
-    const focus = phase === 'title' ? 0 : y + BEAR.h - usable * 0.72;
-    const camY = Math.max(0, Math.min(WORLD.h - viewH + occ, focus));
-    ty = -camY * scale;
-  }
-  const camY = wide ? 0 : -ty / scale;
 
   const state = cheer || atTop ? 'cheer' : climbing ? 'climbing' : 'idle';
   const handsFast = phase === 'suspense' || phase === 'checking';
@@ -214,9 +180,10 @@ export default function Scene({ steps, phase, cheer, fx, occlude = 0 }) {
             <div
               key={i}
               className="leaf"
-              style={{ left: l.x, top: l.y, background: l.c, '--dx': `${l.dx}px`, animationDuration: `${l.dur}s`, animationDelay: `${l.delay}s` }}
+              style={{ left: l.x, top: l.y, background: l.c, '--dx': `${l.dx}px`, '--fall': `${l.fall}px`, animationDuration: `${l.dur}s`, animationDelay: `${l.delay}s` }}
             />
           ))}
+          <GroundLife />
           <div className="bear-pos" style={{ left: BEAR_X, top: y, width: BEAR.w, height: BEAR.h }}>
             <div ref={bearRef} className={`bear ${state}`} style={{ backgroundImage: `url(${S}bear.png)` }} />
           </div>
@@ -243,5 +210,59 @@ export default function Scene({ steps, phase, cheer, fx, occlude = 0 }) {
         </div>
       </div>
     </div>
+  );
+}
+
+// The bottom half: swaying grass, people on Libe Slope, a frisbee game, a squirrel,
+// and students walking the path to the tower (shrinking with distance = depth).
+const WALKERS = [
+  { look: 0, dir: 'away', u: -0.45, dur: 17, delay: -2 },
+  { look: 1, dir: 'toward', u: 0.4, dur: 21, delay: -9 },
+  { look: 2, dir: 'away', u: 0.2, dur: 19, delay: -14 },
+  { look: 3, dir: 'toward', u: -0.15, dur: 24, delay: -4 },
+  { look: 4, dir: 'away', u: 0.55, dur: 23, delay: -18 },
+  { look: 5, dir: 'toward', u: -0.55, dur: 20, delay: -12 },
+];
+const SITTERS = [
+  { look: 3, x: 546, delay: 0 },
+  { look: 4, x: 558, delay: -1.3 },
+  { look: 1, x: 614, delay: -0.6 },
+  { look: 5, x: 250, delay: -2 },
+];
+const sprite = (look) => ({ width: STUDENT.w, height: STUDENT.h, backgroundImage: `url(${S}student-${look}.png)` });
+
+function GroundLife() {
+  const rise = WORLD.h + 4 - GROUND_Y;
+  return (
+    <>
+      <div className="grass" style={{ backgroundImage: `url(${S}grass-a.png)` }} />
+      <div className="grass b" style={{ backgroundImage: `url(${S}grass-b.png)` }} />
+      {SITTERS.map((p, i) => (
+        <div key={i} className="sitter" style={{ ...sprite(p.look), left: p.x, top: groundTop(p.x) + 3 - STUDENT.h, animationDelay: `${p.delay}s` }} />
+      ))}
+      {/* frisbee on the lawn */}
+      <div className="player" style={{ ...sprite(0), left: 66, top: GROUND_Y + 14 - STUDENT.h }} />
+      <div className="player late" style={{ ...sprite(2), left: 150, top: GROUND_Y + 14 - STUDENT.h }} />
+      <div className="frisbee-x" style={{ left: 74, top: GROUND_Y + 2 }}>
+        <div className="frisbee" />
+      </div>
+      <div className="squirrel" style={{ left: 330, top: GROUND_Y + 4, width: 9, height: 7, backgroundImage: `url(${S}squirrel.png)` }} />
+      {WALKERS.map((w, i) => (
+        <div
+          key={i}
+          className={`walker ${w.dir}`}
+          style={{
+            ...sprite(w.look),
+            left: WALKWAY.cx - STUDENT.w / 2,
+            top: WORLD.h + 4 - STUDENT.h,
+            '--x0': `${w.u * WALKWAY.halfBottom}px`,
+            '--x1': `${w.u * WALKWAY.halfTop}px`,
+            '--rise': `${-rise}px`,
+            animationDuration: `${w.dur}s, 0.42s`,
+            animationDelay: `${w.delay}s, 0s`,
+          }}
+        />
+      ))}
+    </>
   );
 }
