@@ -8,7 +8,7 @@ import { useGame } from './game/useGame.js';
 import { DAY } from './data/bank.js';
 import { isAcceptable } from './scoring/index.js';
 import { TIERS, stepsFor, TOWER_STEPS, SECONDS_PER_PROMPT } from './scoring/tiers.js';
-import { isGuestMode, currentUser, onAuthChange, signOut } from './auth/auth.js';
+import { isGuestMode, currentUser, onAuthChange, signOut, stashPendingGame, takePendingGame } from './auth/auth.js';
 import { SignIn, Leaderboard, AccountLine } from './ui/Account.jsx';
 import { submitGame, toSubmission, cornellDay } from './data/api.js';
 import { track } from './data/track.js';
@@ -94,7 +94,7 @@ export default function App() {
   const rocket = useRef(false);
   if (steps !== lastSteps.current) {
     const delta = steps - lastSteps.current;
-    rocket.current = delta >= 19; // Touchdown or better
+    rocket.current = delta > 0 && (lastTier === 'TOUCHDOWN' || lastTier === 'CORNELLIAN');
     dur.current = rocket.current ? 1.7 : travelSeconds(delta);
     lastSteps.current = steps;
   }
@@ -121,7 +121,16 @@ export default function App() {
   const [modal, setModal] = useState(null); // 'signin' | 'leaderboard' | null
   const [save, setSave] = useState({ status: 'idle' }); // idle | saving | saved | already | signin | error
   useEffect(() => {
-    currentUser().then(setUser);
+    currentUser().then(async (u) => {
+      setUser(u);
+      // Came back from a same-page sign-in (new tab was blocked): save the game we stashed.
+      const pending = takePendingGame();
+      if (u && pending?.dayKey === cornellDay()) {
+        await submitGame(pending.dayKey, pending.submission).catch(() => {});
+        setModal('leaderboard');
+      }
+    });
+    // Also fires when the sign-in tab finishes, since Supabase syncs sessions across tabs.
     return onAuthChange(setUser);
   }, []);
 
@@ -182,6 +191,7 @@ export default function App() {
           {modal === 'signin' && (
             <SignIn
               reason={phase === 'results' ? `Sign in to put your ${total} points on the leaderboard.` : undefined}
+              beforeRedirect={() => phase === 'results' && stashPendingGame({ dayKey: cornellDay(), submission: toSubmission(state.day, state.results) })}
               onClose={() => setModal(null)}
               onDone={(u) => {
                 setUser(u);
@@ -264,18 +274,22 @@ function Play({ state, dispatch, steps, emit }) {
       }[lm?.reject] ?? pick(MISS_LINES);
     setNote({ text, kind: 'miss', key: state.missKey });
     input.current?.focus();
+    const touch = window.matchMedia('(pointer: coarse)').matches;
     bump(
       panel.current,
-      [
-        { transform: 'translateY(0) rotateX(0) scale(1)' },
-        { transform: 'translateY(12px) rotateX(-14deg) scale(1.03, 0.93)', offset: 0.16 },
-        { transform: 'translateY(-4px) rotateX(6deg) scale(0.99, 1.03)', offset: 0.34 },
-        { transform: 'translateX(-9px) rotateZ(-1deg)', offset: 0.5 },
-        { transform: 'translateX(7px) rotateZ(0.8deg)', offset: 0.66 },
-        { transform: 'translateX(-3px)', offset: 0.82 },
-        { transform: 'none' },
-      ],
-      520,
+      touch
+        ? // phones: a small side-to-side "no" on the box only, so the screen never feels like it moved
+          [{ transform: 'translateX(0)' }, { transform: 'translateX(-6px)', offset: 0.25 }, { transform: 'translateX(5px)', offset: 0.55 }, { transform: 'translateX(-2px)', offset: 0.8 }, { transform: 'none' }]
+        : [
+            { transform: 'translateY(0) rotateX(0) scale(1)' },
+            { transform: 'translateY(8px) rotateX(-10deg) scale(1.02, 0.95)', offset: 0.16 },
+            { transform: 'translateY(-3px) rotateX(4deg) scale(0.99, 1.02)', offset: 0.34 },
+            { transform: 'translateX(-7px)', offset: 0.5 },
+            { transform: 'translateX(5px)', offset: 0.66 },
+            { transform: 'translateX(-2px)', offset: 0.82 },
+            { transform: 'none' },
+          ],
+      touch ? 360 : 480,
     );
     bump(panel.current, [{ borderColor: '#ff5a5a', boxShadow: '0 0 0 3px #ff5a5a66, 6px 8px 0 #7a1010' }, {}], 700);
   }, [state.missKey]);
@@ -294,6 +308,15 @@ function Play({ state, dispatch, steps, emit }) {
     bump(panel.current, [{ borderColor: c, boxShadow: `0 0 0 4px ${c}88, 0 0 40px ${c}aa` }, {}], 1400);
   }, [phase, idx]);
 
+  // Autocorrect suggestion: put the corrected name in the box; Enter again confirms.
+  useEffect(() => {
+    if (!state.suggestKey || !state.suggestion) return;
+    setGuess(state.suggestion.to);
+    setNote({ kind: 'suggest', key: `s${state.suggestKey}`, from: state.suggestion.from, to: state.suggestion.to });
+    input.current?.focus();
+    sfx.check();
+  }, [state.suggestKey]);
+
   // Repeat guess: a small "nuh-uh" wiggle on the input.
   useEffect(() => {
     if (!state.nudgeKey) return;
@@ -308,6 +331,10 @@ function Play({ state, dispatch, steps, emit }) {
 
   const onType = (e) => {
     setGuess(e.target.value);
+    if (state.suggestion) {
+      dispatch({ type: 'EDIT' }); // they're editing instead of confirming
+      setNote(null);
+    }
     sfx.type();
     emit('type');
     bump(input.current, [{ transform: 'translateY(0)' }, { transform: 'translateY(1px)' }, { transform: 'translateY(0)' }], 90);
@@ -351,10 +378,17 @@ function Play({ state, dispatch, steps, emit }) {
                 placeholder={misses.length ? 'Try another...' : 'Your answer'}
               />
             </div>
-            <button disabled={phase === 'checking'}>{phase === 'checking' ? '...' : 'Go'}</button>
+            <button disabled={phase === 'checking'} className={state.suggestion ? 'confirm' : ''}>
+              {phase === 'checking' ? '...' : state.suggestion ? 'Yes' : 'Go'}
+            </button>
           </form>
           <div className="feedback">
-            {note ? (
+            {note?.kind === 'suggest' ? (
+              <p key={note.key} className="note-line suggest" title={`“${note.from}” → ${note.to}`}>
+                <span className="how">Did you mean</span> <b>{note.to}</b>
+                <span className="how">?</span>
+              </p>
+            ) : note ? (
               <p key={note.key} className={`note-line ${note.kind}`}>
                 {note.text}
               </p>
@@ -597,7 +631,7 @@ function SaveLine({ save, total, account }) {
       <div className="compare-card">
         <div>
           <b>See how you stack up</b>
-          <span>Sign in with your Cornell email to put {total} pts on today's leaderboard.</span>
+          <span>Sign in with your Cornell Google account to put {total} pts on today's leaderboard.</span>
         </div>
         <button className="gold" onClick={account.onSignIn}>
           Sign in

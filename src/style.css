@@ -831,3 +831,21 @@ button.gold { background: var(--gold); color: #1d1b19; box-shadow: 0 4px 0 #8a6d
 }
 .panel.results { position: relative; }
 @keyframes toast-in { 0% { transform: translate(-50%, 12px) scale(0.8); opacity: 0; } 10% { transform: translate(-50%, 0) scale(1.05); opacity: 1; } 18%, 85% { transform: translate(-50%, 0) scale(1); opacity: 1; } 100% { opacity: 0; } }
+
+/* Autocorrect waiting for confirmation (Krillion-style). */
+.note-line.suggest { color: var(--paper); max-width: 100%; display: flex; gap: 6px; white-space: nowrap; min-width: 0; }
+.note-line.suggest b { overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.note-line.suggest .how { flex: none; }
+.stage form button.confirm { background: #1f9e6e; box-shadow: 0 4px 0 #0f5e40, 0 5px 0 #000; animation: points-pop 0.35s cubic-bezier(0.2, 1.8, 0.4, 1); }
+.note-line.suggest .from { opacity: 0.6; }
+.note-line.suggest b { color: #7fe3f0; font-weight: 700; }
+.note-line.suggest .how { opacity: 0.6; font-size: 12px; }
+.feedback:has(.suggest) .misses { display: none; }
+
+/* ---------- Cornell Google sign-in ---------- */
+.google-step { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; margin-top: 14px; }
+.google-btn { width: 100%; display: flex; align-items: center; justify-content: center; gap: 10px; background: #fff; color: #1f1f1f; border-color: #fff; box-shadow: 0 4px 0 #9a9a9a, 0 5px 0 #000; font-size: 15px; }
+.google-btn .g { font-weight: 800; font-size: 18px; background: conic-gradient(from -45deg, #ea4335 0 25%, #4285f4 0 50%, #34a853 0 75%, #fbbc05 0); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.auth-tab { min-height: 100dvh; display: grid; place-items: center; padding: 16px; background: var(--sky-top); }
+.auth-tab .panel { width: min(420px, 100%); text-align: center; }
+.auth-tab .panel.err p:first-of-type { color: #ff8a8a; }

@@ -81,3 +81,23 @@ describe('game reducer', () => {
     expect(s.misses).toEqual([]);
   });
 });
+
+describe('confirm-before-scoring autocorrect', () => {
+  it('a near-match suggests the real name instead of scoring', () => {
+    const s = run([{ type: 'START' }, { type: 'SUBMIT', guess: 'olin libary' }]);
+    expect(s.phase).toBe('answering');
+    expect(s.suggestion).toEqual({ from: 'olin libary', to: 'Olin Library' });
+  });
+  it('submitting the suggested name confirms and scores', () => {
+    const s = run([{ type: 'START' }, { type: 'SUBMIT', guess: 'olin libary' }, { type: 'SUBMIT', guess: 'Olin Library' }, { type: 'CHECKED' }, { type: 'REVEAL' }]);
+    expect(s.total).toBe(100);
+    expect(s.suggestion).toBeNull();
+  });
+  it('editing clears the suggestion', () => {
+    const s = run([{ type: 'START' }, { type: 'SUBMIT', guess: 'olin libary' }, { type: 'EDIT' }]);
+    expect(s.suggestion).toBeNull();
+  });
+  it('exact names and nicknames still score right away', () => {
+    expect(run([{ type: 'START' }, { type: 'SUBMIT', guess: 'olin' }]).phase).toBe('checking');
+  });
+});

@@ -1,10 +1,21 @@
 // Sign in with a Cornell email code, and the leaderboard. Both are fixed-size panels.
 import { useEffect, useRef, useState } from 'react';
-import { sendCode, verifyCode, netidOf } from '../auth/auth.js';
+import { sendCode, verifyCode, netidOf, signInWithGoogleTab } from '../auth/auth.js';
 import { getLeaderboard, cornellDay } from '../data/api.js';
 
-export function SignIn({ onDone, onClose, reason }) {
-  const [step, setStep] = useState('netid'); // netid -> code
+export function SignIn({ onDone, onClose, reason, beforeRedirect }) {
+  const [step, setStep] = useState('google'); // google | netid -> code (email fallback)
+  const google = () => {
+    setMsg('');
+    setBusy(true);
+    beforeRedirect?.(); // keep the finished game in case the browser blocks the new tab
+    signInWithGoogleTab()
+      .then((u) => onDone(u))
+      .catch((e) => {
+        setMsg(e.message);
+        setBusy(false);
+      });
+  };
   const [netid, setNetid] = useState('');
   const [email, setEmail] = useState('');
   const [code, setCode] = useState('');
@@ -45,8 +56,17 @@ export function SignIn({ onDone, onClose, reason }) {
           ✕
         </button>
       </div>
-      <p className="sub">{reason ?? 'Use your Cornell email to get on the leaderboard and compare with friends.'}</p>
-      {step === 'netid' ? (
+      <p className="sub">{reason ?? 'Use your Cornell account to get on the leaderboard and compare with friends.'}</p>
+      {step === 'google' ? (
+        <div className="google-step">
+          <button className="google-btn" onClick={google} disabled={busy}>
+            <span className="g">G</span> {busy ? 'Finish in the new tab...' : 'Continue with Cornell Google'}
+          </button>
+          <button className="link" type="button" onClick={() => setStep('netid')}>
+            Use an email code instead
+          </button>
+        </div>
+      ) : step === 'netid' ? (
         <form onSubmit={send}>
           <div className="netid-field">
             <input
@@ -80,7 +100,9 @@ export function SignIn({ onDone, onClose, reason }) {
       )}
       <p className={`signin-msg ${msg ? 'err' : ''}`}>
         {msg ||
-          (step === 'code' ? (
+          (step === 'google' ? (
+            'Opens a new tab. Your game stays right here.'
+          ) : step === 'code' ? (
             <>
               Code sent to <b>{email}</b>.{' '}
               <button className="link" type="button" onClick={() => setStep('netid')}>
@@ -170,7 +192,7 @@ export function AccountLine({ user, onSignIn, onSignOut }) {
   if (!user)
     return (
       <button className="secondary" onClick={onSignIn}>
-        Sign in with Cornell email
+        Sign in with Cornell Google
       </button>
     );
   return (

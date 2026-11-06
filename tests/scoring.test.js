@@ -94,11 +94,16 @@ describe('autocorrect', () => {
 
 describe('steps per tier', () => {
   const r = (id) => ({ accepted: true, tier: TIERS[id] });
-  it('seven One-in-a-Cornellians reach exactly the bells', () => expect(stepsFor(Array(7).fill(r('CORNELLIAN')))).toBe(161));
-  it('rare answers climb far more than obvious ones', () => {
-    expect(TIER_STEPS.CORNELLIAN / TIER_STEPS.FRESHMAN).toBeGreaterThan(10);
-    expect(stepsFor([r('FRESHMAN')])).toBe(2);
-    expect(stepsFor([r('TOUCHDOWN')])).toBe(19);
+  const day = (...ids) => ids.map(r);
+  it('a strong day reaches the bells', () => {
+    expect(stepsFor(day('TOUCHDOWN', 'TOUCHDOWN', 'TOUCHDOWN', 'GRIZZLY', 'GRIZZLY', 'GRIZZLY', 'GRIZZLY'))).toBe(161);
+    expect(stepsFor(Array(6).fill(r('TOUCHDOWN')))).toBe(161);
   });
-  it('misses and time-outs climb nothing', () => expect(stepsFor([{ accepted: false }, r('GRIZZLY')])).toBe(13));
+  it('but it still takes some rare answers', () => {
+    expect(stepsFor(Array(7).fill(r('GRIZZLY')))).toBeLessThan(161);
+    expect(stepsFor(Array(7).fill(r('SCHOOLER')))).toBeLessThan(110);
+  });
+  it('never climbs past the bells', () => expect(stepsFor(Array(7).fill(r('CORNELLIAN')))).toBe(161));
+  it('misses and time-outs climb nothing', () => expect(stepsFor([{ accepted: false }, r('GRIZZLY')])).toBe(21));
+  it('rare answers climb much farther than obvious ones', () => expect(TIER_STEPS.CORNELLIAN / TIER_STEPS.FRESHMAN).toBeGreaterThan(5));
 });

@@ -5,7 +5,8 @@ import { toPrompt } from '../src/data/prepare.js';
 import { rejectReason } from '../src/scoring/index.js';
 
 const research = JSON.parse(fs.readFileSync(new URL('../research/answers.json', import.meta.url)));
-const prompts = [...research.prompts, ...(research.replacement_prompts ?? [])].map(toPrompt);
+const overrides = JSON.parse(fs.readFileSync(new URL('../research/tier-overrides.json', import.meta.url)));
+const prompts = [...research.prompts, ...(research.replacement_prompts ?? [])].map((p) => toPrompt(p, overrides));
 const q = (s) => `'${String(s).replace(/'/g, "''")}'`;
 
 // Idempotent: safe to re-run on the live database. Adds new answers, updates changed ones,

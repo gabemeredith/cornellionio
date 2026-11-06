@@ -1,9 +1,9 @@
 -- Steps now follow tiers, not raw points (an obvious answer barely moves the bear, a rare one
--- launches it). Seven One-in-a-Cornellians = 161 = the bells. Mirrors TIER_STEPS in src/scoring/tiers.js.
+-- launches it). Capped at 161 = the bells. Mirrors TIER_STEPS in src/scoring/tiers.js.
 create or replace function public.tier_steps(t text) returns int
 language sql immutable as $$
-  select case t when 'FRESHMAN' then 2 when 'BEARLY' then 4 when 'SCHOOLER' then 7
-                when 'GRIZZLY' then 13 when 'TOUCHDOWN' then 19 when 'CORNELLIAN' then 23 else 0 end
+  select case t when 'FRESHMAN' then 6 when 'BEARLY' then 8 when 'SCHOOLER' then 14
+                when 'GRIZZLY' then 21 when 'TOUCHDOWN' then 27 when 'CORNELLIAN' then 34 else 0 end
 $$;
 
 create or replace function public.submit_game(p_day date, p_results jsonb) returns jsonb

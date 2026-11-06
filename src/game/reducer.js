@@ -28,6 +28,8 @@ export const initialState = (day) => ({
   missKey: 0, // bumps on every wrong guess (drives the slam animation)
   nudgeKey: 0, // bumps when a guess repeats a miss
   lastMiss: null, // the most recent wrong guess's result (closed place? faculty, not alum?)
+  suggestion: null, // autocorrect waiting for confirmation: { from: 'peppe', to: 'Red bell pepper' }
+  suggestKey: 0,
 });
 
 // The niche answer we show when time runs out.
@@ -67,6 +69,9 @@ export function reducer(state, action) {
       return timeUp(state);
     }
 
+    case 'EDIT':
+      return state.suggestion ? { ...state, suggestion: null } : state;
+
     case 'SUBMIT': {
       if (state.phase !== 'answering') return state;
       const guess = action.guess.trim();
@@ -74,7 +79,12 @@ export function reducer(state, action) {
       if (state.misses.some((m) => normalize(m) === normalize(guess))) return { ...state, nudgeKey: state.nudgeKey + 1 };
       const prompt = state.day.prompts[state.idx];
       const result = scoreGuess(guess, prompt);
-      return { ...state, phase: 'checking', pending: { prompt: prompt.text, guess, ...result } };
+      // Like Krillion: a near-match doesn't score yet. Offer the corrected name; submitting it
+      // again (now an exact match) confirms. Exact names and known nicknames score right away.
+      if (result.corrected && result.answer) {
+        return { ...state, suggestion: { from: guess, to: result.answer }, suggestKey: state.suggestKey + 1 };
+      }
+      return { ...state, phase: 'checking', suggestion: null, pending: { prompt: prompt.text, guess, ...result } };
     }
 
     case 'CHECKED': {
@@ -95,7 +105,7 @@ export function reducer(state, action) {
       if (state.phase !== 'reveal') return state;
       const idx = state.idx + 1;
       if (idx >= state.day.prompts.length) return { ...state, phase: 'results', pending: null };
-      return { ...state, phase: 'answering', idx, remaining: SECONDS_PER_PROMPT, pending: null, misses: [] };
+      return { ...state, phase: 'answering', idx, remaining: SECONDS_PER_PROMPT, pending: null, misses: [], suggestion: null };
     }
 
     default:

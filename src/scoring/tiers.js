@@ -15,9 +15,10 @@ export const MAX_POINTS = PROMPTS_PER_DAY * 100;
 
 // McGraw Tower has 161 steps. A perfect day climbs all of them and rings the chimes.
 export const TOWER_STEPS = 161;
-// Steps climbed per answer. Deliberately steeper than points: an obvious answer barely moves
-// the bear, a rare one launches it. Seven One-in-a-Cornellians = exactly 161 = the bells.
-export const TIER_STEPS = { FRESHMAN: 2, BEARLY: 4, SCHOOLER: 7, GRIZZLY: 13, TOUCHDOWN: 19, CORNELLIAN: 23 };
+// Steps climbed per answer (capped at 161, the bells). Steeper than points, so rare answers
+// launch the bear. The top is reachable with a strong day, not a perfect one: about 23 steps a
+// prompt on average, e.g. 3 Touchdowns + 4 Grizzlies, or 6 Touchdowns. 7 Grizzlies = 147, just short.
+export const TIER_STEPS = { FRESHMAN: 6, BEARLY: 8, SCHOOLER: 14, GRIZZLY: 21, TOUCHDOWN: 27, CORNELLIAN: 34 };
 export const stepsFor = (results) =>
   Math.min(TOWER_STEPS, results.reduce((n, r) => n + (r.accepted ? TIER_STEPS[r.tier.id] ?? 0 : 0), 0));
 

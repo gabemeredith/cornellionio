@@ -98,7 +98,7 @@ export default function Scene({ steps, phase, cheer, fx, cam, dur = 1.2, camDur,
         ],
         { duration: 650, easing: 'ease-out' },
       );
-      shake(sceneRef.current, 5, 260);
+      // No whole-scene shake on a miss: players said it felt like the screen moved.
     }
     if (fx.kind === 'dupe') shake(bear, 1, 300);
     if (fx.kind === 'timeout') {
