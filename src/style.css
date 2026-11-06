@@ -200,7 +200,8 @@ html, body {
   perspective: 700px; /* gives the slam and drop-in real 3D tilt */
 }
 @media (min-width: 768px) and (orientation: landscape) {
-  .panel-wrap { right: auto; width: 420px; left: 32px; top: 50%; bottom: auto; transform: translateY(-50%); }
+  /* Optical center: the spot that FEELS centered sits ~40% down, a bit above true center. */
+  .panel-wrap { right: auto; width: 420px; left: 32px; top: 40%; bottom: auto; transform: translateY(-50%); }
 }
 
 /* Extruded block: stacked hard shadows read as a physical slab with thickness. */
