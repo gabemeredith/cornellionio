@@ -15,6 +15,12 @@ export const MAX_POINTS = PROMPTS_PER_DAY * 100;
 
 // McGraw Tower has 161 steps. A perfect day climbs all of them and rings the chimes.
 export const TOWER_STEPS = 161;
+// Steps climbed per answer. Deliberately steeper than points: an obvious answer barely moves
+// the bear, a rare one launches it. Seven One-in-a-Cornellians = exactly 161 = the bells.
+export const TIER_STEPS = { FRESHMAN: 2, BEARLY: 4, SCHOOLER: 7, GRIZZLY: 13, TOUCHDOWN: 19, CORNELLIAN: 23 };
+export const stepsFor = (results) =>
+  Math.min(TOWER_STEPS, results.reduce((n, r) => n + (r.accepted ? TIER_STEPS[r.tier.id] ?? 0 : 0), 0));
+
 export const pointsToSteps = (points) =>
   Math.min(TOWER_STEPS, Math.round((points / MAX_POINTS) * TOWER_STEPS));
 

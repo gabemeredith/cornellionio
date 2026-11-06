@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { normalize, matchAnswer, matchGuess } from '../src/scoring/match.js';
-import { resolveTier, tierFromFrequency, pointsToSteps, TIERS } from '../src/scoring/tiers.js';
+import { resolveTier, tierFromFrequency, pointsToSteps, stepsFor, TIER_STEPS, TIERS } from '../src/scoring/tiers.js';
 import { scoreGuess } from '../src/scoring/index.js';
 
 const libs = [
@@ -90,4 +90,15 @@ describe('autocorrect', () => {
     expect(scoreGuess('carl sagan', { answers: alumni })).toMatchObject({ accepted: false, notAlum: true });
     expect(scoreGuess('bill nye', { answers: alumni }).accepted).toBe(true);
   });
+});
+
+describe('steps per tier', () => {
+  const r = (id) => ({ accepted: true, tier: TIERS[id] });
+  it('seven One-in-a-Cornellians reach exactly the bells', () => expect(stepsFor(Array(7).fill(r('CORNELLIAN')))).toBe(161));
+  it('rare answers climb far more than obvious ones', () => {
+    expect(TIER_STEPS.CORNELLIAN / TIER_STEPS.FRESHMAN).toBeGreaterThan(10);
+    expect(stepsFor([r('FRESHMAN')])).toBe(2);
+    expect(stepsFor([r('TOUCHDOWN')])).toBe(19);
+  });
+  it('misses and time-outs climb nothing', () => expect(stepsFor([{ accepted: false }, r('GRIZZLY')])).toBe(13));
 });

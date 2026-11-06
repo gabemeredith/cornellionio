@@ -12,7 +12,7 @@ export const CHECK_MS = 420; // quick beat for every guess, so wrong answers fee
 export const SUSPENSE_MIN_MS = 1700; // right answers: tier roll before the verdict
 export const SUSPENSE_JITTER_MS = 900; // random extra, so it never feels rehearsed
 export const REVEAL_MS = 2300;
-export const REVEAL_MS_BY_TIER = { FRESHMAN: 1700, BEARLY: 2100, SCHOOLER: 2300, GRIZZLY: 2500, TOUCHDOWN: 3300, CORNELLIAN: 4200 };
+export const REVEAL_MS_BY_TIER = { FRESHMAN: 1700, BEARLY: 2100, SCHOOLER: 2300, GRIZZLY: 2500, TOUCHDOWN: 3900, CORNELLIAN: 4800 } // banner, then the rocket climb, then the landing;
 
 const RARITY = Object.keys(TIERS); // FRESHMAN ... CORNELLIAN
 

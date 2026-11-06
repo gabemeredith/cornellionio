@@ -6,7 +6,26 @@ import { stepToWorldY } from '../scene/camera.js';
 import { LANDMARKS, SPIRE_NOTE } from '../scene/landmarks.js';
 import { TOWER } from '../scene/layout.js';
 
-export function Hud({ steps, total, results, idx, count }) {
+export function Hud({ steps, total, results, idx, count, dur = 1.2 }) {
+  // STEPS ticks up in step with the bear's climb.
+  const [stepsShown, setStepsShown] = useState(steps);
+  const stepsFrom = useRef(steps);
+  useEffect(() => {
+    const start = stepsFrom.current;
+    stepsFrom.current = steps;
+    if (steps <= start) return setStepsShown(steps);
+    let raf, t0;
+    const tick = (t) => {
+      t0 ??= t;
+      const k = Math.min(1, (t - t0) / (dur * 1000));
+      const eased = k < 0.5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
+      setStepsShown(Math.round(start + (steps - start) * eased));
+      if (k < 1) raf = requestAnimationFrame(tick);
+    };
+    raf = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(raf);
+  }, [steps]);
+
   // The score waits for the flying "+points" to land, then counts up and pops.
   const [shown, setShown] = useState(total);
   const [pop, setPop] = useState(0);
@@ -41,7 +60,7 @@ export function Hud({ steps, total, results, idx, count }) {
       <div className="hud-box">
         <span className="hud-label">STEPS</span>
         <span className="hud-value">
-          {steps}
+          {stepsShown}
           <small>/{TOWER_STEPS}</small>
         </span>
       </div>

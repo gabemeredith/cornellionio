@@ -7,13 +7,14 @@ import Celebrate, { TIER_COLOR } from './ui/Celebrate.jsx';
 import { useGame } from './game/useGame.js';
 import { DAY } from './data/bank.js';
 import { isAcceptable } from './scoring/index.js';
-import { TIERS, pointsToSteps, TOWER_STEPS, SECONDS_PER_PROMPT } from './scoring/tiers.js';
+import { TIERS, stepsFor, TOWER_STEPS, SECONDS_PER_PROMPT } from './scoring/tiers.js';
 import { isGuestMode, currentUser, onAuthChange, signOut } from './auth/auth.js';
 import { SignIn, Leaderboard, AccountLine } from './ui/Account.jsx';
 import { submitGame, toSubmission, cornellDay } from './data/api.js';
 import { track } from './data/track.js';
 import { sfx, isMuted, setMuted } from './audio/sfx.js';
 import { TIER_LINES, MISS_LINES, pick } from './game/copy.js';
+import { shareText, shareResult, emojiRow } from './game/share.js';
 
 const RARITY = Object.keys(TIERS);
 const rarityOf = (tier) => (tier ? RARITY.indexOf(tier.id) : -1);
@@ -24,7 +25,17 @@ const bump = (el, frames, ms) => el?.animate(frames, { duration: ms, easing: 'cu
 export default function App() {
   const [state, dispatch] = useGame(DAY);
   const { phase, pending, total } = state;
-  const steps = pointsToSteps(total);
+  // Where the bear SHOULD be vs where it IS. On the top two tiers the bear waits for the banner
+  // to clear, then rockets up, so the climb is the climax instead of hiding behind the banner.
+  const targetSteps = stepsFor(state.results);
+  const lastTier = state.results[state.results.length - 1]?.tier?.id;
+  const [steps, setSteps] = useState(0);
+  useEffect(() => {
+    if (targetSteps <= steps) return setSteps(targetSteps);
+    const wait = { TOUCHDOWN: 1300, CORNELLIAN: 1800 }[lastTier] ?? 250;
+    const id = setTimeout(() => setSteps(targetSteps), wait);
+    return () => clearTimeout(id);
+  }, [targetSteps]);
   const rarity = rarityOf(pending?.tier);
   const cheer = phase === 'reveal' && rarity >= 4;
 
@@ -80,10 +91,15 @@ export default function App() {
   // bear, and ruler all start moving in the same frame with the same duration.
   const lastSteps = useRef(steps);
   const dur = useRef(1.5);
+  const rocket = useRef(false);
   if (steps !== lastSteps.current) {
-    dur.current = travelSeconds(steps - lastSteps.current);
+    const delta = steps - lastSteps.current;
+    rocket.current = delta >= 19; // Touchdown or better
+    dur.current = rocket.current ? 1.7 : travelSeconds(delta);
     lastSteps.current = steps;
   }
+  // On a rocket climb the camera trails the bear, so you SEE it race up the screen.
+  const camDur = rocket.current ? dur.current * 1.45 : dur.current;
 
   // Landmark banner: shown as the bear arrives past it.
   const [toast, setToast] = useState(null);
@@ -92,9 +108,8 @@ export default function App() {
     const hit = crossed(prevForToast.current, steps);
     prevForToast.current = steps;
     if (hit) {
-      // Don't compete with the full-screen banner on the top two tiers: wait until it clears.
-      const bannerMs = { TOUCHDOWN: 3000, CORNELLIAN: 3900 }[pending?.tier?.id] ?? 0;
-      const delay = Math.max(dur.current * 650, bannerMs);
+      // The climb itself starts after the big banner, so this lands mid-climb on its own.
+      const delay = dur.current * 650;
       setToast({ ...hit, n: Date.now(), delay });
       setTimeout(() => sfx.landmark(), delay);
     }
@@ -143,11 +158,11 @@ export default function App() {
 
   return (
     <div id="app">
-      <Scene steps={steps} phase={phase} cheer={cheer} fx={fx} cam={cam} dur={dur.current} />
+      <Scene steps={steps} phase={phase} cheer={cheer} fx={fx} cam={cam} dur={dur.current} camDur={camDur} rocket={rocket.current} />
       {(inPlay || (phase === 'results' && cam.wide)) && (
-        <Hud steps={steps} total={total} results={state.results} idx={state.idx} count={state.day.prompts.length} />
+        <Hud steps={steps} total={total} results={state.results} idx={state.idx} count={state.day.prompts.length} dur={dur.current} />
       )}
-      {inPlay && <Ruler cam={cam} steps={steps} dur={dur.current} wide={cam.wide} />}
+      {inPlay && <Ruler cam={cam} steps={steps} dur={camDur} wide={cam.wide} />}
       <LandmarkToast toast={toast} />
       <Celebrate fx={fx} />
       {!(phase === 'results' && !cam.wide) && <MuteButton />}
@@ -160,7 +175,7 @@ export default function App() {
         {['answering', 'checking', 'suspense', 'reveal'].includes(phase) && (
           <Play state={state} dispatch={dispatch} steps={steps} emit={emit} />
         )}
-        {phase === 'results' && <Results state={state} steps={steps} onAgain={start} save={save} account={account} />}
+        {phase === 'results' && <Results state={state} steps={targetSteps} onAgain={start} save={save} account={account} />}
       </div>
       {modal && (
         <div className="modal-wrap" onClick={(e) => e.target === e.currentTarget && setModal(null)}>
@@ -436,26 +451,21 @@ function Reveal({ r }) {
 
 // Krillion-style ending: score, a tier-colored row you can share, and EVERY answer per prompt.
 const TIER_ORDER = ['CORNELLIAN', 'TOUCHDOWN', 'GRIZZLY', 'SCHOOLER', 'FRESHMAN', 'BEARLY'];
-const SHARE_EMOJI = { CORNELLIAN: '🟨', TOUCHDOWN: '🟪', GRIZZLY: '🟦', SCHOOLER: '🟩', FRESHMAN: '⬜', BEARLY: '🟧' };
 
 function Results({ state, steps, onAgain, save, account }) {
   const [tab, setTab] = useState(0);
-  const [copied, setCopied] = useState(false);
   const { results, day, total } = state;
   const r = results[tab];
   const prompt = day.prompts[tab];
   const vp = useViewport();
   const slots = vp.w >= 700 ? 4 : 3; // same count on every tab, so the table never changes size
 
+  const [shareMsg, setShareMsg] = useState('');
   const share = async () => {
-    track('share');
-    const row = results.map((x) => (x.accepted ? SHARE_EMOJI[x.tier.id] : '⬛')).join('');
-    const text = `Cornellion ${steps >= TOWER_STEPS ? '🔔' : '🐻'} ${total} pts · ${steps}/${TOWER_STEPS} steps\n${row}`;
-    try {
-      await navigator.clipboard.writeText(text);
-      setCopied(true);
-      setTimeout(() => setCopied(false), 1800);
-    } catch {}
+    const how = await shareResult(shareText({ dayKey: cornellDay(), total, steps, results }));
+    if (how === 'shared' || how === 'cancelled') return;
+    setShareMsg(how === 'copied' ? 'Copied! Paste it in your group chat' : "Couldn't copy. Screenshot it instead");
+    setTimeout(() => setShareMsg(''), 2600);
   };
 
   return (
@@ -466,6 +476,7 @@ function Results({ state, steps, onAgain, save, account }) {
           <p className="sub">
             {steps} of {TOWER_STEPS} steps up McGraw Tower
           </p>
+          <p className="emoji-row" aria-label="your result row">{emojiRow(results)}</p>
         </div>
         <div className="big-score">
           {total}
@@ -518,6 +529,7 @@ function Results({ state, steps, onAgain, save, account }) {
         </div>
       </div>
 
+      {shareMsg && <div className="share-toast">{shareMsg}</div>}
       <div className="results-actions">
         <button onClick={onAgain}>Climb again</button>
         {!isGuestMode && (
@@ -525,8 +537,8 @@ function Results({ state, steps, onAgain, save, account }) {
             Leaderboard
           </button>
         )}
-        <button className="secondary" onClick={share}>
-          {copied ? 'Copied!' : 'Share result'}
+        <button className="gold share-btn" onClick={share}>
+          Share
         </button>
       </div>
     </section>
