@@ -1,0 +1,290 @@
+{
+ "id": "gorges",
+ "answers": [
+  {
+   "canonical": "Cascadilla Gorge",
+   "aliases": [
+    "Cascadilla",
+    "Cascadilla Gorge Trail",
+    "Cascadilla Creek"
+   ],
+   "tier": "FRESHMAN",
+   "status": "open",
+   "note": "Runs between campus and Collegetown. Lower gorge (Linn St to College Ave) closes in winter; the Stewart-College section was closed for construction with reopening planned spring 2026 (alert may be stale, unconfirmed).",
+   "source": "https://ithacatrails.org/trail/cascadilla-gorge-natural-area/"
+  },
+  {
+   "canonical": "Fall Creek Gorge",
+   "aliases": [
+    "Fall Creek",
+    "Fall Creek Falls",
+    "Suspension Bridge gorge"
+   ],
+   "tier": "FRESHMAN",
+   "status": "open",
+   "source": "https://ithacatrails.org/?p=1824",
+   "note": "Trail west of the suspension bridge toward Chi Psi listed as unstable and closed until further notice (undated ithacatrails.org alert). Gorge still exists."
+  },
+  {
+   "canonical": "Ithaca Falls",
+   "aliases": [
+    "Ithaca Falls Natural Area"
+   ],
+   "tier": "FRESHMAN",
+   "status": "open",
+   "note": "Last and largest fall on Fall Creek.",
+   "source": "https://gowaterfalling.com/waterfalls/ithaca.shtml"
+  },
+  {
+   "canonical": "Taughannock Falls State Park",
+   "aliases": [
+    "Taughannock",
+    "Taughannock Falls",
+    "Tog"
+   ],
+   "tier": "FRESHMAN",
+   "status": "open",
+   "note": "215 ft fall, one of the highest in the East.",
+   "source": "https://parks.ny.gov/visit/regions/finger-lakes"
+  },
+  {
+   "canonical": "Buttermilk Falls State Park",
+   "aliases": [
+    "Buttermilk",
+    "Buttermilk Falls"
+   ],
+   "tier": "FRESHMAN",
+   "status": "open",
+   "source": "https://parks.ny.gov/visit/state-parks/buttermilk-falls-state-park"
+  },
+  {
+   "canonical": "Robert H. Treman State Park",
+   "aliases": [
+    "Treman",
+    "Robert Treman",
+    "Enfield Glen",
+    "Enfield Falls",
+    "Upper Treman",
+    "Lower Treman"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "note": "Formerly Enfield Glen. An unreliable web result mentions fall 2026 bridge work and months-long Rim/Gorge trail section closures; unverified. Park open.",
+   "source": "https://parks.ny.gov/visit/regions/finger-lakes"
+  },
+  {
+   "canonical": "Lucifer Falls",
+   "aliases": [
+    "Lucifer"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "note": "Inside Robert H. Treman State Park.",
+   "source": "https://www.howderfamily.com/blog/?p=21603"
+  },
+  {
+   "canonical": "Triphammer Falls",
+   "aliases": [
+    "Triphammer",
+    "Triphammer Bridge falls"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "note": "On Fall Creek by Beebe Lake.",
+   "source": "https://alumni.cornell.edu/cornellians/?p=75609"
+  },
+  {
+   "canonical": "Beebe Lake",
+   "aliases": [
+    "Beebe"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://ithacatrails.org/?p=1824",
+   "note": "Lake closed briefly Aug 24 to Sep 4, 2026; open."
+  },
+  {
+   "canonical": "Horseshoe Falls",
+   "aliases": [
+    "Horseshoe",
+    "Beebe Lake Falls"
+   ],
+   "tier": "TOUCHDOWN",
+   "status": "open",
+   "note": "Fall Creek, just above Triphammer.",
+   "source": "https://alumni.cornell.edu/cornellians/?p=75609"
+  },
+  {
+   "canonical": "Six Mile Creek",
+   "aliases": [
+    "Six Mile",
+    "Six Mile Creek Gorge",
+    "Six Mile Creek Natural Area",
+    "Second Dam",
+    "First Dam"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://we3travel.com/new-york-ithaca-hidden-waterfalls-hiking-spots/"
+  },
+  {
+   "canonical": "Businessman's Lunch Falls",
+   "aliases": [
+    "Businessman's Lunch",
+    "Wells Falls",
+    "Van Natta Dam"
+   ],
+   "tier": "TOUCHDOWN",
+   "status": "open",
+   "note": "On Six Mile Creek.",
+   "source": "https://itsabouttravelling.com/ithaca-wells-businessmans-falls"
+  },
+  {
+   "canonical": "Potter's Falls",
+   "aliases": [
+    "Potters Falls"
+   ],
+   "tier": "TOUCHDOWN",
+   "status": "open",
+   "note": "Six Mile Creek watershed, seen from Mulholland Wildflower Preserve.",
+   "source": "https://we3travel.com/new-york-ithaca-hidden-waterfalls-hiking-spots/"
+  },
+  {
+   "canonical": "Mulholland Wildflower Preserve",
+   "aliases": [
+    "Mulholland",
+    "Wildflower Preserve"
+   ],
+   "tier": "CORNELLIAN",
+   "status": "open",
+   "source": "https://we3travel.com/new-york-ithaca-hidden-waterfalls-hiking-spots/"
+  },
+  {
+   "canonical": "Lick Brook",
+   "aliases": [
+    "Sweedler Preserve",
+    "Lick Brook Falls",
+    "Sweedler Preserve at Lick Brook",
+    "Thayer Preserve"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "note": "Finger Lakes Land Trust.",
+   "source": "https://nyfalls.com/waterfalls/sweedler-preserve/"
+  },
+  {
+   "canonical": "Watkins Glen State Park",
+   "aliases": [
+    "Watkins Glen",
+    "Watkins"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "note": "Schuyler County, about 30 mi away. Not in Tompkins County but widely named.",
+   "source": "https://parks.ny.gov/visit/regions/finger-lakes"
+  },
+  {
+   "canonical": "Ludlowville Falls",
+   "aliases": [
+    "Ludlowville",
+    "Salmon Creek Falls"
+   ],
+   "tier": "TOUCHDOWN",
+   "status": "open",
+   "note": "Lansing, on Salmon Creek.",
+   "source": "https://www.howderfamily.com/blog/?p=21603"
+  },
+  {
+   "canonical": "Allan H. Treman State Marine Park",
+   "aliases": [
+    "Allan Treman",
+    "Marine Park",
+    "Treman Marina"
+   ],
+   "tier": "CORNELLIAN",
+   "status": "open",
+   "source": "https://parks.ny.gov/visit/regions/finger-lakes"
+  },
+  {
+   "canonical": "Stewart Park",
+   "aliases": [
+    "Stewart"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "note": "City lakefront park on Cayuga Lake.",
+   "source": "https://www.cornell.edu/about/locations/ithaca/"
+  },
+  {
+   "canonical": "Cayuga Lake",
+   "aliases": [
+    "Cayuga",
+    "the lake"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "note": "Not a gorge or park; accept only if designer allows lakes.",
+   "source": "https://www.cornell.edu/about/locations/ithaca/"
+  },
+  {
+   "canonical": "Fillmore Glen State Park",
+   "aliases": [
+    "Fillmore Glen",
+    "Fillmore"
+   ],
+   "tier": "CORNELLIAN",
+   "status": "open",
+   "note": "Moravia, Cayuga County.",
+   "source": "https://parks.ny.gov/visit/regions/finger-lakes"
+  },
+  {
+   "canonical": "Cornell Botanic Gardens",
+   "aliases": [
+    "Botanic Gardens",
+    "Cornell Plantations",
+    "Plantations",
+    "F.R. Newman Arboretum",
+    "Newman Arboretum",
+    "Mundy Wildflower Garden"
+   ],
+   "tier": "SCHOOLER",
+   "status": "renamed",
+   "note": "Renamed from Cornell Plantations in 2016. Natural area, not a gorge; accept.",
+   "source": "https://alumni.cornell.edu/cornellians/?p=75609"
+  },
+  {
+   "canonical": "Sapsucker Woods",
+   "aliases": [
+    "Sapsucker",
+    "Lab of O woods",
+    "Cornell Lab of Ornithology trails"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "note": "Natural area (Lab of Ornithology).",
+   "source": "https://alumni.cornell.edu/cornellians/?p=75609"
+  },
+  {
+   "canonical": "Shindagin Hollow State Forest",
+   "aliases": [
+    "Shindagin",
+    "Shindagin Hollow"
+   ],
+   "tier": "CORNELLIAN",
+   "status": "open",
+   "note": "DEC state forest, mountain biking. Source is regional page; verify with dec.ny.gov.",
+   "source": "https://parks.ny.gov/visit/regions/finger-lakes"
+  },
+  {
+   "canonical": "Hector Falls",
+   "aliases": [
+    "Hector"
+   ],
+   "tier": "CORNELLIAN",
+   "status": "open",
+   "note": "Seneca Lake, Schuyler County.",
+   "source": "https://www.howderfamily.com/blog/?p=21603"
+  }
+ ],
+ "notes": "Kept all open, added trail closure notes."
+}

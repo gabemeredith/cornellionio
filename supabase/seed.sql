@@ -35,7 +35,7 @@ insert into public.answers (prompt_id, id, canonical, tier, accepted) values
   ('dining', 'cook-house-dining-room', 'Cook House Dining Room', 'SCHOOLER', true),
   ('dining', 'rose-house-dining-room', 'Rose House Dining Room', 'SCHOOLER', true),
   ('dining', 'keeton-house-dining-room', 'Keeton House Dining Room', 'SCHOOLER', true),
-  ('dining', 'jansen-s-dining-room-at-bethe-house', 'Jansen''s Dining Room at Bethe House', 'SCHOOLER', true),
+  ('dining', 'jansen-s-dining-room-at-hans-bethe-house', 'Jansen''s Dining Room at Hans Bethe House', 'SCHOOLER', true),
   ('dining', 'risley-dining', 'Risley Dining', 'GRIZZLY', true),
   ('dining', '104west', '104West!', 'GRIZZLY', true),
   ('dining', 'robert-purcell-marketplace-eatery', 'Robert Purcell Marketplace Eatery', 'SCHOOLER', false),
@@ -62,9 +62,10 @@ insert into public.answers (prompt_id, id, canonical, tier, accepted) values
   ('dining', 'college-of-veterinary-medicine-cafe', 'College of Veterinary Medicine Café', 'CORNELLIAN', true),
   ('dining', 'mccormick-s-at-moakley-house', 'McCormick''s at Moakley House', 'CORNELLIAN', true),
   ('dining', 'ivy-room', 'Ivy Room', 'GRIZZLY', false),
-  ('dining', 'carol-s-cafe', 'Carol''s Café', 'TOUCHDOWN', true)
+  ('dining', 'carol-s-cafe', 'Carol''s Café', 'TOUCHDOWN', false),
+  ('dining', 'fork-and-gavel-cafe', 'Fork and Gavel Café', 'TOUCHDOWN', true)
 on conflict (prompt_id, id) do update set canonical = excluded.canonical, tier = excluded.tier, accepted = excluded.accepted;
-delete from public.answers where prompt_id = 'dining' and id not in ('morrison-dining', 'okenshields', 'north-star-dining-room', 'becker-house-dining-room', 'cook-house-dining-room', 'rose-house-dining-room', 'keeton-house-dining-room', 'jansen-s-dining-room-at-bethe-house', 'risley-dining', '104west', 'robert-purcell-marketplace-eatery', 'trillium', 'mattin-s-cafe', 'bear-necessities', 'martha-s-cafe', 'temple-of-zeus', 'cornell-dairy-bar', 'amit-bhatia-libe-cafe', 'bus-stop-bagels', 'goldie-s', 'straight-from-the-market', 'mann-cafe', 'green-dragon', 'rusty-s', 'big-red-barn', 'crossings-cafe', 'novick-s-cafe', 'jansen-s-market', 'atrium-cafe', 'cafe-jennie', 'franny-s', 'college-of-veterinary-medicine-cafe', 'mccormick-s-at-moakley-house', 'ivy-room', 'carol-s-cafe');
+delete from public.answers where prompt_id = 'dining' and id not in ('morrison-dining', 'okenshields', 'north-star-dining-room', 'becker-house-dining-room', 'cook-house-dining-room', 'rose-house-dining-room', 'keeton-house-dining-room', 'jansen-s-dining-room-at-hans-bethe-house', 'risley-dining', '104west', 'robert-purcell-marketplace-eatery', 'trillium', 'mattin-s-cafe', 'bear-necessities', 'martha-s-cafe', 'temple-of-zeus', 'cornell-dairy-bar', 'amit-bhatia-libe-cafe', 'bus-stop-bagels', 'goldie-s', 'straight-from-the-market', 'mann-cafe', 'green-dragon', 'rusty-s', 'big-red-barn', 'crossings-cafe', 'novick-s-cafe', 'jansen-s-market', 'atrium-cafe', 'cafe-jennie', 'franny-s', 'college-of-veterinary-medicine-cafe', 'mccormick-s-at-moakley-house', 'ivy-room', 'carol-s-cafe', 'fork-and-gavel-cafe');
 insert into public.prompts (id, text) values ('gorges', 'Name a gorge, falls, or state park near Ithaca') on conflict (id) do update set text = excluded.text;
 insert into public.answers (prompt_id, id, canonical, tier, accepted) values
   ('gorges', 'cascadilla-gorge', 'Cascadilla Gorge', 'FRESHMAN', true),
@@ -2036,14 +2037,14 @@ insert into public.answers (prompt_id, id, canonical, tier, accepted) values
   ('food', 'collegetown-bagels', 'Collegetown Bagels', 'FRESHMAN', true),
   ('food', 'ithaca-bakery', 'Ithaca Bakery', 'SCHOOLER', true),
   ('food', 'shortstop-deli', 'Shortstop Deli', 'SCHOOLER', true),
-  ('food', 'hot-truck', 'Hot Truck', 'SCHOOLER', true),
+  ('food', 'hot-truck', 'Hot Truck', 'SCHOOLER', false),
   ('food', 'moosewood', 'Moosewood', 'SCHOOLER', true),
   ('food', 'purity-ice-cream', 'Purity Ice Cream', 'SCHOOLER', true),
   ('food', 'wings-over-ithaca', 'Wings Over Ithaca', 'SCHOOLER', true),
   ('food', 'gimme-coffee', 'Gimme! Coffee', 'SCHOOLER', true),
   ('food', 'glenwood-pines', 'Glenwood Pines', 'GRIZZLY', true),
   ('food', 'louie-s-lunch', 'Louie''s Lunch', 'SCHOOLER', true),
-  ('food', 'insomnia-cookies', 'Insomnia Cookies', 'SCHOOLER', true),
+  ('food', 'insomnia-cookies', 'Insomnia Cookies', 'BEARLY', true),
   ('food', 'd-p-dough', 'D.P. Dough', 'SCHOOLER', true),
   ('food', 'jack-s-grill', 'Jack''s Grill', 'GRIZZLY', false),
   ('food', 'koko', 'Koko', 'GRIZZLY', true),
@@ -2054,7 +2055,7 @@ insert into public.answers (prompt_id, id, canonical, tier, accepted) values
   ('food', 'big-red-food-court', 'Big Red Food Court', 'TOUCHDOWN', true),
   ('food', 'taste-of-thai', 'Taste of Thai', 'GRIZZLY', true),
   ('food', 'thompson-bleecker', 'Thompson & Bleecker', 'TOUCHDOWN', true),
-  ('food', 'paris-baguette', 'Paris Baguette', 'TOUCHDOWN', true),
+  ('food', 'paris-baguette', 'Paris Baguette', 'BEARLY', true),
   ('food', 'kimchi', 'Kimchi', 'TOUCHDOWN', true),
   ('food', 'mercato-bar-kitchen', 'Mercato Bar & Kitchen', 'TOUCHDOWN', true),
   ('food', 'le-cafe-cent-dix', 'Le Café Cent-Dix', 'TOUCHDOWN', true),
@@ -2063,13 +2064,13 @@ insert into public.answers (prompt_id, id, canonical, tier, accepted) values
   ('food', 'ithaca-ale-house', 'Ithaca Ale House', 'GRIZZLY', true),
   ('food', 'northstar-public-house', 'Northstar Public House', 'TOUCHDOWN', true),
   ('food', 'hazelnut-kitchen', 'Hazelnut Kitchen', 'TOUCHDOWN', true),
-  ('food', 'khmer-angkor', 'Khmer Angkor', 'TOUCHDOWN', true),
+  ('food', 'khmer-angkor', 'Khmer Angkor', 'CORNELLIAN', true),
   ('food', 'tacos-cdmx', 'Tacos CDMX', 'TOUCHDOWN', true),
   ('food', 'tian-jin-foods', 'Tian Jin Foods', 'CORNELLIAN', true),
-  ('food', 'salt-point-brewing-co', 'Salt Point Brewing Co.', 'TOUCHDOWN', true),
-  ('food', 'village-taqueria', 'Village Taqueria', 'TOUCHDOWN', true),
+  ('food', 'salt-point-brewing-co', 'Salt Point Brewing Co.', 'CORNELLIAN', true),
+  ('food', 'village-taqueria', 'Village Taqueria', 'CORNELLIAN', true),
   ('food', 'old-mexico', 'Old Mexico', 'TOUCHDOWN', true),
-  ('food', 'antlers', 'Antlers', 'TOUCHDOWN', true),
+  ('food', 'antlers', 'Antlers', 'CORNELLIAN', true),
   ('food', 'dandy-rogan-s-corner', 'Dandy @ Rogan''s Corner', 'TOUCHDOWN', true),
   ('food', 'circus-truck', 'Circus Truck', 'TOUCHDOWN', true),
   ('food', 'dolce-delight', 'Dolce Delight', 'TOUCHDOWN', true),
@@ -2085,12 +2086,12 @@ insert into public.answers (prompt_id, id, canonical, tier, accepted) values
   ('food', 'the-state-diner', 'The State Diner', 'TOUCHDOWN', true),
   ('food', 'casablanca-pizzeria', 'Casablanca Pizzeria', 'TOUCHDOWN', true),
   ('food', 'jade-garden', 'Jade Garden', 'TOUCHDOWN', true),
-  ('food', 'ling-ling-garden', 'Ling Ling Garden', 'CORNELLIAN', true),
+  ('food', 'ling-ling-garden', 'Ling Ling Garden', 'TOUCHDOWN', true),
   ('food', 'sicilian-delight', 'Sicilian Delight', 'TOUCHDOWN', true),
   ('food', 'lansing-pizzeria', 'Lansing Pizzeria', 'CORNELLIAN', true),
-  ('food', 'capital-corner-restaurant', 'Capital Corner Restaurant', 'CORNELLIAN', true),
+  ('food', 'capital-corner-restaurant', 'Capital Corner Restaurant', 'TOUCHDOWN', true),
   ('food', 'souvlaki-house', 'Souvlaki House', 'GRIZZLY', true),
-  ('food', 'collegetown-pizza', 'Collegetown Pizza', 'GRIZZLY', true),
+  ('food', 'collegetown-pizza', 'Collegetown Pizza', 'GRIZZLY', false),
   ('food', 'ithaca-farmers-market', 'Ithaca Farmers Market', 'SCHOOLER', true),
   ('food', 'wegmans', 'Wegmans', 'SCHOOLER', true),
   ('food', 'cornell-dairy-bar', 'Cornell Dairy Bar', 'SCHOOLER', true),
@@ -2137,7 +2138,7 @@ insert into public.answers (prompt_id, id, canonical, tier, accepted) values
   ('food', 'sweet-melissa-s-ice-cream', 'Sweet Melissa''s Ice Cream', 'TOUCHDOWN', true),
   ('food', 'yellow-deli', 'Yellow Deli', 'TOUCHDOWN', true),
   ('food', 'revelry-yards', 'Revelry Yards', 'TOUCHDOWN', true),
-  ('food', 'monks-on-the-commons', 'Monks on the Commons', 'TOUCHDOWN', true),
+  ('food', 'monks-on-the-commons', 'Monks on the Commons', 'TOUCHDOWN', false),
   ('food', 'the-rook', 'The Rook', 'TOUCHDOWN', true),
   ('food', 'tavern-on-the-commons', 'Tavern on the Commons', 'TOUCHDOWN', true),
   ('food', 'tamarind', 'Tamarind', 'TOUCHDOWN', true),
@@ -2148,8 +2149,8 @@ insert into public.answers (prompt_id, id, canonical, tier, accepted) values
   ('food', 'bank-coffee', 'Bank Coffee', 'TOUCHDOWN', true),
   ('food', 'alley-cat-cafe', 'Alley Cat Cafe', 'TOUCHDOWN', true),
   ('food', 'cafe-dewitt', 'Cafe Dewitt', 'TOUCHDOWN', true),
-  ('food', 'bickering-twins', 'Bickering Twins', 'CORNELLIAN', true),
-  ('food', 'hound-mare', 'Hound & Mare', 'CORNELLIAN', true),
+  ('food', 'bickering-twins', 'Bickering Twins', 'TOUCHDOWN', true),
+  ('food', 'hound-mare', 'Hound & Mare', 'TOUCHDOWN', true),
   ('food', 'food-lab', 'Food Lab', 'TOUCHDOWN', true),
   ('food', 'woodpepper', 'Woodpepper', 'TOUCHDOWN', true),
   ('food', 'wide-awake-bakery', 'Wide Awake Bakery', 'TOUCHDOWN', true),
@@ -2166,7 +2167,7 @@ insert into public.answers (prompt_id, id, canonical, tier, accepted) values
   ('food', 'authentic-jerk-restaurant-grill', 'Authentic Jerk Restaurant & Grill', 'TOUCHDOWN', true),
   ('food', 'adam-grill', 'Adam Grill', 'TOUCHDOWN', true),
   ('food', 'asia-cuisine', 'Asia Cuisine', 'TOUCHDOWN', true),
-  ('food', 'ooy-s-cafe-and-deli', 'Ooy''s Cafe and Deli', 'CORNELLIAN', true),
+  ('food', 'ooy-s-cafe-and-deli', 'Ooy''s Cafe and Deli', 'TOUCHDOWN', true),
   ('food', 'agava', 'Agava', 'TOUCHDOWN', true),
   ('food', 'old-mexico-express', 'Old Mexico Express', 'TOUCHDOWN', true),
   ('food', 'frida-s-mexican-grill', 'Frida''s Mexican Grill', 'TOUCHDOWN', true),
@@ -2181,7 +2182,7 @@ insert into public.answers (prompt_id, id, canonical, tier, accepted) values
   ('food', 'kilpatrick-s-publick-house', 'Kilpatrick''s Publick House', 'GRIZZLY', false),
   ('food', 'firehouse-subs', 'Firehouse Subs', 'BEARLY', false),
   ('food', 'mango-mango', 'Mango Mango', 'TOUCHDOWN', false),
-  ('food', 'moe-s-southwest-grill', 'Moe''s Southwest Grill', 'BEARLY', true),
+  ('food', 'moe-s-southwest-grill', 'Moe''s Southwest Grill', 'BEARLY', false),
   ('food', 'chipotle', 'Chipotle', 'BEARLY', true),
   ('food', 'five-guys', 'Five Guys', 'BEARLY', true),
   ('food', 'texas-roadhouse', 'Texas Roadhouse', 'BEARLY', true),
@@ -2193,10 +2194,19 @@ insert into public.answers (prompt_id, id, canonical, tier, accepted) values
   ('food', 'chili-s', 'Chili''s', 'BEARLY', true),
   ('food', 'taco-bell', 'Taco Bell', 'BEARLY', true),
   ('food', 'cold-stone-creamery', 'Cold Stone Creamery', 'BEARLY', true),
-  ('food', 'sunset-grill', 'Sunset Grill', 'TOUCHDOWN', true),
-  ('food', 'dream-tea-poke', 'Dream Tea & Poke', 'TOUCHDOWN', true)
+  ('food', 'sunset-grill', 'Sunset Grill', 'CORNELLIAN', true),
+  ('food', 'dream-tea-poke', 'Dream Tea & Poke', 'TOUCHDOWN', true),
+  ('food', 'campustown-pizzeria', 'Campustown Pizzeria', 'TOUCHDOWN', true),
+  ('food', 'luna-inspired-street-food', 'Luna Inspired Street Food', 'GRIZZLY', true),
+  ('food', 'loco', 'Loco', 'TOUCHDOWN', false),
+  ('food', 'the-lotus', 'The Lotus', 'TOUCHDOWN', true),
+  ('food', 'atabey', 'Atabey', 'TOUCHDOWN', true),
+  ('food', 'sedona-mesa-grill', 'Sedona Mesa Grill', 'TOUCHDOWN', true),
+  ('food', 'smpl-burger', 'Smpl Burger', 'TOUCHDOWN', true),
+  ('food', 'burger-n-bar', 'Burger ''n'' Bar', 'TOUCHDOWN', true),
+  ('food', 'creola-southern-steakhouse', 'Creola Southern Steakhouse', 'TOUCHDOWN', false)
 on conflict (prompt_id, id) do update set canonical = excluded.canonical, tier = excluded.tier, accepted = excluded.accepted;
-delete from public.answers where prompt_id = 'food' and id not in ('collegetown-bagels', 'ithaca-bakery', 'shortstop-deli', 'hot-truck', 'moosewood', 'purity-ice-cream', 'wings-over-ithaca', 'gimme-coffee', 'glenwood-pines', 'louie-s-lunch', 'insomnia-cookies', 'd-p-dough', 'jack-s-grill', 'koko', 'four-seasons', 'pho-time', 'asian-chili-spot', 'u-tea', 'big-red-food-court', 'taste-of-thai', 'thompson-bleecker', 'paris-baguette', 'kimchi', 'mercato-bar-kitchen', 'le-cafe-cent-dix', 'simeon-s-american-bistro', 'viva-taqueria', 'ithaca-ale-house', 'northstar-public-house', 'hazelnut-kitchen', 'khmer-angkor', 'tacos-cdmx', 'tian-jin-foods', 'salt-point-brewing-co', 'village-taqueria', 'old-mexico', 'antlers', 'dandy-rogan-s-corner', 'circus-truck', 'dolce-delight', 'franco-s-pizzeria', 'gorgers-subs', 'lincoln-street-diner', 'sopoong', 'press-cafe', 'sal-s-pizzeria', 'ned-s-pizza', 'pudgie-s-pizza', 'oishii-bowl', 'the-state-diner', 'casablanca-pizzeria', 'jade-garden', 'ling-ling-garden', 'sicilian-delight', 'lansing-pizzeria', 'capital-corner-restaurant', 'souvlaki-house', 'collegetown-pizza', 'ithaca-farmers-market', 'wegmans', 'cornell-dairy-bar', 'temple-of-zeus', 'ithaca-beer-co-collegetown', 'rulloff-s', 'waffle-frolic', 'the-nines', 'aladdin-s-natural-eatery', 'stella-s', 'sammy-s-pizzeria', 'red-s-place', 'denny-s', 'fresh-marche', 'ninja-chicken-friends', 'komonz-grill', 'de-mohka-coffee', 'patsy-s-pizzeria', 'dairy-queen', 'steamy-dumpling', 'smart-tart-froyo', 'adelina-s-pizza', 'dos-amigos', 'gangnam-station', 'de-tasty-hot-pot', 'kung-fu-tea', 'forty-weight-coffee-roasters', 'maru-ramen', 'maru-korea', 'xi-an-street-food', 'bibibowl-asian-grill', 'pokelava', 'plum-tree-restaurant', 'shi-miao-dao', 'sangam', 'fusia-bento-bar', 'hideaway', 'bar-argos', 'angelhearts-donuts', 'hawi-ethiopian-cuisine', 'maxie-s-supper-club-oyster-bar', 'milkstand', 'cayuga-lake-creamery', 'sweet-melissa-s-ice-cream', 'yellow-deli', 'revelry-yards', 'monks-on-the-commons', 'the-rook', 'tavern-on-the-commons', 'tamarind', 'ithaca-5-dime', 'the-westy', 'boatyard-grill', 'fairpour-coffee-roasters', 'bank-coffee', 'alley-cat-cafe', 'cafe-dewitt', 'bickering-twins', 'hound-mare', 'food-lab', 'woodpepper', 'wide-awake-bakery', 'mama-said-hand-pies', 'eta-pie', 'tibetan-momo-bar', 'lev-kitchen', 'saigon-kitchen', 'thai-basil', 'sushi-osaka', 'marrakech-pizzeria-mediterranean-cuisine', 'more-than-pizza', 'salt-pepper', 'authentic-jerk-restaurant-grill', 'adam-grill', 'asia-cuisine', 'ooy-s-cafe-and-deli', 'agava', 'old-mexico-express', 'frida-s-mexican-grill', 'pizza-aroma', 'pizza-and-bones', 'modern-ohana', 'mix-kitchen-bar', 'asempe-kitchen', 'the-embassy', 'royal-court-restaurant', 'kelly-s-dock-side-cafe', 'kilpatrick-s-publick-house', 'firehouse-subs', 'mango-mango', 'moe-s-southwest-grill', 'chipotle', 'five-guys', 'texas-roadhouse', 'panera-bread', 'domino-s', 'jimmy-john-s', 'dunkin', 'mcdonald-s', 'chili-s', 'taco-bell', 'cold-stone-creamery', 'sunset-grill', 'dream-tea-poke');
+delete from public.answers where prompt_id = 'food' and id not in ('collegetown-bagels', 'ithaca-bakery', 'shortstop-deli', 'hot-truck', 'moosewood', 'purity-ice-cream', 'wings-over-ithaca', 'gimme-coffee', 'glenwood-pines', 'louie-s-lunch', 'insomnia-cookies', 'd-p-dough', 'jack-s-grill', 'koko', 'four-seasons', 'pho-time', 'asian-chili-spot', 'u-tea', 'big-red-food-court', 'taste-of-thai', 'thompson-bleecker', 'paris-baguette', 'kimchi', 'mercato-bar-kitchen', 'le-cafe-cent-dix', 'simeon-s-american-bistro', 'viva-taqueria', 'ithaca-ale-house', 'northstar-public-house', 'hazelnut-kitchen', 'khmer-angkor', 'tacos-cdmx', 'tian-jin-foods', 'salt-point-brewing-co', 'village-taqueria', 'old-mexico', 'antlers', 'dandy-rogan-s-corner', 'circus-truck', 'dolce-delight', 'franco-s-pizzeria', 'gorgers-subs', 'lincoln-street-diner', 'sopoong', 'press-cafe', 'sal-s-pizzeria', 'ned-s-pizza', 'pudgie-s-pizza', 'oishii-bowl', 'the-state-diner', 'casablanca-pizzeria', 'jade-garden', 'ling-ling-garden', 'sicilian-delight', 'lansing-pizzeria', 'capital-corner-restaurant', 'souvlaki-house', 'collegetown-pizza', 'ithaca-farmers-market', 'wegmans', 'cornell-dairy-bar', 'temple-of-zeus', 'ithaca-beer-co-collegetown', 'rulloff-s', 'waffle-frolic', 'the-nines', 'aladdin-s-natural-eatery', 'stella-s', 'sammy-s-pizzeria', 'red-s-place', 'denny-s', 'fresh-marche', 'ninja-chicken-friends', 'komonz-grill', 'de-mohka-coffee', 'patsy-s-pizzeria', 'dairy-queen', 'steamy-dumpling', 'smart-tart-froyo', 'adelina-s-pizza', 'dos-amigos', 'gangnam-station', 'de-tasty-hot-pot', 'kung-fu-tea', 'forty-weight-coffee-roasters', 'maru-ramen', 'maru-korea', 'xi-an-street-food', 'bibibowl-asian-grill', 'pokelava', 'plum-tree-restaurant', 'shi-miao-dao', 'sangam', 'fusia-bento-bar', 'hideaway', 'bar-argos', 'angelhearts-donuts', 'hawi-ethiopian-cuisine', 'maxie-s-supper-club-oyster-bar', 'milkstand', 'cayuga-lake-creamery', 'sweet-melissa-s-ice-cream', 'yellow-deli', 'revelry-yards', 'monks-on-the-commons', 'the-rook', 'tavern-on-the-commons', 'tamarind', 'ithaca-5-dime', 'the-westy', 'boatyard-grill', 'fairpour-coffee-roasters', 'bank-coffee', 'alley-cat-cafe', 'cafe-dewitt', 'bickering-twins', 'hound-mare', 'food-lab', 'woodpepper', 'wide-awake-bakery', 'mama-said-hand-pies', 'eta-pie', 'tibetan-momo-bar', 'lev-kitchen', 'saigon-kitchen', 'thai-basil', 'sushi-osaka', 'marrakech-pizzeria-mediterranean-cuisine', 'more-than-pizza', 'salt-pepper', 'authentic-jerk-restaurant-grill', 'adam-grill', 'asia-cuisine', 'ooy-s-cafe-and-deli', 'agava', 'old-mexico-express', 'frida-s-mexican-grill', 'pizza-aroma', 'pizza-and-bones', 'modern-ohana', 'mix-kitchen-bar', 'asempe-kitchen', 'the-embassy', 'royal-court-restaurant', 'kelly-s-dock-side-cafe', 'kilpatrick-s-publick-house', 'firehouse-subs', 'mango-mango', 'moe-s-southwest-grill', 'chipotle', 'five-guys', 'texas-roadhouse', 'panera-bread', 'domino-s', 'jimmy-john-s', 'dunkin', 'mcdonald-s', 'chili-s', 'taco-bell', 'cold-stone-creamery', 'sunset-grill', 'dream-tea-poke', 'campustown-pizzeria', 'luna-inspired-street-food', 'loco', 'the-lotus', 'atabey', 'sedona-mesa-grill', 'smpl-burger', 'burger-n-bar', 'creola-southern-steakhouse');
 insert into public.prompts (id, text) values ('reshalls', 'Name a Cornell residence hall') on conflict (id) do update set text = excluded.text;
 insert into public.answers (prompt_id, id, canonical, tier, accepted) values
   ('reshalls', 'clara-dickson-hall', 'Clara Dickson Hall', 'FRESHMAN', true),
@@ -2244,7 +2254,11 @@ insert into public.answers (prompt_id, id, canonical, tier, accepted) values
   ('reshalls', 'triphammer-cooperative', 'Triphammer Cooperative', 'TOUCHDOWN', true),
   ('reshalls', 'redbud-cooperative', 'Redbud Cooperative', 'TOUCHDOWN', true),
   ('reshalls', 'wari-cooperative', 'Wari Cooperative', 'CORNELLIAN', true),
-  ('reshalls', '660-stewart', '660 Stewart', 'TOUCHDOWN', true)
+  ('reshalls', '660-stewart', '660 Stewart', 'TOUCHDOWN', true),
+  ('reshalls', 'mcfaddin-hall', 'McFaddin Hall', 'TOUCHDOWN', true),
+  ('reshalls', '104-mary-ann-wood-drive', '104 Mary Ann Wood Drive', 'TOUCHDOWN', true),
+  ('reshalls', 'wait-avenue-cooperative', 'Wait Avenue Cooperative', 'TOUCHDOWN', true),
+  ('reshalls', 'wait-terrace', 'Wait Terrace', 'TOUCHDOWN', true)
 on conflict (prompt_id, id) do update set canonical = excluded.canonical, tier = excluded.tier, accepted = excluded.accepted;
-delete from public.answers where prompt_id = 'reshalls' and id not in ('clara-dickson-hall', 'mary-donlon-hall', 'balch-hall', 'court-kay-bauer-hall', 'mews-hall', 'jameson-hall', 'high-rise-5', 'low-rise-6', 'low-rise-7', 'toni-morrison-hall', 'gane-dago-hall', 'ruth-bader-ginsburg-hall', 'barbara-mcclintock-hall', 'hu-shih-hall', 'townhouse-apartments', 'alice-cook-house', 'carl-becker-house', 'flora-rose-house', 'hans-bethe-house', 'william-keeton-house', 'baker-tower', 'cascadilla-hall', 'sheldon-court', 'schuyler-house', '112-edgemoor', '301-college-avenue', '109-mcgraw-place', 'risley-residential-college', 'ujamaa-residential-college', 'akwe-kon', 'just-about-music', 'ecology-house', 'holland-international-living-center', 'latino-living-center', 'loving-house', 'multicultural-living-learning-unit', 'language-house', 'veterans-house', 'equity-engagement-community', 'sober-living-community', 'watermargin', 'prospect-of-whitby', 'triphammer-cooperative', 'redbud-cooperative', 'wari-cooperative', '660-stewart');
+delete from public.answers where prompt_id = 'reshalls' and id not in ('clara-dickson-hall', 'mary-donlon-hall', 'balch-hall', 'court-kay-bauer-hall', 'mews-hall', 'jameson-hall', 'high-rise-5', 'low-rise-6', 'low-rise-7', 'toni-morrison-hall', 'gane-dago-hall', 'ruth-bader-ginsburg-hall', 'barbara-mcclintock-hall', 'hu-shih-hall', 'townhouse-apartments', 'alice-cook-house', 'carl-becker-house', 'flora-rose-house', 'hans-bethe-house', 'william-keeton-house', 'baker-tower', 'cascadilla-hall', 'sheldon-court', 'schuyler-house', '112-edgemoor', '301-college-avenue', '109-mcgraw-place', 'risley-residential-college', 'ujamaa-residential-college', 'akwe-kon', 'just-about-music', 'ecology-house', 'holland-international-living-center', 'latino-living-center', 'loving-house', 'multicultural-living-learning-unit', 'language-house', 'veterans-house', 'equity-engagement-community', 'sober-living-community', 'watermargin', 'prospect-of-whitby', 'triphammer-cooperative', 'redbud-cooperative', 'wari-cooperative', '660-stewart', 'mcfaddin-hall', '104-mary-ann-wood-drive', 'wait-avenue-cooperative', 'wait-terrace');
 commit;

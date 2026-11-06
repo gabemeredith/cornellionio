@@ -21,7 +21,8 @@
           ],
           "tier": "FRESHMAN",
           "status": "open",
-          "source": "https://www.library.cornell.edu/libraries"
+          "source": "https://blogs.cornell.edu/libraryspaceprojects/olin",
+          "note": "Lower-level renewal project substantially completed summer 2025 (CUL space projects blog). Open."
         },
         {
           "canonical": "Uris Library",
@@ -32,8 +33,8 @@
           ],
           "tier": "FRESHMAN",
           "status": "open",
-          "note": "A.D. White Library is the reading room inside Uris; 'Cocktail Lounge' is the student nickname for the Uris study room.",
-          "source": "https://www.library.cornell.edu/libraries"
+          "note": "A.D. White Library is the reading room inside Uris; 'Cocktail Lounge' is the student nickname for the Uris study room. Exterior envelope renewal of Uris and McGraw Tower has caused temporary main-entrance closures; library remains open.",
+          "source": "https://blogs.cornell.edu/libraryspaceprojects/uris-library-and-mcgraw-tower-envelope-renewal/10-28-uris-main-entrance-closure"
         },
         {
           "canonical": "Mann Library",
@@ -191,7 +192,7 @@
           ],
           "tier": "TOUCHDOWN",
           "status": "open",
-          "note": "Underground extension of Olin; houses Kroch Asia Collections and Rare & Manuscript Collections.",
+          "note": "Underground extension of Olin; houses Kroch Asia Collections and Rare & Manuscript Collections. CUL's list shows the unit as 'Kroch Asia Collections' (open as of Nov 2026 list check).",
           "source": "https://www.library.cornell.edu/libraries"
         },
         {
@@ -271,11 +272,11 @@
           ],
           "tier": "CORNELLIAN",
           "status": "unsure",
-          "note": "Geneva (Cornell AgriTech) library; not on CUL's current libraries list, likely merged into Mann. Unverified.",
+          "note": "Geneva (Cornell AgriTech) library; absent from CUL's 20-unit list as re-fetched in Nov 2026, so likely merged or closed. Status unverified.",
           "source": "https://www.library.cornell.edu/libraries"
         }
       ],
-      "notes": "Official list: library.cornell.edu/libraries (20 units). Engineering is NOT closed, and Clark Physical Sciences Library is still listed as a 24/7 study space even though it lost its staff and stacks in 2009. Fine Arts is now Mui Ho Fine Arts Library in Rand Hall. Entomology is truly gone. Kroch is a building, and Kroch Asia Collections is the unit."
+      "notes": "CUL list re-checked Nov 2026; no structural changes."
     },
     {
       "id": "dining",
@@ -370,7 +371,7 @@
           "source": "https://scl.cornell.edu/sub/sub/residential-life/dining/eateries-menus/dining-rooms"
         },
         {
-          "canonical": "Jansen's Dining Room at Bethe House",
+          "canonical": "Jansen's Dining Room at Hans Bethe House",
           "aliases": [
             "Bethe",
             "Bethe House",
@@ -574,9 +575,9 @@
             "Dragon"
           ],
           "tier": "GRIZZLY",
-          "status": "unsure",
+          "status": "open",
           "kind": "cafe",
-          "note": "Sibley Hall, student-run. Cornell Sun reported it would close at the start of Fall 2024 for Sibley Dome renovations (https://cornellsun.com/tag/closure/), but the current Cornell Dining cafe list still includes it. Verify.",
+          "note": "Sibley Hall. Still on the Cornell Dining cafe list (checked Nov 2026). Sun reported a 2024 closure for Sibley renovations, so verify it is operating.",
           "source": "https://scl.cornell.edu/sub/sub/residential-life/dining/eateries-menus/cafes-food-courts-coffeehouses"
         },
         {
@@ -722,13 +723,27 @@
             "Balch Cafe"
           ],
           "tier": "CORNELLIAN",
+          "status": "closed",
+          "kind": "cafe",
+          "note": "Former Balch Hall cafe. Not on the current Cornell Dining cafe list (Nov 2026); closure year unverified.",
+          "source": "https://scl.cornell.edu/sub/sub/residential-life/dining/eateries-menus/cafes-food-courts-coffeehouses"
+        },
+        {
+          "canonical": "Fork and Gavel Café",
+          "aliases": [
+            "Fork and Gavel",
+            "Fork & Gavel",
+            "Law School Cafe",
+            "Myron Taylor Cafe"
+          ],
+          "tier": "CORNELLIAN",
           "status": "unsure",
           "kind": "cafe",
-          "note": "Former Balch Hall cafe; NOT on the current Cornell Dining cafe list. Likely closed; unverified.",
-          "source": "https://scl.cornell.edu/sub/sub/residential-life/dining/eateries-menus/cafes-food-courts-coffeehouses"
+          "note": "Myron Taylor Hall law school cafe. Mentioned in search results as a Cornell eatery but NOT on the scl.cornell.edu cafe list in Nov 2026; verify.",
+          "source": "https://www.foodservicedirector.com/operations/cornell-universitys-new-campus-eateries-receive-positive-response"
         }
       ],
-      "notes": "There are 10 current all-you-care-to-eat rooms (scl.cornell.edu dining rooms page). 104West! and Risley are both still open. RPCC is closed for good (2022) and Morrison replaced it. Cafes carry kind=cafe. Temple of Zeus is not run by Cornell Dining but students will say it. The live Cornell Dining API/filter pages would not load, so the cafe list comes from the static category pages."
+      "notes": "now.dining.cornell.edu JSON feed returned an HTML app shell, so lists come from scl.cornell.edu pages (Nov 2026)."
     },
     {
       "id": "gorges",
@@ -743,8 +758,8 @@
           ],
           "tier": "FRESHMAN",
           "status": "open",
-          "note": "Runs between campus and Collegetown; trail closes in winter.",
-          "source": "https://www.worldwaterfalldatabase.com/waterfall/Cascadilla-Falls-8732"
+          "note": "Runs between campus and Collegetown. Lower gorge (Linn St to College Ave) closes in winter; the Stewart-College section was closed for construction with reopening planned spring 2026 (alert may be stale, unconfirmed).",
+          "source": "https://ithacatrails.org/trail/cascadilla-gorge-natural-area/"
         },
         {
           "canonical": "Fall Creek Gorge",
@@ -755,7 +770,8 @@
           ],
           "tier": "FRESHMAN",
           "status": "open",
-          "source": "https://alumni.cornell.edu/cornellians/?p=75609"
+          "source": "https://ithacatrails.org/?p=1824",
+          "note": "Trail west of the suspension bridge toward Chi Psi listed as unstable and closed until further notice (undated ithacatrails.org alert). Gorge still exists."
         },
         {
           "canonical": "Ithaca Falls",
@@ -801,7 +817,7 @@
           ],
           "tier": "SCHOOLER",
           "status": "open",
-          "note": "Formerly Enfield Glen.",
+          "note": "Formerly Enfield Glen. An unreliable web result mentions fall 2026 bridge work and months-long Rim/Gorge trail section closures; unverified. Park open.",
           "source": "https://parks.ny.gov/visit/regions/finger-lakes"
         },
         {
@@ -832,7 +848,8 @@
           ],
           "tier": "SCHOOLER",
           "status": "open",
-          "source": "https://alumni.cornell.edu/cornellians/?p=75609"
+          "source": "https://ithacatrails.org/?p=1824",
+          "note": "Lake closed briefly Aug 24 to Sep 4, 2026; open."
         },
         {
           "canonical": "Horseshoe Falls",
@@ -954,7 +971,7 @@
           ],
           "tier": "SCHOOLER",
           "status": "open",
-          "note": "Not a gorge/park; allow only if game accepts lakes. Ask designer.",
+          "note": "Not a gorge or park; accept only if designer allows lakes.",
           "source": "https://www.cornell.edu/about/locations/ithaca/"
         },
         {
@@ -1017,7 +1034,7 @@
           "source": "https://www.howderfamily.com/blog/?p=21603"
         }
       ],
-      "notes": "Watkins Glen, Fillmore Glen and Hector Falls are outside Tompkins County, so accept them as 'near'. Cayuga Lake, Botanic Gardens and Sapsucker Woods are borderline: decide whether 'natural area' counts. Some sources are hiking blogs. The parks.ny.gov per-park URLs changed in 2025-26, so a few entries cite the Finger Lakes region page."
+      "notes": "Kept all open, added trail closure notes."
     },
     {
       "id": "artsquad",
@@ -1043,8 +1060,8 @@
           "tier": "SCHOOLER",
           "status": "open",
           "kind": "building",
-          "note": "Stone Row.",
-          "source": "https://en.wikipedia.org/wiki/Arts_Quad"
+          "note": "Stone Row. Interior gut renovation (>$110M, facade kept) planned from 2025, completion expected Dec 2027; building itself still stands.",
+          "source": "https://www.thecornellreview.org/cornell-mcgraw-hall-renovations-begin-2025/"
         },
         {
           "canonical": "Morrill Hall",
@@ -1086,7 +1103,7 @@
           "tier": "SCHOOLER",
           "status": "open",
           "kind": "building",
-          "note": "Opened 2016, attached to Goldwin Smith.",
+          "note": "Opened 2016, attached to and surrounded on three sides by Goldwin Smith. No rename.",
           "source": "https://en.wikipedia.org/wiki/Arts_Quad"
         },
         {
@@ -1098,7 +1115,8 @@
           "tier": "SCHOOLER",
           "status": "open",
           "kind": "building",
-          "source": "https://en.wikipedia.org/wiki/Arts_Quad"
+          "source": "https://career.cornell.edu/blog/2024/06/28/renovations-to-revitalize-sibley-dome-as-a-vibrant-hub-for-aap/",
+          "note": "Dome renovation for AAP began June 2024."
         },
         {
           "canonical": "Olin Library",
@@ -1213,7 +1231,7 @@
           "tier": "CORNELLIAN",
           "status": "closed",
           "kind": "building",
-          "note": "Demolished; Olin Library replaced it (1959).",
+          "note": "Replaced by Olin Library (1959); original Law School home (1892).",
           "source": "https://en.wikipedia.org/wiki/Arts_Quad"
         },
         {
@@ -1249,9 +1267,9 @@
             "Ezra and AD White footprints"
           ],
           "tier": "GRIZZLY",
-          "status": "open",
+          "status": "unsure",
           "kind": "landmark",
-          "note": "Painted footprints between the two statues (legend). Not in the Wikipedia article text I checked; verify.",
+          "note": "Painted footprints between the two statues (campus legend). Not mentioned in Wikipedia Arts Quad article; unverified.",
           "source": "https://en.wikipedia.org/wiki/Arts_Quad"
         },
         {
@@ -1278,7 +1296,7 @@
           "source": "https://en.wikipedia.org/wiki/Arts_Quad"
         }
       ],
-      "notes": "kind=building or kind=landmark. There are 11 core buildings per Wikipedia's Arts Quad map, plus McGraw Tower and Kroch (underground). Johnson Museum, Rand and Milstein are adjacent and do not front the quad: lenient accept, flagged. Boardman Hall was demolished."
+      "notes": "Checked Wikipedia Arts Quad and renovation news; no renames."
     },
     {
       "id": "alumni",
@@ -18144,11 +18162,12 @@
           "canonical": "The Hangovers",
           "aliases": [
             "Hangovers",
-            "Hangs"
+            "Hangs",
+            "Cornell Hangovers"
           ],
           "tier": "FRESHMAN",
           "status": "open",
-          "note": "Tenor/bass, 1968.",
+          "note": "Tenor/bass, 1968. Oldest active group; Glee Club subset. Active per Sun 2025.",
           "source": "https://cornellsun.com/2025/02/06/the-epic-highs-and-lows-of-collegiate-a-cappella"
         },
         {
@@ -18180,7 +18199,7 @@
           ],
           "tier": "SCHOOLER",
           "status": "open",
-          "note": "Treble, 1983. Fall 2025 concert iTones.",
+          "note": "Treble, 1983. First officially recognized group. Fall 2025 concert iTones.",
           "source": "https://cornellsun.com/article/2025/11/touchtones-deliver-showstopping-talent-at-itones"
         },
         {
@@ -18211,17 +18230,18 @@
           ],
           "tier": "SCHOOLER",
           "status": "open",
-          "note": "Mixed, 1997.",
-          "source": "https://cornellsun.com/2025/02/06/the-epic-highs-and-lows-of-collegiate-a-cappella"
+          "note": "Mixed, 1997. Spring 2026 auditions held per chordials.com/auditions.",
+          "source": "https://www.chordials.com/auditions"
         },
         {
           "canonical": "The Class Notes",
           "aliases": [
-            "Class Notes"
+            "Class Notes",
+            "Classnotes"
           ],
           "tier": "GRIZZLY",
           "status": "open",
-          "note": "Mixed. ICCA finalist 2022.",
+          "note": "Mixed. ICCA finalist 2022. Active per Sun Feb 2025; no 2026 article found.",
           "source": "https://cornellsun.com/2025/02/06/the-epic-highs-and-lows-of-collegiate-a-cappella"
         },
         {
@@ -18242,7 +18262,8 @@
           ],
           "tier": "GRIZZLY",
           "status": "open",
-          "source": "https://cornellsun.com/2025/02/06/the-epic-highs-and-lows-of-collegiate-a-cappella"
+          "source": "https://cornellsun.com/2025/02/06/the-epic-highs-and-lows-of-collegiate-a-cappella",
+          "note": "Active per Sun Feb 2025; no 2026 article found."
         },
         {
           "canonical": "Absolute A Cappella",
@@ -18261,7 +18282,7 @@
           ],
           "tier": "TOUCHDOWN",
           "status": "open",
-          "note": "South Asian fusion.",
+          "note": "South Asian fusion. Active per Sun Feb 2025; no 2026 article found.",
           "source": "https://cornellsun.com/2025/02/06/the-epic-highs-and-lows-of-collegiate-a-cappella"
         },
         {
@@ -18271,7 +18292,7 @@
           ],
           "tier": "TOUCHDOWN",
           "status": "open",
-          "note": "South Asian fusion.",
+          "note": "South Asian fusion. Active per Sun Feb 2025; no 2026 article found.",
           "source": "https://cornellsun.com/2025/02/06/the-epic-highs-and-lows-of-collegiate-a-cappella"
         },
         {
@@ -18281,7 +18302,7 @@
           ],
           "tier": "CORNELLIAN",
           "status": "open",
-          "note": "Christian.",
+          "note": "Christian. Active per Sun Feb 2025; no 2026 article found.",
           "source": "https://cornellsun.com/2025/02/06/the-epic-highs-and-lows-of-collegiate-a-cappella"
         },
         {
@@ -18292,7 +18313,7 @@
           ],
           "tier": "CORNELLIAN",
           "status": "open",
-          "note": "Gospel/African diaspora.",
+          "note": "All-female gospel, est. 1991. Active per Sun Feb 2025 (no 2026 confirmation found).",
           "source": "https://cornellsun.com/2025/02/06/the-epic-highs-and-lows-of-collegiate-a-cappella"
         },
         {
@@ -18304,7 +18325,7 @@
           ],
           "tier": "SCHOOLER",
           "status": "closed",
-          "note": "DEFUNCT. Disbanded after 2017 hazing infractions. Remove or treat as wrong.",
+          "note": "CLOSED 2017. Oldest group (1949); disbanded by the university after hazing infractions. Sun 2025 confirms inactive.",
           "source": "https://cornellsun.com/2025/02/06/the-epic-highs-and-lows-of-collegiate-a-cappella"
         },
         {
@@ -18314,11 +18335,11 @@
           ],
           "tier": "CORNELLIAN",
           "status": "closed",
-          "note": "DEFUNCT as a student group: Glee Club spinoff 1956, stopped taking members 1973; alumni still sing at Reunion.",
+          "note": "CLOSED 1973 as a student group (Glee Club spinoff 1956); alumni still sing at Reunion.",
           "source": "https://archives.library.cornell.edu/repositories/2/resources/837"
         }
       ],
-      "notes": "The Sun (Feb 2025) says there are 15 ensembles, and the 15 open entries here match that count. Cayuga's Waiters is DEFUNCT since 2017. There is no official roster page from the A Cappella Advisory Council."
+      "notes": "Roster unchanged apart from notes. Sun says ~15 ensembles; 11 to 16 named. No new groups found for 2025-26. 4 unnamed groups unverified."
     },
     {
       "id": "food",
@@ -18333,8 +18354,8 @@
           ],
           "tier": "FRESHMAN",
           "status": "open",
-          "note": "Moved across College Ave in 2020; also downtown/East Hill locations.",
-          "source": "https://stacker.com/stories/new-york/ithaca/highest-rated-cheap-eats-ithaca-diners"
+          "note": "Moved across College Ave in 2020; also downtown/East Hill locations. Sun Sept 2026 describes its patio as a current gathering spot.",
+          "source": "https://www.cornellsun.com/article/2026/09/the-collegetown-effect-finally-living-off-campus"
         },
         {
           "canonical": "Ithaca Bakery",
@@ -18365,9 +18386,9 @@
             "Poor Man's Pizza"
           ],
           "tier": "SCHOOLER",
-          "status": "unsure",
-          "note": "Original owner retired and sold it to Shortstop Deli; 2025 guides cite the Hot Truck pizza sub AT Shortstop. Unclear whether the truck itself still parks on Stewart Ave.",
-          "source": "https://localwiki.org/ithaca/Hot_Truck"
+          "status": "closed",
+          "note": "The truck itself was retired around 2018 (Sun 2018); Hot Truck sandwiches are still sold at Shortstop Deli.",
+          "source": "https://cornellsun.com/2018/11/01/fate-of-hot-truck-on-west-campus-unknown-to-cornellians/"
         },
         {
           "canonical": "Moosewood",
@@ -18395,8 +18416,8 @@
           ],
           "tier": "SCHOOLER",
           "status": "open",
-          "note": "Collegetown, Dryden Rd. Named as a popular student spot in a Sun article from March 2026 and present in OSM.",
-          "source": "https://www.openstreetmap.org/node/9448536911"
+          "note": "Collegetown, Dryden Rd. Named as a popular student spot in a Sun article from March 2026 and present in OSM. Named as a current Collegetown food spot in Sun, Mar 25, 2026.",
+          "source": "https://www.cornellsun.com/article/2026/03/the-future-of-mukbangs-is-right-here-in-collegetown"
         },
         {
           "canonical": "Gimme! Coffee",
@@ -18435,9 +18456,10 @@
           "aliases": [
             "Insomnia"
           ],
-          "tier": "SCHOOLER",
+          "tier": "BEARLY",
           "status": "open",
-          "source": "https://cornellsun.com/2019/10/24/munchies-after-midnight-the-best-food-in-collegetown-after-12-a-m/"
+          "source": "https://www.cornellsun.com/article/2026/03/the-future-of-mukbangs-is-right-here-in-collegetown",
+          "note": "Named as a current Collegetown food spot in Sun, Mar 25, 2026."
         },
         {
           "canonical": "D.P. Dough",
@@ -18468,7 +18490,7 @@
           ],
           "tier": "GRIZZLY",
           "status": "unsure",
-          "note": "Sun Dec 2025 says Koko (321 College Ave) closed in spring 2025 and the developers of The Ivy (opens fall 2026) plan to reopen it there. No confirmation it has reopened.",
+          "note": "Sun Dec 2025: Koko (321 College Ave) closed spring 2025; developers of The Ivy (due Aug 2026) plan to fold it into the building. No evidence found that it has reopened.",
           "source": "https://www.cornellsun.com/article/2025/12/the-ivy-to-establish-new-luxury-housing-in-collegetown-opens-fall-2026"
         },
         {
@@ -18487,7 +18509,8 @@
           ],
           "tier": "GRIZZLY",
           "status": "open",
-          "source": "https://conf.ling.cornell.edu/culc18/pdf/2024-Ithaca%20Guide.pdf"
+          "source": "https://www.cornellsun.com/article/2026/03/the-future-of-mukbangs-is-right-here-in-collegetown",
+          "note": "Named as a current Collegetown food spot in Sun, Mar 25, 2026."
         },
         {
           "canonical": "Asian Chili Spot",
@@ -18496,7 +18519,8 @@
           ],
           "tier": "GRIZZLY",
           "status": "open",
-          "source": "https://conf.ling.cornell.edu/culc18/pdf/2024-Ithaca%20Guide.pdf"
+          "source": "https://www.cornellsun.com/article/2026/03/the-future-of-mukbangs-is-right-here-in-collegetown",
+          "note": "Named as a current Collegetown food spot in Sun, Mar 25, 2026."
         },
         {
           "canonical": "U Tea",
@@ -18516,7 +18540,7 @@
           ],
           "tier": "TOUCHDOWN",
           "status": "open",
-          "note": "Opened Feb 2025 at 409 College Ave, in the former Ithaca Beer Co. Collegetown space.",
+          "note": "Opened Feb 2025 at 409 College Ave, in the former Ithaca Beer Co. Collegetown space. Reviewed by Sun Mar 2025; no 2026 confirmation found.",
           "source": "https://cornellsun.com/2025/02/13/big-red-food-court-a-new-york-style-dining-experience-set-to-open-on-college-avenue/"
         },
         {
@@ -18534,14 +18558,14 @@
             "Thompson and Bleecker"
           ],
           "tier": "TOUCHDOWN",
-          "status": "unsure",
-          "source": "https://www.cornellsun.com/article/2026/03/chatty-cathy-rebrands-into-fresh-marche-in-collegetown",
-          "note": "ithaca.com says Fresh Marche took over its Commons space (Fresh Marche opened Oct 2024 per Sun Mar 2026), but OSM still lists it on E Seneca St. Likely closed; could not confirm."
+          "status": "open",
+          "source": "https://www.cornellsun.com/article/2026/09/ithaca-reviews-nyc-in-ithaca-patsy-s-pizzeria-review",
+          "note": "Relocated to 211 E Seneca St (Barr Building). Described in present tense in Sun's Sept 2026 Patsy's review; Sun Apr 2025 lists it as a popular restaurant. Not a Fresh Marche replacement."
         },
         {
           "canonical": "Paris Baguette",
           "aliases": [],
-          "tier": "TOUCHDOWN",
+          "tier": "BEARLY",
           "status": "open",
           "source": "https://conf.ling.cornell.edu/culc18/pdf/2024-Ithaca%20Guide.pdf"
         },
@@ -18560,8 +18584,9 @@
             "Mercato"
           ],
           "tier": "TOUCHDOWN",
-          "status": "open",
-          "source": "https://conf.ling.cornell.edu/culc18/pdf/2024-Ithaca%20Guide.pdf"
+          "status": "unsure",
+          "source": "https://www.marriott.com/en-gb/hotels/ithmc-ithaca-marriott-downtown-on-the-commons/dining/",
+          "note": "108 N Aurora St. Some 2026 directory listings show it closed; no closing announcement and not in 14850's summer 2026 downtown roundups. Could not verify."
         },
         {
           "canonical": "Le Café Cent-Dix",
@@ -18569,7 +18594,7 @@
             "Cent Dix",
             "Le Cafe Cent Dix"
           ],
-          "tier": "CORNELLIAN",
+          "tier": "TOUCHDOWN",
           "status": "open",
           "source": "https://conf.ling.cornell.edu/culc18/pdf/2024-Ithaca%20Guide.pdf"
         },
@@ -18632,9 +18657,10 @@
         {
           "canonical": "Tacos CDMX",
           "aliases": [],
-          "tier": "CORNELLIAN",
+          "tier": "TOUCHDOWN",
           "status": "open",
-          "source": "https://purewow.com/food/best-ithaca-restaurants"
+          "source": "https://www.14850.com/082746822-new-downtown-ithaca-restaurants-2608/",
+          "note": "Moved from Press Bay Alley to the back of Press Bay Court, W Green St (14850, Aug 2026)."
         },
         {
           "canonical": "Tian Jin Foods",
@@ -18666,7 +18692,7 @@
           "aliases": [
             "Old Mexico Restaurant & Cantina"
           ],
-          "tier": "CORNELLIAN",
+          "tier": "TOUCHDOWN",
           "status": "open",
           "source": "https://purewow.com/food/best-ithaca-restaurants"
         },
@@ -18731,7 +18757,7 @@
         {
           "canonical": "Lincoln Street Diner",
           "aliases": [],
-          "tier": "CORNELLIAN",
+          "tier": "TOUCHDOWN",
           "status": "open",
           "source": "https://stacker.com/stories/new-york/ithaca/highest-rated-cheap-eats-ithaca-diners"
         },
@@ -18766,7 +18792,7 @@
           "aliases": [
             "Ned's"
           ],
-          "tier": "CORNELLIAN",
+          "tier": "TOUCHDOWN",
           "status": "open",
           "source": "https://stacker.com/stories/new-york/ithaca/highest-rated-cheap-eats-ithaca-diners"
         },
@@ -18775,7 +18801,7 @@
           "aliases": [
             "Pudgie's"
           ],
-          "tier": "CORNELLIAN",
+          "tier": "TOUCHDOWN",
           "status": "open",
           "source": "https://stacker.com/stories/new-york/ithaca/highest-rated-cheap-eats-ithaca-diners"
         },
@@ -18803,28 +18829,28 @@
           "aliases": [
             "Casablanca"
           ],
-          "tier": "CORNELLIAN",
+          "tier": "TOUCHDOWN",
           "status": "open",
           "source": "https://stacker.com/stories/new-york/ithaca/highest-rated-cheap-eats-ithaca-diners"
         },
         {
           "canonical": "Jade Garden",
           "aliases": [],
-          "tier": "CORNELLIAN",
+          "tier": "TOUCHDOWN",
           "status": "open",
           "source": "https://stacker.com/stories/new-york/ithaca/highest-rated-cheap-eats-ithaca-diners"
         },
         {
           "canonical": "Ling Ling Garden",
           "aliases": [],
-          "tier": "CORNELLIAN",
+          "tier": "TOUCHDOWN",
           "status": "open",
           "source": "https://stacker.com/stories/new-york/ithaca/highest-rated-cheap-eats-ithaca-diners"
         },
         {
           "canonical": "Sicilian Delight",
           "aliases": [],
-          "tier": "CORNELLIAN",
+          "tier": "TOUCHDOWN",
           "status": "open",
           "source": "https://stacker.com/stories/new-york/ithaca/highest-rated-cheap-eats-ithaca-diners"
         },
@@ -18842,7 +18868,7 @@
           "aliases": [
             "Capital Corner"
           ],
-          "tier": "CORNELLIAN",
+          "tier": "TOUCHDOWN",
           "status": "open",
           "note": "Listed in OSM as fast food on W State St (possibly stale). Only other source is Stacker.",
           "source": "https://www.openstreetmap.org/node/3683053646"
@@ -18864,9 +18890,9 @@
             "College Town Pizza"
           ],
           "tier": "GRIZZLY",
-          "status": "unsure",
-          "note": "Closed May 2018 (Sun); a 'College Town Pizza' appears on 2019 Sun and 2025 Stacker lists, suggesting a reopening. Verify.",
-          "source": "https://stacker.com/stories/new-york/ithaca/highest-rated-cheap-eats-ithaca-diners"
+          "status": "closed",
+          "note": "Closed summer 2018 (Sun); Campustown Pizzeria opened in its Dryden Rd space Aug 2018.",
+          "source": "https://cornellsun.com/2018/05/03/collegetown-pizza-and-dunkin-donuts-close-down-locations/"
         },
         {
           "canonical": "Ithaca Farmers Market",
@@ -18982,7 +19008,7 @@
           "aliases": [
             "Reds"
           ],
-          "tier": "CORNELLIAN",
+          "tier": "TOUCHDOWN",
           "status": "closed",
           "note": "Closed Dec 31, 2025.",
           "source": "https://www.fingerlakes1.com/2025/12/26/ithacas-reds-place-closing-after-11-years/"
@@ -18990,7 +19016,7 @@
         {
           "canonical": "Denny's",
           "aliases": [],
-          "tier": "CORNELLIAN",
+          "tier": "BEARLY",
           "status": "closed",
           "note": "Closed 2020.",
           "source": "https://cornellsun.com/2020/02/06/dennys-unexpectedly-closes-after-four-years-leaving-ithaca-without-any-247-diners/"
@@ -19004,7 +19030,7 @@
           ],
           "tier": "GRIZZLY",
           "status": "open",
-          "note": "Chatty Cathy rebranded as Fresh Marche; 304 College Ave (Collegetown) since 2026, plus a Commons location opened Oct 2024.",
+          "note": "Chatty Cathy rebranded as Fresh Marche; moved from Eddy St to 304 College Ave (Collegetown) in May 2025, reviewed Mar 2026. Commons location opened Oct 2024.",
           "source": "https://www.cornellsun.com/article/2026/03/chatty-cathy-rebrands-into-fresh-marche-in-collegetown"
         },
         {
@@ -19050,18 +19076,18 @@
           ],
           "tier": "GRIZZLY",
           "status": "open",
-          "note": "Harlem pizzeria; first upstate location in the Ithaca Marriott Downtown, opened Aug 27, 2026.",
-          "source": "https://www.fingerlakes1.com/2026/08/24/patsys-pizzeria-to-open-first-upstate-location-in-downtown-ithaca/"
+          "note": "Opened Aug 27, 2026 at 120 S Aurora St (Ithaca Marriott), in the old Monks on the Commons space.",
+          "source": "https://www.14850.com/091847030-patsys-pizzeria-ithaca/"
         },
         {
           "canonical": "Dairy Queen",
           "aliases": [
             "DQ"
           ],
-          "tier": "GRIZZLY",
+          "tier": "BEARLY",
           "status": "open",
           "note": "Returned to Ithaca Jan 2026 at 407 Elmira Rd.",
-          "source": "https://www.fingerlakes1.com/2026/01/06/new-dairy-queen-opens-in-ithaca/"
+          "source": "https://www.14850.com/012744587-dairy-queen-ithaca/"
         },
         {
           "canonical": "Steamy Dumpling",
@@ -19079,7 +19105,7 @@
             "Smart Tart",
             "Smart Tart Frozen Yogurt"
           ],
-          "tier": "CORNELLIAN",
+          "tier": "TOUCHDOWN",
           "status": "open",
           "note": "New frozen yogurt shop, 14850 Dining Oct 2026.",
           "source": "https://www.14850.com/102747564-smart-tart-froyo-ithaca/"
@@ -19092,7 +19118,7 @@
           ],
           "tier": "TOUCHDOWN",
           "status": "open",
-          "note": "Roman-style pizza; 14850 Dining calendar lists final day Nov 12, 2026, so it closes days after this refresh.",
+          "note": "Final day announced for Nov 12, 2026 (14850 Dining calendar). Flip to closed after that date.",
           "source": "https://www.14850.com/dining/"
         },
         {
@@ -19131,7 +19157,7 @@
           "aliases": [
             "KFT"
           ],
-          "tier": "GRIZZLY",
+          "tier": "BEARLY",
           "status": "open",
           "note": "Bubble tea, Dryden Rd.",
           "source": "https://www.openstreetmap.org/node/7581419413"
@@ -19358,9 +19384,9 @@
             "Monks"
           ],
           "tier": "TOUCHDOWN",
-          "status": "unsure",
-          "note": "14850 Dining says a new neighbor is moving into Monks' space; OSM still lists it.",
-          "source": "https://www.openstreetmap.org/node/6412469013"
+          "status": "closed",
+          "note": "Closed 2026. Its space at 120 S Aurora St (Ithaca Marriott) became Patsy's Pizzeria, opened Aug 27, 2026.",
+          "source": "https://www.14850.com/082746822-new-downtown-ithaca-restaurants-2608/"
         },
         {
           "canonical": "The Rook",
@@ -19432,7 +19458,7 @@
             "FairPour",
             "Fair Pour"
           ],
-          "tier": "CORNELLIAN",
+          "tier": "TOUCHDOWN",
           "status": "open",
           "note": "W State St.",
           "source": "https://www.openstreetmap.org/node/12580022534"
@@ -19442,7 +19468,7 @@
           "aliases": [
             "Bank Coffee Ithaca"
           ],
-          "tier": "CORNELLIAN",
+          "tier": "TOUCHDOWN",
           "status": "open",
           "note": "E State St.",
           "source": "https://www.openstreetmap.org/node/12596448425"
@@ -19473,7 +19499,7 @@
           "aliases": [
             "Bickering Twins Cafe"
           ],
-          "tier": "CORNELLIAN",
+          "tier": "TOUCHDOWN",
           "status": "open",
           "note": "N Cayuga St.",
           "source": "https://www.openstreetmap.org/node/8796630448"
@@ -19483,7 +19509,7 @@
           "aliases": [
             "Hound and Mare"
           ],
-          "tier": "CORNELLIAN",
+          "tier": "TOUCHDOWN",
           "status": "open",
           "note": "N Aurora St cafe.",
           "source": "https://www.openstreetmap.org/node/8796628240"
@@ -19493,7 +19519,7 @@
           "aliases": [
             "The Food Lab"
           ],
-          "tier": "CORNELLIAN",
+          "tier": "TOUCHDOWN",
           "status": "open",
           "note": "N Aurora St.",
           "source": "https://www.openstreetmap.org/node/8796636524"
@@ -19503,7 +19529,7 @@
           "aliases": [
             "Woodpepper Bakery"
           ],
-          "tier": "CORNELLIAN",
+          "tier": "TOUCHDOWN",
           "status": "open",
           "note": "Press Bay Alley bakery.",
           "source": "https://www.openstreetmap.org/node/13186318203"
@@ -19513,7 +19539,7 @@
           "aliases": [
             "Wide Awake"
           ],
-          "tier": "CORNELLIAN",
+          "tier": "TOUCHDOWN",
           "status": "open",
           "note": "Franklin St.",
           "source": "https://www.openstreetmap.org/node/13289358601"
@@ -19533,7 +19559,7 @@
           "aliases": [
             "Eta Pie Ithaca"
           ],
-          "tier": "CORNELLIAN",
+          "tier": "TOUCHDOWN",
           "status": "open",
           "note": "W Seneca St.",
           "source": "https://www.openstreetmap.org/way/907062394"
@@ -19591,7 +19617,7 @@
           "aliases": [
             "Marrakech"
           ],
-          "tier": "CORNELLIAN",
+          "tier": "TOUCHDOWN",
           "status": "open",
           "note": "E State St.",
           "source": "https://www.openstreetmap.org/node/13186315701"
@@ -19599,7 +19625,7 @@
         {
           "canonical": "More than Pizza",
           "aliases": [],
-          "tier": "CORNELLIAN",
+          "tier": "TOUCHDOWN",
           "status": "open",
           "note": "E State St.",
           "source": "https://www.openstreetmap.org/node/14005628253"
@@ -19609,10 +19635,10 @@
           "aliases": [
             "Salt and Pepper"
           ],
-          "tier": "CORNELLIAN",
+          "tier": "TOUCHDOWN",
           "status": "open",
-          "note": "E State St.",
-          "source": "https://www.openstreetmap.org/node/11758870636"
+          "note": "Opened spring 2026 at 130 E State St on the Commons (Mia's old space).",
+          "source": "https://www.14850.com/082746822-new-downtown-ithaca-restaurants-2608/"
         },
         {
           "canonical": "Authentic Jerk Restaurant & Grill",
@@ -19620,7 +19646,7 @@
             "Authentic Jerk",
             "Jerk"
           ],
-          "tier": "CORNELLIAN",
+          "tier": "TOUCHDOWN",
           "status": "open",
           "note": "E State St.",
           "source": "https://www.openstreetmap.org/node/13186298402"
@@ -19628,7 +19654,7 @@
         {
           "canonical": "Adam Grill",
           "aliases": [],
-          "tier": "CORNELLIAN",
+          "tier": "TOUCHDOWN",
           "status": "open",
           "note": "E State St.",
           "source": "https://www.openstreetmap.org/node/13186298501"
@@ -19636,7 +19662,7 @@
         {
           "canonical": "Asia Cuisine",
           "aliases": [],
-          "tier": "CORNELLIAN",
+          "tier": "TOUCHDOWN",
           "status": "open",
           "note": "N Aurora St.",
           "source": "https://www.openstreetmap.org/node/1219032966"
@@ -19647,7 +19673,7 @@
             "Ooys",
             "Ooy's"
           ],
-          "tier": "CORNELLIAN",
+          "tier": "TOUCHDOWN",
           "status": "open",
           "note": "N Aurora St.",
           "source": "https://www.openstreetmap.org/node/9167323000"
@@ -19663,7 +19689,7 @@
         {
           "canonical": "Old Mexico Express",
           "aliases": [],
-          "tier": "CORNELLIAN",
+          "tier": "TOUCHDOWN",
           "status": "open",
           "note": "Dryden Rd branch.",
           "source": "https://www.openstreetmap.org/node/8796632039"
@@ -19681,7 +19707,7 @@
         {
           "canonical": "Pizza Aroma",
           "aliases": [],
-          "tier": "CORNELLIAN",
+          "tier": "TOUCHDOWN",
           "status": "open",
           "note": "S Meadow St.",
           "source": "https://www.openstreetmap.org/node/8796635045"
@@ -19689,7 +19715,7 @@
         {
           "canonical": "Pizza and Bones",
           "aliases": [],
-          "tier": "CORNELLIAN",
+          "tier": "TOUCHDOWN",
           "status": "open",
           "note": "Cinema Dr.",
           "source": "https://www.openstreetmap.org/node/3793459858"
@@ -19701,9 +19727,9 @@
             "Ohana"
           ],
           "tier": "TOUCHDOWN",
-          "status": "unsure",
-          "note": "Replaced MIX Kitchen & Bar on Elmira Rd (MIX closed Jan 2026); reopening as Modern Ohana was announced, OSM lists it, opening not confirmed.",
-          "source": "https://www.openstreetmap.org/way/207815669"
+          "status": "open",
+          "note": "Open since Feb 2026 at 205 Elmira Rd, same owner and chef as MIX; Tue-Sun, closed Mon.",
+          "source": "https://www.14850.com/022144882-modern-ohana-mix-ithaca/"
         },
         {
           "canonical": "MIX Kitchen & Bar",
@@ -19773,7 +19799,7 @@
           "aliases": [
             "Firehouse"
           ],
-          "tier": "CORNELLIAN",
+          "tier": "BEARLY",
           "status": "closed",
           "note": "Closed Jan 2025.",
           "source": "https://www.fingerlakes1.com/2025/01/29/firehouse-subs-in-ithaca-closes-permanently/"
@@ -19791,15 +19817,15 @@
           "aliases": [
             "Moes"
           ],
-          "tier": "CORNELLIAN",
-          "status": "unsure",
-          "note": "Elmira Rd; a local radio report describes an abrupt permanent closure (undated), OSM still lists it.",
+          "tier": "BEARLY",
+          "status": "closed",
+          "note": "Elmira Rd location closed abruptly and permanently, Dec 2022 (Ithaca Voice via 103.7 Q Country).",
           "source": "https://1037qcountry.com/news/025520-ithaca-loses-moes-after-abrupt-closure/"
         },
         {
           "canonical": "Chipotle",
           "aliases": [],
-          "tier": "GRIZZLY",
+          "tier": "BEARLY",
           "status": "open",
           "note": "S Meadow St.",
           "source": "https://www.openstreetmap.org/node/12065667244"
@@ -19807,7 +19833,7 @@
         {
           "canonical": "Five Guys",
           "aliases": [],
-          "tier": "GRIZZLY",
+          "tier": "BEARLY",
           "status": "open",
           "note": "Elmira Rd.",
           "source": "https://www.openstreetmap.org/node/10298056383"
@@ -19815,7 +19841,7 @@
         {
           "canonical": "Texas Roadhouse",
           "aliases": [],
-          "tier": "GRIZZLY",
+          "tier": "BEARLY",
           "status": "open",
           "note": "S Meadow St.",
           "source": "https://www.openstreetmap.org/way/106292518"
@@ -19825,7 +19851,7 @@
           "aliases": [
             "Panera"
           ],
-          "tier": "TOUCHDOWN",
+          "tier": "BEARLY",
           "status": "open",
           "note": "S Meadow St.",
           "source": "https://www.openstreetmap.org/node/13357625403"
@@ -19835,7 +19861,7 @@
           "aliases": [
             "Dominos"
           ],
-          "tier": "TOUCHDOWN",
+          "tier": "BEARLY",
           "status": "open",
           "note": "E Green St.",
           "source": "https://www.openstreetmap.org/node/8570097168"
@@ -19846,7 +19872,7 @@
             "Jimmy Johns",
             "JJs"
           ],
-          "tier": "TOUCHDOWN",
+          "tier": "BEARLY",
           "status": "open",
           "note": "N Aurora St.",
           "source": "https://www.openstreetmap.org/node/8796635022"
@@ -19857,7 +19883,7 @@
             "Dunkin",
             "Dunkin Donuts"
           ],
-          "tier": "TOUCHDOWN",
+          "tier": "BEARLY",
           "status": "open",
           "note": "Elmira Rd and S Meadow St.",
           "source": "https://www.openstreetmap.org/way/106289642"
@@ -19868,7 +19894,7 @@
             "McDonalds",
             "Mickey Ds"
           ],
-          "tier": "TOUCHDOWN",
+          "tier": "BEARLY",
           "status": "open",
           "note": "Elmira Rd.",
           "source": "https://www.openstreetmap.org/way/116421820"
@@ -19878,7 +19904,7 @@
           "aliases": [
             "Chilis"
           ],
-          "tier": "CORNELLIAN",
+          "tier": "BEARLY",
           "status": "open",
           "note": "S Meadow St.",
           "source": "https://www.openstreetmap.org/relation/21784183"
@@ -19886,7 +19912,7 @@
         {
           "canonical": "Taco Bell",
           "aliases": [],
-          "tier": "CORNELLIAN",
+          "tier": "BEARLY",
           "status": "open",
           "note": "Elmira Rd.",
           "source": "https://www.openstreetmap.org/node/10298039514"
@@ -19896,7 +19922,7 @@
           "aliases": [
             "Cold Stone"
           ],
-          "tier": "CORNELLIAN",
+          "tier": "BEARLY",
           "status": "open",
           "note": "Elmira Rd.",
           "source": "https://www.openstreetmap.org/node/8796617265"
@@ -19914,13 +19940,112 @@
           "aliases": [
             "Dream Tea"
           ],
-          "tier": "CORNELLIAN",
+          "tier": "TOUCHDOWN",
           "status": "open",
           "note": "E Seneca St.",
           "source": "https://www.openstreetmap.org/node/13295586901"
+        },
+        {
+          "canonical": "Campustown Pizzeria",
+          "aliases": [
+            "Campustown",
+            "Campus Town Pizza",
+            "Campustown Pizza"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "unsure",
+          "note": "Dryden Rd, Collegetown; opened Aug 2018 in Collegetown Pizza's old space. No 2025-2026 sign of life found.",
+          "source": "https://www.14850.com/08057991-campustown-pizzeria/"
+        },
+        {
+          "canonical": "Luna Inspired Street Food",
+          "aliases": [
+            "Luna",
+            "Luna Street Food",
+            "Luna Collegetown"
+          ],
+          "tier": "GRIZZLY",
+          "status": "unsure",
+          "note": "100 Dryden Rd, Collegetown (opened 2020). Still listed with its owner group in Sun Apr 2025; no 2026 confirmation.",
+          "source": "https://www.cornellsun.com/article/2025/04/poggi-ithaca-is-monopolized"
+        },
+        {
+          "canonical": "Loco",
+          "aliases": [
+            "Loco Collegetown",
+            "Loco Bar"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "closed",
+          "note": "Collegetown margarita bar; closed early 2025 (Sun, Apr 2025).",
+          "source": "https://www.cornellsun.com/article/2025/04/poggi-ithaca-is-monopolized"
+        },
+        {
+          "canonical": "The Lotus",
+          "aliases": [
+            "Lotus",
+            "Lotus Korean"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "Korean restaurant at N Aurora and E State on the Commons; still operating per Sun Apr 2025.",
+          "source": "https://www.cornellsun.com/article/2025/04/poggi-ithaca-is-monopolized"
+        },
+        {
+          "canonical": "Atabey",
+          "aliases": [
+            "Atabey Puerto Rican"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "Puerto Rican restaurant opened Downtown Ithaca spring 2026.",
+          "source": "https://www.14850.com/041845671-atabey-puerto-rican-ithaca/"
+        },
+        {
+          "canonical": "Sedona Mesa Grill",
+          "aliases": [
+            "Sedona"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "112 N Aurora St (Restaurant Row), opened summer 2026.",
+          "source": "https://www.14850.com/070946489-sedona-mesa-grill-2607/"
+        },
+        {
+          "canonical": "Smpl Burger",
+          "aliases": [
+            "Simple Burger",
+            "SMPL"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "Smashburgers on Press Bay Alley, W Green St, opened summer 2026.",
+          "source": "https://www.14850.com/090346892-smpl-burger-ithaca/"
+        },
+        {
+          "canonical": "Burger 'n' Bar",
+          "aliases": [
+            "Burger n Bar",
+            "Hotel Ithaca Pub",
+            "Hotel Ithaca"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "New pub inside Hotel Ithaca, 222 S Cayuga St, Oct 2026.",
+          "source": "https://www.14850.com/102047495-burger-bar-hotel-ithaca/"
+        },
+        {
+          "canonical": "Creola Southern Steakhouse",
+          "aliases": [
+            "Creola"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "closed",
+          "note": "112 N Aurora St; replaced by Sedona Mesa Grill in 2026.",
+          "source": "https://www.14850.com/070946489-sedona-mesa-grill-2607/"
         }
       ],
-      "notes": "Refreshed Nov 2026 from OpenStreetMap (research/osm-ithaca-food.json) plus Sun, 14850 Dining, FingerLakes1 and Ithaca.com reporting. See research/FOOD-REFRESH.md. Restaurant churn is high, so re-check before launch. Closed entries stay in the list so the game can say 'that closed'."
+      "notes": "Verification pass Nov 6 2026 (research/updates/food.md). Churn is high; closed entries stay so the game can say they closed."
     }
   ],
   "replacement_prompts": [
@@ -19937,7 +20062,8 @@
           ],
           "tier": "FRESHMAN",
           "status": "open",
-          "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/first-year-undergraduates/residence-halls"
+          "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/first-year-undergraduates/residence-halls",
+          "note": "Listed as first-year hall and (north wing) upper-level. Major renovation was floated in 2023, no 2026-27 closure found."
         },
         {
           "canonical": "Mary Donlon Hall",
@@ -19955,7 +20081,8 @@
           ],
           "tier": "FRESHMAN",
           "status": "open",
-          "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/first-year-undergraduates/residence-halls"
+          "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/first-year-undergraduates/residence-halls",
+          "note": "Renovation finished by fall 2024; first-year women only."
         },
         {
           "canonical": "Court-Kay-Bauer Hall",
@@ -20084,11 +20211,16 @@
         {
           "canonical": "Alice Cook House",
           "aliases": [
-            "Cook"
+            "Cook",
+            "Boldt",
+            "Boldt Hall",
+            "Boldt Tower",
+            "North Baker"
           ],
           "tier": "SCHOOLER",
           "status": "open",
-          "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing"
+          "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing",
+          "note": "West Campus house; includes Baker Tower, Boldt Tower, Boldt Hall, North Baker."
         },
         {
           "canonical": "Carl Becker House",
@@ -20102,11 +20234,17 @@
         {
           "canonical": "Flora Rose House",
           "aliases": [
-            "Rose"
+            "Rose",
+            "Founders",
+            "Lyon Hall",
+            "Mennen",
+            "Founders Hall",
+            "Mennen Hall"
           ],
           "tier": "SCHOOLER",
           "status": "open",
-          "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing"
+          "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing",
+          "note": "West Campus house; includes Gothic buildings Founders, Lyon, Mennen, South Baker."
         },
         {
           "canonical": "Hans Bethe House",
@@ -20135,7 +20273,7 @@
           ],
           "tier": "TOUCHDOWN",
           "status": "open",
-          "note": "One of the Gothic 'Baker dormitories' on West Campus.",
+          "note": "Gothic building within Alice Cook House (West Campus).",
           "source": "https://en.wikipedia.org/wiki/Cornell_West_Campus"
         },
         {
@@ -20182,7 +20320,8 @@
           ],
           "tier": "CORNELLIAN",
           "status": "open",
-          "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing"
+          "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing",
+          "note": "Available for student housing in 2026-2027 (Cornell Daily Sun)."
         },
         {
           "canonical": "109 McGraw Place",
@@ -20357,9 +20496,53 @@
           "status": "open",
           "note": "Co-op.",
           "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing"
+        },
+        {
+          "canonical": "McFaddin Hall",
+          "aliases": [
+            "McFaddin"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "unsure",
+          "note": "West Campus Gothic paired with Hans Bethe House. Pulled from Fall 2026-27 housing selection for major exterior construction (summer 2026 into fall 2026); may return in spring selection. Not confirmed reopened.",
+          "source": "https://www.cornellsun.com/article/2025/09/mcfaddin-hall-will-not-house-students-for-fall-2026-due-to-upcoming-construction"
+        },
+        {
+          "canonical": "104 Mary Ann Wood Drive",
+          "aliases": [
+            "Mary Ann Wood",
+            "104 Mary Ann Wood"
+          ],
+          "tier": "CORNELLIAN",
+          "status": "open",
+          "note": "South Campus residence hall.",
+          "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing"
+        },
+        {
+          "canonical": "Wait Avenue Cooperative",
+          "aliases": [
+            "302 Wait Avenue",
+            "Wait Ave Co-op",
+            "302 Wait"
+          ],
+          "tier": "CORNELLIAN",
+          "status": "open",
+          "note": "Co-op.",
+          "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing"
+        },
+        {
+          "canonical": "Wait Terrace",
+          "aliases": [
+            "308 Wait Avenue",
+            "308 Wait"
+          ],
+          "tier": "CORNELLIAN",
+          "status": "open",
+          "note": "Co-op.",
+          "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing"
         }
       ],
-      "notes": "Bigger and more stable than a cappella (15) or Arts Quad (~11 core). Every entry is on an official scl.cornell.edu housing page as of 2025-26. It also rewards recent knowledge: the 2021-22 North Campus halls are Morrison, Ganędagǫ:, RBG, McClintock and Hu Shih. Gothic halls beyond Baker Tower (Founders, Lyon, McFaddin, Mennen, etc.) were not verified and are left out."
+      "notes": "Checked scl.cornell.edu halls pages; added missing units, McFaddin unsure."
     }
   ]
 }
