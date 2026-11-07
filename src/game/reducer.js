@@ -58,7 +58,8 @@ function timeUp(state) {
 export function reducer(state, action) {
   switch (action.type) {
     case 'START':
-      return { ...initialState(state.day), phase: 'answering' };
+      // A new day's prompts can arrive with START, so a tab left open past midnight gets them.
+      return { ...initialState(action.day ?? state.day), phase: 'answering' };
 
     case 'TICK': {
       if (state.phase !== 'answering' && state.phase !== 'checking') return state;

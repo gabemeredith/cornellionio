@@ -42,9 +42,15 @@ function validate(update) {
 
 for (const f of files) {
   const update = JSON.parse(fs.readFileSync(new URL(f, UPDATES)));
-  const target = allPrompts.find((p) => p.id === update.id);
+  let target = allPrompts.find((p) => p.id === update.id);
+  if (!target && update.text) {
+    // A brand-new prompt: add it (only kept if --write and every update validates).
+    target = { id: update.id, text: update.text, answers: [] };
+    data.prompts.push(target);
+    console.log(`NEW prompt "${update.id}": ${update.text}`);
+  }
   if (!target) {
-    console.log(`SKIP ${f}: no prompt with id "${update.id}"`);
+    console.log(`SKIP ${f}: no prompt with id "${update.id}" (add "text" to create it)`);
     continue;
   }
   const errors = validate(update);

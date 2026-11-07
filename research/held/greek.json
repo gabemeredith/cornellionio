@@ -1,0 +1,705 @@
+{
+ "id": "greek",
+ "text": "Name a Cornell fraternity or sorority",
+ "answers": [
+  {
+   "canonical": "Zeta Psi",
+   "aliases": [
+    "ZPsi",
+    "Zete"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "kind": "fraternity",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Alpha Delta Phi",
+   "aliases": [
+    "ADPhi",
+    "AD Phi",
+    "ADP"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "kind": "fraternity",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Chi Psi",
+   "aliases": [],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "kind": "fraternity",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Delta Upsilon",
+   "aliases": [
+    "DU"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "kind": "fraternity",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Delta Kappa Epsilon",
+   "aliases": [
+    "DKE",
+    "Deke"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "kind": "fraternity",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Phi Delta Theta",
+   "aliases": [
+    "Phi Delt",
+    "PDT"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "kind": "fraternity",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Beta Theta Pi",
+   "aliases": [
+    "Betas"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "kind": "fraternity",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Phi Gamma Delta",
+   "aliases": [
+    "FIJI",
+    "Phi Gam"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "kind": "fraternity",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Phi Sigma Kappa",
+   "aliases": [
+    "Phi Sig",
+    "PSK",
+    "Skulls"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "kind": "fraternity",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Delta Chi",
+   "aliases": [
+    "DChi",
+    "D Chi"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "kind": "fraternity",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Delta Tau Delta",
+   "aliases": [
+    "Delt",
+    "Delts",
+    "DTD"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "kind": "fraternity",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Sigma Chi",
+   "aliases": [
+    "SChi"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "kind": "fraternity",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Kappa Sigma",
+   "aliases": [
+    "Kappa Sig",
+    "KSig"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "kind": "fraternity",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Sigma Nu",
+   "aliases": [
+    "SNu"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "kind": "fraternity",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Acacia",
+   "aliases": [],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "kind": "fraternity",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Zeta Beta Tau",
+   "aliases": [
+    "ZBT"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "kind": "fraternity",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Alpha Sigma Phi",
+   "aliases": [
+    "Alpha Sig",
+    "ASP"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "kind": "fraternity",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Sigma Alpha Mu",
+   "aliases": [
+    "Sammy",
+    "SAM"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "kind": "fraternity",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Kappa Delta Rho",
+   "aliases": [
+    "KDR"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "kind": "fraternity",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Lambda Chi Alpha",
+   "aliases": [
+    "Lambda Chi",
+    "LCA"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "kind": "fraternity",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Alpha Gamma Rho",
+   "aliases": [
+    "AGR"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "kind": "fraternity",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Pi Kappa Alpha",
+   "aliases": [
+    "Pike",
+    "Pikes",
+    "PIKA"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "kind": "fraternity",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Sigma Pi",
+   "aliases": [
+    "SigPi"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "kind": "fraternity",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Pi Kappa Phi",
+   "aliases": [
+    "Pi Kapp",
+    "PKP"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "kind": "fraternity",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Phi Kappa Tau",
+   "aliases": [
+    "Phi Tau",
+    "PKT"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "kind": "fraternity",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Sigma Alpha Epsilon",
+   "aliases": [
+    "SAE"
+   ],
+   "tier": "SCHOOLER",
+   "status": "unsure",
+   "kind": "fraternity",
+   "note": "Wikipedia lists as active (refounded 2022); a Cornell statement on withdrawing recognition appeared in search with no date. Verify.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Chi Phi",
+   "aliases": [
+    "ChiPhi"
+   ],
+   "tier": "GRIZZLY",
+   "status": "closed",
+   "kind": "fraternity",
+   "note": "Suspended since November 2024 after allegations (Wikipedia, 2026 Sun headlines mention lawsuit).",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Phi Kappa Psi",
+   "aliases": [
+    "Phi Psi",
+    "PKPsi"
+   ],
+   "tier": "GRIZZLY",
+   "status": "closed",
+   "kind": "fraternity",
+   "note": "Indefinitely suspended after a student's death (2020 per Wikipedia).",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Theta Delta Chi",
+   "aliases": [
+    "TDX"
+   ],
+   "tier": "GRIZZLY",
+   "status": "unsure",
+   "kind": "fraternity",
+   "note": "Recognition withdrawn at least 3 years from fall 2023; Cornell news says recognition was later restored (undated in search). Verify.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Sigma Phi",
+   "aliases": [
+    "Sig Phi"
+   ],
+   "tier": "GRIZZLY",
+   "status": "closed",
+   "kind": "fraternity",
+   "note": "Suspended through at least 2027.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Delta Phi",
+   "aliases": [],
+   "tier": "GRIZZLY",
+   "status": "closed",
+   "kind": "fraternity",
+   "note": "Suspended in 2025 for five years.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Alpha Epsilon Pi",
+   "aliases": [
+    "AEPi"
+   ],
+   "tier": "GRIZZLY",
+   "status": "closed",
+   "kind": "fraternity",
+   "note": "Recognition withdrawn at least 3 years from fall 2023.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Tau Epsilon Phi",
+   "aliases": [
+    "TEP"
+   ],
+   "tier": "TOUCHDOWN",
+   "status": "closed",
+   "kind": "fraternity",
+   "note": "Recognition revoked after hazing, 2013 (Sun).",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Sigma Phi Epsilon",
+   "aliases": [
+    "SigEp",
+    "SPE"
+   ],
+   "tier": "SCHOOLER",
+   "status": "closed",
+   "kind": "fraternity",
+   "note": "Dormant per Wikipedia; no current chapter found.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Kappa Alpha Theta",
+   "aliases": [
+    "Theta",
+    "KAT"
+   ],
+   "tier": "FRESHMAN",
+   "status": "open",
+   "kind": "sorority",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Kappa Kappa Gamma",
+   "aliases": [
+    "KKG",
+    "Kappa Kappa"
+   ],
+   "tier": "FRESHMAN",
+   "status": "open",
+   "kind": "sorority",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Delta Gamma",
+   "aliases": [
+    "DG"
+   ],
+   "tier": "FRESHMAN",
+   "status": "open",
+   "kind": "sorority",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Alpha Phi",
+   "aliases": [
+    "APhi",
+    "A Phi"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "kind": "sorority",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Pi Beta Phi",
+   "aliases": [
+    "Pi Phi"
+   ],
+   "tier": "FRESHMAN",
+   "status": "open",
+   "kind": "sorority",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Delta Delta Delta",
+   "aliases": [
+    "Tri Delt",
+    "Tri-Delta",
+    "DDD"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "kind": "sorority",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Kappa Delta",
+   "aliases": [
+    "KD"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "kind": "sorority",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Sigma Delta Tau",
+   "aliases": [
+    "SDT"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "kind": "sorority",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Alpha Xi Delta",
+   "aliases": [
+    "Alpha Xi",
+    "AXiD"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "kind": "sorority",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Alpha Epsilon Phi",
+   "aliases": [
+    "AEPhi"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "kind": "sorority",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Alpha Chi Omega",
+   "aliases": [
+    "AXO"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "kind": "sorority",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Phi Mu",
+   "aliases": [
+    "PhiMu"
+   ],
+   "tier": "TOUCHDOWN",
+   "status": "closed",
+   "kind": "sorority",
+   "note": "Chapter 2014-2021, now dormant.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Phi Sigma Sigma",
+   "aliases": [
+    "Phi Sig Sig",
+    "Sigma Sigma"
+   ],
+   "tier": "TOUCHDOWN",
+   "status": "closed",
+   "kind": "sorority",
+   "note": "Chapter 2011-2023, now dormant.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Alpha Phi Alpha",
+   "aliases": [
+    "APA",
+    "Alphas"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "kind": "multicultural",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Kappa Alpha Psi",
+   "aliases": [
+    "KAPsi",
+    "Nupes"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "kind": "multicultural",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Phi Beta Sigma",
+   "aliases": [
+    "PBS",
+    "Sigmas"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "kind": "multicultural",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Lambda Upsilon Lambda",
+   "aliases": [
+    "La Unidad Latina",
+    "LUL",
+    "Lambda Upsilon"
+   ],
+   "tier": "TOUCHDOWN",
+   "status": "open",
+   "kind": "multicultural",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Pi Delta Psi",
+   "aliases": [
+    "PDPsi"
+   ],
+   "tier": "TOUCHDOWN",
+   "status": "open",
+   "kind": "multicultural",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Lambda Phi Epsilon",
+   "aliases": [
+    "Lambda Phi Eps",
+    "LPhiE",
+    "Lambdas"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "kind": "multicultural",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Delta Sigma Theta",
+   "aliases": [
+    "Deltas",
+    "DST"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "kind": "multicultural",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Lambda Pi Chi",
+   "aliases": [
+    "LPC"
+   ],
+   "tier": "TOUCHDOWN",
+   "status": "open",
+   "kind": "multicultural",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Sigma Gamma Rho",
+   "aliases": [
+    "SGRho",
+    "Sigma Gamma"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "kind": "multicultural",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Sigma Lambda Upsilon",
+   "aliases": [
+    "SLU"
+   ],
+   "tier": "TOUCHDOWN",
+   "status": "open",
+   "kind": "multicultural",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "alpha Kappa Delta Phi",
+   "aliases": [
+    "AKDPhi",
+    "aKDPhi"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "kind": "multicultural",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Kappa Phi Lambda",
+   "aliases": [
+    "KPLambda",
+    "KPL"
+   ],
+   "tier": "TOUCHDOWN",
+   "status": "open",
+   "kind": "multicultural",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Zeta Phi Beta",
+   "aliases": [
+    "ZPhiB",
+    "Zetas"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "kind": "multicultural",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Alpha Kappa Alpha",
+   "aliases": [
+    "AKA"
+   ],
+   "tier": "TOUCHDOWN",
+   "status": "closed",
+   "kind": "multicultural",
+   "note": "Cornell chapter 1952-2018 (Wikipedia), now dormant.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Omega Psi Phi",
+   "aliases": [
+    "Ques"
+   ],
+   "tier": "TOUCHDOWN",
+   "status": "closed",
+   "kind": "multicultural",
+   "note": "Cornell chapter 1982-2019 now dormant.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Lambda Theta Phi",
+   "aliases": [
+    "LTP"
+   ],
+   "tier": "TOUCHDOWN",
+   "status": "closed",
+   "kind": "multicultural",
+   "note": "Cornell chapter 1995-2018 now dormant.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Alpha Chi Rho",
+   "aliases": [
+    "ACR"
+   ],
+   "tier": "CORNELLIAN",
+   "status": "closed",
+   "kind": "fraternity",
+   "note": "Dormant per Wikipedia.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  },
+  {
+   "canonical": "Kappa Alpha Society",
+   "aliases": [],
+   "tier": "CORNELLIAN",
+   "status": "closed",
+   "kind": "fraternity",
+   "note": "Dormant per Wikipedia.",
+   "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities"
+  }
+ ],
+ "notes": "Oct 2026: Cornell paused social events at IFC houses for 2026-27 (chapters still recognized). Source cornellsun.com 2026/01 counts: 26 IFC, 11 Panhel, 13 MGFC."
+}

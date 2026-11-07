@@ -1,0 +1,222 @@
+{
+ "id": "sports",
+ "text": "Name a Cornell varsity sport",
+ "answers": [
+  {
+   "canonical": "Ice Hockey",
+   "aliases": [
+    "Hockey",
+    "Mens Hockey",
+    "Womens Hockey"
+   ],
+   "tier": "FRESHMAN",
+   "status": "open",
+   "source": "https://cornellbigred.com/sports/mens-ice-hockey",
+   "note": "Men's and women's teams."
+  },
+  {
+   "canonical": "Football",
+   "aliases": [
+    "Big Red Football"
+   ],
+   "tier": "FRESHMAN",
+   "status": "open",
+   "source": "https://cornellbigred.com/sports/football"
+  },
+  {
+   "canonical": "Lacrosse",
+   "aliases": [
+    "Lax",
+    "Mens Lacrosse",
+    "Womens Lacrosse"
+   ],
+   "tier": "FRESHMAN",
+   "status": "open",
+   "source": "https://cornellbigred.com/sports/mens-lacrosse"
+  },
+  {
+   "canonical": "Basketball",
+   "aliases": [
+    "Hoops",
+    "Mens Basketball",
+    "Womens Basketball"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://cornellbigred.com/sports/mens-basketball"
+  },
+  {
+   "canonical": "Soccer",
+   "aliases": [
+    "Mens Soccer",
+    "Womens Soccer"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://cornellbigred.com/sports/mens-soccer"
+  },
+  {
+   "canonical": "Wrestling",
+   "aliases": [
+    "Wrestle"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://cornellbigred.com/sports/wrestling"
+  },
+  {
+   "canonical": "Rowing",
+   "aliases": [
+    "Crew",
+    "Heavyweight Rowing",
+    "Lightweight Rowing",
+    "Womens Rowing"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://cornellbigred.com/sports/rowing",
+   "note": "Heavyweight, lightweight (men) and women's programs."
+  },
+  {
+   "canonical": "Baseball",
+   "aliases": [],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://cornellbigred.com/sports/baseball"
+  },
+  {
+   "canonical": "Swimming and Diving",
+   "aliases": [
+    "Swimming",
+    "Swim",
+    "Diving",
+    "Swim and Dive",
+    "Swimming & Diving"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://cornellbigred.com/sports/mens-swimming-and-diving"
+  },
+  {
+   "canonical": "Track and Field",
+   "aliases": [
+    "Track",
+    "Track & Field",
+    "Indoor Track",
+    "Outdoor Track"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://cornellbigred.com/sports/mens-track-and-field"
+  },
+  {
+   "canonical": "Cross Country",
+   "aliases": [
+    "XC"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://cornellbigred.com/sports/mens-cross-country"
+  },
+  {
+   "canonical": "Tennis",
+   "aliases": [],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://cornellbigred.com/sports/mens-tennis"
+  },
+  {
+   "canonical": "Field Hockey",
+   "aliases": [],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://cornellbigred.com/sports/field-hockey"
+  },
+  {
+   "canonical": "Softball",
+   "aliases": [],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://cornellbigred.com/sports/softball"
+  },
+  {
+   "canonical": "Volleyball",
+   "aliases": [
+    "Vball"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://cornellbigred.com/sports/womens-volleyball",
+   "note": "Women's only."
+  },
+  {
+   "canonical": "Golf",
+   "aliases": [],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://cornellbigred.com/sports/mens-golf",
+   "note": "Men's only on the site menu."
+  },
+  {
+   "canonical": "Sprint Football",
+   "aliases": [
+    "Lightweight Football"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://cornellbigred.com/sports/sprint-football"
+  },
+  {
+   "canonical": "Squash",
+   "aliases": [],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://cornellbigred.com/sports/mens-squash"
+  },
+  {
+   "canonical": "Fencing",
+   "aliases": [],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://cornellbigred.com/sports/fencing"
+  },
+  {
+   "canonical": "Gymnastics",
+   "aliases": [
+    "Gym"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://cornellbigred.com/sports/womens-gymnastics"
+  },
+  {
+   "canonical": "Sailing",
+   "aliases": [],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://cornellbigred.com/sports/womens-sailing"
+  },
+  {
+   "canonical": "Equestrian",
+   "aliases": [
+    "Horse Riding",
+    "Horseback Riding"
+   ],
+   "tier": "TOUCHDOWN",
+   "status": "open",
+   "source": "https://cornellbigred.com/sports/equestrian"
+  },
+  {
+   "canonical": "Polo",
+   "aliases": [
+    "Mens Polo",
+    "Womens Polo"
+   ],
+   "tier": "CORNELLIAN",
+   "status": "open",
+   "source": "https://cornellbigred.com/sports/mens-polo",
+   "note": "Separate varsity program (men's and women's)."
+  }
+ ],
+ "notes": "Source: cornellbigred.com main navigation, fetched Nov 2026. One entry per sport. Closed sports not included (no source found)."
+}

@@ -1,0 +1,305 @@
+{
+  "id": "towns",
+  "text": "Name an Ithaca neighborhood or nearby town",
+  "answers": [
+    {
+      "canonical": "Collegetown",
+      "aliases": [
+        "College Town",
+        "Ctown",
+        "C-town"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-living/housing-search-process/ithaca-neighborhoods"
+    },
+    {
+      "canonical": "Downtown Ithaca",
+      "aliases": [
+        "Downtown",
+        "The Commons",
+        "Ithaca Commons",
+        "Commons"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://www.ithaca.com/special_sections/newcomers_guide/ithaca-s-neighborhoods-have-subtly-distinctive-personalities/article_7186dd20-23c0-11ed-a9b6-1798d19eb7a1.html"
+    },
+    {
+      "canonical": "Cayuga Heights",
+      "aliases": [
+        "Village of Cayuga Heights"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+    },
+    {
+      "canonical": "Fall Creek",
+      "aliases": [],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-living/housing-search-process/ithaca-neighborhoods"
+    },
+    {
+      "canonical": "Belle Sherman",
+      "aliases": [],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-living/housing-search-process/ithaca-neighborhoods"
+    },
+    {
+      "canonical": "Cornell Heights",
+      "aliases": [],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-living/housing-search-process/ithaca-neighborhoods"
+    },
+    {
+      "canonical": "South Hill",
+      "aliases": [],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+    },
+    {
+      "canonical": "East Hill",
+      "aliases": [],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://www.ithaca.com/special_sections/newcomers_guide/ithaca-s-neighborhoods-have-subtly-distinctive-personalities/article_7186dd20-23c0-11ed-a9b6-1798d19eb7a1.html"
+    },
+    {
+      "canonical": "West Hill",
+      "aliases": [],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://www.ithaca.com/special_sections/newcomers_guide/ithaca-s-neighborhoods-have-subtly-distinctive-personalities/article_7186dd20-23c0-11ed-a9b6-1798d19eb7a1.html"
+    },
+    {
+      "canonical": "Northside",
+      "aliases": [
+        "North Side"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://www.ithaca.com/special_sections/newcomers_guide/ithaca-s-neighborhoods-have-subtly-distinctive-personalities/article_7186dd20-23c0-11ed-a9b6-1798d19eb7a1.html"
+    },
+    {
+      "canonical": "Lansing",
+      "aliases": [
+        "Town of Lansing",
+        "Village of Lansing"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+    },
+    {
+      "canonical": "Trumansburg",
+      "aliases": [
+        "Tburg",
+        "T-burg"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+    },
+    {
+      "canonical": "Dryden",
+      "aliases": [
+        "Town of Dryden",
+        "Village of Dryden"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+    },
+    {
+      "canonical": "Forest Home",
+      "aliases": [],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+    },
+    {
+      "canonical": "Southside",
+      "aliases": [
+        "South Side"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://www.ithaca.com/special_sections/newcomers_guide/ithaca-s-neighborhoods-have-subtly-distinctive-personalities/article_7186dd20-23c0-11ed-a9b6-1798d19eb7a1.html"
+    },
+    {
+      "canonical": "Washington Park",
+      "aliases": [],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://www.ithaca.com/special_sections/newcomers_guide/ithaca-s-neighborhoods-have-subtly-distinctive-personalities/article_7186dd20-23c0-11ed-a9b6-1798d19eb7a1.html"
+    },
+    {
+      "canonical": "Varna",
+      "aliases": [],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+    },
+    {
+      "canonical": "Groton",
+      "aliases": [],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+    },
+    {
+      "canonical": "Freeville",
+      "aliases": [],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+    },
+    {
+      "canonical": "Newfield",
+      "aliases": [],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+    },
+    {
+      "canonical": "Enfield",
+      "aliases": [],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+    },
+    {
+      "canonical": "Danby",
+      "aliases": [],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+    },
+    {
+      "canonical": "Ulysses",
+      "aliases": [],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+    },
+    {
+      "canonical": "Ellis Hollow",
+      "aliases": [],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+    },
+    {
+      "canonical": "Etna",
+      "aliases": [],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+    },
+    {
+      "canonical": "South Lansing",
+      "aliases": [],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+    },
+    {
+      "canonical": "Caroline",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+    },
+    {
+      "canonical": "Brooktondale",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+    },
+    {
+      "canonical": "Slaterville Springs",
+      "aliases": [
+        "Slaterville"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+    },
+    {
+      "canonical": "Jacksonville",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+    },
+    {
+      "canonical": "McLean",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+    },
+    {
+      "canonical": "West Danby",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+    },
+    {
+      "canonical": "Enfield Center",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+    },
+    {
+      "canonical": "East Ithaca",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+    },
+    {
+      "canonical": "Northeast Ithaca",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+    },
+    {
+      "canonical": "Podunk",
+      "aliases": [],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+    },
+    {
+      "canonical": "Trumbulls Corners",
+      "aliases": [
+        "Trumbull's Corners"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+    },
+    {
+      "canonical": "Ithaca",
+      "aliases": [
+        "City of Ithaca",
+        "Town of Ithaca"
+      ],
+      "tier": "BEARLY",
+      "status": "open",
+      "note": "Cheeky: the city itself. Allowed, scores low.",
+      "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+    }
+  ],
+  "notes": "Towns, villages, and hamlets from the Tompkins County communities list; city neighborhoods from Cornell housing and Ithaca.com neighborhood guides. Geography, so statuses are stable."
+}

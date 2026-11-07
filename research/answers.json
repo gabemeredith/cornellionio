@@ -18364,9 +18364,8 @@
           ],
           "tier": "SCHOOLER",
           "status": "open",
-          "note": "Confirmed open by the game owner, Nov 2026. Sister of CTB; supplies Glenwood Pines bread.",
-          "source": "https://purewow.com/food/best-ithaca-restaurants",
-          "verified": "2026-11 owner (local knowledge)"
+          "note": "Sister of CTB; supplies Glenwood Pines bread.",
+          "source": "https://purewow.com/food/best-ithaca-restaurants"
         },
         {
           "canonical": "Shortstop Deli",
@@ -18398,9 +18397,7 @@
           ],
           "tier": "SCHOOLER",
           "status": "open",
-          "source": "https://conf.ling.cornell.edu/culc18/pdf/2024-Ithaca%20Guide.pdf",
-          "verified": "2026-11 owner (local knowledge)",
-          "note": "Confirmed open by the game owner, Nov 2026."
+          "source": "https://conf.ling.cornell.edu/culc18/pdf/2024-Ithaca%20Guide.pdf"
         },
         {
           "canonical": "Purity Ice Cream",
@@ -18409,9 +18406,7 @@
           ],
           "tier": "SCHOOLER",
           "status": "open",
-          "source": "https://stacker.com/stories/new-york/ithaca/highest-rated-cheap-eats-ithaca-diners",
-          "verified": "2026-11 owner (local knowledge)",
-          "note": "Confirmed open by the game owner, Nov 2026."
+          "source": "https://stacker.com/stories/new-york/ithaca/highest-rated-cheap-eats-ithaca-diners"
         },
         {
           "canonical": "Wings Over Ithaca",
@@ -18432,9 +18427,8 @@
           ],
           "tier": "SCHOOLER",
           "status": "open",
-          "note": "Confirmed open by the game owner, Nov 2026. Now a co-op. Downtown (State St/Cayuga St) shops; no Collegetown shop confirmed.",
-          "source": "https://en.wikipedia.org/wiki/Gimme!_Coffee",
-          "verified": "2026-11 owner (local knowledge)"
+          "note": "Now a co-op. Downtown (State St/Cayuga St) shops; no Collegetown shop confirmed.",
+          "source": "https://en.wikipedia.org/wiki/Gimme!_Coffee"
         },
         {
           "canonical": "Glenwood Pines",
@@ -19047,9 +19041,8 @@
           ],
           "tier": "GRIZZLY",
           "status": "open",
-          "note": "Confirmed open by the game owner, Nov 2026. Japanese-American fried chicken and bubble tea, 114 Dryden Rd; opened June 2024.",
-          "source": "https://cornellsun.com/2024/09/10/eateries-new-off-campus-joints-gems/",
-          "verified": "2026-11 owner (local knowledge)"
+          "note": "Japanese-American fried chicken and bubble tea, 114 Dryden Rd; opened June 2024.",
+          "source": "https://cornellsun.com/2024/09/10/eateries-new-off-campus-joints-gems/"
         },
         {
           "canonical": "Komonz Grill",
@@ -19059,9 +19052,8 @@
           ],
           "tier": "GRIZZLY",
           "status": "open",
-          "note": "Confirmed open by the game owner, Nov 2026. Opened Aug 2024 in the old Waffle Frolic space, late-night hours.",
-          "source": "https://cornellsun.com/2024/09/10/eateries-new-off-campus-joints-gems/",
-          "verified": "2026-11 owner (local knowledge)"
+          "note": "Opened Aug 2024 in the old Waffle Frolic space, late-night hours.",
+          "source": "https://cornellsun.com/2024/09/10/eateries-new-off-campus-joints-gems/"
         },
         {
           "canonical": "DE Mohka Coffee",
@@ -19136,9 +19128,8 @@
           ],
           "tier": "GRIZZLY",
           "status": "open",
-          "note": "Confirmed open by the game owner, Nov 2026. Collegetown Mexican, College Ave; added breakfast hours.",
-          "source": "https://www.openstreetmap.org/node/9167259016",
-          "verified": "2026-11 owner (local knowledge)"
+          "note": "Collegetown Mexican, College Ave; added breakfast hours.",
+          "source": "https://www.openstreetmap.org/node/9167259016"
         },
         {
           "canonical": "Gangnam Station",
@@ -19147,9 +19138,8 @@
           ],
           "tier": "GRIZZLY",
           "status": "open",
-          "note": "Confirmed open by the game owner, Nov 2026. Korean, Dryden Rd.",
-          "source": "https://www.openstreetmap.org/node/9179809456",
-          "verified": "2026-11 owner (local knowledge)"
+          "note": "Korean, Dryden Rd.",
+          "source": "https://www.openstreetmap.org/node/9179809456"
         },
         {
           "canonical": "De Tasty Hot Pot",
@@ -20056,6 +20046,2209 @@
         }
       ],
       "notes": "Verification pass Nov 6 2026 (research/updates/food.md). Churn is high; closed entries stay so the game can say they closed."
+    },
+    {
+      "id": "colleges",
+      "text": "Name a Cornell college or school",
+      "answers": [
+        {
+          "canonical": "College of Arts and Sciences",
+          "aliases": [
+            "Arts and Sciences",
+            "A&S",
+            "Arts & Sciences",
+            "Arts College",
+            "AS"
+          ],
+          "tier": "FRESHMAN",
+          "status": "open",
+          "source": "https://www.cornell.edu/academics/colleges.cfm"
+        },
+        {
+          "canonical": "Cornell David A. Duffield College of Engineering",
+          "aliases": [
+            "Engineering",
+            "College of Engineering",
+            "Engineering School",
+            "Duffield College of Engineering",
+            "Eng"
+          ],
+          "tier": "FRESHMAN",
+          "status": "open",
+          "source": "https://www.cornell.edu/academics/colleges.cfm",
+          "note": "Official current name per cornell.edu."
+        },
+        {
+          "canonical": "College of Agriculture and Life Sciences",
+          "aliases": [
+            "CALS",
+            "Ag School",
+            "Ag College",
+            "Agriculture and Life Sciences",
+            "Aggie School"
+          ],
+          "tier": "FRESHMAN",
+          "status": "open",
+          "source": "https://www.cornell.edu/academics/colleges.cfm"
+        },
+        {
+          "canonical": "College of Human Ecology",
+          "aliases": [
+            "Human Ecology",
+            "Human Ec",
+            "HumEc",
+            "Hum Ec",
+            "CHE"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://www.cornell.edu/academics/colleges.cfm"
+        },
+        {
+          "canonical": "School of Industrial and Labor Relations",
+          "aliases": [
+            "ILR",
+            "ILR School",
+            "Industrial and Labor Relations",
+            "Labor Relations"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://www.cornell.edu/academics/colleges.cfm"
+        },
+        {
+          "canonical": "College of Architecture, Art and Planning",
+          "aliases": [
+            "AAP",
+            "Architecture Art and Planning",
+            "Architecture School",
+            "Architecture College"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://www.cornell.edu/academics/colleges.cfm"
+        },
+        {
+          "canonical": "Nolan School of Hotel Administration",
+          "aliases": [
+            "Hotel School",
+            "SHA",
+            "Hotel Administration",
+            "Hotelie School",
+            "School of Hotel Administration",
+            "Nolan School",
+            "Nolan"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://www.cornell.edu/academics/colleges.cfm"
+        },
+        {
+          "canonical": "Charles H. Dyson School of Applied Economics and Management",
+          "aliases": [
+            "Dyson",
+            "Dyson School",
+            "AEM",
+            "Applied Economics and Management",
+            "Dyson School of Applied Economics and Management"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://www.cornell.edu/academics/colleges.cfm"
+        },
+        {
+          "canonical": "Cornell Ann S. Bowers College of Computing and Information Science",
+          "aliases": [
+            "Bowers",
+            "Bowers CIS",
+            "CIS",
+            "Computing and Information Science",
+            "Bowers College",
+            "College of Computing and Information Science",
+            "Computing College"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://www.cornell.edu/academics/colleges.cfm",
+          "note": "Formerly Cornell Bowers CIS; CIS is kept as an alias."
+        },
+        {
+          "canonical": "Cornell Jeb E. Brooks School of Public Policy",
+          "aliases": [
+            "Brooks School",
+            "Brooks",
+            "Public Policy School",
+            "Brooks School of Public Policy",
+            "Jeb E. Brooks School of Public Policy"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://www.cornell.edu/academics/colleges.cfm"
+        },
+        {
+          "canonical": "Cornell SC Johnson College of Business",
+          "aliases": [
+            "SC Johnson",
+            "SC Johnson College",
+            "Business School",
+            "College of Business",
+            "Cornell Business School",
+            "Johnson College of Business"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://www.cornell.edu/academics/colleges.cfm",
+          "note": "Umbrella for Nolan, Dyson and Johnson Graduate School."
+        },
+        {
+          "canonical": "Johnson Graduate School of Management",
+          "aliases": [
+            "Samuel Curtis Johnson Graduate School of Management",
+            "Johnson School",
+            "Johnson Graduate School",
+            "Johnson",
+            "Cornell MBA",
+            "MBA School",
+            "JGSM",
+            "Johnson Business School"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://www.cornell.edu/academics/colleges.cfm",
+          "note": "Official page lists it as Johnson Graduate School of Management."
+        },
+        {
+          "canonical": "Cornell Law School",
+          "aliases": [
+            "Law School",
+            "Law",
+            "Myron Taylor Hall",
+            "Cornell Law"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://www.cornell.edu/academics/colleges.cfm"
+        },
+        {
+          "canonical": "College of Veterinary Medicine",
+          "aliases": [
+            "Vet School",
+            "Vet Med",
+            "Vet College",
+            "Veterinary Medicine",
+            "Vet",
+            "CVM"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://www.cornell.edu/academics/colleges.cfm"
+        },
+        {
+          "canonical": "Graduate School",
+          "aliases": [
+            "Cornell Graduate School",
+            "Grad School",
+            "Cornell Grad School"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://www.cornell.edu/academics/colleges.cfm"
+        },
+        {
+          "canonical": "Cornell Tech",
+          "aliases": [
+            "Cornell Tech NYC",
+            "Roosevelt Island campus",
+            "Cornell Tech Campus"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://www.cornell.edu/academics/colleges.cfm"
+        },
+        {
+          "canonical": "Weill Cornell Medicine",
+          "aliases": [
+            "WCM",
+            "Cornell Medical College",
+            "Weill Medical College",
+            "Cornell Med School",
+            "Medical College",
+            "Med School",
+            "Weill Cornell",
+            "Weill Cornell Medical College"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://www.cornell.edu/academics/colleges.cfm"
+        },
+        {
+          "canonical": "Weill Cornell Graduate School of Medical Sciences",
+          "aliases": [
+            "WCGS",
+            "WCGSMS",
+            "Weill Cornell Graduate School",
+            "Graduate School of Medical Sciences"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.cornell.edu/academics/colleges.cfm"
+        },
+        {
+          "canonical": "Weill Cornell Medicine-Qatar",
+          "aliases": [
+            "WCM-Q",
+            "WCMQ",
+            "Weill Cornell Qatar",
+            "Weill Cornell Medicine Qatar",
+            "Cornell Qatar",
+            "Cornell in Qatar"
+          ],
+          "tier": "CORNELLIAN",
+          "status": "open",
+          "source": "https://www.cornell.edu/academics/colleges.cfm"
+        },
+        {
+          "canonical": "School of Continuing Education and Summer Sessions",
+          "aliases": [
+            "Summer Sessions",
+            "Continuing Education",
+            "Cornell Summer Sessions",
+            "SCE",
+            "Cornell Summer School"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.cornell.edu/academics/colleges.cfm",
+          "note": "Listed on cornell.edu as Continuing Education; not a degree-granting college."
+        }
+      ],
+      "notes": "Built from the official cornell.edu Colleges and Schools page (12 undergraduate units, 9 graduate/professional units, SC Johnson listed in both). Dyson appears twice on the page; entered once. Renamed schools (Bowers CIS, Hotel School, Johnson School, Engineering) kept as aliases of current names."
+    },
+    {
+      "id": "engquad",
+      "text": "Name a building on the Engineering Quad",
+      "answers": [
+        {
+          "canonical": "Duffield Hall",
+          "aliases": [
+            "Duffield",
+            "Duff"
+          ],
+          "tier": "FRESHMAN",
+          "status": "open",
+          "kind": "building",
+          "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_buildings"
+        },
+        {
+          "canonical": "Upson Hall",
+          "aliases": [
+            "Upson"
+          ],
+          "tier": "FRESHMAN",
+          "status": "open",
+          "kind": "building",
+          "note": "Renovated 2016-2017.",
+          "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_buildings"
+        },
+        {
+          "canonical": "Phillips Hall",
+          "aliases": [
+            "Phillips"
+          ],
+          "tier": "FRESHMAN",
+          "status": "open",
+          "kind": "building",
+          "note": "Electrical and Computer Engineering. One search source mentions a 2026 expansion linked to Duffield, unconfirmed; building still stands.",
+          "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_buildings"
+        },
+        {
+          "canonical": "Rhodes Hall",
+          "aliases": [
+            "Rhodes",
+            "Frank H.T. Rhodes Hall",
+            "Frank Rhodes Hall"
+          ],
+          "tier": "FRESHMAN",
+          "status": "open",
+          "kind": "building",
+          "note": "Not labeled on the Wikipedia quad table; listed by other sources as adjacent to Upson.",
+          "source": "https://en.wikipedia.org/wiki/Cornell_University_College_of_Engineering"
+        },
+        {
+          "canonical": "Gates Hall",
+          "aliases": [
+            "Gates",
+            "Bill and Melinda Gates Hall",
+            "Bill & Melinda Gates Hall",
+            "CIS"
+          ],
+          "tier": "FRESHMAN",
+          "status": "open",
+          "kind": "building",
+          "note": "Computing and Information Science, adjacent to the quad (accepted).",
+          "source": "https://en.wikipedia.org/wiki/Cornell_University_College_of_Engineering"
+        },
+        {
+          "canonical": "Carpenter Hall",
+          "aliases": [
+            "Carpenter"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "kind": "building",
+          "note": "Built 1956, 313 Campus Road, engineering library; no demolition found.",
+          "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_buildings"
+        },
+        {
+          "canonical": "Hollister Hall",
+          "aliases": [
+            "Hollister"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "kind": "building",
+          "note": "Civil and Environmental Engineering.",
+          "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_buildings"
+        },
+        {
+          "canonical": "Kimball Hall",
+          "aliases": [
+            "Kimball"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "kind": "building",
+          "note": "Eastern pavilion of Thurston Hall.",
+          "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_buildings"
+        },
+        {
+          "canonical": "Tang Hall",
+          "aliases": [
+            "Tang",
+            "Martin Y. and Margaret Lee Tang Hall",
+            "Thurston Hall",
+            "Thurston"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "kind": "building",
+          "note": "Thurston Hall was expanded and renamed Tang Hall (dedicated Sept 2024). Old name accepted.",
+          "source": "https://news.cornell.edu/node/324674"
+        },
+        {
+          "canonical": "Bard Hall",
+          "aliases": [
+            "Bard"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "kind": "building",
+          "note": "Built 1963; materials science.",
+          "source": "https://ithacating.com/category/cornell/page/35/"
+        },
+        {
+          "canonical": "Grumman Hall",
+          "aliases": [
+            "Grumman"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "kind": "building",
+          "note": "Built 1957, aerospace engineering.",
+          "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_buildings"
+        },
+        {
+          "canonical": "Snee Hall",
+          "aliases": [
+            "Snee"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "kind": "building",
+          "note": "Geological sciences, next to Bard and Hollister; listed on the quad by one source.",
+          "source": "https://en.wikipedia.org/wiki/Cornell_University_College_of_Engineering"
+        },
+        {
+          "canonical": "Ward Lab",
+          "aliases": [
+            "Ward Laboratory",
+            "Ward Hall",
+            "Ward Center"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "kind": "building",
+          "note": "153 Hollister Drive, built 1963.",
+          "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_buildings"
+        },
+        {
+          "canonical": "Bowers CIS Building",
+          "aliases": [
+            "Bowers",
+            "Bowers CIS",
+            "Bowers Building",
+            "Bowers College of Computing and Information Science",
+            "CIS Building"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "kind": "building",
+          "note": "Opened August 2025 at 127 Hoy Road, south of Gates Hall; dedicated Oct 24, 2025.",
+          "source": "https://bowers.cornell.edu/statistics-data-science-timeline"
+        },
+        {
+          "canonical": "Olin Hall",
+          "aliases": [
+            "Olin"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "kind": "building",
+          "note": "Chemical engineering building on the Engineering Quad.",
+          "source": "https://en.wikipedia.org/wiki/Cornell_University_College_of_Engineering"
+        }
+      ],
+      "notes": "No Engineering Quad building found demolished. Weill excluded (Ag Quad)."
+    },
+    {
+      "id": "majors",
+      "text": "Name a Cornell undergraduate major",
+      "answers": [
+        {
+          "canonical": "Computer Science",
+          "aliases": [
+            "CS",
+            "Comp Sci",
+            "CompSci",
+            "Computer Sci"
+          ],
+          "tier": "FRESHMAN",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Biological Sciences",
+          "aliases": [
+            "Biology",
+            "Bio",
+            "BioSci",
+            "Bio Sci",
+            "Biological Science"
+          ],
+          "tier": "FRESHMAN",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Economics",
+          "aliases": [
+            "Econ"
+          ],
+          "tier": "FRESHMAN",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Government",
+          "aliases": [
+            "Govt",
+            "Gov",
+            "Poli Sci",
+            "PoliSci",
+            "Political Science"
+          ],
+          "tier": "FRESHMAN",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Hotel Administration",
+          "aliases": [
+            "Hotel",
+            "Hotelie",
+            "SHA",
+            "Hotel Admin",
+            "Hotel Management"
+          ],
+          "tier": "FRESHMAN",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Applied Economics and Management",
+          "aliases": [
+            "AEM",
+            "Applied Econ",
+            "Applied Econ and Management"
+          ],
+          "tier": "FRESHMAN",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Psychology",
+          "aliases": [
+            "Psych"
+          ],
+          "tier": "FRESHMAN",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Mechanical Engineering",
+          "aliases": [
+            "MechE",
+            "MAE",
+            "Mech E",
+            "ME"
+          ],
+          "tier": "FRESHMAN",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Industrial and Labor Relations",
+          "aliases": [
+            "ILR",
+            "Labor Relations",
+            "Industrial Labor Relations"
+          ],
+          "tier": "FRESHMAN",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Information Science",
+          "aliases": [
+            "Info Sci",
+            "INFO",
+            "InfoSci",
+            "IS"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Operations Research and Engineering",
+          "aliases": [
+            "ORIE",
+            "Operations Research",
+            "OR",
+            "ORE"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Electrical and Computer Engineering",
+          "aliases": [
+            "ECE",
+            "Electrical Engineering",
+            "EE",
+            "Computer Engineering"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Chemical Engineering",
+          "aliases": [
+            "ChemE",
+            "Chem E",
+            "CHEME"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Civil Engineering",
+          "aliases": [
+            "CivE",
+            "Civil Eng",
+            "Civil"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Biomedical Engineering",
+          "aliases": [
+            "BME",
+            "BioMedE",
+            "Biomed"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Biological Engineering",
+          "aliases": [
+            "BEE",
+            "BioE",
+            "Bio Engineering",
+            "Biological Eng"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Environmental Engineering",
+          "aliases": [
+            "EnvE",
+            "Environmental Eng",
+            "Enviro Engineering"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Engineering Physics",
+          "aliases": [
+            "Eng Phys",
+            "EP",
+            "Engineering Phys"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Materials Science and Engineering",
+          "aliases": [
+            "MSE",
+            "Materials Science",
+            "MatSci",
+            "Materials Engineering"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Mathematics",
+          "aliases": [
+            "Math"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Statistical Science",
+          "aliases": [
+            "Stats",
+            "Statistics",
+            "Stat Sci",
+            "Statistical Sci"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Statistics and Biometry",
+          "aliases": [
+            "Biometry",
+            "Biostatistics",
+            "Stats and Biometry"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Physics",
+          "aliases": [
+            "Phys"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Chemistry",
+          "aliases": [
+            "Chem"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Astronomy",
+          "aliases": [
+            "Astro"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Atmospheric Science",
+          "aliases": [
+            "Atmospheric Sciences",
+            "Atmos Sci",
+            "Meteorology",
+            "Atmospheric"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Earth and Climate Sciences",
+          "aliases": [
+            "Geology",
+            "Earth Sciences",
+            "EAS",
+            "Earth Science",
+            "Climate Sciences"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Environment & Sustainability",
+          "aliases": [
+            "Environment and Sustainability",
+            "Env Sci",
+            "Environmental Science",
+            "ENVS",
+            "Sustainability",
+            "Environmental Studies"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Global Development",
+          "aliases": [
+            "Global Dev",
+            "Development Sociology"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Global and Public Health Sciences",
+          "aliases": [
+            "Public Health",
+            "Global Health",
+            "GPHS",
+            "Global and Public Health"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Health Care Policy",
+          "aliases": [
+            "Healthcare Policy",
+            "Health Policy",
+            "Health Care"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Public Policy",
+          "aliases": [
+            "Policy",
+            "PPol",
+            "Public Pol"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Human Development",
+          "aliases": [
+            "HD",
+            "Human Dev",
+            "Human Development Studies"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Human Biology, Health, and Society",
+          "aliases": [
+            "HBHS",
+            "Human Biology",
+            "Human Bio"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Nutritional Sciences",
+          "aliases": [
+            "Nutrition",
+            "Nutri Sci",
+            "Nutritional Science",
+            "Nutrition Science"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Biology & Society",
+          "aliases": [
+            "Biology and Society",
+            "BioSoc",
+            "Bio and Society",
+            "BSOC"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Animal Science",
+          "aliases": [
+            "Animal Sci",
+            "ANSC",
+            "Pre-Vet Animal Science"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Plant Sciences",
+          "aliases": [
+            "Plant Science",
+            "Plant Sci",
+            "Horticulture"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Agricultural Sciences",
+          "aliases": [
+            "Ag Sciences",
+            "Agricultural Science",
+            "Ag Science",
+            "Agriculture"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Food Science",
+          "aliases": [
+            "Food Sci",
+            "Food Science and Technology"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Entomology",
+          "aliases": [
+            "Bugs",
+            "Entomology Major"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Viticulture and Enology",
+          "aliases": [
+            "Viticulture",
+            "Enology",
+            "Wine Science",
+            "Wine Major",
+            "Vit and Enology"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Fiber Science",
+          "aliases": [
+            "Fiber",
+            "Textile Science",
+            "Fibre Science"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Fashion Design",
+          "aliases": [
+            "Fashion",
+            "Fashion Design Major"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Fashion Design Management",
+          "aliases": [
+            "Fashion Management",
+            "FDM",
+            "Fashion Design and Management"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Design and Environmental Analysis",
+          "aliases": [
+            "DEA",
+            "Design Environmental Analysis",
+            "Environmental Analysis"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Architecture",
+          "aliases": [
+            "Arch",
+            "B.Arch",
+            "Architecture Major"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Landscape Architecture",
+          "aliases": [
+            "Landscape Arch",
+            "LA",
+            "Landscape"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Urban and Regional Studies",
+          "aliases": [
+            "URS",
+            "Urban Studies",
+            "Urban and Regional",
+            "City and Regional Planning"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Fine Arts",
+          "aliases": [
+            "Art",
+            "Studio Art",
+            "Fine Art"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "History of Art",
+          "aliases": [
+            "Art History",
+            "HistArt",
+            "HOA"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Performing and Media Arts",
+          "aliases": [
+            "PMA",
+            "Theater",
+            "Theatre",
+            "Film",
+            "Performing Arts"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Music",
+          "aliases": [
+            "Music Major"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "English",
+          "aliases": [
+            "Eng Lit",
+            "English Literature"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "History",
+          "aliases": [
+            "Hist"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Philosophy",
+          "aliases": [
+            "Phil",
+            "Philo"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Sociology",
+          "aliases": [
+            "Soc"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Anthropology",
+          "aliases": [
+            "Anthro"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Communication",
+          "aliases": [
+            "Comm",
+            "COMM",
+            "Communications"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Cognitive Science",
+          "aliases": [
+            "CogSci",
+            "Cog Sci",
+            "Cognitive Sci"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Linguistics",
+          "aliases": [
+            "Ling"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Classics",
+          "aliases": [
+            "Classical Studies",
+            "Latin",
+            "Ancient Greek"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Archaeology",
+          "aliases": [
+            "Archeology",
+            "Arch Major"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Africana Studies",
+          "aliases": [
+            "Africana",
+            "Africana Studies and Research"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "American Studies",
+          "aliases": [
+            "Am Studies",
+            "AmStudies"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Asian Studies",
+          "aliases": [
+            "Asian Stud",
+            "East Asian Studies"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "China and Asia-Pacific Studies",
+          "aliases": [
+            "CAPS",
+            "China Asia-Pacific",
+            "China and Asia Pacific Studies"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Near Eastern Studies",
+          "aliases": [
+            "NES",
+            "Near East"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Comparative Literature",
+          "aliases": [
+            "Comp Lit",
+            "CompLit",
+            "CL"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Feminist, Gender, and Sexuality Studies",
+          "aliases": [
+            "FGSS",
+            "Gender Studies",
+            "Feminist Gender and Sexuality Studies",
+            "Women's Studies"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Jewish Studies",
+          "aliases": [
+            "Judaic Studies"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Latina/o Studies",
+          "aliases": [
+            "Latino Studies",
+            "Latinx Studies",
+            "Latina Latino Studies",
+            "Latin American Studies"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Religious Studies",
+          "aliases": [
+            "Religion",
+            "Religious Stud"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Science, Technology, and Society",
+          "aliases": [
+            "STS",
+            "Science Technology and Society"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "French",
+          "aliases": [
+            "French Major"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "German Studies",
+          "aliases": [
+            "German"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Italian",
+          "aliases": [
+            "Italian Studies"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Spanish",
+          "aliases": [
+            "Spanish Major"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "College Scholar",
+          "aliases": [
+            "College Scholar Program"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Independent Major",
+          "aliases": [
+            "Independent Major (Engineering)",
+            "Independent"
+          ],
+          "tier": "CORNELLIAN",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        },
+        {
+          "canonical": "Information Science, Systems, and Technology",
+          "aliases": [
+            "ISST",
+            "Info Sci Systems and Technology",
+            "Information Systems"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://admissions.cornell.edu/academics/majors"
+        }
+      ],
+      "notes": "Built from the official Cornell Admissions majors page (81 listings). Duplicates by college merged: Computer Science, Biological Sciences, Economics, Mathematics etc are single entries. Aliases checked for collisions programmatically. Combined with all 81 listed majors, none dropped. Note: Biology & Society and Biological Sciences are separate majors; 'Biology' maps only to Biological Sciences."
+    },
+    {
+      "id": "sports",
+      "text": "Name a Cornell varsity sport",
+      "answers": [
+        {
+          "canonical": "Ice Hockey",
+          "aliases": [
+            "Hockey",
+            "Mens Hockey",
+            "Womens Hockey"
+          ],
+          "tier": "FRESHMAN",
+          "status": "open",
+          "source": "https://cornellbigred.com/sports/mens-ice-hockey",
+          "note": "Men's and women's teams."
+        },
+        {
+          "canonical": "Football",
+          "aliases": [
+            "Big Red Football"
+          ],
+          "tier": "FRESHMAN",
+          "status": "open",
+          "source": "https://cornellbigred.com/sports/football"
+        },
+        {
+          "canonical": "Lacrosse",
+          "aliases": [
+            "Lax",
+            "Mens Lacrosse",
+            "Womens Lacrosse"
+          ],
+          "tier": "FRESHMAN",
+          "status": "open",
+          "source": "https://cornellbigred.com/sports/mens-lacrosse"
+        },
+        {
+          "canonical": "Basketball",
+          "aliases": [
+            "Hoops",
+            "Mens Basketball",
+            "Womens Basketball"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://cornellbigred.com/sports/mens-basketball"
+        },
+        {
+          "canonical": "Soccer",
+          "aliases": [
+            "Mens Soccer",
+            "Womens Soccer"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://cornellbigred.com/sports/mens-soccer"
+        },
+        {
+          "canonical": "Wrestling",
+          "aliases": [
+            "Wrestle"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://cornellbigred.com/sports/wrestling"
+        },
+        {
+          "canonical": "Rowing",
+          "aliases": [
+            "Crew",
+            "Heavyweight Rowing",
+            "Lightweight Rowing",
+            "Womens Rowing"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://cornellbigred.com/sports/rowing",
+          "note": "Heavyweight, lightweight (men) and women's programs."
+        },
+        {
+          "canonical": "Baseball",
+          "aliases": [],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://cornellbigred.com/sports/baseball"
+        },
+        {
+          "canonical": "Swimming and Diving",
+          "aliases": [
+            "Swimming",
+            "Swim",
+            "Diving",
+            "Swim and Dive",
+            "Swimming & Diving"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://cornellbigred.com/sports/mens-swimming-and-diving"
+        },
+        {
+          "canonical": "Track and Field",
+          "aliases": [
+            "Track",
+            "Track & Field",
+            "Indoor Track",
+            "Outdoor Track"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://cornellbigred.com/sports/mens-track-and-field"
+        },
+        {
+          "canonical": "Cross Country",
+          "aliases": [
+            "XC"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://cornellbigred.com/sports/mens-cross-country"
+        },
+        {
+          "canonical": "Tennis",
+          "aliases": [],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://cornellbigred.com/sports/mens-tennis"
+        },
+        {
+          "canonical": "Field Hockey",
+          "aliases": [],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://cornellbigred.com/sports/field-hockey"
+        },
+        {
+          "canonical": "Softball",
+          "aliases": [],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://cornellbigred.com/sports/softball"
+        },
+        {
+          "canonical": "Volleyball",
+          "aliases": [
+            "Vball"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://cornellbigred.com/sports/womens-volleyball",
+          "note": "Women's only."
+        },
+        {
+          "canonical": "Golf",
+          "aliases": [],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://cornellbigred.com/sports/mens-golf",
+          "note": "Men's only on the site menu."
+        },
+        {
+          "canonical": "Sprint Football",
+          "aliases": [
+            "Lightweight Football"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://cornellbigred.com/sports/sprint-football"
+        },
+        {
+          "canonical": "Squash",
+          "aliases": [],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://cornellbigred.com/sports/mens-squash"
+        },
+        {
+          "canonical": "Fencing",
+          "aliases": [],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://cornellbigred.com/sports/fencing"
+        },
+        {
+          "canonical": "Gymnastics",
+          "aliases": [
+            "Gym"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://cornellbigred.com/sports/womens-gymnastics"
+        },
+        {
+          "canonical": "Sailing",
+          "aliases": [],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://cornellbigred.com/sports/womens-sailing"
+        },
+        {
+          "canonical": "Equestrian",
+          "aliases": [
+            "Horse Riding",
+            "Horseback Riding"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://cornellbigred.com/sports/equestrian"
+        },
+        {
+          "canonical": "Polo",
+          "aliases": [
+            "Mens Polo",
+            "Womens Polo"
+          ],
+          "tier": "CORNELLIAN",
+          "status": "open",
+          "source": "https://cornellbigred.com/sports/mens-polo",
+          "note": "Separate varsity program (men's and women's)."
+        }
+      ],
+      "notes": "Source: cornellbigred.com main navigation, fetched Nov 2026. One entry per sport. Closed sports not included (no source found)."
+    },
+    {
+      "id": "towns",
+      "text": "Name an Ithaca neighborhood or nearby town",
+      "answers": [
+        {
+          "canonical": "Collegetown",
+          "aliases": [
+            "College Town",
+            "Ctown",
+            "C-town"
+          ],
+          "tier": "FRESHMAN",
+          "status": "open",
+          "source": "https://scl.cornell.edu/residential-life/housing/campus-living/housing-search-process/ithaca-neighborhoods"
+        },
+        {
+          "canonical": "Downtown Ithaca",
+          "aliases": [
+            "Downtown",
+            "The Commons",
+            "Ithaca Commons",
+            "Commons"
+          ],
+          "tier": "FRESHMAN",
+          "status": "open",
+          "source": "https://www.ithaca.com/special_sections/newcomers_guide/ithaca-s-neighborhoods-have-subtly-distinctive-personalities/article_7186dd20-23c0-11ed-a9b6-1798d19eb7a1.html"
+        },
+        {
+          "canonical": "Cayuga Heights",
+          "aliases": [
+            "Village of Cayuga Heights"
+          ],
+          "tier": "FRESHMAN",
+          "status": "open",
+          "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+        },
+        {
+          "canonical": "Fall Creek",
+          "aliases": [],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://scl.cornell.edu/residential-life/housing/campus-living/housing-search-process/ithaca-neighborhoods"
+        },
+        {
+          "canonical": "Belle Sherman",
+          "aliases": [],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://scl.cornell.edu/residential-life/housing/campus-living/housing-search-process/ithaca-neighborhoods"
+        },
+        {
+          "canonical": "Cornell Heights",
+          "aliases": [],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://scl.cornell.edu/residential-life/housing/campus-living/housing-search-process/ithaca-neighborhoods"
+        },
+        {
+          "canonical": "South Hill",
+          "aliases": [],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+        },
+        {
+          "canonical": "East Hill",
+          "aliases": [],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://www.ithaca.com/special_sections/newcomers_guide/ithaca-s-neighborhoods-have-subtly-distinctive-personalities/article_7186dd20-23c0-11ed-a9b6-1798d19eb7a1.html"
+        },
+        {
+          "canonical": "West Hill",
+          "aliases": [],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://www.ithaca.com/special_sections/newcomers_guide/ithaca-s-neighborhoods-have-subtly-distinctive-personalities/article_7186dd20-23c0-11ed-a9b6-1798d19eb7a1.html"
+        },
+        {
+          "canonical": "Northside",
+          "aliases": [
+            "North Side"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://www.ithaca.com/special_sections/newcomers_guide/ithaca-s-neighborhoods-have-subtly-distinctive-personalities/article_7186dd20-23c0-11ed-a9b6-1798d19eb7a1.html"
+        },
+        {
+          "canonical": "Lansing",
+          "aliases": [
+            "Town of Lansing",
+            "Village of Lansing"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+        },
+        {
+          "canonical": "Trumansburg",
+          "aliases": [
+            "Tburg",
+            "T-burg"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+        },
+        {
+          "canonical": "Dryden",
+          "aliases": [
+            "Town of Dryden",
+            "Village of Dryden"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+        },
+        {
+          "canonical": "Forest Home",
+          "aliases": [],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+        },
+        {
+          "canonical": "Southside",
+          "aliases": [
+            "South Side"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://www.ithaca.com/special_sections/newcomers_guide/ithaca-s-neighborhoods-have-subtly-distinctive-personalities/article_7186dd20-23c0-11ed-a9b6-1798d19eb7a1.html"
+        },
+        {
+          "canonical": "Washington Park",
+          "aliases": [],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://www.ithaca.com/special_sections/newcomers_guide/ithaca-s-neighborhoods-have-subtly-distinctive-personalities/article_7186dd20-23c0-11ed-a9b6-1798d19eb7a1.html"
+        },
+        {
+          "canonical": "Varna",
+          "aliases": [],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+        },
+        {
+          "canonical": "Groton",
+          "aliases": [],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+        },
+        {
+          "canonical": "Freeville",
+          "aliases": [],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+        },
+        {
+          "canonical": "Newfield",
+          "aliases": [],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+        },
+        {
+          "canonical": "Enfield",
+          "aliases": [],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+        },
+        {
+          "canonical": "Danby",
+          "aliases": [],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+        },
+        {
+          "canonical": "Ulysses",
+          "aliases": [],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+        },
+        {
+          "canonical": "Ellis Hollow",
+          "aliases": [],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+        },
+        {
+          "canonical": "Etna",
+          "aliases": [],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+        },
+        {
+          "canonical": "South Lansing",
+          "aliases": [],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+        },
+        {
+          "canonical": "Caroline",
+          "aliases": [],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+        },
+        {
+          "canonical": "Brooktondale",
+          "aliases": [],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+        },
+        {
+          "canonical": "Slaterville Springs",
+          "aliases": [
+            "Slaterville"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+        },
+        {
+          "canonical": "Jacksonville",
+          "aliases": [],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+        },
+        {
+          "canonical": "McLean",
+          "aliases": [],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+        },
+        {
+          "canonical": "West Danby",
+          "aliases": [],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+        },
+        {
+          "canonical": "Enfield Center",
+          "aliases": [],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+        },
+        {
+          "canonical": "East Ithaca",
+          "aliases": [],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+        },
+        {
+          "canonical": "Northeast Ithaca",
+          "aliases": [],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+        },
+        {
+          "canonical": "Podunk",
+          "aliases": [],
+          "tier": "CORNELLIAN",
+          "status": "open",
+          "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+        },
+        {
+          "canonical": "Trumbulls Corners",
+          "aliases": [
+            "Trumbull's Corners"
+          ],
+          "tier": "CORNELLIAN",
+          "status": "open",
+          "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+        },
+        {
+          "canonical": "Ithaca",
+          "aliases": [
+            "City of Ithaca",
+            "Town of Ithaca"
+          ],
+          "tier": "BEARLY",
+          "status": "open",
+          "note": "Cheeky: the city itself. Allowed, scores low.",
+          "source": "https://en.wikipedia.org/wiki/Tompkins_County,_New_York"
+        }
+      ],
+      "notes": "Towns, villages, and hamlets from the Tompkins County communities list; city neighborhoods from Cornell housing and Ithaca.com neighborhood guides. Geography, so statuses are stable."
+    },
+    {
+      "id": "venues",
+      "text": "Name a Cornell athletic venue or gym",
+      "answers": [
+        {
+          "canonical": "Schoellkopf Field",
+          "aliases": [
+            "Schoellkopf",
+            "Schoelly",
+            "Schoellkopf Stadium"
+          ],
+          "tier": "FRESHMAN",
+          "status": "open",
+          "source": "https://cornellbigred.com/facilities/schoellkopf-field/18"
+        },
+        {
+          "canonical": "Lynah Rink",
+          "aliases": [
+            "Lynah"
+          ],
+          "tier": "FRESHMAN",
+          "status": "open",
+          "source": "https://cornellbigred.com/facilities/lynah-rink/9"
+        },
+        {
+          "canonical": "Barton Hall",
+          "aliases": [
+            "Barton"
+          ],
+          "tier": "FRESHMAN",
+          "status": "open",
+          "source": "https://cornellbigred.com/facilities/barton-hall/2"
+        },
+        {
+          "canonical": "Helen Newman Hall",
+          "aliases": [
+            "Helen Newman",
+            "HN",
+            "Helen Newman Fitness Center"
+          ],
+          "tier": "FRESHMAN",
+          "status": "open",
+          "source": "https://cornellbigred.com/facilities/helen-newman-hall/70"
+        },
+        {
+          "canonical": "Teagle Hall",
+          "aliases": [
+            "Teagle",
+            "Teagle Gymnasium",
+            "Teagle Gym",
+            "Teagle Downstairs",
+            "Teagle Upstairs"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://cornellbigred.com/facilities/teagle-hall/75"
+        },
+        {
+          "canonical": "Noyes Community Recreation Center",
+          "aliases": [
+            "Noyes",
+            "Noyes Rec Center",
+            "Noyes Fitness Center",
+            "Noyes Gym"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://cornellbigred.com/facilities/noyes-community-recreation-center/72"
+        },
+        {
+          "canonical": "Appel Commons",
+          "aliases": [
+            "Appel",
+            "Appel Fitness Center"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://scl.cornell.edu/recreation/fitness-centers",
+          "note": "Appel Fitness Center listed as a class location on Cornell Fitness Centers page."
+        },
+        {
+          "canonical": "Toni Morrison Fitness Center",
+          "aliases": [
+            "Toni Morrison",
+            "Toni Morrison Gym",
+            "Toni Mo"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://scl.cornell.edu/recreation/facility/toni-morrison-fitness-center",
+          "note": "Reopened for academic year Oct 4, 2025; basement of Toni Morrison Hall."
+        },
+        {
+          "canonical": "Newman Arena",
+          "aliases": [
+            "Bartels Hall",
+            "Bartels",
+            "Newman Arena at Bartels Hall"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "source": "https://cornellbigred.com/facilities/newman-arena-at-bartels-hall/12",
+          "note": "Arena inside Bartels Hall (also listed as facility 69)."
+        },
+        {
+          "canonical": "Teagle Pool",
+          "aliases": [
+            "Teagle Natatorium"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://cornellbigred.com/facilities/teagle-pool/20"
+        },
+        {
+          "canonical": "Booth Field",
+          "aliases": [
+            "Booth"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://cornellbigred.com/facilities/booth-field/2132",
+          "note": "Baseball home since April 2023."
+        },
+        {
+          "canonical": "Hoy Field",
+          "aliases": [
+            "Hoy"
+          ],
+          "tier": "GRIZZLY",
+          "status": "closed",
+          "source": "https://cornellbigred.com/facilities/booth-field/2132",
+          "note": "Former baseball home; team moved to Booth Field mid-2023 season (Hoy opened about 1922)."
+        },
+        {
+          "canonical": "Berman Field",
+          "aliases": [
+            "Berman"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://cornellbigred.com/facilities/berman-field/4"
+        },
+        {
+          "canonical": "Kane Sports Complex",
+          "aliases": [
+            "Kane",
+            "Kane Complex",
+            "Simon Track",
+            "William E. Simon Track",
+            "Kroch Throwing Fields"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://cornellbigred.com/facilities/kane-sports-complex/16"
+        },
+        {
+          "canonical": "Lindseth Climbing Center",
+          "aliases": [
+            "Lindseth",
+            "Climbing Wall",
+            "Lindseth Climbing Wall"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://cornellbigred.com/facilities/lindseth-climbing-center/71"
+        },
+        {
+          "canonical": "Friedman Wrestling Center",
+          "aliases": [
+            "Friedman Wrestling"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://cornellbigred.com/facilities/friedman-wrestling-center/8"
+        },
+        {
+          "canonical": "Friedman Strength and Conditioning Center",
+          "aliases": [
+            "Friedman Strength",
+            "Friedman Center",
+            "Friedman"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://cornellbigred.com/facilities/friedman-strength-conditioning-center/68"
+        },
+        {
+          "canonical": "Belkin Squash Courts",
+          "aliases": [
+            "Belkin",
+            "Belkin Squash"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://cornellbigred.com/facilities/belkin-squash-courts/3"
+        },
+        {
+          "canonical": "Reis Tennis Center",
+          "aliases": [
+            "Reis"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://cornellbigred.com/facilities/reis-tennis-center/15"
+        },
+        {
+          "canonical": "Cornell Rowing Center",
+          "aliases": [
+            "Rowing Center",
+            "Boathouse"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://cornellbigred.com/facilities/cornell-rowing-center/6"
+        },
+        {
+          "canonical": "Oxley Equestrian Center",
+          "aliases": [
+            "Oxley",
+            "Oxley Polo Arena",
+            "Cornell Polo Arena"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://cornellbigred.com/facilities/oxley-equestrian-center/14"
+        },
+        {
+          "canonical": "Niemand-Robison Softball Field",
+          "aliases": [
+            "Niemand-Robison",
+            "Niemand Robison",
+            "Softball Field"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://cornellbigred.com/facilities/niemand-robison-softball-field/13"
+        },
+        {
+          "canonical": "Robert Trent Jones Golf Course",
+          "aliases": [
+            "RTJ",
+            "Robert Trent Jones",
+            "Cornell Golf Course",
+            "Trent Jones"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://cornellbigred.com/facilities/robert-trent-jones-golf-course/17"
+        },
+        {
+          "canonical": "Moakley Course",
+          "aliases": [
+            "Moakley",
+            "Moakley Golf Course"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://cornellbigred.com/facilities/moakley-course/11"
+        },
+        {
+          "canonical": "Merrill Family Sailing Center",
+          "aliases": [
+            "Sailing Center",
+            "Merrill Sailing Center"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://cornellbigred.com/facilities/merrill-family-sailing-center/52"
+        },
+        {
+          "canonical": "Cornell Field Hockey Complex",
+          "aliases": [
+            "Field Hockey Complex",
+            "Field Hockey Field"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://cornellbigred.com/facilities/cornell-field-hockey-complex/2154"
+        },
+        {
+          "canonical": "Ramin Multipurpose Room",
+          "aliases": [
+            "Ramin Room",
+            "Ramin"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://cornellbigred.com/facilities/ramin-multipurpose-room/73"
+        },
+        {
+          "canonical": "McGovern Fields",
+          "aliases": [
+            "McGovern"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://cornellbigred.com/facilities/mcgovern-fields/36"
+        },
+        {
+          "canonical": "Robison Alumni Fields",
+          "aliases": [
+            "Robison Fields",
+            "Robison Alumni Field"
+          ],
+          "tier": "CORNELLIAN",
+          "status": "open",
+          "source": "https://cornellbigred.com/facilities/robison-alumni-fields/74"
+        },
+        {
+          "canonical": "Stifel Fencing Salle",
+          "aliases": [
+            "Stifel",
+            "Fencing Salle"
+          ],
+          "tier": "CORNELLIAN",
+          "status": "open",
+          "source": "https://cornellbigred.com/facilities/stifel-fencing-salle/1"
+        },
+        {
+          "canonical": "Meinig Fieldhouse",
+          "aliases": [
+            "Meinig",
+            "Meinig Field House"
+          ],
+          "tier": "GRIZZLY",
+          "status": "unsure",
+          "source": "https://cornellbigred.com/facilities/meinig-fieldhouse/2147",
+          "note": "Indoor facility, broke ground Nov 2024; still under construction per official page, opening date not given."
+        }
+      ],
+      "notes": "Source: cornellbigred.com facilities list (30 facilities) and scl.cornell.edu fitness centers. Nov 2026."
     }
   ],
   "replacement_prompts": [

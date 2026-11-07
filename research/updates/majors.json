@@ -1,0 +1,881 @@
+{
+ "id": "majors",
+ "text": "Name a Cornell undergraduate major",
+ "answers": [
+  {
+   "canonical": "Computer Science",
+   "aliases": [
+    "CS",
+    "Comp Sci",
+    "CompSci",
+    "Computer Sci"
+   ],
+   "tier": "FRESHMAN",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Biological Sciences",
+   "aliases": [
+    "Biology",
+    "Bio",
+    "BioSci",
+    "Bio Sci",
+    "Biological Science"
+   ],
+   "tier": "FRESHMAN",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Economics",
+   "aliases": [
+    "Econ"
+   ],
+   "tier": "FRESHMAN",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Government",
+   "aliases": [
+    "Govt",
+    "Gov",
+    "Poli Sci",
+    "PoliSci",
+    "Political Science"
+   ],
+   "tier": "FRESHMAN",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Hotel Administration",
+   "aliases": [
+    "Hotel",
+    "Hotelie",
+    "SHA",
+    "Hotel Admin",
+    "Hotel Management"
+   ],
+   "tier": "FRESHMAN",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Applied Economics and Management",
+   "aliases": [
+    "AEM",
+    "Applied Econ",
+    "Applied Econ and Management"
+   ],
+   "tier": "FRESHMAN",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Psychology",
+   "aliases": [
+    "Psych"
+   ],
+   "tier": "FRESHMAN",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Mechanical Engineering",
+   "aliases": [
+    "MechE",
+    "MAE",
+    "Mech E",
+    "ME"
+   ],
+   "tier": "FRESHMAN",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Industrial and Labor Relations",
+   "aliases": [
+    "ILR",
+    "Labor Relations",
+    "Industrial Labor Relations"
+   ],
+   "tier": "FRESHMAN",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Information Science",
+   "aliases": [
+    "Info Sci",
+    "INFO",
+    "InfoSci",
+    "IS"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Operations Research and Engineering",
+   "aliases": [
+    "ORIE",
+    "Operations Research",
+    "OR",
+    "ORE"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Electrical and Computer Engineering",
+   "aliases": [
+    "ECE",
+    "Electrical Engineering",
+    "EE",
+    "Computer Engineering"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Chemical Engineering",
+   "aliases": [
+    "ChemE",
+    "Chem E",
+    "CHEME"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Civil Engineering",
+   "aliases": [
+    "CivE",
+    "Civil Eng",
+    "Civil"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Biomedical Engineering",
+   "aliases": [
+    "BME",
+    "BioMedE",
+    "Biomed"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Biological Engineering",
+   "aliases": [
+    "BEE",
+    "BioE",
+    "Bio Engineering",
+    "Biological Eng"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Environmental Engineering",
+   "aliases": [
+    "EnvE",
+    "Environmental Eng",
+    "Enviro Engineering"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Engineering Physics",
+   "aliases": [
+    "Eng Phys",
+    "EP",
+    "Engineering Phys"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Materials Science and Engineering",
+   "aliases": [
+    "MSE",
+    "Materials Science",
+    "MatSci",
+    "Materials Engineering"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Mathematics",
+   "aliases": [
+    "Math"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Statistical Science",
+   "aliases": [
+    "Stats",
+    "Statistics",
+    "Stat Sci",
+    "Statistical Sci"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Statistics and Biometry",
+   "aliases": [
+    "Biometry",
+    "Biostatistics",
+    "Stats and Biometry"
+   ],
+   "tier": "TOUCHDOWN",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Physics",
+   "aliases": [
+    "Phys"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Chemistry",
+   "aliases": [
+    "Chem"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Astronomy",
+   "aliases": [
+    "Astro"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Atmospheric Science",
+   "aliases": [
+    "Atmospheric Sciences",
+    "Atmos Sci",
+    "Meteorology",
+    "Atmospheric"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Earth and Climate Sciences",
+   "aliases": [
+    "Geology",
+    "Earth Sciences",
+    "EAS",
+    "Earth Science",
+    "Climate Sciences"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Environment & Sustainability",
+   "aliases": [
+    "Environment and Sustainability",
+    "Env Sci",
+    "Environmental Science",
+    "ENVS",
+    "Sustainability",
+    "Environmental Studies"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Global Development",
+   "aliases": [
+    "Global Dev",
+    "Development Sociology"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Global and Public Health Sciences",
+   "aliases": [
+    "Public Health",
+    "Global Health",
+    "GPHS",
+    "Global and Public Health"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Health Care Policy",
+   "aliases": [
+    "Healthcare Policy",
+    "Health Policy",
+    "Health Care"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Public Policy",
+   "aliases": [
+    "Policy",
+    "PPol",
+    "Public Pol"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Human Development",
+   "aliases": [
+    "HD",
+    "Human Dev",
+    "Human Development Studies"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Human Biology, Health, and Society",
+   "aliases": [
+    "HBHS",
+    "Human Biology",
+    "Human Bio"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Nutritional Sciences",
+   "aliases": [
+    "Nutrition",
+    "Nutri Sci",
+    "Nutritional Science",
+    "Nutrition Science"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Biology & Society",
+   "aliases": [
+    "Biology and Society",
+    "BioSoc",
+    "Bio and Society",
+    "BSOC"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Animal Science",
+   "aliases": [
+    "Animal Sci",
+    "ANSC",
+    "Pre-Vet Animal Science"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Plant Sciences",
+   "aliases": [
+    "Plant Science",
+    "Plant Sci",
+    "Horticulture"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Agricultural Sciences",
+   "aliases": [
+    "Ag Sciences",
+    "Agricultural Science",
+    "Ag Science",
+    "Agriculture"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Food Science",
+   "aliases": [
+    "Food Sci",
+    "Food Science and Technology"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Entomology",
+   "aliases": [
+    "Bugs",
+    "Entomology Major"
+   ],
+   "tier": "TOUCHDOWN",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Viticulture and Enology",
+   "aliases": [
+    "Viticulture",
+    "Enology",
+    "Wine Science",
+    "Wine Major",
+    "Vit and Enology"
+   ],
+   "tier": "TOUCHDOWN",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Fiber Science",
+   "aliases": [
+    "Fiber",
+    "Textile Science",
+    "Fibre Science"
+   ],
+   "tier": "TOUCHDOWN",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Fashion Design",
+   "aliases": [
+    "Fashion",
+    "Fashion Design Major"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Fashion Design Management",
+   "aliases": [
+    "Fashion Management",
+    "FDM",
+    "Fashion Design and Management"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Design and Environmental Analysis",
+   "aliases": [
+    "DEA",
+    "Design Environmental Analysis",
+    "Environmental Analysis"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Architecture",
+   "aliases": [
+    "Arch",
+    "B.Arch",
+    "Architecture Major"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Landscape Architecture",
+   "aliases": [
+    "Landscape Arch",
+    "LA",
+    "Landscape"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Urban and Regional Studies",
+   "aliases": [
+    "URS",
+    "Urban Studies",
+    "Urban and Regional",
+    "City and Regional Planning"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Fine Arts",
+   "aliases": [
+    "Art",
+    "Studio Art",
+    "Fine Art"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "History of Art",
+   "aliases": [
+    "Art History",
+    "HistArt",
+    "HOA"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Performing and Media Arts",
+   "aliases": [
+    "PMA",
+    "Theater",
+    "Theatre",
+    "Film",
+    "Performing Arts"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Music",
+   "aliases": [
+    "Music Major"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "English",
+   "aliases": [
+    "Eng Lit",
+    "English Literature"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "History",
+   "aliases": [
+    "Hist"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Philosophy",
+   "aliases": [
+    "Phil",
+    "Philo"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Sociology",
+   "aliases": [
+    "Soc"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Anthropology",
+   "aliases": [
+    "Anthro"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Communication",
+   "aliases": [
+    "Comm",
+    "COMM",
+    "Communications"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Cognitive Science",
+   "aliases": [
+    "CogSci",
+    "Cog Sci",
+    "Cognitive Sci"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Linguistics",
+   "aliases": [
+    "Ling"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Classics",
+   "aliases": [
+    "Classical Studies",
+    "Latin",
+    "Ancient Greek"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Archaeology",
+   "aliases": [
+    "Archeology",
+    "Arch Major"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Africana Studies",
+   "aliases": [
+    "Africana",
+    "Africana Studies and Research"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "American Studies",
+   "aliases": [
+    "Am Studies",
+    "AmStudies"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Asian Studies",
+   "aliases": [
+    "Asian Stud",
+    "East Asian Studies"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "China and Asia-Pacific Studies",
+   "aliases": [
+    "CAPS",
+    "China Asia-Pacific",
+    "China and Asia Pacific Studies"
+   ],
+   "tier": "TOUCHDOWN",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Near Eastern Studies",
+   "aliases": [
+    "NES",
+    "Near East"
+   ],
+   "tier": "TOUCHDOWN",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Comparative Literature",
+   "aliases": [
+    "Comp Lit",
+    "CompLit",
+    "CL"
+   ],
+   "tier": "TOUCHDOWN",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Feminist, Gender, and Sexuality Studies",
+   "aliases": [
+    "FGSS",
+    "Gender Studies",
+    "Feminist Gender and Sexuality Studies",
+    "Women's Studies"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Jewish Studies",
+   "aliases": [
+    "Judaic Studies"
+   ],
+   "tier": "TOUCHDOWN",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Latina/o Studies",
+   "aliases": [
+    "Latino Studies",
+    "Latinx Studies",
+    "Latina Latino Studies",
+    "Latin American Studies"
+   ],
+   "tier": "TOUCHDOWN",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Religious Studies",
+   "aliases": [
+    "Religion",
+    "Religious Stud"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Science, Technology, and Society",
+   "aliases": [
+    "STS",
+    "Science Technology and Society"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "French",
+   "aliases": [
+    "French Major"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "German Studies",
+   "aliases": [
+    "German"
+   ],
+   "tier": "TOUCHDOWN",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Italian",
+   "aliases": [
+    "Italian Studies"
+   ],
+   "tier": "TOUCHDOWN",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Spanish",
+   "aliases": [
+    "Spanish Major"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "College Scholar",
+   "aliases": [
+    "College Scholar Program"
+   ],
+   "tier": "TOUCHDOWN",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Independent Major",
+   "aliases": [
+    "Independent Major (Engineering)",
+    "Independent"
+   ],
+   "tier": "CORNELLIAN",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  },
+  {
+   "canonical": "Information Science, Systems, and Technology",
+   "aliases": [
+    "ISST",
+    "Info Sci Systems and Technology",
+    "Information Systems"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://admissions.cornell.edu/academics/majors"
+  }
+ ],
+ "notes": "Built from the official Cornell Admissions majors page (81 listings). Duplicates by college merged: Computer Science, Biological Sciences, Economics, Mathematics etc are single entries. Aliases checked for collisions programmatically. Combined with all 81 listed majors, none dropped. Note: Biology & Society and Biological Sciences are separate majors; 'Biology' maps only to Biological Sciences."
+}

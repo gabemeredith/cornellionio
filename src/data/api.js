@@ -30,3 +30,11 @@ export async function getLeaderboard(dayKey /* null = all time */) {
   if (error) throw new Error(error.message);
   return data;
 }
+
+// Everyone's scores for a day, as [{ score, n }]. Empty in guest mode or on any error,
+// because the curve is a nice-to-have and should never break the results screen.
+export async function getScoreCurve(dayKey) {
+  if (!supabase) return [];
+  const { data, error } = await supabase.rpc('get_score_curve', { p_day: dayKey });
+  return error ? [] : data ?? [];
+}

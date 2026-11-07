@@ -4,8 +4,9 @@ import { useViewport, computeCamera, panelPlacement, travelSeconds } from './sce
 import { crossed } from './scene/landmarks.js';
 import { Hud, Ruler, LandmarkToast } from './ui/Hud.jsx';
 import Celebrate, { TIER_COLOR } from './ui/Celebrate.jsx';
+import ScoreCurve from './ui/ScoreCurve.jsx';
 import { useGame } from './game/useGame.js';
-import { DAY } from './data/bank.js';
+import { DAY, today } from './data/bank.js';
 import { isAcceptable } from './scoring/index.js';
 import { TIERS, stepsFor, TOWER_STEPS, SECONDS_PER_PROMPT } from './scoring/tiers.js';
 import { isGuestMode, currentUser, onAuthChange, signOut, stashPendingGame, takePendingGame } from './auth/auth.js';
@@ -140,7 +141,7 @@ export default function App() {
     if (!user) return setSave({ status: 'signin' });
     if (['saving', 'saved', 'already'].includes(save.status)) return;
     setSave({ status: 'saving' });
-    submitGame(cornellDay(), toSubmission(state.day, state.results))
+    submitGame(state.day.key, toSubmission(state.day, state.results))
       .then((r) => setSave(r.alreadyPlayed ? { status: 'already' } : { status: 'saved', ...r }))
       .catch((e) => setSave({ status: 'error', msg: e.message }));
   }, [phase, user?.id]);
@@ -156,7 +157,7 @@ export default function App() {
     sfx.start();
     setSave({ status: 'idle' });
     setModal(null);
-    dispatch({ type: 'START' });
+    dispatch({ type: 'START', day: today() });
   };
   const account = {
     user,
@@ -191,7 +192,7 @@ export default function App() {
           {modal === 'signin' && (
             <SignIn
               reason={phase === 'results' ? `Sign in to put your ${total} points on the leaderboard.` : undefined}
-              beforeRedirect={() => phase === 'results' && stashPendingGame({ dayKey: cornellDay(), submission: toSubmission(state.day, state.results) })}
+              beforeRedirect={() => phase === 'results' && stashPendingGame({ dayKey: state.day.key, submission: toSubmission(state.day, state.results) })}
               onClose={() => setModal(null)}
               onDone={(u) => {
                 setUser(u);
@@ -496,7 +497,7 @@ function Results({ state, steps, onAgain, save, account }) {
 
   const [shareMsg, setShareMsg] = useState('');
   const share = async () => {
-    const how = await shareResult(shareText({ dayKey: cornellDay(), total, steps, results }));
+    const how = await shareResult(shareText({ dayKey: state.day.key, total, steps, results }));
     if (how === 'shared' || how === 'copied') track('share'); // counts real shares, not cancelled ones
     if (how === 'shared' || how === 'cancelled') return;
     setShareMsg(how === 'copied' ? 'Copied! Paste it in your group chat' : "Couldn't copy. Screenshot it instead");
@@ -518,6 +519,8 @@ function Results({ state, steps, onAgain, save, account }) {
           <small>pts</small>
         </div>
       </div>
+
+      <ScoreCurve dayKey={state.day.key} total={total} refreshKey={save.status} />
 
       <SaveLine save={save} total={total} account={account} />
 

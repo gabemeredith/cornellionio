@@ -1,0 +1,5 @@
+{
+  "_readme": "Which 7 prompts play on each Ithaca date (YYYY-MM-DD). A date not listed falls back to a date-seeded pick from the whole bank (see src/data/bank.js). Add future dates here.",
+  "2026-11-06": ["libraries", "dining", "gorges", "artsquad", "alumni", "acappella", "food"],
+  "2026-11-07": ["colleges", "reshalls", "sports", "engquad", "majors", "venues", "towns"]
+}
