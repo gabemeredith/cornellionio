@@ -1,0 +1,281 @@
+{
+  "id": "flavors",
+  "text": "Name a Cornell Dairy Bar ice cream flavor",
+  "answers": [
+    {
+      "canonical": "Traditional Vanilla",
+      "aliases": [
+        "Vanilla",
+        "Traditional Vanilla",
+        "Plain Vanilla"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors"
+    },
+    {
+      "canonical": "Traditional Chocolate",
+      "aliases": [
+        "Chocolate",
+        "Traditional Chocolate"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors"
+    },
+    {
+      "canonical": "Big Red Bear Tracks",
+      "aliases": [
+        "Bear Tracks",
+        "Big Red Bear Track",
+        "Bear Track"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors"
+    },
+    {
+      "canonical": "Cascadilla Cookies & Cream",
+      "aliases": [
+        "Cascadilla",
+        "Cookies and Cream",
+        "Cascadilla Cookies and Cream",
+        "Cornelia's Cookies and Cream"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors",
+      "note": "Older name Cornelia's Cookies and Cream."
+    },
+    {
+      "canonical": "Slippery Slope Strawberry",
+      "aliases": [
+        "Slippery Slope",
+        "Strawberry"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors"
+    },
+    {
+      "canonical": "Bavarian Raspberry Fudge",
+      "aliases": [
+        "Bavarian Raspberry",
+        "Bavarian",
+        "Raspberry Fudge"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors"
+    },
+    {
+      "canonical": "Ezra's Morning Cup",
+      "aliases": [
+        "Ezra Morning Cup",
+        "Morning Cup",
+        "Ezras Morning Cup"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors"
+    },
+    {
+      "canonical": "Dragon Day Mint Cookies & Cream",
+      "aliases": [
+        "Dragon Day",
+        "Dragon Day Cookies and Cream",
+        "Mint Cookies and Cream",
+        "Dragon Day Mint"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors"
+    },
+    {
+      "canonical": "Collegetown Cookie Dough",
+      "aliases": [
+        "Cookie Dough",
+        "Collegetown"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors"
+    },
+    {
+      "canonical": "Caramel Three Chimes",
+      "aliases": [
+        "Three Chimes",
+        "Caramel Chimes"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors"
+    },
+    {
+      "canonical": "Chocolate Gorges",
+      "aliases": [
+        "Gorges",
+        "Chocolate Gorge"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors"
+    },
+    {
+      "canonical": "Clocktower Pumpkin",
+      "aliases": [
+        "Clock Tower Pumpkin",
+        "Pumpkin"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors",
+      "note": "Seasonal."
+    },
+    {
+      "canonical": "Holiday Merrymint",
+      "aliases": [
+        "Merrymint",
+        "Merry Mint"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors",
+      "note": "Seasonal."
+    },
+    {
+      "canonical": "Beebe Black Raspberry",
+      "aliases": [
+        "Black Raspberry",
+        "Beebe"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors"
+    },
+    {
+      "canonical": "Triple Play Chocolate",
+      "aliases": [
+        "Triple Play"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors"
+    },
+    {
+      "canonical": "Coco-Nutty Professor",
+      "aliases": [
+        "Coco Nutty Professor",
+        "Cocoa Nutty Professor",
+        "Nutty Professor"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors"
+    },
+    {
+      "canonical": "Peanut Butter Mini Falls",
+      "aliases": [
+        "Mini Falls",
+        "Peanut Butter",
+        "PB Mini Falls"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors"
+    },
+    {
+      "canonical": "Itha-Kahlua Fudge",
+      "aliases": [
+        "Ithakahlua",
+        "Itha Kahlua",
+        "Kahlua Fudge",
+        "Itha-Kahlua"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors"
+    },
+    {
+      "canonical": "French Vanilla",
+      "aliases": [
+        "French Vanilla Ice Cream"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors"
+    },
+    {
+      "canonical": "Cornell Maple Walnut",
+      "aliases": [
+        "Maple Walnut"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors",
+      "note": "Seasonal."
+    },
+    {
+      "canonical": "Alumni Swirl",
+      "aliases": [
+        "Alumni"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors",
+      "note": "Seasonal."
+    },
+    {
+      "canonical": "Lemonade Sorbet",
+      "aliases": [
+        "Lemonade"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors"
+    },
+    {
+      "canonical": "Seneca Sunset Sorbet",
+      "aliases": [
+        "Seneca Sunset",
+        "Sunset Sorbet"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors"
+    },
+    {
+      "canonical": "Barton Ripple",
+      "aliases": [
+        "Barton"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors",
+      "note": "Listed on the Cornell Dairy flavor page as currently unavailable."
+    },
+    {
+      "canonical": "Sesquicentennial Chocolate Vanilla Twist",
+      "aliases": [
+        "Sesquicentennial",
+        "Sesquicentennial Twist",
+        "Chocolate Vanilla Twist"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "unsure",
+      "source": "https://alumni.cornell.edu/cornellians/ice-cream-flavor-quiz/",
+      "note": "Anniversary flavor, not on the current Cornell Dairy list; status unconfirmed."
+    },
+    {
+      "canonical": "Trillium",
+      "aliases": [
+        "Trillium Ice Cream"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "unsure",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors",
+      "note": "Not on the current flavor list; may refer to Trillium dining, not a flavor. Unconfirmed."
+    }
+  ],
+  "notes": "Source: official Cornell Dairy flavor page (24 flavors). Dairybar.cornell.edu did not resolve."
+}

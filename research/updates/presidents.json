@@ -1,0 +1,195 @@
+{
+  "id": "presidents",
+  "text": "Name a Cornell president",
+  "answers": [
+    {
+      "canonical": "Andrew Dickson White",
+      "aliases": [
+        "White",
+        "A.D. White",
+        "AD White",
+        "Andrew White",
+        "Andrew D White"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "First president, 1866-1885",
+      "source": "https://en.wikipedia.org/wiki/President_of_Cornell_University"
+    },
+    {
+      "canonical": "Charles Kendall Adams",
+      "aliases": [
+        "Adams",
+        "Charles Adams",
+        "C.K. Adams"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "1885-1892",
+      "source": "https://en.wikipedia.org/wiki/President_of_Cornell_University"
+    },
+    {
+      "canonical": "Jacob Gould Schurman",
+      "aliases": [
+        "Schurman",
+        "Jacob Schurman"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "1892-1920; Schurman Hall and Schurman Hall residence are named for him",
+      "source": "https://en.wikipedia.org/wiki/President_of_Cornell_University"
+    },
+    {
+      "canonical": "Livingston Farrand",
+      "aliases": [
+        "Farrand"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "1921-1937",
+      "source": "https://en.wikipedia.org/wiki/President_of_Cornell_University"
+    },
+    {
+      "canonical": "Edmund Ezra Day",
+      "aliases": [
+        "Day",
+        "Edmund Day",
+        "E.E. Day"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "1937-1949; Day Hall is named for him",
+      "source": "https://en.wikipedia.org/wiki/President_of_Cornell_University"
+    },
+    {
+      "canonical": "Cornelis de Kiewiet",
+      "aliases": [
+        "de Kiewiet",
+        "Kiewiet",
+        "Cornelis Kiewiet"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "note": "Interim 1949-1951",
+      "source": "https://en.wikipedia.org/wiki/President_of_Cornell_University"
+    },
+    {
+      "canonical": "Deane Waldo Malott",
+      "aliases": [
+        "Malott",
+        "Deane Malott",
+        "Dean Malott"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "1951-1963; Malott Hall",
+      "source": "https://en.wikipedia.org/wiki/President_of_Cornell_University"
+    },
+    {
+      "canonical": "James Alfred Perkins",
+      "aliases": [
+        "Perkins",
+        "James Perkins",
+        "James A. Perkins"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "1963-1969",
+      "source": "https://en.wikipedia.org/wiki/President_of_Cornell_University"
+    },
+    {
+      "canonical": "Dale R. Corson",
+      "aliases": [
+        "Corson",
+        "Dale Corson"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "1969-1977; Corson-Mudd Hall",
+      "source": "https://en.wikipedia.org/wiki/President_of_Cornell_University"
+    },
+    {
+      "canonical": "Frank H. T. Rhodes",
+      "aliases": [
+        "Rhodes",
+        "Frank Rhodes",
+        "Frank H.T. Rhodes"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "1977-1995; Rhodes Hall",
+      "source": "https://en.wikipedia.org/wiki/President_of_Cornell_University"
+    },
+    {
+      "canonical": "Hunter R. Rawlings III",
+      "aliases": [
+        "Rawlings",
+        "Hunter Rawlings",
+        "Hunter R. Rawlings"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "1995-2003; interim 2005-2006 and 2016-2017",
+      "source": "https://en.wikipedia.org/wiki/President_of_Cornell_University"
+    },
+    {
+      "canonical": "Jeffrey S. Lehman",
+      "aliases": [
+        "Lehman",
+        "Jeffrey Lehman",
+        "Jeff Lehman"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "2003-2005",
+      "source": "https://en.wikipedia.org/wiki/President_of_Cornell_University"
+    },
+    {
+      "canonical": "David J. Skorton",
+      "aliases": [
+        "Skorton",
+        "David Skorton"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "2006-2015",
+      "source": "https://en.wikipedia.org/wiki/President_of_Cornell_University"
+    },
+    {
+      "canonical": "Elizabeth Garrett",
+      "aliases": [
+        "Garrett",
+        "Beth Garrett",
+        "H. Elizabeth Garrett"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "2015-2016, died in office; first woman president",
+      "source": "https://en.wikipedia.org/wiki/President_of_Cornell_University"
+    },
+    {
+      "canonical": "Martha E. Pollack",
+      "aliases": [
+        "Pollack",
+        "Martha Pollack"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "2017-2024",
+      "source": "https://en.wikipedia.org/wiki/President_of_Cornell_University"
+    },
+    {
+      "canonical": "Michael I. Kotlikoff",
+      "aliases": [
+        "Kotlikoff",
+        "Michael Kotlikoff",
+        "Mike Kotlikoff"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Interim 2024-2025, then 15th president since March 21, 2025",
+      "source": "https://en.wikipedia.org/wiki/President_of_Cornell_University"
+    }
+  ],
+  "notes": "Per Wikipedia, 2026. Includes interim presidents (de Kiewiet, Rawlings twice, Kotlikoff acting 2016 and interim 2024-25). Ezra Cornell omitted (founder, not president)."
+}

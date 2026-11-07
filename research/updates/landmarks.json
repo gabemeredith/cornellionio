@@ -1,0 +1,266 @@
+{
+  "id": "landmarks",
+  "text": "Name a Cornell campus landmark, statue, or bridge",
+  "answers": [
+    {
+      "canonical": "McGraw Tower",
+      "aliases": [
+        "McGraw Clocktower",
+        "Clock Tower",
+        "Clocktower",
+        "McGraw Clock Tower",
+        "Cornell Clocktower",
+        "The Chimes"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Home of the Chimes. Adjacent McGraw Hall is under interior renovation until about 2027.",
+      "source": "https://en.wikipedia.org/wiki/McGraw_Tower"
+    },
+    {
+      "canonical": "Libe Slope",
+      "aliases": [
+        "Library Slope",
+        "Slope",
+        "Libe"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Cornell_University"
+    },
+    {
+      "canonical": "Ho Plaza",
+      "aliases": [
+        "Ho Plaza",
+        "Ho Plaza"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Ho_Plaza"
+    },
+    {
+      "canonical": "Willard Straight Hall",
+      "aliases": [
+        "Willard Straight",
+        "Straight",
+        "WSH",
+        "The Straight"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Willard_Straight_Hall"
+    },
+    {
+      "canonical": "Suspension Bridge",
+      "aliases": [
+        "Cornell Suspension Bridge",
+        "Footbridge",
+        "Suspension Bridge"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Cornell_University"
+    },
+    {
+      "canonical": "Beebe Lake",
+      "aliases": [
+        "Beebe"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Beebe_Lake"
+    },
+    {
+      "canonical": "Ezra Cornell statue",
+      "aliases": [
+        "Ezra Cornell",
+        "Ezra Statue",
+        "Ezra"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Ezra_Cornell"
+    },
+    {
+      "canonical": "A.D. White statue",
+      "aliases": [
+        "Andrew Dickson White statue",
+        "AD White Statue",
+        "Andrew D. White statue",
+        "White Statue",
+        "AD White",
+        "Andrew Dickson White"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Andrew_Dickson_White"
+    },
+    {
+      "canonical": "Sage Chapel",
+      "aliases": [
+        "Sage"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Sage_Chapel"
+    },
+    {
+      "canonical": "Schoellkopf Crescent",
+      "aliases": [
+        "Crescent",
+        "Schoellkopf",
+        "Schoellkopf Field",
+        "Schoellkopf Stadium"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Schoellkopf_Field"
+    },
+    {
+      "canonical": "Thurston Avenue Bridge",
+      "aliases": [
+        "Thurston Bridge",
+        "Thurston Ave Bridge",
+        "Thurston"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Thurston_Avenue_Bridge"
+    },
+    {
+      "canonical": "Stewart Avenue Bridge",
+      "aliases": [
+        "Stewart Ave Bridge",
+        "Stewart Bridge",
+        "Stewart"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Cascadilla_Gorge"
+    },
+    {
+      "canonical": "College Avenue Bridge",
+      "aliases": [
+        "College Ave Bridge",
+        "College Bridge"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Cascadilla_Gorge"
+    },
+    {
+      "canonical": "Triphammer Bridge",
+      "aliases": [
+        "Triphammer"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Fall_Creek_(New_York)"
+    },
+    {
+      "canonical": "Sackett Bridge",
+      "aliases": [
+        "Sackett Footbridge",
+        "Sackett"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "source": "https://www.cornell.edu/"
+    },
+    {
+      "canonical": "Touchdown the Bear statue",
+      "aliases": [
+        "Touchdown",
+        "Touchdown Statue",
+        "Big Red Bear",
+        "Big Red Bear statue",
+        "Bear statue",
+        "Touchdown Bear"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://cornellbigred.com/"
+    },
+    {
+      "canonical": "Uris Library",
+      "aliases": [
+        "Uris Libe",
+        "Uris"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Uris_Library"
+    },
+    {
+      "canonical": "Day Hall",
+      "aliases": [
+        "Day"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Day_Hall_(Cornell_University)"
+    },
+    {
+      "canonical": "Barton Hall",
+      "aliases": [
+        "Barton"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Barton_Hall_(Cornell_University)"
+    },
+    {
+      "canonical": "Statler Hotel",
+      "aliases": [
+        "Statler Hall",
+        "Statler"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Statler_Hotel"
+    },
+    {
+      "canonical": "Balch Arch",
+      "aliases": [
+        "Balch Archway",
+        "Balch Hall arch",
+        "Balch"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Balch_Hall"
+    },
+    {
+      "canonical": "Arts Quad",
+      "aliases": [
+        "Quad",
+        "The Quad",
+        "Arts Quad"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Arts_Quad"
+    },
+    {
+      "canonical": "Goldwin Smith Hall",
+      "aliases": [
+        "Goldwin Smith",
+        "Goldwin",
+        "GS"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Goldwin_Smith_Hall"
+    },
+    {
+      "canonical": "Stone Row",
+      "aliases": [
+        "Stone Row buildings"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Arts_Quad"
+    }
+  ],
+  "notes": "Wikipedia and general knowledge. Not individually verified against 2026 sources. Hot Truck and 'the Rock' omitted (status and identity unclear)."
+}

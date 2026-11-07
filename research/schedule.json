@@ -1,5 +1,84 @@
 {
   "_readme": "Which 7 prompts play on each Ithaca date (YYYY-MM-DD). A date not listed falls back to a date-seeded pick from the whole bank (see src/data/bank.js). Add future dates here.",
-  "2026-11-06": ["libraries", "dining", "gorges", "artsquad", "alumni", "acappella", "food"],
-  "2026-11-07": ["colleges", "reshalls", "sports", "engquad", "majors", "venues", "towns"]
+  "2026-11-06": [
+    "libraries",
+    "dining",
+    "gorges",
+    "artsquad",
+    "alumni",
+    "acappella",
+    "food"
+  ],
+  "2026-11-07": [
+    "colleges",
+    "reshalls",
+    "sports",
+    "engquad",
+    "majors",
+    "venues",
+    "towns"
+  ],
+  "2026-11-08": [
+    "flavors",
+    "presidents",
+    "streets",
+    "landmarks",
+    "athletes",
+    "museums",
+    "rivals"
+  ],
+  "2026-11-09": [
+    "traditions",
+    "nobel",
+    "cityparks",
+    "agquad",
+    "companies",
+    "apples",
+    "groceries"
+  ],
+  "2026-11-10": [
+    "alumni",
+    "books",
+    "hotels",
+    "food",
+    "waterways",
+    "libraries",
+    "fltowns"
+  ],
+  "2026-11-11": [
+    "professors",
+    "reshalls",
+    "artsvenues",
+    "majors",
+    "dining",
+    "gorges",
+    "acappella"
+  ],
+  "2026-11-12": [
+    "streets",
+    "colleges",
+    "athletes",
+    "towns",
+    "artsquad",
+    "landmarks",
+    "engquad"
+  ],
+  "2026-11-13": [
+    "companies",
+    "traditions",
+    "venues",
+    "flavors",
+    "cityparks",
+    "sports",
+    "museums"
+  ],
+  "2026-11-14": [
+    "books",
+    "nobel",
+    "food",
+    "fltowns",
+    "agquad",
+    "alumni",
+    "rivals"
+  ]
 }

@@ -1,0 +1,261 @@
+{
+  "id": "nobel",
+  "text": "Name a Cornell Nobel Prize winner",
+  "answers": [
+    {
+      "canonical": "Richard Feynman",
+      "aliases": [
+        "Feynman"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Physics 1965; taught at Cornell 1945-1950",
+      "source": "https://en.wikipedia.org/wiki/Richard_Feynman"
+    },
+    {
+      "canonical": "Hans Bethe",
+      "aliases": [
+        "Bethe"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Physics 1967; Cornell faculty 1935-2005",
+      "source": "https://en.wikipedia.org/wiki/Hans_Bethe"
+    },
+    {
+      "canonical": "Toni Morrison",
+      "aliases": [
+        "Morrison"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Literature 1993; Cornell MA 1955",
+      "source": "https://en.wikipedia.org/wiki/Toni_Morrison"
+    },
+    {
+      "canonical": "Barbara McClintock",
+      "aliases": [
+        "McClintock"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Physiology or Medicine 1983; Cornell BS, MS, PhD and researcher",
+      "source": "https://en.wikipedia.org/wiki/Barbara_McClintock"
+    },
+    {
+      "canonical": "Claudia Goldin",
+      "aliases": [
+        "Goldin"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Economics 2023; Cornell BA 1968",
+      "source": "https://en.wikipedia.org/wiki/Claudia_Goldin"
+    },
+    {
+      "canonical": "Pearl S. Buck",
+      "aliases": [
+        "Pearl Buck",
+        "Buck",
+        "Pearl S Buck"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Literature 1938; Cornell MA",
+      "source": "https://en.wikipedia.org/wiki/Pearl_S._Buck"
+    },
+    {
+      "canonical": "Steven Weinberg",
+      "aliases": [
+        "Weinberg"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Physics 1979; Cornell BA 1954",
+      "source": "https://en.wikipedia.org/wiki/Steven_Weinberg"
+    },
+    {
+      "canonical": "Roald Hoffmann",
+      "aliases": [
+        "Hoffmann",
+        "Hoffman",
+        "Roald Hoffman"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Chemistry 1981; Cornell professor",
+      "source": "https://en.wikipedia.org/wiki/Roald_Hoffmann"
+    },
+    {
+      "canonical": "Peter Debye",
+      "aliases": [
+        "Debye"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Chemistry 1936; chair of Cornell chemistry 1940-1966",
+      "source": "https://en.wikipedia.org/wiki/Peter_Debye"
+    },
+    {
+      "canonical": "Kenneth G. Wilson",
+      "aliases": [
+        "Wilson",
+        "Kenneth Wilson",
+        "Ken Wilson"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Physics 1982; Cornell professor",
+      "source": "https://en.wikipedia.org/wiki/Kenneth_G._Wilson"
+    },
+    {
+      "canonical": "Robert C. Richardson",
+      "aliases": [
+        "Richardson",
+        "Robert Richardson"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Physics 1996; Cornell professor",
+      "source": "https://en.wikipedia.org/wiki/Robert_Coleman_Richardson"
+    },
+    {
+      "canonical": "David M. Lee",
+      "aliases": [
+        "David Lee",
+        "Lee"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Physics 1996; Cornell professor",
+      "source": "https://en.wikipedia.org/wiki/David_Lee_(physicist)"
+    },
+    {
+      "canonical": "Douglas Osheroff",
+      "aliases": [
+        "Osheroff"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Physics 1996; Cornell PhD",
+      "source": "https://en.wikipedia.org/wiki/Douglas_Osheroff"
+    },
+    {
+      "canonical": "Richard Thaler",
+      "aliases": [
+        "Thaler"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Economics 2017; Cornell professor 1978-1995",
+      "source": "https://en.wikipedia.org/wiki/Richard_Thaler"
+    },
+    {
+      "canonical": "Amartya Sen",
+      "aliases": [
+        "Sen"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Economics 1998; Cornell professor 1985-1988",
+      "source": "https://en.wikipedia.org/wiki/Amartya_Sen"
+    },
+    {
+      "canonical": "Wole Soyinka",
+      "aliases": [
+        "Soyinka"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Literature 1986; Cornell professor",
+      "source": "https://en.wikipedia.org/wiki/Wole_Soyinka"
+    },
+    {
+      "canonical": "Paul Flory",
+      "aliases": [
+        "Flory"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Chemistry 1974; Cornell professor",
+      "source": "https://en.wikipedia.org/wiki/Paul_J._Flory"
+    },
+    {
+      "canonical": "Vincent du Vigneaud",
+      "aliases": [
+        "du Vigneaud",
+        "Vigneaud",
+        "duVigneaud"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Chemistry 1955; Cornell Medical College and Cornell University",
+      "source": "https://en.wikipedia.org/wiki/Vincent_du_Vigneaud"
+    },
+    {
+      "canonical": "James B. Sumner",
+      "aliases": [
+        "Sumner",
+        "James Sumner"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Chemistry 1946; Cornell professor",
+      "source": "https://en.wikipedia.org/wiki/James_B._Sumner"
+    },
+    {
+      "canonical": "Robert W. Holley",
+      "aliases": [
+        "Holley",
+        "Robert Holley"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Physiology or Medicine 1968; Cornell professor",
+      "source": "https://en.wikipedia.org/wiki/Robert_W._Holley"
+    },
+    {
+      "canonical": "George Beadle",
+      "aliases": [
+        "Beadle"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Physiology or Medicine 1958; Cornell BS and PhD",
+      "source": "https://en.wikipedia.org/wiki/George_Wells_Beadle"
+    },
+    {
+      "canonical": "Robert Fogel",
+      "aliases": [
+        "Fogel"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Economics 1993; Cornell BA 1948",
+      "source": "https://en.wikipedia.org/wiki/Robert_Fogel"
+    },
+    {
+      "canonical": "W. E. Moerner",
+      "aliases": [
+        "Moerner",
+        "William Moerner",
+        "WE Moerner"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Chemistry 2014; Cornell BS, MS, PhD",
+      "source": "https://en.wikipedia.org/wiki/W._E._Moerner"
+    },
+    {
+      "canonical": "Eric Betzig",
+      "aliases": [
+        "Betzig"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "note": "Chemistry 2014; Cornell PhD",
+      "source": "https://en.wikipedia.org/wiki/Eric_Betzig"
+    }
+  ],
+  "notes": "Alumni and faculty only. Compiled from Wikipedia pages of each laureate showing the Cornell link; Cornell's own count is higher (it includes visitors and Weill Cornell), so some answers a player could give (e.g. visiting scholars) are not listed."
+}

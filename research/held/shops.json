@@ -1,0 +1,467 @@
+{
+ "id": "shops",
+ "text": "Name a store or shop in Ithaca (not a restaurant)",
+ "answers": [
+  {
+   "canonical": "The Cornell Store",
+   "aliases": [
+    "Cornell Store",
+    "cstore",
+    "c store",
+    "campus store",
+    "Cornell bookstore"
+   ],
+   "tier": "FRESHMAN",
+   "status": "open",
+   "source": "https://www.cornellstore.com/store-locations-hours"
+  },
+  {
+   "canonical": "Target",
+   "aliases": [
+    "Ithaca Target"
+   ],
+   "tier": "FRESHMAN",
+   "status": "open",
+   "source": "https://www.target.com/sl/ithaca/2154"
+  },
+  {
+   "canonical": "Walmart",
+   "aliases": [
+    "Walmart Supercenter",
+    "Wal-Mart"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://www.walmart.com/store/5240-ithaca-ny"
+  },
+  {
+   "canonical": "Wegmans",
+   "aliases": [],
+   "tier": "FRESHMAN",
+   "status": "open",
+   "source": "https://www.wegmans.com/stores/ithaca-ny"
+  },
+  {
+   "canonical": "Trader Joe's",
+   "aliases": [
+    "Trader Joes",
+    "TJs"
+   ],
+   "tier": "FRESHMAN",
+   "status": "open",
+   "source": "https://locations.traderjoes.com/ny/ithaca/568/"
+  },
+  {
+   "canonical": "GreenStar",
+   "aliases": [
+    "GreenStar Food Co-op",
+    "GreenStar Co-op",
+    "Green Star"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://greenstar.coop/collegetown/"
+  },
+  {
+   "canonical": "Buffalo Street Books",
+   "aliases": [
+    "Buffalo Street"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://www.buffalostreetbooks.com/"
+  },
+  {
+   "canonical": "Autumn Leaves Used Books",
+   "aliases": [
+    "Autumn Leaves",
+    "Autumn Leaves Books"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://www.downtownithaca.com/?p=27870"
+  },
+  {
+   "canonical": "Angry Mom Records",
+   "aliases": [
+    "Angry Mom"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://songkick.com/venues/1949764-angry-mom-records"
+  },
+  {
+   "canonical": "Ithaca Guitar Works",
+   "aliases": [
+    "Guitar Works"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://www.guitarworks.com/"
+  },
+  {
+   "canonical": "Mockingbird Paperie",
+   "aliases": [
+    "Mockingbird"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://www.mockingbirdpaperie.com/"
+  },
+  {
+   "canonical": "Odyssey Bookstore",
+   "aliases": [
+    "Odyssey Books",
+    "Odyssey"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://odysseybookstore.com/"
+  },
+  {
+   "canonical": "Barnes & Noble",
+   "aliases": [
+    "Barnes and Noble",
+    "B&N",
+    "BN"
+   ],
+   "tier": "BEARLY",
+   "status": "open",
+   "source": "https://stores.barnesandnoble.com/store/2122"
+  },
+  {
+   "canonical": "Home Depot",
+   "aliases": [
+    "The Home Depot"
+   ],
+   "tier": "BEARLY",
+   "status": "open",
+   "source": "https://www.homedepot.com/l/Ithaca/NY/Ithaca/14850/6155"
+  },
+  {
+   "canonical": "Lowe's",
+   "aliases": [
+    "Lowes"
+   ],
+   "tier": "BEARLY",
+   "status": "open",
+   "source": "https://www.lowes.com/store/ny-ithaca/1864"
+  },
+  {
+   "canonical": "Best Buy",
+   "aliases": [],
+   "tier": "BEARLY",
+   "status": "open",
+   "source": "https://stores.bestbuy.com/ny/ithaca/40-catherwood-rd-1169.html"
+  },
+  {
+   "canonical": "Michaels",
+   "aliases": [
+    "Michaels Arts and Crafts"
+   ],
+   "tier": "BEARLY",
+   "status": "open",
+   "source": "https://www.openstreetmap.org/search?query=Michaels%20Ithaca%20NY"
+  },
+  {
+   "canonical": "Kohl's",
+   "aliases": [
+    "Kohls"
+   ],
+   "tier": "BEARLY",
+   "status": "open",
+   "source": "https://www.kohls.com/stores/ny/ithaca-1203.shtml"
+  },
+  {
+   "canonical": "TJ Maxx",
+   "aliases": [
+    "TJMaxx",
+    "T.J. Maxx"
+   ],
+   "tier": "BEARLY",
+   "status": "open",
+   "source": "https://m.tjmaxx.tjx.com/m/stores/Ithaca-NY-14850/793/aboutstore"
+  },
+  {
+   "canonical": "HomeGoods",
+   "aliases": [
+    "Home Goods"
+   ],
+   "tier": "BEARLY",
+   "status": "open",
+   "source": "https://www.openstreetmap.org/search?query=HomeGoods%20Ithaca%20NY"
+  },
+  {
+   "canonical": "Dick's Sporting Goods",
+   "aliases": [
+    "Dicks",
+    "Dick's"
+   ],
+   "tier": "BEARLY",
+   "status": "open",
+   "source": "https://stores.dickssportinggoods.com/ny/ithaca/1535/"
+  },
+  {
+   "canonical": "Ulta Beauty",
+   "aliases": [
+    "Ulta"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://www.ulta.com/stores/ithaca-ny-1503"
+  },
+  {
+   "canonical": "Five Below",
+   "aliases": [],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://locations.fivebelow.com/ny/ithaca/744-south-meadow-street"
+  },
+  {
+   "canonical": "Dollar Tree",
+   "aliases": [],
+   "tier": "BEARLY",
+   "status": "open",
+   "source": "https://www.dollartree.com/locations/ny/ithaca/959/"
+  },
+  {
+   "canonical": "Staples",
+   "aliases": [],
+   "tier": "BEARLY",
+   "status": "open",
+   "source": "https://stores.staples.com/ny/ithaca/744-south-meadow-street-suite-450"
+  },
+  {
+   "canonical": "ALDI",
+   "aliases": [
+    "Aldi"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://stores.aldi.us/ny/ithaca/505-third-st"
+  },
+  {
+   "canonical": "Kinney Drugs",
+   "aliases": [
+    "Kinney"
+   ],
+   "tier": "BEARLY",
+   "status": "open",
+   "source": "https://www.kinneydrugs.com/locations.php?store_number=100"
+  },
+  {
+   "canonical": "7-Eleven",
+   "aliases": [
+    "7 Eleven",
+    "Seven Eleven"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://www.7-eleven.com/locations/ny/ithaca/409-college-ave-35255"
+  },
+  {
+   "canonical": "Plato's Closet",
+   "aliases": [
+    "Platos Closet"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://www.openstreetmap.org/search?query=Plato%27s%20Closet%20Ithaca%20NY"
+  },
+  {
+   "canonical": "Ithaca ReUse Center",
+   "aliases": [
+    "Ithaca Reuse",
+    "ReUse Center",
+    "Reuse"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://ithacareuse.org/shop/"
+  },
+  {
+   "canonical": "Found in Ithaca",
+   "aliases": [
+    "Found"
+   ],
+   "tier": "TOUCHDOWN",
+   "status": "open",
+   "source": "http://foundinithaca.com/"
+  },
+  {
+   "canonical": "Pastimes Antiques and Treasures",
+   "aliases": [
+    "Pastimes",
+    "Pastimes Antiques"
+   ],
+   "tier": "TOUCHDOWN",
+   "status": "open",
+   "source": "https://www.pastimes.com/"
+  },
+  {
+   "canonical": "Cayuga Ski & Cyclery",
+   "aliases": [
+    "Cayuga Cyclery",
+    "Cayuga Ski and Cyclery"
+   ],
+   "tier": "TOUCHDOWN",
+   "status": "open",
+   "source": "https://www.cayugaskiandcyclery.com/"
+  },
+  {
+   "canonical": "Ithaca Sheepskin",
+   "aliases": [],
+   "tier": "TOUCHDOWN",
+   "status": "open",
+   "source": "https://ithacasheepskin.com/"
+  },
+  {
+   "canonical": "Homegrown Skate Shop",
+   "aliases": [
+    "Homegrown"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://www.homegrownskateshop.com"
+  },
+  {
+   "canonical": "The Frame Shop",
+   "aliases": [
+    "Frame Shop"
+   ],
+   "tier": "TOUCHDOWN",
+   "status": "open",
+   "source": "https://theframeshopithaca.com/"
+  },
+  {
+   "canonical": "Schooleys Jewelers",
+   "aliases": [
+    "Schooleys"
+   ],
+   "tier": "TOUCHDOWN",
+   "status": "open",
+   "source": "https://schooleysjewelers.com/"
+  },
+  {
+   "canonical": "Mansour Jewelers",
+   "aliases": [
+    "Mansour"
+   ],
+   "tier": "TOUCHDOWN",
+   "status": "open",
+   "source": "https://www.mansourjewelers.com/"
+  },
+  {
+   "canonical": "The Cellar d'Or",
+   "aliases": [
+    "Cellar d'Or",
+    "Cellar dOr"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://thecellardor.com/"
+  },
+  {
+   "canonical": "Triphammer Wines & Spirits",
+   "aliases": [
+    "Triphammer Wines",
+    "Triphammer"
+   ],
+   "tier": "TOUCHDOWN",
+   "status": "open",
+   "source": "https://www.triphammerwines.com/"
+  },
+  {
+   "canonical": "Judd Falls Wines & Liquor",
+   "aliases": [
+    "Judd Falls Wine",
+    "Judd Falls"
+   ],
+   "tier": "TOUCHDOWN",
+   "status": "open",
+   "source": "https://www.juddfallswinesandspirits.com/"
+  },
+  {
+   "canonical": "Ithaca Wine & Spirits",
+   "aliases": [
+    "Ithaca Wine"
+   ],
+   "tier": "TOUCHDOWN",
+   "status": "open",
+   "source": "http://www.ithacawineandspirits.com/"
+  },
+  {
+   "canonical": "Red Feet Wine Market",
+   "aliases": [
+    "Red Feet"
+   ],
+   "tier": "TOUCHDOWN",
+   "status": "open",
+   "source": "https://www.redfeetwine.com/"
+  },
+  {
+   "canonical": "Tractor Supply Company",
+   "aliases": [
+    "Tractor Supply"
+   ],
+   "tier": "BEARLY",
+   "status": "open",
+   "source": "https://www.openstreetmap.org/search?query=Tractor%20Supply%20Company%20Ithaca%20NY"
+  },
+  {
+   "canonical": "Harbor Freight Tools",
+   "aliases": [
+    "Harbor Freight"
+   ],
+   "tier": "BEARLY",
+   "status": "open",
+   "source": "https://www.harborfreight.com/storelocator/100-commercial-ave-ithaca-14850?number=730"
+  },
+  {
+   "canonical": "Adorn",
+   "aliases": [
+    "Adorn Ithaca"
+   ],
+   "tier": "TOUCHDOWN",
+   "status": "open",
+   "source": "https://adornithaca.com"
+  },
+  {
+   "canonical": "Mama Goose Ithaca",
+   "aliases": [
+    "Mama Goose"
+   ],
+   "tier": "TOUCHDOWN",
+   "status": "open",
+   "source": "https://mamagooseithaca.com/"
+  },
+  {
+   "canonical": "Ithaca Bike Rental",
+   "aliases": [],
+   "tier": "TOUCHDOWN",
+   "status": "open",
+   "source": "https://www.ithacabikerental.com/"
+  },
+  {
+   "canonical": "Sunny Days of Ithaca",
+   "aliases": [
+    "Sunny Days"
+   ],
+   "tier": "GRIZZLY",
+   "status": "closed",
+   "source": "https://cornellsun.com/article/2026/07/sunny-days-of-ithaca-set-to-close-after-12-years-of-business-on-the-commons",
+   "note": "Closed Sept 2026 after 12 years on the Commons (online only)."
+  },
+  {
+   "canonical": "Spencer Gifts",
+   "aliases": [
+    "Spencers"
+   ],
+   "tier": "BEARLY",
+   "status": "closed",
+   "source": "https://www.fingerlakes1.com/2026/01/15/spencer-gifts-exits-ithaca-mall/",
+   "note": "Left Ithaca Mall January 2026."
+  }
+ ],
+ "notes": "Sourced from OpenStreetMap shop tags (Overpass, Nov 2026) plus official store pages. Sunny Days and Spencer Gifts closed 2026."
+}

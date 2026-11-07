@@ -1,0 +1,178 @@
+{
+  "id": "fictional",
+  "text": "Name a fictional character who went to Cornell",
+  "answers": [
+    {
+      "canonical": "Andy Bernard",
+      "aliases": [
+        "Andy",
+        "Bernard",
+        "Nard Dog"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://alumni.cornell.edu/cornellians/fictional-cornellians-winner/",
+      "note": "The Office. Sings with Here Comes Treble, loves Cornell."
+    },
+    {
+      "canonical": "Tom Wambsgans",
+      "aliases": [
+        "Tom",
+        "Wambsgans",
+        "Tom Wambs"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://alumni.cornell.edu/cornellians/fictional-cornellians-winner/",
+      "note": "Succession."
+    },
+    {
+      "canonical": "Jacob Jankowski",
+      "aliases": [
+        "Jankowski",
+        "Jacob"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://alumni.cornell.edu/cornellians/fictional-cornellians-winner/",
+      "note": "Water for Elephants (vet school dropout, played by Robert Pattinson). Won the 2023 fictional Cornellian poll."
+    },
+    {
+      "canonical": "Gary Walsh",
+      "aliases": [
+        "Gary",
+        "Walsh"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Gary_Walsh_(Veep)",
+      "note": "Veep. Hotel management degree."
+    },
+    {
+      "canonical": "Tom Kirkman",
+      "aliases": [
+        "Kirkman",
+        "Designated Survivor"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://alumni.cornell.edu/cornellians/fictional-cornellians-winner/",
+      "note": "Designated Survivor."
+    },
+    {
+      "canonical": "Mitchell Pritchett",
+      "aliases": [
+        "Mitchell",
+        "Mitch Pritchett",
+        "Mitch"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Cornell_University",
+      "note": "Modern Family."
+    },
+    {
+      "canonical": "Shane Patton",
+      "aliases": [
+        "Shane",
+        "Patton"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Cornell_University",
+      "note": "The White Lotus. The Cornell hat."
+    },
+    {
+      "canonical": "Deborah Vance Jr.",
+      "aliases": [
+        "DJ Vance",
+        "DJ",
+        "Deborah DJ Vance"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Cornell_University",
+      "note": "Hacks."
+    },
+    {
+      "canonical": "Natalie Keener",
+      "aliases": [
+        "Keener",
+        "Natalie"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://alumni.cornell.edu/cornellians/fictional-cornellians-winner/",
+      "note": "Up in the Air (2009)."
+    },
+    {
+      "canonical": "Neil Kellerman",
+      "aliases": [
+        "Kellerman",
+        "Neil"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://alumni.cornell.edu/cornellians/fictional-cornellians-winner/",
+      "note": "Dirty Dancing. Hotelie nephew of the resort owner."
+    },
+    {
+      "canonical": "Sideshow Mel",
+      "aliases": [
+        "Mel",
+        "Sideshow"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Sideshow_Mel",
+      "note": "The Simpsons. Cornell graduate per Wikipedia."
+    },
+    {
+      "canonical": "Charles Foster Kane",
+      "aliases": [
+        "Citizen Kane",
+        "Kane",
+        "Charles Kane"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://alumni.cornell.edu/cornellians/fictional-cornellians-winner/",
+      "note": "Citizen Kane. Listed as a contender in the Cornellians fictional alum bracket."
+    },
+    {
+      "canonical": "Christina Pagniacci",
+      "aliases": [
+        "Pagniacci",
+        "Christina"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Cornell_University",
+      "note": "Any Given Sunday (1999), played by Cameron Diaz."
+    },
+    {
+      "canonical": "David Sinclair",
+      "aliases": [
+        "Sinclair",
+        "Dave Sinclair"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/David_Sinclair_(Numbers)",
+      "note": "Numbers (TV). Attended Cornell per the show."
+    },
+    {
+      "canonical": "Gnossos Pappadopolous",
+      "aliases": [
+        "Gnossos",
+        "Pappadopolous",
+        "Pappadopoulos"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "source": "https://alumni.cornell.edu/cornellians/fictional-cornellians-winner/",
+      "note": "Been Down So Long It Looks Like Up to Me (Richard Farina novel set at Cornell)."
+    }
+  ],
+  "notes": "Sources: Wikipedia List of Cornell University alumni (Fictional alumni), Cornellians 'greatest fictional Cornellian' bracket (Apr 2023), character pages. Only 15 verifiable answers."
+}

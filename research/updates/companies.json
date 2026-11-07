@@ -1,0 +1,591 @@
+{
+  "id": "companies",
+  "text": "Name a company founded or led by a Cornell alum",
+  "answers": [
+    {
+      "canonical": "Qualcomm",
+      "aliases": [
+        "Qualcomm Inc"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "Co-founded and chaired by Irwin Jacobs (B.E.E. 1956)."
+    },
+    {
+      "canonical": "Workday",
+      "aliases": [
+        "Workday Inc"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "Co-founded by David Duffield (B.E.E. 1962, MBA 1964)."
+    },
+    {
+      "canonical": "PeopleSoft",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "Co-founded by David Duffield."
+    },
+    {
+      "canonical": "Wayfair",
+      "aliases": [],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "Co-founded by Niraj Shah and Steve Conine (both B.S. 1995)."
+    },
+    {
+      "canonical": "Lyft",
+      "aliases": [
+        "Lyft Inc"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "Co-founded by John Zimmer (B.S. 2006 hotel administration)."
+    },
+    {
+      "canonical": "Tata Group",
+      "aliases": [
+        "Tata",
+        "Tata Sons"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "Chaired by Ratan Tata (B.Arch. 1962)."
+    },
+    {
+      "canonical": "Burger King",
+      "aliases": [
+        "BK"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "Co-founded by hotel school alums David Edgerton and James McLamore (both 1947)."
+    },
+    {
+      "canonical": "Priceline",
+      "aliases": [
+        "Priceline.com"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "Founded by Jay Walker (B.S. 1977)."
+    },
+    {
+      "canonical": "Hotels.com",
+      "aliases": [
+        "Hotels dot com"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "Founded by David Litman."
+    },
+    {
+      "canonical": "Carrier",
+      "aliases": [
+        "Carrier Corporation",
+        "Carrier Corp"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "Founded by Willis Carrier (M.E. 1901), inventor of air conditioning."
+    },
+    {
+      "canonical": "Moderna",
+      "aliases": [
+        "Moderna Inc"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "Co-founded by Robert Langer (B.S. 1970 chemical engineering)."
+    },
+    {
+      "canonical": "Nintendo of America",
+      "aliases": [
+        "Nintendo",
+        "Nintendo America"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "Led by Reggie Fils-Aime (B.S. 1983), president and COO 2006 to 2019."
+    },
+    {
+      "canonical": "Procter & Gamble",
+      "aliases": [
+        "P&G",
+        "Procter and Gamble"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "Led by CEO Jon Moeller (B.S. 1986, MBA 1988)."
+    },
+    {
+      "canonical": "Verizon",
+      "aliases": [
+        "Verizon Communications"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "Chairman and CEO Lowell McAdam (M.E. 1976)."
+    },
+    {
+      "canonical": "Kraft Foods",
+      "aliases": [
+        "Kraft",
+        "Kraft Heinz"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "CEO Irene Rosenfeld (B.S. 1975, Ph.D. 1980)."
+    },
+    {
+      "canonical": "Harley-Davidson",
+      "aliases": [
+        "Harley"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "Chairman and CEO Jeffrey Bleustein (B.S. 1960, B.M.E. 1961)."
+    },
+    {
+      "canonical": "Hewlett-Packard",
+      "aliases": [
+        "HP"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "CEO Lewis Platt (B.S. 1964)."
+    },
+    {
+      "canonical": "Palm",
+      "aliases": [
+        "Palm Inc",
+        "Palm Pilot",
+        "Handspring"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "Founded by Jeff Hawkins (B.S. 1979); CEO Jon Rubinstein (B.S. 1978). Hawkins also founded Handspring."
+    },
+    {
+      "canonical": "Regeneron",
+      "aliases": [
+        "Regeneron Pharmaceuticals"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "Founded by Leonard Schleifer (B.S. 1970)."
+    },
+    {
+      "canonical": "Gannett",
+      "aliases": [
+        "USA Today Co"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "Founded by Frank Gannett (B.A. 1898)."
+    },
+    {
+      "canonical": "Grumman",
+      "aliases": [
+        "Northrop Grumman",
+        "Grumman Aerospace"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "Founded by Leroy Grumman (B.S. 1916), co-founded with Jake Swirbul."
+    },
+    {
+      "canonical": "Staples",
+      "aliases": [
+        "Staples Inc"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "Co-founded by Myra Hart (B.A. 1962)."
+    },
+    {
+      "canonical": "Blackboard",
+      "aliases": [
+        "Blackboard Inc"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "Co-founded by Daniel Cane and Stephen Gilfus (both B.S. 1997)."
+    },
+    {
+      "canonical": "Autodesk",
+      "aliases": [],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "CEO Carl Bass (B.A. 1983) from 2006 to 2017."
+    },
+    {
+      "canonical": "Aetna",
+      "aliases": [
+        "Aetna Inc"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "CEO Mark Bertolini (MBA 1984)."
+    },
+    {
+      "canonical": "Citigroup",
+      "aliases": [
+        "Citi",
+        "Citibank"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "Chairman and CEO Sandy Weill (B.A. 1955)."
+    },
+    {
+      "canonical": "S.C. Johnson",
+      "aliases": [
+        "Johnson Wax",
+        "S. C. Johnson & Son"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "Led by Herbert Fisk Johnson III and Samuel Curtis Johnson Jr., Cornell alums."
+    },
+    {
+      "canonical": "Greenlight Capital",
+      "aliases": [
+        "Greenlight"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "Founded by David Einhorn (B.A. 1991)."
+    },
+    {
+      "canonical": "Vista Equity Partners",
+      "aliases": [
+        "Vista Equity",
+        "Vista"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "Founded by Robert F. Smith (B.S. chemical engineering)."
+    },
+    {
+      "canonical": "Baupost Group",
+      "aliases": [
+        "Baupost"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "Founded by Seth Klarman (B.A. 1979)."
+    },
+    {
+      "canonical": "Zuora",
+      "aliases": [
+        "Zuora Inc"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "Founded by Tien Tzuo (B.S. 1990)."
+    },
+    {
+      "canonical": "Wanelo",
+      "aliases": [
+        "Wanelo Inc"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "Founded by Deena Varshavskaya."
+    },
+    {
+      "canonical": "Viaweb",
+      "aliases": [
+        "Yahoo Stores"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "Co-founded by Paul Graham, sold to Yahoo."
+    },
+    {
+      "canonical": "Gensler",
+      "aliases": [
+        "Gensler Architects"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "Founded by Art Gensler (B.Arch. 1958)."
+    },
+    {
+      "canonical": "ANSYS",
+      "aliases": [
+        "Ansys Inc"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "Founded by John Swanson (B.S. 1962, M.S. 1963)."
+    },
+    {
+      "canonical": "Toll Brothers",
+      "aliases": [
+        "Toll"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "Co-founded by Robert Toll (B.A. 1963)."
+    },
+    {
+      "canonical": "Kroll",
+      "aliases": [
+        "Kroll Inc"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "Founded by Jules Kroll (B.A. 1963)."
+    },
+    {
+      "canonical": "Olin Corporation",
+      "aliases": [
+        "Olin",
+        "Olin Corp"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "Founded by Franklin W. Olin (B.C.E. 1886)."
+    },
+    {
+      "canonical": "Sperry Corporation",
+      "aliases": [
+        "Sperry",
+        "Sperry Gyroscope"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "Founded by Elmer Ambrose Sperry."
+    },
+    {
+      "canonical": "Infosys",
+      "aliases": [
+        "Infosys Ltd"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "CEO Salil Parekh (M.E.) since 2018."
+    },
+    {
+      "canonical": "Chevron",
+      "aliases": [
+        "Chevron Corporation"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "Chairman and CEO Kenneth Derr (B.S. 1959, MBA 1960)."
+    },
+    {
+      "canonical": "Xerox",
+      "aliases": [
+        "Xerox Corporation"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "CEO Jeff Jacobson (M.S. ILR) from 2017."
+    },
+    {
+      "canonical": "Sprint",
+      "aliases": [
+        "Sprint Nextel"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "CEO Dan Hesse (MBA 1977)."
+    },
+    {
+      "canonical": "MasterCard",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "President and CEO Robert Selander (B.S. 1972)."
+    },
+    {
+      "canonical": "Restaurant Brands International",
+      "aliases": [
+        "RBI"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "CEO Daniel Schwartz (B.S. 2001)."
+    },
+    {
+      "canonical": "Black & Decker",
+      "aliases": [
+        "Black and Decker"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "President and CEO Alonzo Decker Jr. (B.S. 1929)."
+    },
+    {
+      "canonical": "Emerson Electric",
+      "aliases": [
+        "Emerson"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "Chairman and CEO Charles Knight (1957, MBA 1959)."
+    },
+    {
+      "canonical": "Nike",
+      "aliases": [
+        "Nike Inc"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "CEO William Perez (B.A. 1969), 2004 to 2006."
+    },
+    {
+      "canonical": "Carrefour",
+      "aliases": [
+        "Carrefour SA"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "Chairman and CEO Georges Plassat (2012 to 2017)."
+    },
+    {
+      "canonical": "United Airlines",
+      "aliases": [
+        "United"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "President and CEO Richard Ferris (B.S. 1962), 1976 to 1987."
+    },
+    {
+      "canonical": "American Express",
+      "aliases": [
+        "Amex"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "Chairman and CEO Harvey Golub (attended 1956 to 1958)."
+    },
+    {
+      "canonical": "Fannie Mae",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "President and CEO Timothy Mayopoulos (B.A. 1980)."
+    },
+    {
+      "canonical": "Express Scripts",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "President and CEO Tim Wentworth (B.S. ILR)."
+    },
+    {
+      "canonical": "InterContinental Hotels Group",
+      "aliases": [
+        "IHG",
+        "Intercontinental"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "CEO Keith Barr (B.S. 1992 hotel administration)."
+    },
+    {
+      "canonical": "Motorola Mobility",
+      "aliases": [
+        "Motorola"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "CEO Dennis Woodside (B.S. 1991)."
+    },
+    {
+      "canonical": "Loews Corporation",
+      "aliases": [
+        "Loews",
+        "Loews Hotels"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "Led by Andrew Tisch (chairman) and James Tisch (CEO), both Cornell alums."
+    },
+    {
+      "canonical": "TSMC",
+      "aliases": [
+        "Taiwan Semiconductor",
+        "Taiwan Semiconductor Manufacturing Company"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "CEO Rick Tsai (Ph.D. 1981)."
+    },
+    {
+      "canonical": "Thor Industries",
+      "aliases": [
+        "Thor"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
+      "note": "Co-founded by Peter Busch Orthwein (B.S. 1968, MBA 1969)."
+    }
+  ],
+  "notes": "Every company and its Cornell alum comes from the Business section (Founders, Chairpersons CEOs and executives) of Wikipedia's List of Cornell University alumni. Note holds the alum."
+}

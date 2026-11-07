@@ -1,0 +1,194 @@
+{
+  "id": "publications",
+  "text": "Name a Cornell student publication or media group",
+  "answers": [
+    {
+      "canonical": "The Cornell Daily Sun",
+      "aliases": [
+        "Cornell Sun",
+        "The Sun",
+        "Sun",
+        "CDS"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://www.cornellsun.com/article/2026/08/letter-from-the-editor-you-are-on-the-record",
+      "note": "Active, 2026 issues."
+    },
+    {
+      "canonical": "WVBR",
+      "aliases": [
+        "WVBR-FM",
+        "93.5",
+        "Radio",
+        "Ithaca's Best Rock"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://www.wvbr.com/events",
+      "note": "Cornell Media Guild; 90th anniversary 2025."
+    },
+    {
+      "canonical": "The Cornell Review",
+      "aliases": [
+        "Cornell Review",
+        "Review"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://www.thecornellreview.org/",
+      "note": "Articles dated Nov 2026."
+    },
+    {
+      "canonical": "Cornell Lunatic",
+      "aliases": [
+        "Lunatic",
+        "The Lunatic",
+        "Cornell Lunatic Magazine"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://www.cornelllunatic.com/",
+      "note": "Sept 2026 issue posted."
+    },
+    {
+      "canonical": "Slope Media",
+      "aliases": [
+        "Slope Media Group",
+        "Slope Radio",
+        "Slope"
+      ],
+      "tier": "GRIZZLY",
+      "status": "unsure",
+      "source": "https://news.cornell.edu/index%2ephp/node/275811",
+      "note": "No 2025-2026 evidence found."
+    },
+    {
+      "canonical": "Collegetown Magazine",
+      "aliases": [
+        "Collegetown Mag"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://www.news.cornell.edu/stories/2025/12/undergrads-launch-magazine-featuring-depth-stories",
+      "note": "First print run Dec 2025."
+    },
+    {
+      "canonical": "Cornell Radio",
+      "aliases": [
+        "Cornell Radio Stream"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://crowdfunding.cornell.edu/project/48014",
+      "note": "Cornell Media Guild freeform stream, 2025."
+    },
+    {
+      "canonical": "Electric Buffalo Records",
+      "aliases": [
+        "Electric Buffalo"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "source": "https://crowdfunding.cornell.edu/project/48014",
+      "note": "Cornell Media Guild record label, 2025."
+    },
+    {
+      "canonical": "Kitsch",
+      "aliases": [
+        "Kitsch Magazine",
+        "Cornell Kitsch"
+      ],
+      "tier": "GRIZZLY",
+      "status": "unsure",
+      "source": "https://www.cornellsun.com/article/2020/02/student-publications-seek-to-inform-engage-and-entertain",
+      "note": "Not verified for 2025-2026."
+    },
+    {
+      "canonical": "Cornell Engineering Magazine",
+      "aliases": [
+        "Engineering Magazine",
+        "Cornell Engineer"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "source": "https://www.cornellsun.com/article/2020/02/student-publications-seek-to-inform-engage-and-entertain",
+      "note": "Not verified; may be college-run."
+    },
+    {
+      "canonical": "The Cornell Diplomat",
+      "aliases": [
+        "Cornell Diplomat",
+        "Diplomat"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "source": "https://www.cornellsun.com/article/2020/02/student-publications-seek-to-inform-engage-and-entertain",
+      "note": "2020 source only."
+    },
+    {
+      "canonical": "Cornell Book Review",
+      "aliases": [
+        "Book Review"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "source": "https://www.cornellsun.com/article/2020/02/student-publications-seek-to-inform-engage-and-entertain",
+      "note": "2020 source only."
+    },
+    {
+      "canonical": "Creme de Cornell",
+      "aliases": [
+        "Crème de Cornell",
+        "Creme"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "source": "https://www.cornellsun.com/article/2020/02/student-publications-seek-to-inform-engage-and-entertain",
+      "note": "2020 source only."
+    },
+    {
+      "canonical": "Collective X",
+      "aliases": [
+        "CollectiveX"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "unsure",
+      "source": "https://www.cornellsun.com/article/2020/02/student-publications-seek-to-inform-engage-and-entertain",
+      "note": "2020 source only."
+    },
+    {
+      "canonical": "Cornell Equity Research",
+      "aliases": [
+        "CER"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "unsure",
+      "source": "https://www.cornellsun.com/article/2020/02/student-publications-seek-to-inform-engage-and-entertain",
+      "note": "2020 source only."
+    },
+    {
+      "canonical": "Cornell Law Review",
+      "aliases": [
+        "Law Review"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "source": "https://en.wikipedia.org/wiki/Cornell_Law_Review",
+      "note": "Student-run journal; not checked for 2026."
+    },
+    {
+      "canonical": "The Cornellian",
+      "aliases": [
+        "Cornellian",
+        "Yearbook",
+        "Cornell Yearbook"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "source": "https://en.wikipedia.org/wiki/Cornell_University",
+      "note": "Student yearbook; not verified."
+    }
+  ],
+  "notes": "Only 7 confirmed active in 2025-2026; the rest unsure."
+}

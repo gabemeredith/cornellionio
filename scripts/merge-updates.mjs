@@ -33,6 +33,8 @@ function validate(update) {
       owner.set(n, a.canonical);
     }
   }
+  // kind "landmark" means "reject: a statue, not a building" (Arts Quad). Anywhere else it silently rejects real answers.
+  if (update.id !== 'artsquad') for (const a of update.answers) if (a.kind === 'landmark') errors.push(`${a.canonical}: kind "landmark" would reject it (only artsquad uses that)`);
   const open = update.answers.filter((a) => a.status !== 'closed' && !['faculty_not_alum', 'not_alum', 'landmark'].includes(a.kind));
   // Count what players will actually see: tiers after research/tier-overrides.json is applied.
   const top = open.filter((a) => applyOverrides(update.id, a, overrides) === 'CORNELLIAN').length;

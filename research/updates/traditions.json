@@ -1,0 +1,203 @@
+{
+  "id": "traditions",
+  "text": "Name a Cornell tradition or annual event",
+  "answers": [
+    {
+      "canonical": "Slope Day",
+      "aliases": [
+        "Slope",
+        "Slope Day Concert"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/slope-day",
+      "note": "2026 edition May 6 with The Chainsmokers."
+    },
+    {
+      "canonical": "Dragon Day",
+      "aliases": [
+        "Dragon",
+        "Dragon Parade"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://www.cornellsun.com/article/2026/03/in-photos-125th-dragon-day",
+      "note": "125th edition March 27, 2026."
+    },
+    {
+      "canonical": "Homecoming",
+      "aliases": [
+        "Homecoming Weekend",
+        "Homecoming Spirit Week"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/get-involved/campus-activities/annual-events-traditions"
+    },
+    {
+      "canonical": "Chimes",
+      "aliases": [
+        "Chimes Concert",
+        "Chimes Concerts",
+        "Chimesmasters",
+        "McGraw Tower Chimes"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/get-involved/campus-activities/annual-events-traditions"
+    },
+    {
+      "canonical": "Senior Convocation",
+      "aliases": [
+        "Convocation"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://scl.cornell.edu/get-involved/campus-activities/annual-events-traditions",
+      "note": "2026 keynote Jane Lynch."
+    },
+    {
+      "canonical": "Senior Days",
+      "aliases": [
+        "Senior Week"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://scl.cornell.edu/get-involved/campus-activities/annual-events-traditions"
+    },
+    {
+      "canonical": "Moonlight Breakfast",
+      "aliases": [
+        "Moonlight"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://scl.cornell.edu/get-involved/campus-activities/annual-events-traditions"
+    },
+    {
+      "canonical": "ClubFest",
+      "aliases": [
+        "Club Fest",
+        "Club Fair"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://scl.cornell.edu/get-involved/campus-activities/annual-events-traditions"
+    },
+    {
+      "canonical": "Weeks of Welcome",
+      "aliases": [
+        "WOW",
+        "Welcome Week",
+        "Orientation Week"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://scl.cornell.edu/get-involved/campus-activities/annual-events-traditions"
+    },
+    {
+      "canonical": "Touchdown the Big Red Bear",
+      "aliases": [
+        "Touchdown",
+        "Big Red Bear"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://scl.cornell.edu/get-involved/campus-activities/annual-events-traditions",
+      "note": "Mascot tradition."
+    },
+    {
+      "canonical": "Harvard Hockey Game",
+      "aliases": [
+        "Harvard Hockey",
+        "Fish Throwing",
+        "Fish Throw",
+        "Lynah Faithful Fish Toss",
+        "Lynah Fish"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Lynah_Rink",
+      "note": "Fish tradition at Lynah Rink for the Harvard game; Wikipedia Lynah Rink page covers it. Confirm 2026-27 schedule."
+    },
+    {
+      "canonical": "Zinck's Night",
+      "aliases": [
+        "Zincks Night",
+        "Zinck's",
+        "Zincks"
+      ],
+      "tier": "GRIZZLY",
+      "status": "unsure",
+      "source": "https://en.wikipedia.org/wiki/Cornell_University",
+      "note": "Weekly/annual trivia tradition in Ithaca bars; verify still held."
+    },
+    {
+      "canonical": "Hotel Ezra Cornell",
+      "aliases": [
+        "HEC",
+        "Ezra Cornell Hotel"
+      ],
+      "tier": "GRIZZLY",
+      "status": "unsure",
+      "source": "https://hotelschool.cornell.edu/",
+      "note": "Annual Hotel School student-run weekend; 2026 edition not verified."
+    },
+    {
+      "canonical": "Cornell Days",
+      "aliases": [
+        "Cornell Day",
+        "Admitted Student Days"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "source": "https://scl.cornell.edu/get-involved/campus-activities/annual-events-traditions",
+      "note": "May now be called Admitted Student Days; unconfirmed."
+    },
+    {
+      "canonical": "Ithaca Festival",
+      "aliases": [
+        "Ithaca Fest"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "source": "https://en.wikipedia.org/wiki/Ithaca,_New_York",
+      "note": "Citywide, not Cornell run; 2026 edition not verified."
+    },
+    {
+      "canonical": "Reunion Weekend",
+      "aliases": [
+        "Reunion",
+        "Alumni Reunion"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "source": "https://en.wikipedia.org/wiki/Cornell_University",
+      "note": "Annual alumni weekend in June; not verified for 2026."
+    },
+    {
+      "canonical": "Founders Day",
+      "aliases": [
+        "Founder's Day",
+        "Ezra Cornell Birthday"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "unsure",
+      "source": "https://en.wikipedia.org/wiki/Cornell_University",
+      "note": "Unverified."
+    },
+    {
+      "canonical": "Move-In Day",
+      "aliases": [
+        "Move In Day",
+        "Move In",
+        "Orientation"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/get-involved/campus-activities/annual-events-traditions",
+      "note": "Part of Weeks of Welcome; broad event."
+    }
+  ],
+  "notes": "Core list from scl.cornell.edu annual events page; Slope Day and Dragon Day 2026 confirmed."
+}

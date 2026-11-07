@@ -1,0 +1,180 @@
+{
+ "id": "artsvenues",
+ "text": "Name a theater, music venue, or arts space in Ithaca",
+ "answers": [
+  {
+   "canonical": "State Theatre of Ithaca",
+   "aliases": [
+    "State Theatre",
+    "The State",
+    "State Theater"
+   ],
+   "tier": "FRESHMAN",
+   "status": "open",
+   "source": "http://www.stateofithaca.com/"
+  },
+  {
+   "canonical": "Bailey Hall",
+   "aliases": [
+    "Bailey"
+   ],
+   "tier": "FRESHMAN",
+   "status": "open",
+   "source": "https://events.cornell.edu/"
+  },
+  {
+   "canonical": "Schwartz Center for the Performing Arts",
+   "aliases": [
+    "Schwartz Center",
+    "Schwartz",
+    "Schwartz Performing Arts Center"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://schwartz.cornell.edu/"
+  },
+  {
+   "canonical": "Cornell Cinema",
+   "aliases": [
+    "Willard Straight Theatre",
+    "Willard Straight Theater",
+    "Straight Theatre",
+    "Straight Theater",
+    "Willard Straight Hall Theater"
+   ],
+   "tier": "FRESHMAN",
+   "status": "open",
+   "source": "https://cinema.cornell.edu/"
+  },
+  {
+   "canonical": "Cinemapolis",
+   "aliases": [
+    "Cinemapolis Ithaca"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://cinemapolis.org/"
+  },
+  {
+   "canonical": "The Haunt",
+   "aliases": [
+    "Haunt",
+    "Haunt Ithaca"
+   ],
+   "tier": "SCHOOLER",
+   "status": "open",
+   "source": "https://songkick.com/venues/61284-haunt"
+  },
+  {
+   "canonical": "Hangar Theatre",
+   "aliases": [
+    "Hangar",
+    "Hangar Theater"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://hangartheatre.org"
+  },
+  {
+   "canonical": "Kitchen Theatre Company",
+   "aliases": [
+    "Kitchen Theatre",
+    "Kitchen Theater",
+    "The Kitchen"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://playbill.com/job/kitchen-theatre-2026-2027-season-07-31-26-08-02-26-08-03-26/7ed9f7f5-7b58-456b-8f52-55bfb59029eb"
+  },
+  {
+   "canonical": "Johnson Museum of Art",
+   "aliases": [
+    "Johnson Museum",
+    "The Johnson",
+    "Herbert F. Johnson Museum of Art",
+    "Johnson"
+   ],
+   "tier": "FRESHMAN",
+   "status": "open",
+   "source": "https://museum.cornell.edu/"
+  },
+  {
+   "canonical": "Risley Theatre",
+   "aliases": [
+    "Risley Theater",
+    "Risley"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://www.openstreetmap.org/search?query=Risley%20Theatre%20Ithaca%20NY"
+  },
+  {
+   "canonical": "Statler Auditorium",
+   "aliases": [
+    "Statler Ballroom"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://www.openstreetmap.org/search?query=Statler%20Auditorium%20Ithaca%20NY"
+  },
+  {
+   "canonical": "The Cherry Arts",
+   "aliases": [
+    "Cherry Arts",
+    "Cherry Artspace",
+    "The Cherry",
+    "Cherry"
+   ],
+   "tier": "GRIZZLY",
+   "status": "open",
+   "source": "https://thecherry.org/"
+  },
+  {
+   "canonical": "Angry Mom Records",
+   "aliases": [
+    "Angry Mom"
+   ],
+   "tier": "TOUCHDOWN",
+   "status": "open",
+   "source": "https://songkick.com/venues/1949764-angry-mom-records",
+   "note": "Basement record shop with live shows."
+  },
+  {
+   "canonical": "Sage Chapel",
+   "aliases": [
+    "Sage"
+   ],
+   "tier": "TOUCHDOWN",
+   "status": "open",
+   "source": "https://www.openstreetmap.org/search?query=Sage%20Chapel%20Ithaca%20NY"
+  },
+  {
+   "canonical": "Lincoln Hall",
+   "aliases": [
+    "Lincoln"
+   ],
+   "tier": "TOUCHDOWN",
+   "status": "open",
+   "source": "https://www.openstreetmap.org/search?query=Lincoln%20Hall%20Ithaca%20NY"
+  },
+  {
+   "canonical": "Ford Theatre at Ithaca College",
+   "aliases": [
+    "Ithaca College Ford Theater"
+   ],
+   "tier": "TOUCHDOWN",
+   "status": "open",
+   "source": "https://www.openstreetmap.org/search?query=Ford%20Theatre%20at%20Ithaca%20College%20Ithaca%20NY"
+  },
+  {
+   "canonical": "Hockett Family Recital Hall",
+   "aliases": [
+    "Hockett"
+   ],
+   "tier": "TOUCHDOWN",
+   "status": "open",
+   "source": "https://www.openstreetmap.org/search?query=Hockett%20Family%20Recital%20Hall%20Ithaca%20NY"
+  }
+ ],
+ "notes": "OSM amenity=theatre/cinema (Overpass), official sites, Songkick/Playbill 2026 listings."
+}

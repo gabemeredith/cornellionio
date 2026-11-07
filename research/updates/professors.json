@@ -1,0 +1,607 @@
+{
+  "id": "professors",
+  "text": "Name a famous Cornell professor, past or present",
+  "answers": [
+    {
+      "canonical": "Carl Sagan",
+      "aliases": [
+        "Sagan"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Astronomer, Cornell 1968-1996",
+      "source": "https://en.wikipedia.org/wiki/Carl_Sagan"
+    },
+    {
+      "canonical": "Bill Nye",
+      "aliases": [
+        "Nye",
+        "Bill Nye the Science Guy"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Alum; Frank H. T. Rhodes Class of '56 University Professor 2001-2006",
+      "source": "https://en.wikipedia.org/wiki/Bill_Nye"
+    },
+    {
+      "canonical": "Vladimir Nabokov",
+      "aliases": [
+        "Nabokov"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Taught literature 1948-1959",
+      "source": "https://en.wikipedia.org/wiki/Vladimir_Nabokov"
+    },
+    {
+      "canonical": "Richard Feynman",
+      "aliases": [
+        "Feynman"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Taught physics 1945-1950",
+      "source": "https://en.wikipedia.org/wiki/Richard_Feynman"
+    },
+    {
+      "canonical": "Hans Bethe",
+      "aliases": [
+        "Bethe"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Physics, 1935-2005",
+      "source": "https://en.wikipedia.org/wiki/Hans_Bethe"
+    },
+    {
+      "canonical": "Steven Strogatz",
+      "aliases": [
+        "Strogatz",
+        "Steve Strogatz"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Applied mathematics",
+      "source": "https://en.wikipedia.org/wiki/Steven_Strogatz"
+    },
+    {
+      "canonical": "Jon Kleinberg",
+      "aliases": [
+        "Kleinberg"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Computer science",
+      "source": "https://en.wikipedia.org/wiki/Jon_Kleinberg"
+    },
+    {
+      "canonical": "Steve Squyres",
+      "aliases": [
+        "Squyres",
+        "Steven Squyres"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Mars rover lead scientist, astronomy",
+      "source": "https://en.wikipedia.org/wiki/Steven_W._Squyres"
+    },
+    {
+      "canonical": "Andrew Dickson White",
+      "aliases": [
+        "White",
+        "A.D. White",
+        "AD White"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Co-founder and first president, taught history",
+      "source": "https://en.wikipedia.org/wiki/Andrew_Dickson_White"
+    },
+    {
+      "canonical": "Liberty Hyde Bailey",
+      "aliases": [
+        "Bailey",
+        "L.H. Bailey"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Horticulturist, Bailey Hall",
+      "source": "https://en.wikipedia.org/wiki/Liberty_Hyde_Bailey"
+    },
+    {
+      "canonical": "William Strunk Jr.",
+      "aliases": [
+        "Strunk",
+        "William Strunk"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "English professor, The Elements of Style",
+      "source": "https://en.wikipedia.org/wiki/William_Strunk_Jr."
+    },
+    {
+      "canonical": "Alison Lurie",
+      "aliases": [
+        "Lurie"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Pulitzer-winning novelist, English professor",
+      "source": "https://en.wikipedia.org/wiki/Alison_Lurie"
+    },
+    {
+      "canonical": "Robert H. Frank",
+      "aliases": [
+        "Frank",
+        "Robert Frank"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Economist, Johnson School",
+      "source": "https://en.wikipedia.org/wiki/Robert_H._Frank"
+    },
+    {
+      "canonical": "Richard Thaler",
+      "aliases": [
+        "Thaler"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Behavioral economist, Nobel 2017",
+      "source": "https://en.wikipedia.org/wiki/Richard_Thaler"
+    },
+    {
+      "canonical": "Roald Hoffmann",
+      "aliases": [
+        "Hoffmann",
+        "Hoffman"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Chemist, Nobel 1981",
+      "source": "https://en.wikipedia.org/wiki/Roald_Hoffmann"
+    },
+    {
+      "canonical": "Lisa Kaltenegger",
+      "aliases": [
+        "Kaltenegger"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Astronomer, Carl Sagan Institute director",
+      "source": "https://en.wikipedia.org/wiki/Lisa_Kaltenegger"
+    },
+    {
+      "canonical": "Thomas Gold",
+      "aliases": [
+        "Gold"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Astronomer, Arecibo",
+      "source": "https://en.wikipedia.org/wiki/Thomas_Gold"
+    },
+    {
+      "canonical": "Frank Drake",
+      "aliases": [
+        "Drake"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Astronomer, Cornell 1964-1984, Drake equation",
+      "source": "https://en.wikipedia.org/wiki/Frank_Drake"
+    },
+    {
+      "canonical": "Thomas Eisner",
+      "aliases": [
+        "Eisner"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Chemical ecologist",
+      "source": "https://en.wikipedia.org/wiki/Thomas_Eisner"
+    },
+    {
+      "canonical": "Juris Hartmanis",
+      "aliases": [
+        "Hartmanis"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Turing Award, founding chair of computer science",
+      "source": "https://en.wikipedia.org/wiki/Juris_Hartmanis"
+    },
+    {
+      "canonical": "John Hopcroft",
+      "aliases": [
+        "Hopcroft"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Turing Award, computer science",
+      "source": "https://en.wikipedia.org/wiki/John_Hopcroft"
+    },
+    {
+      "canonical": "Éva Tardos",
+      "aliases": [
+        "Tardos",
+        "Eva Tardos"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Computer science",
+      "source": "https://en.wikipedia.org/wiki/%C3%89va_Tardos"
+    },
+    {
+      "canonical": "Paul Ginsparg",
+      "aliases": [
+        "Ginsparg"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Founder of arXiv",
+      "source": "https://en.wikipedia.org/wiki/Paul_Ginsparg"
+    },
+    {
+      "canonical": "Kurt Gottfried",
+      "aliases": [
+        "Gottfried"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "note": "Physicist",
+      "source": "https://en.wikipedia.org/wiki/Kurt_Gottfried"
+    },
+    {
+      "canonical": "David Mermin",
+      "aliases": [
+        "Mermin",
+        "N. David Mermin"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Physicist",
+      "source": "https://en.wikipedia.org/wiki/N._David_Mermin"
+    },
+    {
+      "canonical": "Neil Ashcroft",
+      "aliases": [
+        "Ashcroft"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "note": "Physicist",
+      "source": "https://en.wikipedia.org/wiki/Neil_Ashcroft"
+    },
+    {
+      "canonical": "Benedict Anderson",
+      "aliases": [
+        "Anderson",
+        "Benedict"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Imagined Communities, government professor",
+      "source": "https://en.wikipedia.org/wiki/Benedict_Anderson"
+    },
+    {
+      "canonical": "George Kahin",
+      "aliases": [
+        "Kahin"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "note": "Southeast Asia scholar",
+      "source": "https://en.wikipedia.org/wiki/George_McTurnan_Kahin"
+    },
+    {
+      "canonical": "Walter LaFeber",
+      "aliases": [
+        "LaFeber"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Historian, taught The American Century",
+      "source": "https://en.wikipedia.org/wiki/Walter_LaFeber"
+    },
+    {
+      "canonical": "Isaac Kramnick",
+      "aliases": [
+        "Kramnick"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Government professor",
+      "source": "https://en.wikipedia.org/wiki/Isaac_Kramnick"
+    },
+    {
+      "canonical": "M. H. Abrams",
+      "aliases": [
+        "Abrams",
+        "MH Abrams"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Norton Anthology editor, literary critic",
+      "source": "https://en.wikipedia.org/wiki/M._H._Abrams"
+    },
+    {
+      "canonical": "A. R. Ammons",
+      "aliases": [
+        "Ammons",
+        "AR Ammons"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Poet",
+      "source": "https://en.wikipedia.org/wiki/A._R._Ammons"
+    },
+    {
+      "canonical": "Paul de Man",
+      "aliases": [
+        "de Man",
+        "Paul DeMan"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Literary theorist",
+      "source": "https://en.wikipedia.org/wiki/Paul_de_Man"
+    },
+    {
+      "canonical": "Jonathan Culler",
+      "aliases": [
+        "Culler"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Literary theorist",
+      "source": "https://en.wikipedia.org/wiki/Jonathan_Culler"
+    },
+    {
+      "canonical": "Allan Bloom",
+      "aliases": [
+        "Bloom"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "The Closing of the American Mind, taught at Cornell",
+      "source": "https://en.wikipedia.org/wiki/Allan_Bloom"
+    },
+    {
+      "canonical": "Wole Soyinka",
+      "aliases": [
+        "Soyinka"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Nobel in Literature, taught at Cornell",
+      "source": "https://en.wikipedia.org/wiki/Wole_Soyinka"
+    },
+    {
+      "canonical": "Amartya Sen",
+      "aliases": [
+        "Sen"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Nobel economist, taught at Cornell",
+      "source": "https://en.wikipedia.org/wiki/Amartya_Sen"
+    },
+    {
+      "canonical": "Daryl Bem",
+      "aliases": [
+        "Bem"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Psychologist",
+      "source": "https://en.wikipedia.org/wiki/Daryl_Bem"
+    },
+    {
+      "canonical": "Sandra Bem",
+      "aliases": [
+        "Sandra Bem"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Psychologist, gender schema theory",
+      "source": "https://en.wikipedia.org/wiki/Sandra_Bem"
+    },
+    {
+      "canonical": "Urie Bronfenbrenner",
+      "aliases": [
+        "Bronfenbrenner"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Human ecology, developmental psychology",
+      "source": "https://en.wikipedia.org/wiki/Urie_Bronfenbrenner"
+    },
+    {
+      "canonical": "Thomas Gilovich",
+      "aliases": [
+        "Gilovich"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Psychologist",
+      "source": "https://en.wikipedia.org/wiki/Thomas_Gilovich"
+    },
+    {
+      "canonical": "James Maas",
+      "aliases": [
+        "Maas",
+        "James B. Maas"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Sleep psychologist, Psych 1101 legend",
+      "source": "https://en.wikipedia.org/wiki/James_Maas"
+    },
+    {
+      "canonical": "Tom Seeley",
+      "aliases": [
+        "Seeley",
+        "Thomas Seeley"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Honeybee biologist, Darwin's Bees",
+      "source": "https://en.wikipedia.org/wiki/Thomas_Seeley"
+    },
+    {
+      "canonical": "Anna Botsford Comstock",
+      "aliases": [
+        "Comstock",
+        "Anna Comstock"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Nature study pioneer",
+      "source": "https://en.wikipedia.org/wiki/Anna_Botsford_Comstock"
+    },
+    {
+      "canonical": "Louis Agassiz Fuertes",
+      "aliases": [
+        "Fuertes",
+        "Agassiz Fuertes"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Bird artist, taught at Cornell",
+      "source": "https://en.wikipedia.org/wiki/Louis_Agassiz_Fuertes"
+    },
+    {
+      "canonical": "Hunter Rawlings",
+      "aliases": [
+        "Rawlings",
+        "Hunter R. Rawlings"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "President and classics professor",
+      "source": "https://en.wikipedia.org/wiki/Hunter_Rawlings"
+    },
+    {
+      "canonical": "Martha Pollack",
+      "aliases": [
+        "Pollack"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Former president, computer science professor",
+      "source": "https://en.wikipedia.org/wiki/Martha_E._Pollack"
+    },
+    {
+      "canonical": "Michael Kotlikoff",
+      "aliases": [
+        "Kotlikoff"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Current president, veterinary physiologist",
+      "source": "https://en.wikipedia.org/wiki/Michael_Kotlikoff"
+    },
+    {
+      "canonical": "Michael Dorf",
+      "aliases": [
+        "Dorf"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Law professor",
+      "source": "https://en.wikipedia.org/wiki/Michael_C._Dorf"
+    },
+    {
+      "canonical": "Ken Birman",
+      "aliases": [
+        "Birman"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Computer scientist",
+      "source": "https://en.wikipedia.org/wiki/Kenneth_Birman"
+    },
+    {
+      "canonical": "Barbara McClintock",
+      "aliases": [
+        "McClintock"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Nobel geneticist at Cornell",
+      "source": "https://en.wikipedia.org/wiki/Barbara_McClintock"
+    },
+    {
+      "canonical": "Peter Debye",
+      "aliases": [
+        "Debye"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Nobel chemist, chair of chemistry",
+      "source": "https://en.wikipedia.org/wiki/Peter_Debye"
+    },
+    {
+      "canonical": "Robert C. Richardson",
+      "aliases": [
+        "Richardson"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Nobel physicist, later Cornell vice provost",
+      "source": "https://en.wikipedia.org/wiki/Robert_Coleman_Richardson"
+    },
+    {
+      "canonical": "Mary Beth Norton",
+      "aliases": [
+        "Norton"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Historian",
+      "source": "https://en.wikipedia.org/wiki/Mary_Beth_Norton"
+    },
+    {
+      "canonical": "Joan Jacobs Brumberg",
+      "aliases": [
+        "Brumberg"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Historian, The Body Project",
+      "source": "https://en.wikipedia.org/wiki/Joan_Jacobs_Brumberg"
+    },
+    {
+      "canonical": "Pete Wolczanski",
+      "aliases": [
+        "Wolczanski"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Chemist",
+      "source": "https://en.wikipedia.org/wiki/Peter_Wolczanski"
+    },
+    {
+      "canonical": "Gregory Vlastos",
+      "aliases": [
+        "Vlastos"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Philosopher",
+      "source": "https://en.wikipedia.org/wiki/Gregory_Vlastos"
+    },
+    {
+      "canonical": "Hod Lipson",
+      "aliases": [
+        "Lipson"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Robotics, formerly Cornell",
+      "source": "https://en.wikipedia.org/wiki/Hod_Lipson"
+    }
+  ],
+  "notes": "Faculty only; students-only people excluded. Toni Morrison was a Cornell MA student, not faculty, so she is excluded. Bill Nye held the Rhodes University Professorship 2001-2006 per Wikipedia."
+}
