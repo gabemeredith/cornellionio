@@ -22943,8 +22943,8 @@
           ],
           "tier": "SCHOOLER",
           "status": "open",
-          "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
-          "note": "Wrestling. Four-time NCAA champ, 2020 Olympic gold medalist."
+          "source": "https://en.wikipedia.org/wiki/Kyle_Dake",
+          "note": "Wrestling. Four-time NCAA champ, Olympic bronze in 2020 and 2024."
         },
         {
           "canonical": "Yianni Diakomihalis",
@@ -22955,8 +22955,8 @@
           ],
           "tier": "SCHOOLER",
           "status": "open",
-          "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
-          "note": "Wrestling. Three-time NCAA champ, freestyle world medalist."
+          "source": "https://en.wikipedia.org/wiki/Yianni_Diakomihalis",
+          "note": "Wrestling. Four-time NCAA champ, 2022 freestyle World silver, Real American Freestyle pro champion (2025)."
         },
         {
           "canonical": "Joe Nieuwendyk",
@@ -23066,8 +23066,8 @@
           ],
           "tier": "GRIZZLY",
           "status": "open",
-          "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
-          "note": "Lacrosse. 2007 Tewaaraton winner, three-time All-American."
+          "source": "https://en.wikipedia.org/wiki/Max_Seibald",
+          "note": "Lacrosse. 2009 Tewaaraton winner, MLL and NLL pro."
         },
         {
           "canonical": "CJ Kirst",
@@ -23076,8 +23076,8 @@
           ],
           "tier": "GRIZZLY",
           "status": "open",
-          "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
-          "note": "Lacrosse. 2025 Tewaaraton winner, NCAA all-time goals leader. Pro status after graduation not independently checked."
+          "source": "https://en.wikipedia.org/wiki/CJ_Kirst",
+          "note": "Lacrosse. 2025 Tewaaraton winner, No. 1 pick in the 2025 PLL draft."
         },
         {
           "canonical": "Karen Chen",
@@ -23096,8 +23096,8 @@
           ],
           "tier": "GRIZZLY",
           "status": "open",
-          "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
-          "note": "Track. Olympic hammer thrower (2016, 2020)."
+          "source": "https://en.wikipedia.org/wiki/Rudy_Winkler",
+          "note": "Track. Olympic hammer thrower (2016, 2020, 2024)."
         },
         {
           "canonical": "Jamie Greubel",
@@ -23271,16 +23271,6 @@
           "note": "Football. San Francisco 49ers running back, 1984 to 1986."
         },
         {
-          "canonical": "Lee Reherman",
-          "aliases": [
-            "Reherman"
-          ],
-          "tier": "TOUCHDOWN",
-          "status": "open",
-          "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
-          "note": "Football. Miami Dolphins, then American Gladiators."
-        },
-        {
           "canonical": "Chris Mañon",
           "aliases": [
             "Manon",
@@ -23288,8 +23278,8 @@
           ],
           "tier": "TOUCHDOWN",
           "status": "open",
-          "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
-          "note": "Basketball. Pro player (Lakers) per Wikipedia."
+          "source": "https://en.wikipedia.org/wiki/Chris_Ma%C3%B1on",
+          "note": "Basketball. Two-way contract with the Los Angeles Lakers (2025)."
         },
         {
           "canonical": "Nat Militzok",
@@ -23302,24 +23292,14 @@
           "note": "Basketball. New York Knicks player."
         },
         {
-          "canonical": "Dick Savitt",
-          "aliases": [
-            "Savitt"
-          ],
-          "tier": "TOUCHDOWN",
-          "status": "open",
-          "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
-          "note": "Tennis. World No. 2, won the 1951 Australian Open and Wimbledon."
-        },
-        {
           "canonical": "Muhammad Halim",
           "aliases": [
             "Halim"
           ],
           "tier": "TOUCHDOWN",
           "status": "open",
-          "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
-          "note": "Track. Triple jumper, 2012 and 2016 Olympian."
+          "source": "https://en.wikipedia.org/wiki/Muhammad_Halim",
+          "note": "Track. Triple jumper for the US Virgin Islands, 2012 and 2016 Olympian."
         },
         {
           "canonical": "Saurabh Netravalkar",
@@ -23328,8 +23308,8 @@
           ],
           "tier": "TOUCHDOWN",
           "status": "open",
-          "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
-          "note": "Cricket. Plays for the USA national team."
+          "source": "https://en.wikipedia.org/wiki/Saurabh_Netravalkar",
+          "note": "Cricket. Cornell MS, plays for the USA national team."
         },
         {
           "canonical": "Hughie Jennings",
@@ -23349,8 +23329,8 @@
           ],
           "tier": "TOUCHDOWN",
           "status": "open",
-          "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
-          "note": "Football. Player and coach, namesake of Pop Warner youth football."
+          "source": "https://en.wikipedia.org/wiki/Pop_Warner",
+          "note": "Football. Cornell captain 1894, played one pro game in 1902, namesake of Pop Warner youth football."
         },
         {
           "canonical": "Bo Roberson",
@@ -23360,7 +23340,7 @@
           "tier": "TOUCHDOWN",
           "status": "open",
           "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
-          "note": "Track and football. 1960 Olympic silver medalist, then NFL."
+          "note": "Track and football. 1960 Olympic long jump silver, then AFL."
         },
         {
           "canonical": "Albert Hall",
@@ -23431,9 +23411,128 @@
           "status": "open",
           "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
           "note": "Track. 1908 Olympic high jump gold medalist."
+        },
+        {
+          "canonical": "Brianne Jenner",
+          "aliases": [
+            "Jenner"
+          ],
+          "tier": "GRIZZLY",
+          "note": "Hockey. Canada, Olympic gold 2014 and 2022.",
+          "source": "https://en.wikipedia.org/wiki/Brianne_Jenner",
+          "status": "open"
+        },
+        {
+          "canonical": "Kristin O'Neill",
+          "aliases": [
+            "O'Neill",
+            "Kristin ONeill"
+          ],
+          "tier": "TOUCHDOWN",
+          "note": "Hockey. Canada, 2026 Olympics.",
+          "source": "https://cornellbigred.com/news/2026/2/18/three-womens-ice-hockey-cornellians-set-to-square-off-for-olympic-gold.aspx",
+          "status": "open"
+        },
+        {
+          "canonical": "Rory Guilday",
+          "aliases": [
+            "Guilday"
+          ],
+          "tier": "GRIZZLY",
+          "note": "Hockey. USA, 2026 Olympic gold.",
+          "source": "https://en.wikipedia.org/wiki/Rory_Guilday",
+          "status": "open"
+        },
+        {
+          "canonical": "Laura Fortino",
+          "aliases": [
+            "Fortino"
+          ],
+          "tier": "TOUCHDOWN",
+          "note": "Hockey. Olympian, named to the 2026 Italian roster.",
+          "source": "https://cornellbigred.com/news/2026/1/26/womens-ice-hockey-fortino-13-named-to-2026-italian-olympic-roster.aspx",
+          "status": "open"
+        },
+        {
+          "canonical": "Taylor Knibb",
+          "aliases": [
+            "Knibb"
+          ],
+          "tier": "TOUCHDOWN",
+          "note": "Triathlon. Olympic mixed relay silver (2020, 2024).",
+          "source": "https://en.wikipedia.org/wiki/Taylor_Knibb",
+          "status": "open"
+        },
+        {
+          "canonical": "Morgan Barron",
+          "aliases": [
+            "Barron"
+          ],
+          "tier": "GRIZZLY",
+          "note": "Hockey. NHL forward for the Rangers and Jets.",
+          "source": "https://en.wikipedia.org/wiki/Morgan_Barron",
+          "status": "open"
+        },
+        {
+          "canonical": "Jeff Malott",
+          "aliases": [
+            "Malott"
+          ],
+          "tier": "TOUCHDOWN",
+          "note": "Hockey. NHL forward for the Jets, Kings, Ducks.",
+          "source": "https://en.wikipedia.org/wiki/Jeff_Malott",
+          "status": "open"
+        },
+        {
+          "canonical": "Sam Malinski",
+          "aliases": [
+            "Malinski"
+          ],
+          "tier": "GRIZZLY",
+          "note": "Hockey. NHL defenseman for the Colorado Avalanche.",
+          "source": "https://en.wikipedia.org/wiki/Sam_Malinski",
+          "status": "open"
+        },
+        {
+          "canonical": "Jeff Teat",
+          "aliases": [
+            "Teat"
+          ],
+          "tier": "GRIZZLY",
+          "note": "Lacrosse. No. 1 pick in the PLL and NLL, 2024 PLL MVP.",
+          "source": "https://en.wikipedia.org/wiki/Jeff_Teat",
+          "status": "open"
+        },
+        {
+          "canonical": "Sorin Koszyk",
+          "aliases": [
+            "Koszyk"
+          ],
+          "tier": "TOUCHDOWN",
+          "note": "Rowing. USA, Paris 2024 double sculls.",
+          "source": "https://cornellbigred.com/news/2024/7/19/general-cornell-at-the-2024-olympics.aspx",
+          "status": "open"
+        },
+        {
+          "canonical": "Michael Grady",
+          "aliases": [
+            "Grady"
+          ],
+          "tier": "TOUCHDOWN",
+          "note": "Rowing. USA men's four, 2020 and 2024 Olympics.",
+          "source": "https://cornellbigred.com/news/2024/7/19/general-cornell-at-the-2024-olympics.aspx",
+          "status": "open"
+        },
+        {
+          "canonical": "Hattie Taylor",
+          "aliases": [],
+          "tier": "TOUCHDOWN",
+          "note": "Rowing. Great Britain, Paris 2024.",
+          "source": "https://cornellbigred.com/news/2024/7/19/general-cornell-at-the-2024-olympics.aspx",
+          "status": "open"
         }
       ],
-      "notes": "All taken from the Sports section of Wikipedia's List of Cornell University alumni. Excluded: Pablo Morales (listed with a Cornell J.D. but known as a Stanford swimmer; unverified), Kyle Dubas and Ryan Fitzpatrick (not Cornell), Edith Master and Travis Mayer (unclear Cornell link), Jamie Silverstein, and coaches/executives (Bettman, Manfred, etc)."
+      "notes": "All taken from the Sports section of Wikipedia's List of Cornell University alumni. Excluded: Pablo Morales (listed with a Cornell J.D. but known as a Stanford swimmer; unverified), Kyle Dubas and Ryan Fitzpatrick (not Cornell), Edith Master and Travis Mayer (unclear Cornell link), Jamie Silverstein, and coaches/executives (Bettman, Manfred, etc). Re-checked 2026-11-07: fixed Dake (bronze, not gold), Seibald (2009), Diakomihalis (never an Olympian), Winkler (3 Olympics). Removed Lee Reherman (never played a pro game) and Dick Savitt (amateur, pre-Olympic tennis). Added 12 verified pros and Olympians, incl. 2026 Olympians."
     },
     {
       "id": "books",
@@ -24755,13 +24854,11 @@
           "aliases": [
             "Cascadilla",
             "Cookies and Cream",
-            "Cascadilla Cookies and Cream",
-            "Cornelia's Cookies and Cream"
+            "Cascadilla Cookies and Cream"
           ],
           "tier": "SCHOOLER",
           "status": "open",
-          "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors",
-          "note": "Older name Cornelia's Cookies and Cream."
+          "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors"
         },
         {
           "canonical": "Slippery Slope Strawberry",
@@ -24789,7 +24886,9 @@
           "aliases": [
             "Ezra Morning Cup",
             "Morning Cup",
-            "Ezras Morning Cup"
+            "Ezras Morning Cup",
+            "Coffee",
+            "Ezra's"
           ],
           "tier": "SCHOOLER",
           "status": "open",
@@ -24821,7 +24920,8 @@
           "canonical": "Caramel Three Chimes",
           "aliases": [
             "Three Chimes",
-            "Caramel Chimes"
+            "Caramel Chimes",
+            "Caramel"
           ],
           "tier": "GRIZZLY",
           "status": "open",
@@ -24841,7 +24941,8 @@
           "canonical": "Clocktower Pumpkin",
           "aliases": [
             "Clock Tower Pumpkin",
-            "Pumpkin"
+            "Pumpkin",
+            "Clocktower"
           ],
           "tier": "GRIZZLY",
           "status": "open",
@@ -24852,7 +24953,9 @@
           "canonical": "Holiday Merrymint",
           "aliases": [
             "Merrymint",
-            "Merry Mint"
+            "Merry Mint",
+            "Merriment",
+            "Holiday Merriment"
           ],
           "tier": "GRIZZLY",
           "status": "open",
@@ -24883,7 +24986,10 @@
           "aliases": [
             "Coco Nutty Professor",
             "Cocoa Nutty Professor",
-            "Nutty Professor"
+            "Nutty Professor",
+            "Coconut",
+            "Coco-Nutty",
+            "Coconutty Professor"
           ],
           "tier": "TOUCHDOWN",
           "status": "open",
@@ -24906,7 +25012,8 @@
             "Ithakahlua",
             "Itha Kahlua",
             "Kahlua Fudge",
-            "Itha-Kahlua"
+            "Itha-Kahlua",
+            "Kahlua"
           ],
           "tier": "TOUCHDOWN",
           "status": "open",
@@ -24924,7 +25031,8 @@
         {
           "canonical": "Cornell Maple Walnut",
           "aliases": [
-            "Maple Walnut"
+            "Maple Walnut",
+            "Maple"
           ],
           "tier": "TOUCHDOWN",
           "status": "open",
@@ -24939,12 +25047,14 @@
           "tier": "TOUCHDOWN",
           "status": "open",
           "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors",
-          "note": "Seasonal."
+          "note": "Seasonal: made for Reunion weekend in June."
         },
         {
           "canonical": "Lemonade Sorbet",
           "aliases": [
-            "Lemonade"
+            "Lemonade",
+            "Lemon",
+            "Lemon Sorbet"
           ],
           "tier": "TOUCHDOWN",
           "status": "open",
@@ -24954,7 +25064,9 @@
           "canonical": "Seneca Sunset Sorbet",
           "aliases": [
             "Seneca Sunset",
-            "Sunset Sorbet"
+            "Sunset Sorbet",
+            "Mango",
+            "Mango Sorbet"
           ],
           "tier": "TOUCHDOWN",
           "status": "open",
@@ -24966,34 +25078,23 @@
             "Barton"
           ],
           "tier": "TOUCHDOWN",
-          "status": "unsure",
-          "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors",
-          "note": "Listed on the Cornell Dairy flavor page as currently unavailable."
+          "status": "closed",
+          "source": "https://scl.cornell.edu/news-events/news/barton-ripple-cornell-dairy-bar",
+          "note": "Limited-time flavor made for the Dead & Company show at Barton Hall in May 2023. The official flavor page lists it as currently unavailable."
         },
         {
-          "canonical": "Sesquicentennial Chocolate Vanilla Twist",
+          "canonical": "Sweet CORNell",
           "aliases": [
-            "Sesquicentennial",
-            "Sesquicentennial Twist",
-            "Chocolate Vanilla Twist"
+            "Sweet Cornell",
+            "Sweet Corn"
           ],
           "tier": "CORNELLIAN",
-          "status": "unsure",
-          "source": "https://alumni.cornell.edu/cornellians/ice-cream-flavor-quiz/",
-          "note": "Anniversary flavor, not on the current Cornell Dairy list; status unconfirmed."
-        },
-        {
-          "canonical": "Trillium",
-          "aliases": [
-            "Trillium Ice Cream"
-          ],
-          "tier": "CORNELLIAN",
-          "status": "unsure",
-          "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors",
-          "note": "Not on the current flavor list; may refer to Trillium dining, not a flavor. Unconfirmed."
+          "status": "closed",
+          "note": "One-off 2015 sesquicentennial flavor (sweet corn with salted caramel). No longer made.",
+          "source": "https://www.news.cornell.edu/stories/2015/04/sweet-cornell-ice-cream-debuts-hits-spot"
         }
       ],
-      "notes": "Source: official Cornell Dairy flavor page (24 flavors). Dairybar.cornell.edu did not resolve."
+      "notes": "Source: official Cornell Dairy flavor page (24 flavors: 22 ice creams, 2 sorbets), re-checked 2026-11-07. All 23 currently listed flavors match exactly. Barton Ripple (2023 limited) and Sweet CORNell (2015) are closed. Removed two unsupported entries: Sesquicentennial Twist and Trillium."
     },
     {
       "id": "fltowns",
@@ -25827,10 +25928,7 @@
         },
         {
           "canonical": "Ho Plaza",
-          "aliases": [
-            "Ho Plaza",
-            "Ho Plaza"
-          ],
+          "aliases": [],
           "tier": "FRESHMAN",
           "status": "open",
           "source": "https://en.wikipedia.org/wiki/Ho_Plaza"
@@ -25848,15 +25946,15 @@
           "source": "https://en.wikipedia.org/wiki/Willard_Straight_Hall"
         },
         {
-          "canonical": "Suspension Bridge",
+          "canonical": "Fall Creek Suspension Bridge",
           "aliases": [
+            "Suspension Bridge",
             "Cornell Suspension Bridge",
-            "Footbridge",
-            "Suspension Bridge"
+            "Footbridge"
           ],
           "tier": "FRESHMAN",
           "status": "open",
-          "source": "https://en.wikipedia.org/wiki/Cornell_University"
+          "source": "https://www.bridgemeister.com/bridge.php?bid=356"
         },
         {
           "canonical": "Beebe Lake",
@@ -25907,7 +26005,8 @@
             "Crescent",
             "Schoellkopf",
             "Schoellkopf Field",
-            "Schoellkopf Stadium"
+            "Schoellkopf Stadium",
+            "The Crescent"
           ],
           "tier": "GRIZZLY",
           "status": "open",
@@ -25939,20 +26038,22 @@
           "canonical": "College Avenue Bridge",
           "aliases": [
             "College Ave Bridge",
-            "College Bridge"
+            "College Bridge",
+            "Collegetown Bridge"
           ],
           "tier": "TOUCHDOWN",
           "status": "open",
           "source": "https://en.wikipedia.org/wiki/Cascadilla_Gorge"
         },
         {
-          "canonical": "Triphammer Bridge",
+          "canonical": "Triphammer Footbridge",
           "aliases": [
+            "Triphammer Bridge",
             "Triphammer"
           ],
           "tier": "TOUCHDOWN",
           "status": "open",
-          "source": "https://en.wikipedia.org/wiki/Fall_Creek_(New_York)"
+          "source": "https://news.cornell.edu/node/278090"
         },
         {
           "canonical": "Sackett Bridge",
@@ -25976,7 +26077,8 @@
           ],
           "tier": "SCHOOLER",
           "status": "open",
-          "source": "https://cornellbigred.com/"
+          "source": "https://en.wikipedia.org/wiki/Touchdown_(mascot)",
+          "note": "Bronze bear by Brian Caverly on 1915 Plaza by Teagle Hall, dedicated Homecoming 2015."
         },
         {
           "canonical": "Uris Library",
@@ -26056,10 +26158,185 @@
           ],
           "tier": "GRIZZLY",
           "status": "open",
-          "source": "https://en.wikipedia.org/wiki/Arts_Quad"
+          "source": "https://en.wikipedia.org/wiki/Arts_Quad",
+          "note": "Morrill, McGraw and White halls."
+        },
+        {
+          "canonical": "Bailey Hall",
+          "aliases": [
+            "Bailey"
+          ],
+          "tier": "GRIZZLY",
+          "source": "https://en.wikipedia.org/wiki/Bailey_Hall_(Cornell_University)",
+          "status": "open"
+        },
+        {
+          "canonical": "Lynah Rink",
+          "aliases": [
+            "Lynah"
+          ],
+          "tier": "GRIZZLY",
+          "source": "https://en.wikipedia.org/wiki/Lynah_Rink",
+          "status": "open"
+        },
+        {
+          "canonical": "Olin Library",
+          "aliases": [
+            "Olin",
+            "Olin Libe"
+          ],
+          "tier": "GRIZZLY",
+          "source": "https://en.wikipedia.org/wiki/Olin_Library",
+          "status": "open"
+        },
+        {
+          "canonical": "Mann Library",
+          "aliases": [
+            "Mann"
+          ],
+          "tier": "TOUCHDOWN",
+          "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_buildings",
+          "status": "open"
+        },
+        {
+          "canonical": "Johnson Museum of Art",
+          "aliases": [
+            "Johnson Museum",
+            "Herbert F. Johnson Museum of Art",
+            "The Johnson"
+          ],
+          "tier": "GRIZZLY",
+          "source": "https://museum.cornell.edu/",
+          "status": "open"
+        },
+        {
+          "canonical": "Anabel Taylor Hall",
+          "aliases": [
+            "Anabel Taylor",
+            "Annabel Taylor Hall"
+          ],
+          "tier": "TOUCHDOWN",
+          "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_buildings",
+          "status": "open"
+        },
+        {
+          "canonical": "Sibley Hall",
+          "aliases": [
+            "Sibley",
+            "Sibley Dome"
+          ],
+          "tier": "TOUCHDOWN",
+          "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_buildings",
+          "status": "open"
+        },
+        {
+          "canonical": "Morrill Hall",
+          "aliases": [
+            "Morrill"
+          ],
+          "tier": "TOUCHDOWN",
+          "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_buildings",
+          "status": "open"
+        },
+        {
+          "canonical": "Klarman Hall",
+          "aliases": [
+            "Klarman"
+          ],
+          "tier": "TOUCHDOWN",
+          "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_buildings",
+          "status": "open"
+        },
+        {
+          "canonical": "Gates Hall",
+          "aliases": [
+            "Gates"
+          ],
+          "tier": "TOUCHDOWN",
+          "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_buildings",
+          "status": "open"
+        },
+        {
+          "canonical": "Duffield Hall",
+          "aliases": [
+            "Duffield"
+          ],
+          "tier": "TOUCHDOWN",
+          "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_buildings",
+          "status": "open"
+        },
+        {
+          "canonical": "Rockefeller Hall",
+          "aliases": [
+            "Rockefeller",
+            "Rock Hall"
+          ],
+          "tier": "TOUCHDOWN",
+          "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_buildings",
+          "status": "open"
+        },
+        {
+          "canonical": "Martha Van Rensselaer Hall",
+          "aliases": [
+            "MVR",
+            "Martha Van"
+          ],
+          "tier": "TOUCHDOWN",
+          "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_buildings",
+          "status": "open"
+        },
+        {
+          "canonical": "Triphammer Falls",
+          "aliases": [],
+          "tier": "TOUCHDOWN",
+          "source": "https://news.cornell.edu/node/278090",
+          "status": "open"
+        },
+        {
+          "canonical": "Beebe Dam",
+          "aliases": [],
+          "tier": "TOUCHDOWN",
+          "source": "https://news.cornell.edu/node/278090",
+          "status": "open"
+        },
+        {
+          "canonical": "Cascadilla Gorge",
+          "aliases": [
+            "Cascadilla"
+          ],
+          "tier": "GRIZZLY",
+          "source": "https://en.wikipedia.org/wiki/Cascadilla_Gorge",
+          "status": "open"
+        },
+        {
+          "canonical": "Fall Creek Gorge",
+          "aliases": [
+            "Fall Creek"
+          ],
+          "tier": "GRIZZLY",
+          "source": "https://en.wikipedia.org/wiki/Fall_Creek_(New_York)",
+          "status": "open"
+        },
+        {
+          "canonical": "War Memorial",
+          "aliases": [
+            "Cornell War Memorial"
+          ],
+          "tier": "TOUCHDOWN",
+          "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_buildings",
+          "status": "open"
+        },
+        {
+          "canonical": "Fuertes Observatory",
+          "aliases": [
+            "Fuertes"
+          ],
+          "tier": "TOUCHDOWN",
+          "source": "https://en.wikipedia.org/wiki/Fuertes_Observatory",
+          "status": "open"
         }
       ],
-      "notes": "Wikipedia and general knowledge. Not individually verified against 2026 sources. Hot Truck and 'the Rock' omitted (status and identity unclear)."
+      "notes": "Re-checked 2026-11-07 against Cornell news, Wikipedia and Cornell Sun: every answer stands in 2026 (Day Hall was never demolished; McGraw Hall interior work runs to about 2027). Renamed to Fall Creek Suspension Bridge and Triphammer Footbridge. Added major buildings and natural landmarks."
     },
     {
       "id": "museums",
@@ -26092,7 +26369,7 @@
           "tier": "FRESHMAN",
           "status": "open",
           "kind": "Garden",
-          "note": "Renamed from Cornell Plantations in 2014.",
+          "note": "Renamed from Cornell Plantations in 2016.",
           "source": "https://en.wikipedia.org/wiki/Cornell_Botanic_Gardens"
         },
         {
@@ -26112,7 +26389,9 @@
             "Lab of O",
             "Cornell Ornithology",
             "Ornithology Lab",
-            "Lab of Orn"
+            "Lab of Orn",
+            "Lab of O Visitor Center",
+            "Bird Lab"
           ],
           "tier": "SCHOOLER",
           "status": "open",
@@ -26188,7 +26467,7 @@
           "tier": "GRIZZLY",
           "status": "open",
           "kind": "museum",
-          "note": "Affiliated with Cornell, accepted.",
+          "note": "Run by the Cornell-affiliated PRI. Saved by a fundraiser and open in 2026.",
           "source": "https://en.wikipedia.org/wiki/Museum_of_the_Earth"
         },
         {
@@ -26199,7 +26478,7 @@
           "tier": "GRIZZLY",
           "status": "open",
           "kind": "natural area",
-          "note": "Affiliated with PRI.",
+          "note": "Run by PRI. Grounds and TreeTops open; lodge closed since 2025.",
           "source": "https://en.wikipedia.org/wiki/Paleontological_Research_Institution"
         },
         {
@@ -26215,8 +26494,11 @@
           "source": "https://en.wikipedia.org/wiki/Fuertes_Observatory"
         },
         {
-          "canonical": "Cornell Costume and Textile Collection",
+          "canonical": "Cornell Fashion + Textile Collection",
           "aliases": [
+            "Cornell Fashion and Textile Collection",
+            "Fashion and Textile Collection",
+            "Cornell Costume and Textile Collection",
             "Costume and Textile Collection",
             "Costume Collection",
             "Textile Collection"
@@ -26224,7 +26506,7 @@
           "tier": "TOUCHDOWN",
           "status": "open",
           "kind": "museum",
-          "source": "https://news.cornell.edu/"
+          "source": "https://human.cornell.edu/hcd/about/facilities/fashion-textile-collection"
         },
         {
           "canonical": "Bailey Hortorium",
@@ -26257,7 +26539,8 @@
           "tier": "TOUCHDOWN",
           "status": "open",
           "kind": "Garden",
-          "source": "https://cals.cornell.edu/"
+          "source": "https://cals.cornell.edu/",
+          "note": "The orchards are active; the Cornell Orchards store closed in Jan 2020."
         },
         {
           "canonical": "Cascadilla Gorge",
@@ -26287,25 +26570,29 @@
             "Plantations Path"
           ],
           "tier": "TOUCHDOWN",
-          "status": "open",
+          "status": "unsure",
           "kind": "natural area",
-          "source": "https://en.wikipedia.org/wiki/Cornell_Botanic_Gardens"
+          "source": "https://en.wikipedia.org/wiki/Cornell_Botanic_Gardens",
+          "note": "Documented under this name in older Cornell sources; current name not confirmed."
         },
         {
-          "canonical": "Tjaden Hall Gallery",
+          "canonical": "Olive Tjaden Gallery",
           "aliases": [
             "Tjaden Gallery",
+            "Tjaden Hall Gallery",
             "Tjaden"
           ],
           "tier": "GRIZZLY",
           "status": "open",
           "kind": "museum",
           "note": "Art gallery in Tjaden Hall (AAP).",
-          "source": "https://aap.cornell.edu/"
+          "source": "https://aap.cornell.edu/resources/galleries-exhibition-opportunities/department-galleries-exhibitions"
         },
         {
-          "canonical": "Kroch Library Exhibition Gallery",
+          "canonical": "Hirshland Exhibition Gallery",
           "aliases": [
+            "Hirshland Gallery",
+            "Kroch Library Exhibition Gallery",
             "Kroch Gallery",
             "Kroch Exhibits",
             "Rare and Manuscript Collections"
@@ -26313,7 +26600,7 @@
           "tier": "TOUCHDOWN",
           "status": "open",
           "kind": "museum",
-          "source": "https://rmc.library.cornell.edu/"
+          "source": "https://rare.library.cornell.edu/exhibitions"
         },
         {
           "canonical": "Dilmun Hill Student Farm",
@@ -26326,9 +26613,93 @@
           "kind": "Garden",
           "note": "Student farm.",
           "source": "https://dilmunhill.cals.cornell.edu/"
+        },
+        {
+          "canonical": "Nevin Welcome Center",
+          "aliases": [
+            "Nevin Center",
+            "Nevin"
+          ],
+          "tier": "TOUCHDOWN",
+          "kind": "Garden",
+          "source": "https://cornellbotanicgardens.org/explore/gardens",
+          "status": "open"
+        },
+        {
+          "canonical": "Mundy Wildflower Garden",
+          "aliases": [
+            "Mundy Garden",
+            "Mundy"
+          ],
+          "tier": "TOUCHDOWN",
+          "kind": "Garden",
+          "source": "https://cornellbotanicgardens.org/location/mundy-wildflower-garden/",
+          "status": "open"
+        },
+        {
+          "canonical": "Comstock Knoll",
+          "aliases": [
+            "Comstock Knoll Rhododendron Collection"
+          ],
+          "tier": "TOUCHDOWN",
+          "kind": "Garden",
+          "source": "https://cornellbotanicgardens.org/explore/gardens",
+          "status": "open"
+        },
+        {
+          "canonical": "Cornell University Museum of Vertebrates",
+          "aliases": [
+            "Museum of Vertebrates",
+            "CUMV",
+            "Cornell Museum of Vertebrates"
+          ],
+          "tier": "TOUCHDOWN",
+          "kind": "museum",
+          "source": "https://cumv.cornell.edu/",
+          "status": "open"
+        },
+        {
+          "canonical": "Wilder Brain Collection",
+          "aliases": [
+            "Brain Collection",
+            "Wilder Brains",
+            "Cornell Brain Collection"
+          ],
+          "tier": "TOUCHDOWN",
+          "kind": "museum",
+          "source": "https://psychology.cornell.edu/news/brains-collection-slightly-spooky-artifact-earlier-era",
+          "status": "open"
+        },
+        {
+          "canonical": "Liberty Hyde Bailey Conservatory",
+          "aliases": [
+            "Bailey Conservatory",
+            "LH Bailey Conservatory",
+            "Cornell Conservatory"
+          ],
+          "tier": "TOUCHDOWN",
+          "kind": "Garden",
+          "source": "https://conservatory.cals.cornell.edu/plant-science-destinations",
+          "status": "open"
+        },
+        {
+          "canonical": "Experimental Gallery",
+          "aliases": [],
+          "tier": "TOUCHDOWN",
+          "kind": "museum",
+          "source": "https://aap.cornell.edu/resources/galleries-exhibition-opportunities/department-galleries-exhibitions",
+          "status": "open"
+        },
+        {
+          "canonical": "Triphammer Falls",
+          "aliases": [],
+          "tier": "GRIZZLY",
+          "kind": "natural area",
+          "source": "https://news.cornell.edu/node/278090",
+          "status": "open"
         }
       ],
-      "notes": "Verified against Wikipedia pages for Cornell Botanic Gardens, Johnson Museum, Lab of Ornithology. Operating status not checked for 2026."
+      "notes": "Re-checked 2026-11-07 against official Cornell and Botanic Gardens pages: all open. Renamed the Fashion + Textile Collection, Olive Tjaden Gallery and Hirshland Exhibition Gallery to their real names. Museum of the Earth reopened Jan 2026 after a rescue fundraiser."
     },
     {
       "id": "nobel",
@@ -27547,9 +27918,22 @@
           "status": "open",
           "kind": "school",
           "source": "https://en.wikipedia.org/wiki/ECAC_Hockey"
+        },
+        {
+          "canonical": "Penn State",
+          "aliases": [
+            "Pennsylvania State",
+            "Pennsylvania State University",
+            "Penn St"
+          ],
+          "tier": "FRESHMAN",
+          "kind": "not_alum",
+          "note": "Decoy: not Ivy, not ECAC Hockey. Without this entry, \"Penn State\" autocorrects to Penn.",
+          "source": "https://en.wikipedia.org/wiki/Ivy_League",
+          "status": "open"
         }
       ],
-      "notes": "ECAC Hockey page lists 12 members (Brown, Clarkson, Colgate, Cornell, Dartmouth, Harvard, Princeton, Quinnipiac, RPI, St. Lawrence, Union, Yale); no 2026-27 membership change found on it (last 16K chars unread). Columbia and Penn are Ivy only. Penn State deliberately not aliased."
+      "notes": "ECAC Hockey page lists 12 members (Brown, Clarkson, Colgate, Cornell, Dartmouth, Harvard, Princeton, Quinnipiac, RPI, St. Lawrence, Union, Yale); no 2026-27 membership change found on it (last 16K chars unread). Columbia and Penn are Ivy only. Penn State deliberately not aliased. Re-checked 2026-11-07: ECAC Hockey still 12 teams for 2026-27. Penn State added as a rejected decoy (\"wrong school\")."
     },
     {
       "id": "streets",
@@ -27602,7 +27986,9 @@
             "East State Street",
             "West State Street",
             "W State St",
-            "E State St"
+            "E State St",
+            "East State St",
+            "West State St"
           ],
           "tier": "FRESHMAN",
           "status": "open",
@@ -27612,7 +27998,11 @@
           "canonical": "Buffalo Street",
           "aliases": [
             "Buffalo St",
-            "Buffalo"
+            "Buffalo",
+            "East Buffalo St",
+            "East Buffalo Street",
+            "West Buffalo St",
+            "West Buffalo Street"
           ],
           "tier": "SCHOOLER",
           "status": "open",
@@ -27622,7 +28012,11 @@
           "canonical": "Aurora Street",
           "aliases": [
             "Aurora St",
-            "Aurora"
+            "Aurora",
+            "North Aurora St",
+            "North Aurora Street",
+            "South Aurora St",
+            "South Aurora Street"
           ],
           "tier": "SCHOOLER",
           "status": "open",
@@ -27631,7 +28025,11 @@
         {
           "canonical": "Cayuga Street",
           "aliases": [
-            "Cayuga St"
+            "Cayuga St",
+            "North Cayuga St",
+            "North Cayuga Street",
+            "South Cayuga St",
+            "South Cayuga Street"
           ],
           "tier": "SCHOOLER",
           "status": "open",
@@ -27641,7 +28039,11 @@
           "canonical": "Seneca Street",
           "aliases": [
             "Seneca St",
-            "Seneca"
+            "Seneca",
+            "East Seneca St",
+            "East Seneca Street",
+            "West Seneca St",
+            "West Seneca Street"
           ],
           "tier": "SCHOOLER",
           "status": "open",
@@ -27651,7 +28053,11 @@
           "canonical": "Tioga Street",
           "aliases": [
             "Tioga St",
-            "Tioga"
+            "Tioga",
+            "North Tioga St",
+            "North Tioga Street",
+            "South Tioga St",
+            "South Tioga Street"
           ],
           "tier": "GRIZZLY",
           "status": "open",
@@ -27660,7 +28066,11 @@
         {
           "canonical": "Green Street",
           "aliases": [
-            "Green St"
+            "Green St",
+            "East Green St",
+            "East Green Street",
+            "West Green St",
+            "West Green Street"
           ],
           "tier": "GRIZZLY",
           "status": "open",
@@ -27774,7 +28184,9 @@
           "canonical": "Triphammer Road",
           "aliases": [
             "Triphammer Rd",
-            "Triphammer"
+            "Triphammer",
+            "North Triphammer Rd",
+            "North Triphammer Road"
           ],
           "tier": "SCHOOLER",
           "status": "open",
@@ -27812,7 +28224,11 @@
         {
           "canonical": "Fulton Street",
           "aliases": [
-            "Fulton St"
+            "Fulton St",
+            "North Fulton St",
+            "North Fulton Street",
+            "South Fulton St",
+            "South Fulton Street"
           ],
           "tier": "GRIZZLY",
           "status": "open",
@@ -27821,7 +28237,11 @@
         {
           "canonical": "Meadow Street",
           "aliases": [
-            "Meadow St"
+            "Meadow St",
+            "North Meadow St",
+            "North Meadow Street",
+            "South Meadow St",
+            "South Meadow Street"
           ],
           "tier": "GRIZZLY",
           "status": "open",
@@ -27871,7 +28291,11 @@
           "canonical": "Geneva Street",
           "aliases": [
             "Geneva St",
-            "Geneva"
+            "Geneva",
+            "North Geneva St",
+            "North Geneva Street",
+            "South Geneva St",
+            "South Geneva Street"
           ],
           "tier": "TOUCHDOWN",
           "status": "open",
@@ -27880,7 +28304,11 @@
         {
           "canonical": "Plain Street",
           "aliases": [
-            "Plain St"
+            "Plain St",
+            "North Plain St",
+            "North Plain Street",
+            "South Plain St",
+            "South Plain Street"
           ],
           "tier": "TOUCHDOWN",
           "status": "open",
@@ -27890,7 +28318,11 @@
           "canonical": "Albany Street",
           "aliases": [
             "Albany St",
-            "Albany"
+            "Albany",
+            "North Albany St",
+            "North Albany Street",
+            "South Albany St",
+            "South Albany Street"
           ],
           "tier": "TOUCHDOWN",
           "status": "open",
@@ -27900,7 +28332,11 @@
           "canonical": "Titus Avenue",
           "aliases": [
             "Titus Ave",
-            "Titus"
+            "Titus",
+            "North Titus Ave",
+            "North Titus Avenue",
+            "South Titus Ave",
+            "South Titus Avenue"
           ],
           "tier": "TOUCHDOWN",
           "status": "open",
@@ -27909,7 +28345,11 @@
         {
           "canonical": "Cascadilla Avenue",
           "aliases": [
-            "Cascadilla Ave"
+            "Cascadilla Ave",
+            "North Cascadilla Ave",
+            "North Cascadilla Avenue",
+            "South Cascadilla Ave",
+            "South Cascadilla Avenue"
           ],
           "tier": "TOUCHDOWN",
           "status": "open",
@@ -28032,7 +28472,9 @@
           "canonical": "Danby Road",
           "aliases": [
             "Danby Rd",
-            "Danby"
+            "Danby",
+            "West Danby Rd",
+            "West Danby Road"
           ],
           "tier": "GRIZZLY",
           "status": "open",
@@ -28091,11 +28533,14 @@
         {
           "canonical": "Feeney Way",
           "aliases": [
-            "Feeney"
+            "Feeney",
+            "East Avenue",
+            "East Ave"
           ],
           "tier": "TOUCHDOWN",
           "status": "open",
-          "source": "https://www.openstreetmap.org/search?query=Feeney%20Way%20Ithaca%2C%20NY"
+          "source": "https://www.news.cornell.edu/stories/2021/04/feeney-way-officially-unveiled-donors-90th-birthday",
+          "note": "Formerly East Avenue, renamed for Chuck Feeney in April 2021."
         },
         {
           "canonical": "Ho Plaza",
@@ -28226,9 +28671,4497 @@
           "tier": "CORNELLIAN",
           "status": "open",
           "source": "https://www.openstreetmap.org/search?query=Brindley%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Abbott Lane",
+          "aliases": [
+            "Abbott Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Abbott%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Ackerman Circle",
+          "aliases": [
+            "Ackerman Cir"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Ackerman%20Circle%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Adams Street",
+          "aliases": [
+            "Adams St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Adams%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Alex Way",
+          "aliases": [],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Alex%20Way%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Alice Miller Way",
+          "aliases": [],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Alice%20Miller%20Way%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Alison Drive",
+          "aliases": [
+            "Alison Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Alison%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Allen Street",
+          "aliases": [
+            "Allen St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Allen%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Alumni Circle",
+          "aliases": [
+            "Alumni Cir"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Alumni%20Circle%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Amabel Lane",
+          "aliases": [
+            "Amabel Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Amabel%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Amabel Road",
+          "aliases": [
+            "Amabel Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Amabel%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Amber Lane",
+          "aliases": [
+            "Amber Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Amber%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Apple Blossom Lane",
+          "aliases": [
+            "Apple Blossom Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Apple%20Blossom%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Arboretum Road",
+          "aliases": [
+            "Arboretum Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Arboretum%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Aster Lane",
+          "aliases": [
+            "Aster Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Aster%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Auburn Street",
+          "aliases": [
+            "Auburn St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Auburn%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Autumn Ridge Lane",
+          "aliases": [
+            "Autumn Ridge Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Autumn%20Ridge%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Barton Place",
+          "aliases": [
+            "Barton Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Barton%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Bella Vista Circle",
+          "aliases": [
+            "Bella Vista Cir"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Bella%20Vista%20Circle%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Bella Vista Drive",
+          "aliases": [
+            "Bella Vista Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Bella%20Vista%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Berkshire Road",
+          "aliases": [
+            "Berkshire Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Berkshire%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Birchwood Drive",
+          "aliases": [
+            "Birchwood Dr",
+            "North Birchwood Dr",
+            "North Birchwood Drive"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Birchwood%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Birdseye View Drive",
+          "aliases": [
+            "Birdseye View Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Birdseye%20View%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Blackstone Avenue",
+          "aliases": [
+            "Blackstone Ave"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Blackstone%20Avenue%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Blair Street",
+          "aliases": [
+            "Blair St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Blair%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Bluegrass Lane",
+          "aliases": [
+            "Bluegrass Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Bluegrass%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Bookbank Road",
+          "aliases": [
+            "Bookbank Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Bookbank%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Bool Street",
+          "aliases": [
+            "Bool St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Bool%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Bostwick Road",
+          "aliases": [
+            "Bostwick Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Bostwick%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Brandon Place",
+          "aliases": [
+            "Brandon Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Brandon%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Brandywine Drive",
+          "aliases": [
+            "Brandywine Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Brandywine%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Brewery Lane",
+          "aliases": [
+            "Brewery Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Brewery%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Briarwood Drive",
+          "aliases": [
+            "Briarwood Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Briarwood%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Brook Lane",
+          "aliases": [
+            "Brook Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Brook%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Brookfield Road",
+          "aliases": [
+            "Brookfield Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Brookfield%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Bryant Avenue",
+          "aliases": [
+            "Bryant Ave"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Bryant%20Avenue%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Bundy Road",
+          "aliases": [
+            "Bundy Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Bundy%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Burleigh Drive",
+          "aliases": [
+            "Burleigh Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Burleigh%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Burns Road",
+          "aliases": [
+            "Burns Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Burns%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Burrows Drive",
+          "aliases": [
+            "Burrows Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Burrows%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Buttermilk Falls Road",
+          "aliases": [
+            "Buttermilk Falls Rd",
+            "East Buttermilk Falls Rd",
+            "East Buttermilk Falls Road",
+            "West Buttermilk Falls Rd",
+            "West Buttermilk Falls Road"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Buttermilk%20Falls%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Caldwell Drive",
+          "aliases": [
+            "Caldwell Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Caldwell%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Caldwell Road",
+          "aliases": [
+            "Caldwell Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Caldwell%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Calkins Road",
+          "aliases": [
+            "Calkins Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Calkins%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Campbell Avenue",
+          "aliases": [
+            "Campbell Ave"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Campbell%20Avenue%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Campus Center Way",
+          "aliases": [],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Campus%20Center%20Way%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Candlewyck Drive",
+          "aliases": [
+            "Candlewyck Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Candlewyck%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Cascadilla Park Road",
+          "aliases": [
+            "Cascadilla Park Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Cascadilla%20Park%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Cascadilla Place",
+          "aliases": [
+            "Cascadilla Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Cascadilla%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Cayuga Park Circle",
+          "aliases": [
+            "Cayuga Park Cir"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Cayuga%20Park%20Circle%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Cayuga Park Lane",
+          "aliases": [
+            "Cayuga Park Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Cayuga%20Park%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Cayuga Park Road",
+          "aliases": [
+            "Cayuga Park Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Cayuga%20Park%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Cecil A Malone Drive",
+          "aliases": [
+            "Cecil A Malone Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Cecil%20A%20Malone%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Cecil Malone Drive",
+          "aliases": [
+            "Cecil Malone Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Cecil%20Malone%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Center Street",
+          "aliases": [
+            "Center St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Center%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Central Avenue",
+          "aliases": [
+            "Central Ave"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Central%20Avenue%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Charles Street",
+          "aliases": [
+            "Charles St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Charles%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Chase Lane",
+          "aliases": [
+            "Chase Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Chase%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Cherry Street",
+          "aliases": [
+            "Cherry St"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Cherry%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Chestnut Street",
+          "aliases": [
+            "Chestnut St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Chestnut%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Christopher Circle",
+          "aliases": [
+            "Christopher Cir"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Christopher%20Circle%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Christopher Lane",
+          "aliases": [
+            "Christopher Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Christopher%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Cleveland Avenue",
+          "aliases": [
+            "Cleveland Ave"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Cleveland%20Avenue%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Cliff Park Circle",
+          "aliases": [
+            "Cliff Park Cir"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Cliff%20Park%20Circle%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Cliff Park Road",
+          "aliases": [
+            "Cliff Park Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Cliff%20Park%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Clinton Street",
+          "aliases": [
+            "Clinton St",
+            "East Clinton St",
+            "East Clinton Street",
+            "West Clinton St",
+            "West Clinton Street"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Clinton%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Clover Lane",
+          "aliases": [
+            "Clover Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Clover%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Cobb Street",
+          "aliases": [
+            "Cobb St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Cobb%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Coddington Road",
+          "aliases": [
+            "Coddington Rd"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Coddington%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "College Circle",
+          "aliases": [
+            "College Cir"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=College%20Circle%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "College Circle Drive",
+          "aliases": [
+            "College Circle Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=College%20Circle%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "College Circle Lane",
+          "aliases": [
+            "College Circle Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=College%20Circle%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Columbia Street",
+          "aliases": [
+            "Columbia St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Columbia%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Commercial Avenue",
+          "aliases": [
+            "Commercial Ave"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Commercial%20Avenue%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Compton Road",
+          "aliases": [
+            "Compton Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Compton%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Comstock Road",
+          "aliases": [
+            "Comstock Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Comstock%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Concord Place",
+          "aliases": [
+            "Concord Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Concord%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Conifer Circle",
+          "aliases": [
+            "Conifer Cir"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Conifer%20Circle%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Conifer Drive",
+          "aliases": [
+            "Conifer Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Conifer%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Conifer Lane",
+          "aliases": [
+            "Conifer Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Conifer%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Conservatory Drive",
+          "aliases": [
+            "Conservatory Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Conservatory%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Corn Street",
+          "aliases": [
+            "Corn St",
+            "North Corn St",
+            "North Corn Street",
+            "South Corn St",
+            "South Corn Street"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Corn%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Cornell Avenue",
+          "aliases": [
+            "Cornell Ave"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Cornell%20Avenue%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Corson Place",
+          "aliases": [
+            "Corson Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Corson%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Cottage Place",
+          "aliases": [
+            "Cottage Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Cottage%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Country Club Road",
+          "aliases": [
+            "Country Club Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Country%20Club%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "County Hospital Road",
+          "aliases": [
+            "County Hospital Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=County%20Hospital%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Court Street",
+          "aliases": [
+            "Court St",
+            "East Court St",
+            "East Court Street",
+            "West Court St",
+            "West Court Street"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Court%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Cove Lane",
+          "aliases": [
+            "Cove Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Cove%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Coy Glen Road",
+          "aliases": [
+            "Coy Glen Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Coy%20Glen%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Cradit Farm Drive",
+          "aliases": [
+            "Cradit Farm Dr"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Cradit%20Farm%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Cradit Farm Road",
+          "aliases": [
+            "Cradit Farm Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Cradit%20Farm%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Crescent Place",
+          "aliases": [
+            "Crescent Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Crescent%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Crest Lane",
+          "aliases": [
+            "Crest Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Crest%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Crisp Apple Drive",
+          "aliases": [
+            "Crisp Apple Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Crisp%20Apple%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Culver Road",
+          "aliases": [
+            "Culver Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Culver%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Curcurbit Drive",
+          "aliases": [
+            "Curcurbit Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Curcurbit%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Cypress Court",
+          "aliases": [
+            "Cypress Ct"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Cypress%20Court%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Dates Drive",
+          "aliases": [
+            "Dates Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Dates%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Deerfield Place",
+          "aliases": [
+            "Deerfield Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Deerfield%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Delaware Avenue",
+          "aliases": [
+            "Delaware Ave"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Delaware%20Avenue%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Devon Road",
+          "aliases": [
+            "Devon Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Devon%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Dewitt Place",
+          "aliases": [
+            "Dewitt Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Dewitt%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Dey Street",
+          "aliases": [
+            "Dey St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Dey%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Dickman Circle",
+          "aliases": [
+            "Dickman Cir"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Dickman%20Circle%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Discovery Drive",
+          "aliases": [
+            "Discovery Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Discovery%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Dove Drive",
+          "aliases": [
+            "Dove Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Dove%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Drew Road",
+          "aliases": [
+            "Drew Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Drew%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Dryden Court",
+          "aliases": [
+            "Dryden Ct"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Dryden%20Court%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Dubois Road",
+          "aliases": [
+            "Dubois Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Dubois%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Dunmore Place",
+          "aliases": [
+            "Dunmore Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Dunmore%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Eastern Heights Drive",
+          "aliases": [
+            "Eastern Heights Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Eastern%20Heights%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Eastwood Avenue",
+          "aliases": [
+            "Eastwood Ave"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Eastwood%20Avenue%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Eastwood Terrace",
+          "aliases": [
+            "Eastwood Ter"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Eastwood%20Terrace%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Ecology Drive",
+          "aliases": [
+            "Ecology Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Ecology%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Edgecliff Place",
+          "aliases": [
+            "Edgecliff Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Edgecliff%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Edgemoor Lane",
+          "aliases": [
+            "Edgemoor Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Edgemoor%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Edgewood Place",
+          "aliases": [
+            "Edgewood Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Edgewood%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Eldridge Circle",
+          "aliases": [
+            "Eldridge Cir"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Eldridge%20Circle%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Elm Street",
+          "aliases": [
+            "Elm St"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Elm%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Elmcrest Circle",
+          "aliases": [
+            "Elmcrest Cir"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Elmcrest%20Circle%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Elmwood Avenue",
+          "aliases": [
+            "Elmwood Ave"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Elmwood%20Avenue%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Elston Place",
+          "aliases": [
+            "Elston Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Elston%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Energy Drive",
+          "aliases": [
+            "Energy Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Energy%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Enfield Center Road",
+          "aliases": [
+            "East Enfield Center Rd",
+            "East Enfield Center Road",
+            "Enfield Center Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Enfield%20Center%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Enfield Falls Road",
+          "aliases": [
+            "Enfield Falls Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Enfield%20Falls%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Evergreen Lane",
+          "aliases": [
+            "Evergreen Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Evergreen%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Fair Street",
+          "aliases": [
+            "Fair St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Fair%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Fairgrounds Memorial Parkway",
+          "aliases": [
+            "Fairgrounds Memorial Pkwy"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Fairgrounds%20Memorial%20Parkway%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Fairview Square",
+          "aliases": [
+            "Fairview Sq"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Fairview%20Square%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Fairway Drive",
+          "aliases": [
+            "Fairway Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Fairway%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Fall Creek Drive",
+          "aliases": [
+            "Fall Creek Dr"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Fall%20Creek%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Falls Street",
+          "aliases": [
+            "East Falls St",
+            "East Falls Street",
+            "Falls St",
+            "West Falls St",
+            "West Falls Street"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Falls%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Fallview Terrace",
+          "aliases": [
+            "Fallview Ter"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Fallview%20Terrace%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Farm Pond Road",
+          "aliases": [
+            "Farm Pond Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Farm%20Pond%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Farm Street",
+          "aliases": [
+            "Farm St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Farm%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Farrier Road",
+          "aliases": [
+            "Farrier Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Farrier%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Fayette Street",
+          "aliases": [
+            "Fayette St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Fayette%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Felis Drive",
+          "aliases": [
+            "Felis Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Felis%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Ferris Place",
+          "aliases": [
+            "Ferris Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Ferris%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Fidler Road",
+          "aliases": [
+            "Fidler Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Fidler%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Fifth Street",
+          "aliases": [
+            "Fifth St",
+            "5th Street",
+            "5th St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Fifth%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "First Street",
+          "aliases": [
+            "First St",
+            "1st Street",
+            "1st St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=First%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Five Mile Drive",
+          "aliases": [
+            "Five Mile Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Five%20Mile%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Flora Brown Drive",
+          "aliases": [
+            "Flora Brown Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Flora%20Brown%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Forest Drive",
+          "aliases": [
+            "Forest Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Forest%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Forest Park Lane",
+          "aliases": [
+            "Forest Park Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Forest%20Park%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Fountain Place",
+          "aliases": [
+            "Fountain Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Fountain%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Fourth Street",
+          "aliases": [
+            "Fourth St",
+            "4th Street",
+            "4th St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Fourth%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Franklin Street",
+          "aliases": [
+            "Franklin St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Franklin%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Frosh Alley",
+          "aliases": [],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Frosh%20Alley%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Gallus Road",
+          "aliases": [
+            "Gallus Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Gallus%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Game Farm Road",
+          "aliases": [
+            "Game Farm Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Game%20Farm%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Gardner Parkway",
+          "aliases": [
+            "Gardner Pkwy"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Gardner%20Parkway%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Glen Place",
+          "aliases": [
+            "Glen Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Glen%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Glenside Road",
+          "aliases": [
+            "Glenside Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Glenside%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Gothics Way",
+          "aliases": [],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Gothics%20Way%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Grandview Avenue",
+          "aliases": [
+            "Grandview Ave"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Grandview%20Avenue%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Grandview Court",
+          "aliases": [
+            "Grandview Ct"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Grandview%20Court%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Grandview Place",
+          "aliases": [
+            "Grandview Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Grandview%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Grant Egbert Boulevard",
+          "aliases": [
+            "Grant Egbert Blvd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Grant%20Egbert%20Boulevard%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Gray Road",
+          "aliases": [
+            "Gray Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Gray%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Grove Place",
+          "aliases": [
+            "Grove Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Grove%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Grove Road",
+          "aliases": [
+            "Grove Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Grove%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Gussie Street",
+          "aliases": [
+            "Gussie St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Gussie%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Gym Road",
+          "aliases": [
+            "Gym Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Gym%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Hackberry Lane",
+          "aliases": [
+            "Hackberry Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Hackberry%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Halcyon Hill Road",
+          "aliases": [
+            "Halcyon Hill Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Halcyon%20Hill%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Haller Boulevard",
+          "aliases": [
+            "Haller Blvd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Haller%20Boulevard%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Hampton Road",
+          "aliases": [
+            "Hampton Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Hampton%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Hancock Street",
+          "aliases": [
+            "Hancock St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Hancock%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Hanshaw Road",
+          "aliases": [
+            "Hanshaw Rd"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Hanshaw%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Happy Lane",
+          "aliases": [
+            "Happy Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Happy%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Harris B Dates Drive",
+          "aliases": [
+            "Harris B Dates Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Harris%20B%20Dates%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Harvard Place",
+          "aliases": [
+            "Harvard Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Harvard%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Harwick Road",
+          "aliases": [
+            "Harwick Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Harwick%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Hasbrouck Circle",
+          "aliases": [
+            "Hasbrouck Cir"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Hasbrouck%20Circle%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Haven Drive",
+          "aliases": [
+            "Haven Dr",
+            "West Haven Dr",
+            "West Haven Drive"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Haven%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Hawthorne Circle",
+          "aliases": [
+            "Hawthorne Cir"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Hawthorne%20Circle%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Hawthorne Place",
+          "aliases": [
+            "Hawthorne Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Hawthorne%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Hayts Road",
+          "aliases": [
+            "Hayts Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Hayts%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Hector Street",
+          "aliases": [
+            "Hector St"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Hector%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Heights Court",
+          "aliases": [
+            "Heights Ct"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Heights%20Court%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Helen's Way",
+          "aliases": [],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Helen%27s%20Way%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Helios Circle",
+          "aliases": [
+            "Helios Cir"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Helios%20Circle%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Hickory Place",
+          "aliases": [
+            "Hickory Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Hickory%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Highgate Place",
+          "aliases": [
+            "Highgate Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Highgate%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Highgate Road",
+          "aliases": [
+            "Highgate Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Highgate%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Highland Avenue",
+          "aliases": [
+            "Highland Ave"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Highland%20Avenue%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Highland Park Lane",
+          "aliases": [
+            "Highland Park Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Highland%20Park%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Highland Place",
+          "aliases": [
+            "Highland Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Highland%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Hill Circle",
+          "aliases": [
+            "Hill Cir",
+            "West Hill Cir",
+            "West Hill Circle"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Hill%20Circle%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Hill Drive",
+          "aliases": [
+            "Hill Dr",
+            "West Hill Dr",
+            "West Hill Drive"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Hill%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Hill Plaza",
+          "aliases": [
+            "East Hill Plaza"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Hill%20Plaza%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Hill Terrace",
+          "aliases": [
+            "Hill Ter",
+            "South Hill Ter",
+            "South Hill Terrace"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Hill%20Terrace%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Hillcrest Drive",
+          "aliases": [
+            "Hillcrest Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Hillcrest%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Hillside Drive",
+          "aliases": [
+            "Hillside Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Hillside%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Hillview Place",
+          "aliases": [
+            "Hillview Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Hillview%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Hollister Drive",
+          "aliases": [
+            "Hollister Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Hollister%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Holly Creek Lane",
+          "aliases": [
+            "Holly Creek Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Holly%20Creek%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Home Dairy Alley",
+          "aliases": [],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Home%20Dairy%20Alley%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Homestead Circle",
+          "aliases": [
+            "Homestead Cir"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Homestead%20Circle%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Homestead Road",
+          "aliases": [
+            "Homestead Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Homestead%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Homestead Terrace",
+          "aliases": [
+            "Homestead Ter"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Homestead%20Terrace%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Honness Lane",
+          "aliases": [
+            "Honness Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Honness%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Hook Place",
+          "aliases": [
+            "Hook Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Hook%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Hopkins Place",
+          "aliases": [
+            "Hopkins Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Hopkins%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Hopkins Road",
+          "aliases": [
+            "Hopkins Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Hopkins%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Hopper Place",
+          "aliases": [
+            "Hopper Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Hopper%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Hudson Heights",
+          "aliases": [],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Hudson%20Heights%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Hudson Place",
+          "aliases": [
+            "Hudson Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Hudson%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Hungerford Hill Road",
+          "aliases": [
+            "Hungerford Hill Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Hungerford%20Hill%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Hyers Street",
+          "aliases": [
+            "Hyers St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Hyers%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Indian Creek Road",
+          "aliases": [
+            "Indian Creek Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Indian%20Creek%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Inlet Road",
+          "aliases": [
+            "Inlet Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Inlet%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Inlet Valley Way",
+          "aliases": [],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Inlet%20Valley%20Way%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Iradell Road",
+          "aliases": [
+            "Iradell Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Iradell%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Iroquois Place",
+          "aliases": [
+            "Iroquois Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Iroquois%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Iroquois Road",
+          "aliases": [
+            "Iroquois Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Iroquois%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Irving Place",
+          "aliases": [
+            "Irving Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Irving%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Ithaca Beer Drive",
+          "aliases": [
+            "Ithaca Beer Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Ithaca%20Beer%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Ithaca Road",
+          "aliases": [
+            "Ithaca Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Ithaca%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Jake Street",
+          "aliases": [
+            "Jake St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Jake%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "James L. Gibbs Drive",
+          "aliases": [
+            "James L. Gibbs Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=James%20L.%20Gibbs%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "James Lane",
+          "aliases": [
+            "James Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=James%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "James Street",
+          "aliases": [
+            "James St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=James%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Jay Street",
+          "aliases": [
+            "East Jay St",
+            "East Jay Street",
+            "Jay St",
+            "West Jay St",
+            "West Jay Street"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Jay%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Jessie Lane",
+          "aliases": [
+            "Jessie Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Jessie%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Jessup Road",
+          "aliases": [
+            "Jessup Rd"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Jessup%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Joanne Drive",
+          "aliases": [
+            "Joanne Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Joanne%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Joey Lane",
+          "aliases": [
+            "Joey Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Joey%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "John Street",
+          "aliases": [
+            "John St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=John%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Juniper Drive",
+          "aliases": [
+            "Juniper Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Juniper%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Kay Street",
+          "aliases": [
+            "Kay St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Kay%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Kelvin Place",
+          "aliases": [
+            "Kelvin Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Kelvin%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "King Road",
+          "aliases": [
+            "East King Rd",
+            "East King Road",
+            "King Rd",
+            "West King Rd",
+            "West King Road"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=King%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "King Street",
+          "aliases": [
+            "King St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=King%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Kings Way",
+          "aliases": [],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Kings%20Way%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Kite Hill Drive",
+          "aliases": [
+            "Kite Hill Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Kite%20Hill%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Kline Road",
+          "aliases": [
+            "Kline Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Kline%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Klinewoods Road",
+          "aliases": [
+            "Klinewoods Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Klinewoods%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Krums Corners Road",
+          "aliases": [
+            "Krums Corners Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Krums%20Corners%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "La Grand Court",
+          "aliases": [
+            "La Grand Ct"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=La%20Grand%20Court%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Lake Avenue",
+          "aliases": [
+            "Lake Ave"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Lake%20Avenue%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Landmark Drive",
+          "aliases": [
+            "Landmark Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Landmark%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Larisa Lane",
+          "aliases": [
+            "Larisa Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Larisa%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Lena Street",
+          "aliases": [
+            "Lena St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Lena%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Lenox Road",
+          "aliases": [
+            "Lenox Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Lenox%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Levine Circle",
+          "aliases": [
+            "Levine Cir"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Levine%20Circle%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Lewis Street",
+          "aliases": [
+            "East Lewis St",
+            "East Lewis Street",
+            "Lewis St",
+            "West Lewis St",
+            "West Lewis Street"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Lewis%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Lexington Drive",
+          "aliases": [
+            "Lexington Dr",
+            "West Lexington Dr",
+            "West Lexington Drive"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Lexington%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Lincoln Street",
+          "aliases": [
+            "East Lincoln St",
+            "East Lincoln Street",
+            "Lincoln St",
+            "West Lincoln St",
+            "West Lincoln Street"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Lincoln%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Lisa Lane",
+          "aliases": [
+            "Lisa Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Lisa%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Lisa Place",
+          "aliases": [
+            "Lisa Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Lisa%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Llenroc Court",
+          "aliases": [
+            "Llenroc Ct"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Llenroc%20Court%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Lodge Way",
+          "aliases": [],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Lodge%20Way%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Lois Lane",
+          "aliases": [
+            "Lois Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Lois%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Longview Drive",
+          "aliases": [
+            "Longview Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Longview%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Lowell Place",
+          "aliases": [
+            "Lowell Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Lowell%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Lower Morse Road",
+          "aliases": [
+            "Lower Morse Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Lower%20Morse%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Lyceum Drive",
+          "aliases": [
+            "Lyceum Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Lyceum%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Madison Street",
+          "aliases": [
+            "Madison St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Madison%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Maggie Lane",
+          "aliases": [
+            "Maggie Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Maggie%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Maize Drive",
+          "aliases": [
+            "Maize Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Maize%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Mann Drive",
+          "aliases": [
+            "Mann Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Mann%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Manor Street",
+          "aliases": [
+            "Manor St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Manor%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Maple Grove Place",
+          "aliases": [
+            "Maple Grove Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Maple%20Grove%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Maplewood Drive",
+          "aliases": [
+            "Maplewood Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Maplewood%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Marcy Court",
+          "aliases": [
+            "Marcy Ct"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Marcy%20Court%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Marshall Street",
+          "aliases": [
+            "East Marshall St",
+            "East Marshall Street",
+            "Marshall St",
+            "West Marshall St",
+            "West Marshall Street"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Marshall%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Mary Ann Wood Drive",
+          "aliases": [
+            "Mary Ann Wood Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Mary%20Ann%20Wood%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Mary Street",
+          "aliases": [
+            "Mary St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Mary%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Max's Drive",
+          "aliases": [
+            "Max's Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Max%27s%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Mazza Road",
+          "aliases": [
+            "Mazza Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Mazza%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "McGee Road",
+          "aliases": [
+            "McGee Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=McGee%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "McGowan Woods Road",
+          "aliases": [
+            "McGowan Woods Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=McGowan%20Woods%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "McGraw Place",
+          "aliases": [
+            "McGraw Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=McGraw%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "McIntyre Place",
+          "aliases": [
+            "McIntyre Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=McIntyre%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Medicago Drive",
+          "aliases": [
+            "Medicago Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Medicago%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Midway Road",
+          "aliases": [
+            "Midway Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Midway%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Miller Street",
+          "aliases": [
+            "Miller St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Miller%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Monroe Street",
+          "aliases": [
+            "Monroe St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Monroe%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Morris Avenue",
+          "aliases": [
+            "Morris Ave"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Morris%20Avenue%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Morris Heights",
+          "aliases": [],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Morris%20Heights%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Muriel Street",
+          "aliases": [
+            "Muriel St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Muriel%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Nancy Street",
+          "aliases": [
+            "Nancy St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Nancy%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Needham Place",
+          "aliases": [
+            "Needham Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Needham%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Nilo Drive",
+          "aliases": [
+            "Nilo Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Nilo%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Northcross Road",
+          "aliases": [
+            "Northcross Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Northcross%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Northview Road",
+          "aliases": [
+            "Northview Rd",
+            "West Northview Rd",
+            "West Northview Road"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Northview%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Northway Road",
+          "aliases": [
+            "Northway Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Northway%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Oak Hill Place",
+          "aliases": [
+            "Oak Hill Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Oak%20Hill%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Oak Hill Road",
+          "aliases": [
+            "Oak Hill Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Oak%20Hill%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Oakwood Lane",
+          "aliases": [
+            "Oakwood Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Oakwood%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Old Enfield Falls Road",
+          "aliases": [
+            "Old Enfield Falls Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Old%20Enfield%20Falls%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Old Taughannock Boulevard",
+          "aliases": [
+            "Old Taughannock Blvd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Old%20Taughannock%20Boulevard%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Oneida Place",
+          "aliases": [
+            "Oneida Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Oneida%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Orchard Hill Road",
+          "aliases": [
+            "Orchard Hill Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Orchard%20Hill%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Orchard Place",
+          "aliases": [
+            "Orchard Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Orchard%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Orchard Street",
+          "aliases": [
+            "Orchard St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Orchard%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Osmun Place",
+          "aliases": [
+            "Osmun Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Osmun%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Overlook Road",
+          "aliases": [
+            "Overlook Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Overlook%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Oxford Place",
+          "aliases": [
+            "Oxford Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Oxford%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Palm Road",
+          "aliases": [
+            "Palm Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Palm%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Palustris Drive",
+          "aliases": [
+            "Palustris Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Palustris%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Park Lane",
+          "aliases": [
+            "Park Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Park%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Park Place",
+          "aliases": [
+            "Park Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Park%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Park Road",
+          "aliases": [
+            "Park Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Park%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Park Street",
+          "aliases": [
+            "Park St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Park%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Parker Street",
+          "aliases": [
+            "Parker St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Parker%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Parkway Place",
+          "aliases": [
+            "Parkway Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Parkway%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Parvo Drive",
+          "aliases": [
+            "Parvo Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Parvo%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Peachtree Lane",
+          "aliases": [
+            "Peachtree Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Peachtree%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Pearl Street",
+          "aliases": [
+            "Pearl St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Pearl%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Pearsall Place",
+          "aliases": [
+            "Pearsall Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Pearsall%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Penny Lane",
+          "aliases": [
+            "Penny Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Penny%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Perry Lane",
+          "aliases": [
+            "Perry Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Perry%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Pheasant Lane",
+          "aliases": [
+            "Pheasant Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Pheasant%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Pier Road",
+          "aliases": [
+            "Pier Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Pier%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Pineview Terrace",
+          "aliases": [
+            "Pineview Ter"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Pineview%20Terrace%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Pinewood Place",
+          "aliases": [
+            "Pinewood Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Pinewood%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Pittman Lane",
+          "aliases": [
+            "Pittman Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Pittman%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Plantations Road",
+          "aliases": [
+            "Plantations Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Plantations%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Pleasant Grove Lane",
+          "aliases": [
+            "Pleasant Grove Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Pleasant%20Grove%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Pleasant Street",
+          "aliases": [
+            "Pleasant St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Pleasant%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Poole Road",
+          "aliases": [
+            "Poole Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Poole%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Presidents Drive",
+          "aliases": [
+            "Presidents Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Presidents%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Press Bay Alley",
+          "aliases": [],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Press%20Bay%20Alley%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Program House Drive",
+          "aliases": [
+            "Program House Dr"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Program%20House%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Quarry Street",
+          "aliases": [
+            "North Quarry St",
+            "North Quarry Street",
+            "Quarry St",
+            "South Quarry St",
+            "South Quarry Street"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Quarry%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Queen Street",
+          "aliases": [
+            "Queen St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Queen%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Rachel Carson Way",
+          "aliases": [],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Rachel%20Carson%20Way%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Randolph Road",
+          "aliases": [
+            "Randolph Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Randolph%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Raptor Road",
+          "aliases": [
+            "Raptor Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Raptor%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Regency Lane",
+          "aliases": [
+            "Regency Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Regency%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Remington Road",
+          "aliases": [
+            "East Remington Rd",
+            "East Remington Road",
+            "Remington Rd",
+            "West Remington Rd",
+            "West Remington Road"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Remington%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Renwick Drive",
+          "aliases": [
+            "Renwick Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Renwick%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Renwick Heights Road",
+          "aliases": [
+            "Renwick Heights Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Renwick%20Heights%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Renwick Place",
+          "aliases": [
+            "Renwick Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Renwick%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Renzetti Place",
+          "aliases": [
+            "Renzetti Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Renzetti%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Reservoir Avenue",
+          "aliases": [
+            "Reservoir Ave"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Reservoir%20Avenue%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Reuben Street",
+          "aliases": [
+            "Reuben St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Reuben%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Rhodes Drive",
+          "aliases": [
+            "Rhodes Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Rhodes%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Rich Road",
+          "aliases": [
+            "Rich Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Rich%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Richard Place",
+          "aliases": [
+            "Richard Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Richard%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Ridgecrest Road",
+          "aliases": [
+            "Ridgecrest Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Ridgecrest%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Ridgedale Road",
+          "aliases": [
+            "Ridgedale Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Ridgedale%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Ridgewood Road",
+          "aliases": [
+            "Ridgewood Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Ridgewood%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Risley Drive",
+          "aliases": [
+            "Risley Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Risley%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Roat Street",
+          "aliases": [
+            "Roat St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Roat%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Roberts Place",
+          "aliases": [
+            "Roberts Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Roberts%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Rocky Lane",
+          "aliases": [
+            "Rocky Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Rocky%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Rose Hill Road",
+          "aliases": [
+            "Rose Hill Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Rose%20Hill%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Rosecomb Road",
+          "aliases": [
+            "Rosecomb Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Rosecomb%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Runway Lane",
+          "aliases": [
+            "Runway Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Runway%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Sage Place",
+          "aliases": [
+            "Sage Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Sage%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Salem Drive",
+          "aliases": [
+            "Salem Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Salem%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Sanctuary Drive",
+          "aliases": [
+            "Sanctuary Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Sanctuary%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Sandbank Road",
+          "aliases": [
+            "Sandbank Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Sandbank%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Sandra Place",
+          "aliases": [
+            "Sandra Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Sandra%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Sapsucker Woods Road",
+          "aliases": [
+            "Sapsucker Woods Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Sapsucker%20Woods%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Saranac Way",
+          "aliases": [],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Saranac%20Way%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Saunders Road",
+          "aliases": [
+            "Saunders Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Saunders%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Savage Farm Drive",
+          "aliases": [
+            "Savage Farm Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Savage%20Farm%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Schickel Road",
+          "aliases": [
+            "Schickel Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Schickel%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Scholarly Way",
+          "aliases": [],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Scholarly%20Way%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Schuyler Place",
+          "aliases": [
+            "Schuyler Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Schuyler%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Sciences Drive",
+          "aliases": [
+            "Sciences Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Sciences%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Sears Street",
+          "aliases": [
+            "Sears St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Sears%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Second Street",
+          "aliases": [
+            "Second St",
+            "2nd Street",
+            "2nd St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Second%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Seneca Way",
+          "aliases": [],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Seneca%20Way%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Sesame Street",
+          "aliases": [
+            "Sesame St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Sesame%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Seven Mile Drive",
+          "aliases": [
+            "Seven Mile Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Seven%20Mile%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Sharlene Drive",
+          "aliases": [
+            "Sharlene Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Sharlene%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Sheffield Road",
+          "aliases": [
+            "Sheffield Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Sheffield%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Sheldon Road",
+          "aliases": [
+            "Sheldon Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Sheldon%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Shore Drive",
+          "aliases": [
+            "East Shore Dr",
+            "East Shore Drive",
+            "Shore Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Shore%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Short Street",
+          "aliases": [
+            "Short St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Short%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Siena Drive",
+          "aliases": [
+            "Siena Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Siena%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Simsbury Drive",
+          "aliases": [
+            "Simsbury Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Simsbury%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Sisson Place",
+          "aliases": [
+            "Sisson Pl"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Sisson%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Skyvue Road",
+          "aliases": [
+            "Skyvue Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Skyvue%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Snyder Hill Road",
+          "aliases": [
+            "Snyder Hill Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Snyder%20Hill%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Solidago Road",
+          "aliases": [
+            "Solidago Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Solidago%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "South Avenue",
+          "aliases": [
+            "South Ave"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=South%20Avenue%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "South Street",
+          "aliases": [
+            "South St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=South%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Southwest Park Road",
+          "aliases": [
+            "Southwest Park Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Southwest%20Park%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Southwood Drive",
+          "aliases": [
+            "Southwood Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Southwood%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Spencer Street",
+          "aliases": [
+            "East Spencer St",
+            "East Spencer Street",
+            "Spencer St",
+            "West Spencer St",
+            "West Spencer Street"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Spencer%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Spring Lane",
+          "aliases": [
+            "Spring Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Spring%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Spruce Lane",
+          "aliases": [
+            "Spruce Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Spruce%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Spruce Way",
+          "aliases": [],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Spruce%20Way%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "St Catherine Circle",
+          "aliases": [
+            "St Catherine Cir"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=St%20Catherine%20Circle%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Statler Drive",
+          "aliases": [
+            "Statler Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Statler%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Stewart Park Road",
+          "aliases": [
+            "Stewart Park Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Stewart%20Park%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Stony Brook Lane",
+          "aliases": [
+            "Stony Brook Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Stony%20Brook%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Strawberry Hill Circle",
+          "aliases": [
+            "Strawberry Hill Cir"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Strawberry%20Hill%20Circle%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Strawberry Lane",
+          "aliases": [
+            "Strawberry Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Strawberry%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Sugarbush Lane",
+          "aliases": [
+            "Sugarbush Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Sugarbush%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Summerhill Drive",
+          "aliases": [
+            "Summerhill Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Summerhill%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Summerhill Lane",
+          "aliases": [
+            "Summerhill Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Summerhill%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Summerhill Plaza",
+          "aliases": [],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Summerhill%20Plaza%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Summit Street",
+          "aliases": [
+            "Summit St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Summit%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Sunny View Lane",
+          "aliases": [
+            "Sunny View Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Sunny%20View%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Sunnyhill Lane",
+          "aliases": [
+            "Sunnyhill Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Sunnyhill%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Sunrise Road",
+          "aliases": [
+            "Sunrise Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Sunrise%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Sunset Drive",
+          "aliases": [
+            "North Sunset Dr",
+            "North Sunset Drive",
+            "Sunset Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Sunset%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Sunset Park Drive",
+          "aliases": [
+            "Sunset Park Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Sunset%20Park%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Swanson Drive",
+          "aliases": [
+            "Swanson Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Swanson%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Sycamore Drive",
+          "aliases": [
+            "Sycamore Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Sycamore%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Sylvan Lane",
+          "aliases": [
+            "East Sylvan Lane",
+            "East Sylvan Ln",
+            "Sylvan Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Sylvan%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Taber Street",
+          "aliases": [
+            "Taber St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Taber%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Tareyton Drive",
+          "aliases": [
+            "Tareyton Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Tareyton%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Taurus Drive",
+          "aliases": [
+            "Taurus Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Taurus%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Taylor Place",
+          "aliases": [
+            "North Taylor Pl",
+            "North Taylor Place",
+            "Taylor Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Taylor%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Teeter Road",
+          "aliases": [
+            "Teeter Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Teeter%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Terrace Place",
+          "aliases": [
+            "Terrace Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Terrace%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Terrace View Drive",
+          "aliases": [
+            "Terrace View Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Terrace%20View%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Teton Court",
+          "aliases": [
+            "Teton Ct"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Teton%20Court%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Texas Lane",
+          "aliases": [
+            "Texas Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Texas%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Textor Circle",
+          "aliases": [
+            "Textor Cir"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Textor%20Circle%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "The Parkway",
+          "aliases": [
+            "The Pkwy"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=The%20Parkway%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Third Street",
+          "aliases": [
+            "Third St",
+            "3rd Street",
+            "3rd St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Third%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Tibet Circle",
+          "aliases": [
+            "Tibet Cir"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Tibet%20Circle%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Tibet Drive",
+          "aliases": [
+            "Tibet Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Tibet%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Tompkins County Alley",
+          "aliases": [],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Tompkins%20County%20Alley%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Tompkins Street",
+          "aliases": [
+            "East Tompkins St",
+            "East Tompkins Street",
+            "Tompkins St",
+            "West Tompkins St",
+            "West Tompkins Street"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Tompkins%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Tower Skyline Drive",
+          "aliases": [
+            "Tower Skyline Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Tower%20Skyline%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Tower View Drive",
+          "aliases": [
+            "Tower View Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Tower%20View%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Townline Road",
+          "aliases": [
+            "Townline Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Townline%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Treva Avenue",
+          "aliases": [
+            "Treva Ave"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Treva%20Avenue%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Triphammer Lane",
+          "aliases": [
+            "Triphammer Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Triphammer%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Triticum Drive",
+          "aliases": [
+            "Triticum Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Triticum%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Troy Road",
+          "aliases": [
+            "Troy Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Troy%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Trumansburg Road",
+          "aliases": [
+            "Trumansburg Rd"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Trumansburg%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Tuber Drive",
+          "aliases": [
+            "Tuber Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Tuber%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Tudor Road",
+          "aliases": [
+            "Tudor Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Tudor%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Tulip Tree Drive",
+          "aliases": [
+            "Tulip Tree Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Tulip%20Tree%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Turner Place",
+          "aliases": [
+            "Turner Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Turner%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Turtle Lane",
+          "aliases": [
+            "Turtle Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Turtle%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Tyler Drive",
+          "aliases": [
+            "Tyler Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Tyler%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Tyler Road",
+          "aliases": [
+            "Tyler Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Tyler%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Updike Road",
+          "aliases": [
+            "Updike Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Updike%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Upland Road",
+          "aliases": [
+            "East Upland Rd",
+            "East Upland Road",
+            "Upland Rd",
+            "West Upland Rd",
+            "West Upland Road"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Upland%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Upper Buttermilk Falls Road",
+          "aliases": [
+            "Upper Buttermilk Falls Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Upper%20Buttermilk%20Falls%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Upper Morse Road",
+          "aliases": [
+            "Upper Morse Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Upper%20Morse%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Utica Street",
+          "aliases": [
+            "Utica St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Utica%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Valentine Place",
+          "aliases": [
+            "Valentine Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Valentine%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Valley Road",
+          "aliases": [
+            "Valley Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Valley%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Valley View Road",
+          "aliases": [
+            "Valley View Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Valley%20View%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Vera Circle",
+          "aliases": [
+            "Vera Cir"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Vera%20Circle%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Veterans Place",
+          "aliases": [
+            "Veterans Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Veterans%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Village Place",
+          "aliases": [
+            "Village Pl",
+            "West Village Pl",
+            "West Village Place"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Village%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Vine Street",
+          "aliases": [
+            "Vine St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Vine%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Vinegar Hill",
+          "aliases": [],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Vinegar%20Hill%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Vista Lane",
+          "aliases": [
+            "Vista Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Vista%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Walnut Street",
+          "aliases": [
+            "Walnut St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Walnut%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Warren Place",
+          "aliases": [
+            "Warren Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Warren%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Warwick Place",
+          "aliases": [
+            "Warwick Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Warwick%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Washington Street",
+          "aliases": [
+            "Washington St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Washington%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Water Street",
+          "aliases": [
+            "Water St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Water%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Weeping Willow Circle",
+          "aliases": [
+            "Weeping Willow Cir"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Weeping%20Willow%20Circle%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "West Avenue",
+          "aliases": [
+            "West Ave"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=West%20Avenue%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Westbourne Lane",
+          "aliases": [
+            "Westbourne Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Westbourne%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Westfield Drive",
+          "aliases": [
+            "Westfield Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Westfield%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Westhaven Road",
+          "aliases": [
+            "Westhaven Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Westhaven%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Westmount Drive",
+          "aliases": [
+            "Westmount Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Westmount%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Westview Lane",
+          "aliases": [
+            "Westview Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Westview%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Westview Terrace",
+          "aliases": [
+            "Westview Ter"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Westview%20Terrace%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "White Park Place",
+          "aliases": [
+            "White Park Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=White%20Park%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "White Park Road",
+          "aliases": [
+            "White Park Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=White%20Park%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Whitetail Drive",
+          "aliases": [
+            "Whitetail Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Whitetail%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Wiedmaier Court",
+          "aliases": [
+            "Wiedmaier Ct"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Wiedmaier%20Court%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Wildflower Drive",
+          "aliases": [
+            "Wildflower Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Wildflower%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Willard Way",
+          "aliases": [],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Willard%20Way%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Willets Place",
+          "aliases": [
+            "Willets Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Willets%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Williams Glen Road",
+          "aliases": [
+            "Williams Glen Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Williams%20Glen%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Willow Hill Drive",
+          "aliases": [
+            "Willow Hill Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Willow%20Hill%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Wing Drive",
+          "aliases": [
+            "Wing Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Wing%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Winners Circle",
+          "aliases": [
+            "Winners Cir"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Winners%20Circle%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Winston Court",
+          "aliases": [
+            "Winston Ct"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Winston%20Court%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Winston Drive",
+          "aliases": [
+            "Winston Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Winston%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Winthrop Drive",
+          "aliases": [
+            "Winthrop Dr"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Winthrop%20Drive%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Winthrop Place",
+          "aliases": [
+            "Winthrop Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Winthrop%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Woodcrest Avenue",
+          "aliases": [
+            "Woodcrest Ave"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Woodcrest%20Avenue%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Woodcrest Terrace",
+          "aliases": [
+            "Woodcrest Ter"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Woodcrest%20Terrace%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Woodgate Lane",
+          "aliases": [
+            "Woodgate Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Woodgate%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Woodland Place",
+          "aliases": [
+            "Woodland Pl"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Woodland%20Place%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Woolf Lane",
+          "aliases": [
+            "Woolf Ln"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Woolf%20Lane%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Worth Street",
+          "aliases": [
+            "Worth St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Worth%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Wyckoff Road",
+          "aliases": [
+            "Wyckoff Rd"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Wyckoff%20Road%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "Yates Street",
+          "aliases": [
+            "East Yates St",
+            "East Yates Street",
+            "West Yates St",
+            "West Yates Street",
+            "Yates St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=Yates%20Street%20Ithaca%2C%20NY"
+        },
+        {
+          "canonical": "York Street",
+          "aliases": [
+            "East York St",
+            "East York Street",
+            "West York St",
+            "West York Street",
+            "York St"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "source": "https://www.openstreetmap.org/search?query=York%20Street%20Ithaca%2C%20NY"
         }
       ],
-      "notes": "Street names verified against OpenStreetMap Overpass (bbox 42.42,-76.53,42.46,-76.46, queried 2026-11-07). Streets do not close, so all are open. Bare names like State, Green, Cayuga, Tower, Oak, Campus are deliberately NOT aliases to avoid accidental matches; Avenue/Ave, Street/St, Road/Rd forms are aliases."
+      "notes": "Every named street in the City of Ithaca, Town of Ithaca and Village of Cayuga Heights from OpenStreetMap (administrative-boundary query, filtered to Tompkins County, run 2026-11-07), plus the original hand-picked list. Sidewalks and trails excluded. East/West/North/South forms and St/Ave/Rd abbreviations are aliases. Bare names like State, Green, Cayuga, Tower, Oak, Campus are deliberately NOT aliases. East Avenue is an alias of Feeney Way (renamed 2021)."
     },
     {
       "id": "traditions",

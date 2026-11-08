@@ -59,4 +59,22 @@ describe('2026 food refresh', () => {
     expect(scoreGuess("jack's grill", P.food)).toMatchObject({ accepted: false, reject: 'closed' });
     expect(scoreGuess("red's place", P.food)).toMatchObject({ accepted: false, reject: 'closed' });
   });
+
+  // Nov 8 2026 audit: facts re-checked against official pages (see research/answers.json notes).
+  it('Nov 8 prompts: real answers count, invented or retired ones do not', () => {
+    const ok = (g, id) => expect(scoreGuess(g, P[id]), `${id}: ${g}`).toMatchObject({ accepted: true, corrected: false });
+    const no = (g, id) => expect(scoreGuess(g, P[id]).accepted, `${id}: ${g}`).toBe(false);
+    for (const g of ['Central Avenue', 'East Ave', 'Court Street', 'Jessup Road', 'Program House Drive', 'Hanshaw Rd', '4th St', 'W State St']) ok(g, 'streets');
+    expect(scoreGuess('East Avenue', P.streets).answer).toBe('Feeney Way'); // renamed 2021
+    expect(scoreGuess('Penn State', P.rivals)).toMatchObject({ accepted: false, reject: 'wrong_school' });
+    ok('Penn', 'rivals');
+    for (const g of ['Coffee', 'Mango', 'Lemon', 'Coconut']) ok(g, 'flavors');
+    expect(scoreGuess('Barton Ripple', P.flavors)).toMatchObject({ accepted: false, reject: 'closed' });
+    no('Trillium', 'flavors');
+    no('Sesquicentennial Twist', 'flavors');
+    no('Lee Reherman', 'athletes');
+    for (const g of ['Brianne Jenner', 'Rory Guilday', 'Jeff Teat']) ok(g, 'athletes');
+    ok('Fashion and Textile Collection', 'museums');
+    ok('Triphammer Bridge', 'landmarks');
+  });
 });
