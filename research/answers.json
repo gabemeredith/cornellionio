@@ -25678,9 +25678,9 @@
             "Ren's Mart Asian Groceries"
           ],
           "tier": "GRIZZLY",
-          "status": "unsure",
-          "source": "https://feedam.org/snap-stores/ny/ithaca",
-          "note": "Listed in SNAP directory (701 W Buffalo St); no 2026 confirmation. No store literally named 'Ithaca Asian Market' found, so that alias is a guess."
+          "status": "open",
+          "source": "https://www.yelp.com/biz/ren-s-mart-asian-groceries-ithaca",
+          "note": "Asian supermarket at 701 W Buffalo St (former GreenStar space); Yelp listing updated Sept 2026 shows daily hours."
         },
         {
           "canonical": "Win Li Oriental Supermarket",
@@ -25693,7 +25693,7 @@
           "tier": "TOUCHDOWN",
           "status": "unsure",
           "source": "https://feedam.org/snap-stores/ny/ithaca",
-          "note": "Listed in SNAP directory (374 Elmira Rd); no 2026 confirmation."
+          "note": "374 Elmira Rd. Newest evidence is a Nov 2024 state inspection; 2026 status unconfirmed."
         },
         {
           "canonical": "Jason's Grocery & Deli",
@@ -25729,9 +25729,9 @@
             "Dandy Mini-Mart"
           ],
           "tier": "GRIZZLY",
-          "status": "unsure",
-          "source": "https://feedam.org/snap-stores/ny/ithaca",
-          "note": "409 College Ave; no 2026 confirmation."
+          "status": "open",
+          "source": "https://www.ithaca.com/news/dandy-mart-moves-into-ithaca-market-with-purchase-of-two-independent-grocers/article_2b4e474c-8b5f-11e8-b981-9f39dd5e09f3.html",
+          "note": "805 W Buffalo St; state health inspection Dec 2025."
         }
       ],
       "notes": "Trader Joe's DOES exist in Ithaca (opened Feb 2021, S Meadow St). Dec 2025 inspection article names Wegmans, Walmart, Aldi, Tops, Trader Joe's, BJ's (BJ's is physically in Lansing). Not included: P&C (closed, year unconfirmed), Lansing Market (closed, year unconfirmed). Unsure items rely on an undated SNAP directory."
@@ -25951,9 +25951,9 @@
             "Meadow Court"
           ],
           "tier": "TOUCHDOWN",
-          "status": "unsure",
-          "source": "https://www.openstreetmap.org/search?query=Meadow%20Court%20Inn%20Ithaca%20NY",
-          "note": "A booking listing showed renovations Oct 2025 to Oct 2026; current status unconfirmed."
+          "status": "open",
+          "source": "https://www.expedia.ie/Ithaca-Hotels-Meadow-Court-Inn.h1631102.Hotel-Information",
+          "note": "529 S Meadow St. Bookable; selected rooms renovating Oct 2025 to Oct 2026."
         },
         {
           "canonical": "Inn at Taughannock Falls",
