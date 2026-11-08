@@ -2466,9 +2466,11 @@ insert into public.answers (prompt_id, id, canonical, tier, accepted) values
   ('agquad', 'livestock-pavilion', 'Livestock Pavilion', 'TOUCHDOWN', true),
   ('agquad', 'corson-mudd-hall', 'Corson-Mudd Hall', 'TOUCHDOWN', true),
   ('agquad', 'bruckner-laboratory', 'Bruckner Laboratory', 'TOUCHDOWN', true),
-  ('agquad', 'boyce-thompson-institute', 'Boyce Thompson Institute', 'CORNELLIAN', true)
+  ('agquad', 'boyce-thompson-institute', 'Boyce Thompson Institute', 'CORNELLIAN', true),
+  ('agquad', 'computing-and-communications-center', 'Computing and Communications Center', 'TOUCHDOWN', true),
+  ('agquad', 'kinzelberg-hall', 'Kinzelberg Hall', 'TOUCHDOWN', true)
 on conflict (prompt_id, id) do update set canonical = excluded.canonical, tier = excluded.tier, accepted = excluded.accepted;
-delete from public.answers where prompt_id = 'agquad' and id not in ('mann-library', 'stocking-hall', 'martha-van-rensselaer-hall', 'warren-hall', 'kennedy-hall', 'roberts-hall', 'bradfield-hall', 'plant-science-building', 'weill-hall', 'human-ecology-building', 'bailey-hall', 'emerson-hall', 'fernow-hall', 'rice-hall', 'caldwell-hall', 'morrison-hall', 'wing-hall', 'comstock-hall', 'riley-robb-hall', 'biotechnology-building', 'savage-hall', 'stone-hall', 'livestock-pavilion', 'corson-mudd-hall', 'bruckner-laboratory', 'boyce-thompson-institute');
+delete from public.answers where prompt_id = 'agquad' and id not in ('mann-library', 'stocking-hall', 'martha-van-rensselaer-hall', 'warren-hall', 'kennedy-hall', 'roberts-hall', 'bradfield-hall', 'plant-science-building', 'weill-hall', 'human-ecology-building', 'bailey-hall', 'emerson-hall', 'fernow-hall', 'rice-hall', 'caldwell-hall', 'morrison-hall', 'wing-hall', 'comstock-hall', 'riley-robb-hall', 'biotechnology-building', 'savage-hall', 'stone-hall', 'livestock-pavilion', 'corson-mudd-hall', 'bruckner-laboratory', 'boyce-thompson-institute', 'computing-and-communications-center', 'kinzelberg-hall');
 insert into public.prompts (id, text) values ('apples', 'Name an apple variety developed at Cornell') on conflict (id) do update set text = excluded.text;
 insert into public.answers (prompt_id, id, canonical, tier, accepted) values
   ('apples', 'cortland', 'Cortland', 'FRESHMAN', true),
@@ -2497,7 +2499,7 @@ insert into public.answers (prompt_id, id, canonical, tier, accepted) values
   ('artsvenues', 'schwartz-center-for-the-performing-arts', 'Schwartz Center for the Performing Arts', 'SCHOOLER', true),
   ('artsvenues', 'cornell-cinema', 'Cornell Cinema', 'FRESHMAN', true),
   ('artsvenues', 'cinemapolis', 'Cinemapolis', 'SCHOOLER', true),
-  ('artsvenues', 'the-haunt', 'The Haunt', 'SCHOOLER', true),
+  ('artsvenues', 'the-haunt', 'The Haunt', 'SCHOOLER', false),
   ('artsvenues', 'hangar-theatre', 'Hangar Theatre', 'GRIZZLY', true),
   ('artsvenues', 'kitchen-theatre-company', 'Kitchen Theatre Company', 'GRIZZLY', true),
   ('artsvenues', 'johnson-museum-of-art', 'Johnson Museum of Art', 'FRESHMAN', true),
@@ -2507,10 +2509,13 @@ insert into public.answers (prompt_id, id, canonical, tier, accepted) values
   ('artsvenues', 'angry-mom-records', 'Angry Mom Records', 'TOUCHDOWN', true),
   ('artsvenues', 'sage-chapel', 'Sage Chapel', 'TOUCHDOWN', true),
   ('artsvenues', 'lincoln-hall', 'Lincoln Hall', 'TOUCHDOWN', true),
-  ('artsvenues', 'ford-theatre-at-ithaca-college', 'Ford Theatre at Ithaca College', 'TOUCHDOWN', true),
-  ('artsvenues', 'hockett-family-recital-hall', 'Hockett Family Recital Hall', 'TOUCHDOWN', true)
+  ('artsvenues', 'ford-hall-ithaca-college', 'Ford Hall (Ithaca College)', 'TOUCHDOWN', true),
+  ('artsvenues', 'hockett-family-recital-hall', 'Hockett Family Recital Hall', 'TOUCHDOWN', true),
+  ('artsvenues', 'barnes-hall', 'Barnes Hall', 'GRIZZLY', true),
+  ('artsvenues', 'barton-hall', 'Barton Hall', 'GRIZZLY', true),
+  ('artsvenues', 'hoerner-theatre', 'Hoerner Theatre', 'TOUCHDOWN', true)
 on conflict (prompt_id, id) do update set canonical = excluded.canonical, tier = excluded.tier, accepted = excluded.accepted;
-delete from public.answers where prompt_id = 'artsvenues' and id not in ('state-theatre-of-ithaca', 'bailey-hall', 'schwartz-center-for-the-performing-arts', 'cornell-cinema', 'cinemapolis', 'the-haunt', 'hangar-theatre', 'kitchen-theatre-company', 'johnson-museum-of-art', 'risley-theatre', 'statler-auditorium', 'the-cherry-arts', 'angry-mom-records', 'sage-chapel', 'lincoln-hall', 'ford-theatre-at-ithaca-college', 'hockett-family-recital-hall');
+delete from public.answers where prompt_id = 'artsvenues' and id not in ('state-theatre-of-ithaca', 'bailey-hall', 'schwartz-center-for-the-performing-arts', 'cornell-cinema', 'cinemapolis', 'the-haunt', 'hangar-theatre', 'kitchen-theatre-company', 'johnson-museum-of-art', 'risley-theatre', 'statler-auditorium', 'the-cherry-arts', 'angry-mom-records', 'sage-chapel', 'lincoln-hall', 'ford-hall-ithaca-college', 'hockett-family-recital-hall', 'barnes-hall', 'barton-hall', 'hoerner-theatre');
 insert into public.prompts (id, text) values ('athletes', 'Name a Cornell athlete who went pro or to the Olympics') on conflict (id) do update set text = excluded.text;
 insert into public.answers (prompt_id, id, canonical, tier, accepted) values
   ('athletes', 'ken-dryden', 'Ken Dryden', 'SCHOOLER', true),
@@ -3638,9 +3643,12 @@ insert into public.answers (prompt_id, id, canonical, tier, accepted) values
   ('traditions', 'hotel-ezra-cornell', 'Hotel Ezra Cornell', 'GRIZZLY', true),
   ('traditions', 'cornell-days', 'Cornell Days', 'TOUCHDOWN', true),
   ('traditions', 'reunion-weekend', 'Reunion Weekend', 'TOUCHDOWN', true),
-  ('traditions', 'move-in-day', 'Move-In Day', 'TOUCHDOWN', true)
+  ('traditions', 'move-in-day', 'Move-In Day', 'TOUCHDOWN', true),
+  ('traditions', 'commencement', 'Commencement', 'SCHOOLER', true),
+  ('traditions', 'new-student-convocation', 'New Student Convocation', 'TOUCHDOWN', true),
+  ('traditions', 'red-hot-hockey', 'Red Hot Hockey', 'GRIZZLY', true)
 on conflict (prompt_id, id) do update set canonical = excluded.canonical, tier = excluded.tier, accepted = excluded.accepted;
-delete from public.answers where prompt_id = 'traditions' and id not in ('slope-day', 'dragon-day', 'homecoming', 'chimes', 'senior-convocation', 'senior-days', 'moonlight-breakfast', 'clubfest', 'weeks-of-welcome', 'touchdown-the-big-red-bear', 'harvard-hockey-game', 'zinck-s-night', 'hotel-ezra-cornell', 'cornell-days', 'reunion-weekend', 'move-in-day');
+delete from public.answers where prompt_id = 'traditions' and id not in ('slope-day', 'dragon-day', 'homecoming', 'chimes', 'senior-convocation', 'senior-days', 'moonlight-breakfast', 'clubfest', 'weeks-of-welcome', 'touchdown-the-big-red-bear', 'harvard-hockey-game', 'zinck-s-night', 'hotel-ezra-cornell', 'cornell-days', 'reunion-weekend', 'move-in-day', 'commencement', 'new-student-convocation', 'red-hot-hockey');
 insert into public.prompts (id, text) values ('waterways', 'Name a lake, creek, or river near Ithaca') on conflict (id) do update set text = excluded.text;
 insert into public.answers (prompt_id, id, canonical, tier, accepted) values
   ('waterways', 'cayuga-lake', 'Cayuga Lake', 'FRESHMAN', true),

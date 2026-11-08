@@ -22407,7 +22407,7 @@
           "tier": "GRIZZLY",
           "status": "open",
           "kind": "building",
-          "note": "Originally the Poultry Building.",
+          "note": "Originally the Poultry Building; under full renovation 2025-27.",
           "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_buildings"
         },
         {
@@ -22525,7 +22525,8 @@
           "canonical": "Bruckner Laboratory",
           "aliases": [
             "Bruckner Lab",
-            "Bruckner"
+            "Bruckner",
+            "Bruckner Hall"
           ],
           "tier": "TOUCHDOWN",
           "status": "open",
@@ -22543,6 +22544,27 @@
           "kind": "building",
           "note": "Plant research institute next to the Ag Quad, on Tower Road.",
           "source": "https://btiscience.org/"
+        },
+        {
+          "canonical": "Computing and Communications Center",
+          "aliases": [
+            "CCC",
+            "Old Comstock Hall"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "The 1912 Comstock Hall, 235 Garden Ave.",
+          "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_buildings"
+        },
+        {
+          "canonical": "Kinzelberg Hall",
+          "aliases": [
+            "Kinzelberg"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "Attached to Savage Hall, 244 Garden Ave.",
+          "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_buildings"
         }
       ],
       "notes": "Built from Wikipedia list of Cornell buildings (Ag Quad entries) plus knowledge. No demolitions found; Comstock rename noted. Warren Hall confirmed reopened 2015."
@@ -22797,8 +22819,9 @@
             "Haunt Ithaca"
           ],
           "tier": "SCHOOLER",
-          "status": "open",
-          "source": "https://songkick.com/venues/61284-haunt"
+          "status": "closed",
+          "source": "https://nysmusic.com/?p=362160",
+          "note": "Closed in 2021; the building at 702 Willow Ave was demolished for the City Harbor development."
         },
         {
           "canonical": "Hangar Theatre",
@@ -22872,7 +22895,7 @@
           "tier": "TOUCHDOWN",
           "status": "open",
           "source": "https://songkick.com/venues/1949764-angry-mom-records",
-          "note": "Basement record shop with live shows."
+          "note": "Record shop and venue on the Commons (115 The Commons)."
         },
         {
           "canonical": "Sage Chapel",
@@ -22893,13 +22916,17 @@
           "source": "https://www.openstreetmap.org/search?query=Lincoln%20Hall%20Ithaca%20NY"
         },
         {
-          "canonical": "Ford Theatre at Ithaca College",
+          "canonical": "Ford Hall (Ithaca College)",
           "aliases": [
-            "Ithaca College Ford Theater"
+            "Ithaca College Ford Theater",
+            "Ford Hall",
+            "Ford Theatre",
+            "Ford Theatre at Ithaca College"
           ],
           "tier": "TOUCHDOWN",
           "status": "open",
-          "source": "https://www.openstreetmap.org/search?query=Ford%20Theatre%20at%20Ithaca%20College%20Ithaca%20NY"
+          "source": "https://www.ithaca.edu/",
+          "note": "735-seat concert hall in Ithaca College's Whalen Center for Music."
         },
         {
           "canonical": "Hockett Family Recital Hall",
@@ -22909,6 +22936,37 @@
           "tier": "TOUCHDOWN",
           "status": "open",
           "source": "https://www.openstreetmap.org/search?query=Hockett%20Family%20Recital%20Hall%20Ithaca%20NY"
+        },
+        {
+          "canonical": "Barnes Hall",
+          "aliases": [
+            "Barnes"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "note": "Cornell concert auditorium.",
+          "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_buildings"
+        },
+        {
+          "canonical": "Barton Hall",
+          "aliases": [
+            "Barton"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "note": "Cornell field house used for big concerts.",
+          "source": "https://www.songkick.com/venues/2066-barton-hall"
+        },
+        {
+          "canonical": "Hoerner Theatre",
+          "aliases": [
+            "Dillingham Center",
+            "Hoerner"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "Ithaca College theatre in the Dillingham Center.",
+          "source": "https://www.ithaca.edu/"
         }
       ],
       "notes": "OSM amenity=theatre/cinema (Overpass), official sites, Songkick/Playbill 2026 listings."
@@ -24335,7 +24393,7 @@
           "tier": "GRIZZLY",
           "status": "open",
           "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
-          "note": "Founded by Jay Walker (B.S. 1977)."
+          "note": "Co-founded by Jay Walker (Cornell ILR, B.S. 1978)."
         },
         {
           "canonical": "Hotels.com",
@@ -24366,7 +24424,7 @@
           "tier": "SCHOOLER",
           "status": "open",
           "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
-          "note": "Co-founded by Robert Langer (B.S. 1970 chemical engineering)."
+          "note": "Robert Langer (Cornell B.S. chemical engineering) helped found Moderna."
         },
         {
           "canonical": "Nintendo of America",
@@ -24388,7 +24446,7 @@
           "tier": "SCHOOLER",
           "status": "open",
           "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
-          "note": "Led by CEO Jon Moeller (B.S. 1986, MBA 1988)."
+          "note": "Jon Moeller (Cornell B.S. 1986, MBA 1988) was CEO 2021 to 2026, now executive chairman."
         },
         {
           "canonical": "Verizon",
@@ -24398,7 +24456,7 @@
           "tier": "GRIZZLY",
           "status": "open",
           "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
-          "note": "Chairman and CEO Lowell McAdam (M.E. 1976)."
+          "note": "Lowell McAdam (Cornell B.S. engineering) was chairman and CEO."
         },
         {
           "canonical": "Kraft Foods",
@@ -24452,7 +24510,7 @@
           "tier": "GRIZZLY",
           "status": "open",
           "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
-          "note": "Founded by Leonard Schleifer (B.S. 1970)."
+          "note": "Co-founded by Leonard Schleifer (Cornell B.S.)."
         },
         {
           "canonical": "Gannett",
@@ -24483,7 +24541,7 @@
           "tier": "GRIZZLY",
           "status": "open",
           "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
-          "note": "Co-founded by Myra Hart (B.A. 1962)."
+          "note": "Myra Hart (Cornell B.A. 1962) was a founding member of Staples."
         },
         {
           "canonical": "Blackboard",
@@ -24548,8 +24606,7 @@
         {
           "canonical": "Vista Equity Partners",
           "aliases": [
-            "Vista Equity",
-            "Vista"
+            "Vista Equity"
           ],
           "tier": "TOUCHDOWN",
           "status": "open",
@@ -24724,7 +24781,7 @@
           "tier": "TOUCHDOWN",
           "status": "open",
           "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
-          "note": "President and CEO Alonzo Decker Jr. (B.S. 1929)."
+          "note": "Alonzo Decker Jr. (Cornell electrical engineering) was chairman."
         },
         {
           "canonical": "Emerson Electric",
@@ -24801,13 +24858,11 @@
           "tier": "TOUCHDOWN",
           "status": "open",
           "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
-          "note": "CEO Keith Barr (B.S. 1992 hotel administration)."
+          "note": "Keith Barr (Cornell Hotel School) was CEO 2017 to 2023."
         },
         {
           "canonical": "Motorola Mobility",
-          "aliases": [
-            "Motorola"
-          ],
+          "aliases": [],
           "tier": "TOUCHDOWN",
           "status": "open",
           "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
@@ -24822,7 +24877,7 @@
           "tier": "TOUCHDOWN",
           "status": "open",
           "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
-          "note": "Led by Andrew Tisch (chairman) and James Tisch (CEO), both Cornell alums."
+          "note": "Andrew Tisch (Cornell 1971) was co-chairman; James Tisch (Cornell B.A.) is CEO."
         },
         {
           "canonical": "TSMC",
@@ -24846,7 +24901,7 @@
           "note": "Co-founded by Peter Busch Orthwein (B.S. 1968, MBA 1969)."
         }
       ],
-      "notes": "Every company and its Cornell alum comes from the Business section (Founders, Chairpersons CEOs and executives) of Wikipedia's List of Cornell University alumni. Note holds the alum."
+      "notes": "Every company and its Cornell alum comes from the Business section (Founders, Chairpersons CEOs and executives) of Wikipedia's List of Cornell University alumni. Note holds the alum. Re-checked 2026-11-07: every company fetch-verified against its Cornellian's Wikipedia page."
     },
     {
       "id": "flavors",
@@ -25825,7 +25880,8 @@
           ],
           "tier": "TOUCHDOWN",
           "status": "open",
-          "source": "https://www.radissonhotels.com/en-us/hotels/country-inn-ithaca-ny"
+          "source": "https://www.radissonhotels.com/en-us/hotels/country-inn-ithaca-ny",
+          "note": "Sold April 2026 to Ithaca Lodging Associates; still operating under the same name."
         },
         {
           "canonical": "Quality Inn",
@@ -33399,7 +33455,7 @@
           "tier": "GRIZZLY",
           "status": "open",
           "source": "https://en.wikipedia.org/wiki/Lynah_Rink",
-          "note": "Fish tradition at Lynah Rink for the Harvard game; Wikipedia Lynah Rink page covers it. Confirm 2026-27 schedule."
+          "note": "Fish thrown at Harvard at Lynah; officially discouraged but it continues (Jan 24, 2026)."
         },
         {
           "canonical": "Zinck's Night",
@@ -33433,9 +33489,9 @@
             "Admitted Student Days"
           ],
           "tier": "TOUCHDOWN",
-          "status": "unsure",
-          "source": "https://scl.cornell.edu/get-involved/campus-activities/annual-events-traditions",
-          "note": "May now be called Admitted Student Days; unconfirmed."
+          "status": "open",
+          "source": "https://cornellsun.com/article/2026/03/cornell-accepts-5-776-students-to-class-of-2030",
+          "note": "Admitted-student visit days in April (2026: April 11, 12, 18, 19)."
         },
         {
           "canonical": "Reunion Weekend",
@@ -33459,6 +33515,32 @@
           "status": "open",
           "source": "https://scl.cornell.edu/get-involved/campus-activities/annual-events-traditions",
           "note": "Part of Weeks of Welcome; broad event."
+        },
+        {
+          "canonical": "Commencement",
+          "aliases": [
+            "Graduation"
+          ],
+          "tier": "SCHOOLER",
+          "status": "open",
+          "note": "Every May in Schoellkopf.",
+          "source": "https://commencement.cornell.edu/"
+        },
+        {
+          "canonical": "New Student Convocation",
+          "aliases": [],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "Welcome ceremony for first-years each August.",
+          "source": "https://scl.cornell.edu/node/49486"
+        },
+        {
+          "canonical": "Red Hot Hockey",
+          "aliases": [],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "note": "Cornell vs BU hockey at Madison Square Garden every two years (last Nov 29, 2025).",
+          "source": "https://sites.bu.edu/wtbu/2025/11/28/mens-hockey-heads-to-msg-for-red-hot-hockey-showdown"
         }
       ],
       "notes": "Core list from scl.cornell.edu annual events page; Slope Day and Dragon Day 2026 confirmed."
