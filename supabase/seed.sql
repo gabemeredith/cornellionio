@@ -2621,9 +2621,14 @@ insert into public.answers (prompt_id, id, canonical, tier, accepted) values
   ('books', 'sync', 'Sync', 'TOUCHDOWN', true),
   ('books', 'roving-mars', 'Roving Mars', 'TOUCHDOWN', true),
   ('books', 'death-and-the-king-s-horseman', 'Death and the King''s Horseman', 'TOUCHDOWN', true),
-  ('books', 'the-winner-take-all-society', 'The Winner-Take-All Society', 'TOUCHDOWN', true)
+  ('books', 'the-winner-take-all-society', 'The Winner-Take-All Society', 'TOUCHDOWN', true),
+  ('books', 'infinite-powers', 'Infinite Powers', 'TOUCHDOWN', true),
+  ('books', 'nonlinear-dynamics-and-chaos', 'Nonlinear Dynamics and Chaos', 'TOUCHDOWN', true),
+  ('books', 'the-zookeeper-s-wife', 'The Zookeeper''s Wife', 'TOUCHDOWN', true),
+  ('books', 'the-western-canon', 'The Western Canon', 'TOUCHDOWN', true),
+  ('books', 'handbook-of-nature-study', 'Handbook of Nature Study', 'TOUCHDOWN', true)
 on conflict (prompt_id, id) do update set canonical = excluded.canonical, tier = excluded.tier, accepted = excluded.accepted;
-delete from public.answers where prompt_id = 'books' and id not in ('charlotte-s-web', 'stuart-little', 'the-trumpet-of-the-swan', 'the-elements-of-style', 'lolita', 'pale-fire', 'pnin', 'speak-memory', 'slaughterhouse-five', 'cat-s-cradle', 'breakfast-of-champions', 'player-piano', 'gravity-s-rainbow', 'the-crying-of-lot-49', 'cosmos', 'contact', 'pale-blue-dot', 'the-demon-haunted-world', 'the-dragons-of-eden', 'beloved', 'song-of-solomon', 'the-bluest-eye', 'sula', 'the-good-earth', 'the-brief-wondrous-life-of-oscar-wao', 'drown', 'this-is-how-you-lose-her', 'birds-of-america', 'self-help', 'last-night-at-the-lobster', 'foreign-affairs', 'the-war-between-the-tates', 'garbage', 'been-down-so-long-it-looks-like-up-to-me', 'surely-you-re-joking-mr-feynman', 'undeniable', 'nudge', 'misbehaving', 'imagined-communities', 'the-closing-of-the-american-mind', 'the-joy-of-x', 'sync', 'roving-mars', 'death-and-the-king-s-horseman', 'the-winner-take-all-society');
+delete from public.answers where prompt_id = 'books' and id not in ('charlotte-s-web', 'stuart-little', 'the-trumpet-of-the-swan', 'the-elements-of-style', 'lolita', 'pale-fire', 'pnin', 'speak-memory', 'slaughterhouse-five', 'cat-s-cradle', 'breakfast-of-champions', 'player-piano', 'gravity-s-rainbow', 'the-crying-of-lot-49', 'cosmos', 'contact', 'pale-blue-dot', 'the-demon-haunted-world', 'the-dragons-of-eden', 'beloved', 'song-of-solomon', 'the-bluest-eye', 'sula', 'the-good-earth', 'the-brief-wondrous-life-of-oscar-wao', 'drown', 'this-is-how-you-lose-her', 'birds-of-america', 'self-help', 'last-night-at-the-lobster', 'foreign-affairs', 'the-war-between-the-tates', 'garbage', 'been-down-so-long-it-looks-like-up-to-me', 'surely-you-re-joking-mr-feynman', 'undeniable', 'nudge', 'misbehaving', 'imagined-communities', 'the-closing-of-the-american-mind', 'the-joy-of-x', 'sync', 'roving-mars', 'death-and-the-king-s-horseman', 'the-winner-take-all-society', 'infinite-powers', 'nonlinear-dynamics-and-chaos', 'the-zookeeper-s-wife', 'the-western-canon', 'handbook-of-nature-study');
 insert into public.prompts (id, text) values ('cityparks', 'Name a park or natural area in Ithaca') on conflict (id) do update set text = excluded.text;
 insert into public.answers (prompt_id, id, canonical, tier, accepted) values
   ('cityparks', 'stewart-park', 'Stewart Park', 'FRESHMAN', true),
@@ -2938,9 +2943,13 @@ insert into public.answers (prompt_id, id, canonical, tier, accepted) values
   ('nobel', 'george-beadle', 'George Beadle', 'TOUCHDOWN', true),
   ('nobel', 'robert-fogel', 'Robert Fogel', 'TOUCHDOWN', true),
   ('nobel', 'w-e-moerner', 'W. E. Moerner', 'TOUCHDOWN', true),
-  ('nobel', 'eric-betzig', 'Eric Betzig', 'CORNELLIAN', true)
+  ('nobel', 'eric-betzig', 'Eric Betzig', 'CORNELLIAN', true),
+  ('nobel', 'sheldon-glashow', 'Sheldon Glashow', 'TOUCHDOWN', true),
+  ('nobel', 'jack-szostak', 'Jack Szostak', 'TOUCHDOWN', true),
+  ('nobel', 'robert-f-engle', 'Robert F. Engle', 'TOUCHDOWN', true),
+  ('nobel', 'isidor-isaac-rabi', 'Isidor Isaac Rabi', 'TOUCHDOWN', true)
 on conflict (prompt_id, id) do update set canonical = excluded.canonical, tier = excluded.tier, accepted = excluded.accepted;
-delete from public.answers where prompt_id = 'nobel' and id not in ('richard-feynman', 'hans-bethe', 'toni-morrison', 'barbara-mcclintock', 'claudia-goldin', 'pearl-s-buck', 'steven-weinberg', 'roald-hoffmann', 'peter-debye', 'kenneth-g-wilson', 'robert-c-richardson', 'david-m-lee', 'douglas-osheroff', 'richard-thaler', 'amartya-sen', 'wole-soyinka', 'paul-flory', 'vincent-du-vigneaud', 'james-b-sumner', 'robert-w-holley', 'george-beadle', 'robert-fogel', 'w-e-moerner', 'eric-betzig');
+delete from public.answers where prompt_id = 'nobel' and id not in ('richard-feynman', 'hans-bethe', 'toni-morrison', 'barbara-mcclintock', 'claudia-goldin', 'pearl-s-buck', 'steven-weinberg', 'roald-hoffmann', 'peter-debye', 'kenneth-g-wilson', 'robert-c-richardson', 'david-m-lee', 'douglas-osheroff', 'richard-thaler', 'amartya-sen', 'wole-soyinka', 'paul-flory', 'vincent-du-vigneaud', 'james-b-sumner', 'robert-w-holley', 'george-beadle', 'robert-fogel', 'w-e-moerner', 'eric-betzig', 'sheldon-glashow', 'jack-szostak', 'robert-f-engle', 'isidor-isaac-rabi');
 insert into public.prompts (id, text) values ('presidents', 'Name a Cornell president') on conflict (id) do update set text = excluded.text;
 insert into public.answers (prompt_id, id, canonical, tier, accepted) values
   ('presidents', 'andrew-dickson-white', 'Andrew Dickson White', 'FRESHMAN', true),
@@ -3020,9 +3029,14 @@ insert into public.answers (prompt_id, id, canonical, tier, accepted) values
   ('professors', 'joan-jacobs-brumberg', 'Joan Jacobs Brumberg', 'TOUCHDOWN', true),
   ('professors', 'pete-wolczanski', 'Pete Wolczanski', 'TOUCHDOWN', true),
   ('professors', 'gregory-vlastos', 'Gregory Vlastos', 'TOUCHDOWN', true),
-  ('professors', 'hod-lipson', 'Hod Lipson', 'TOUCHDOWN', true)
+  ('professors', 'hod-lipson', 'Hod Lipson', 'TOUCHDOWN', true),
+  ('professors', 'john-henry-comstock', 'John Henry Comstock', 'TOUCHDOWN', true),
+  ('professors', 'toni-morrison', 'Toni Morrison', 'GRIZZLY', true),
+  ('professors', 'morris-bishop', 'Morris Bishop', 'TOUCHDOWN', true),
+  ('professors', 'carl-becker', 'Carl Becker', 'TOUCHDOWN', true),
+  ('professors', 'clinton-rossiter', 'Clinton Rossiter', 'TOUCHDOWN', true)
 on conflict (prompt_id, id) do update set canonical = excluded.canonical, tier = excluded.tier, accepted = excluded.accepted;
-delete from public.answers where prompt_id = 'professors' and id not in ('carl-sagan', 'bill-nye', 'vladimir-nabokov', 'richard-feynman', 'hans-bethe', 'steven-strogatz', 'jon-kleinberg', 'steve-squyres', 'andrew-dickson-white', 'liberty-hyde-bailey', 'william-strunk-jr', 'alison-lurie', 'robert-h-frank', 'richard-thaler', 'roald-hoffmann', 'lisa-kaltenegger', 'thomas-gold', 'frank-drake', 'thomas-eisner', 'juris-hartmanis', 'john-hopcroft', 'e-va-tardos', 'paul-ginsparg', 'kurt-gottfried', 'david-mermin', 'neil-ashcroft', 'benedict-anderson', 'george-kahin', 'walter-lafeber', 'isaac-kramnick', 'm-h-abrams', 'a-r-ammons', 'paul-de-man', 'jonathan-culler', 'allan-bloom', 'wole-soyinka', 'amartya-sen', 'daryl-bem', 'sandra-bem', 'urie-bronfenbrenner', 'thomas-gilovich', 'james-maas', 'tom-seeley', 'anna-botsford-comstock', 'louis-agassiz-fuertes', 'hunter-rawlings', 'martha-pollack', 'michael-kotlikoff', 'michael-dorf', 'ken-birman', 'barbara-mcclintock', 'peter-debye', 'robert-c-richardson', 'mary-beth-norton', 'joan-jacobs-brumberg', 'pete-wolczanski', 'gregory-vlastos', 'hod-lipson');
+delete from public.answers where prompt_id = 'professors' and id not in ('carl-sagan', 'bill-nye', 'vladimir-nabokov', 'richard-feynman', 'hans-bethe', 'steven-strogatz', 'jon-kleinberg', 'steve-squyres', 'andrew-dickson-white', 'liberty-hyde-bailey', 'william-strunk-jr', 'alison-lurie', 'robert-h-frank', 'richard-thaler', 'roald-hoffmann', 'lisa-kaltenegger', 'thomas-gold', 'frank-drake', 'thomas-eisner', 'juris-hartmanis', 'john-hopcroft', 'e-va-tardos', 'paul-ginsparg', 'kurt-gottfried', 'david-mermin', 'neil-ashcroft', 'benedict-anderson', 'george-kahin', 'walter-lafeber', 'isaac-kramnick', 'm-h-abrams', 'a-r-ammons', 'paul-de-man', 'jonathan-culler', 'allan-bloom', 'wole-soyinka', 'amartya-sen', 'daryl-bem', 'sandra-bem', 'urie-bronfenbrenner', 'thomas-gilovich', 'james-maas', 'tom-seeley', 'anna-botsford-comstock', 'louis-agassiz-fuertes', 'hunter-rawlings', 'martha-pollack', 'michael-kotlikoff', 'michael-dorf', 'ken-birman', 'barbara-mcclintock', 'peter-debye', 'robert-c-richardson', 'mary-beth-norton', 'joan-jacobs-brumberg', 'pete-wolczanski', 'gregory-vlastos', 'hod-lipson', 'john-henry-comstock', 'toni-morrison', 'morris-bishop', 'carl-becker', 'clinton-rossiter');
 insert into public.prompts (id, text) values ('rivals', 'Name an Ivy League or ECAC Hockey school (other than Cornell)') on conflict (id) do update set text = excluded.text;
 insert into public.answers (prompt_id, id, canonical, tier, accepted) values
   ('rivals', 'harvard', 'Harvard', 'FRESHMAN', true),

@@ -23534,8 +23534,7 @@
         {
           "canonical": "Charlotte's Web",
           "aliases": [
-            "Charlottes Web",
-            "Charlotte"
+            "Charlottes Web"
           ],
           "tier": "FRESHMAN",
           "status": "open",
@@ -23594,7 +23593,7 @@
           "tier": "TOUCHDOWN",
           "status": "open",
           "note": "Vladimir Nabokov, set at a college like Cornell",
-          "source": "https://en.wikipedia.org/wiki/Pnin"
+          "source": "https://en.wikipedia.org/wiki/Pnin_(novel)"
         },
         {
           "canonical": "Speak, Memory",
@@ -23831,7 +23830,7 @@
           "tier": "TOUCHDOWN",
           "status": "open",
           "note": "A. R. Ammons (Cornell professor)",
-          "source": "https://en.wikipedia.org/wiki/Garbage_(poem)"
+          "source": "https://en.wikipedia.org/wiki/A._R._Ammons"
         },
         {
           "canonical": "Been Down So Long It Looks Like Up to Me",
@@ -23908,7 +23907,7 @@
           "tier": "TOUCHDOWN",
           "status": "open",
           "note": "Steven Strogatz (Cornell professor)",
-          "source": "https://en.wikipedia.org/wiki/The_Joy_of_x"
+          "source": "https://en.wikipedia.org/wiki/Steven_Strogatz"
         },
         {
           "canonical": "Sync",
@@ -23916,7 +23915,7 @@
           "tier": "TOUCHDOWN",
           "status": "open",
           "note": "Steven Strogatz",
-          "source": "https://en.wikipedia.org/wiki/Sync_(book)"
+          "source": "https://en.wikipedia.org/wiki/Steven_Strogatz"
         },
         {
           "canonical": "Roving Mars",
@@ -23944,7 +23943,49 @@
           "tier": "TOUCHDOWN",
           "status": "open",
           "note": "Robert H. Frank (Cornell professor)",
-          "source": "https://en.wikipedia.org/wiki/The_Winner-Take-All_Society"
+          "source": "https://en.wikipedia.org/wiki/Robert_H._Frank"
+        },
+        {
+          "canonical": "Infinite Powers",
+          "aliases": [],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "Steven Strogatz (Cornell professor).",
+          "source": "https://en.wikipedia.org/wiki/Steven_Strogatz"
+        },
+        {
+          "canonical": "Nonlinear Dynamics and Chaos",
+          "aliases": [],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "Steven Strogatz (Cornell professor).",
+          "source": "https://en.wikipedia.org/wiki/Steven_Strogatz"
+        },
+        {
+          "canonical": "The Zookeeper's Wife",
+          "aliases": [
+            "Zookeepers Wife"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "Diane Ackerman (Cornell MFA and PhD).",
+          "source": "https://en.wikipedia.org/wiki/Diane_Ackerman"
+        },
+        {
+          "canonical": "The Western Canon",
+          "aliases": [],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "Harold Bloom (Cornell BA).",
+          "source": "https://en.wikipedia.org/wiki/Harold_Bloom"
+        },
+        {
+          "canonical": "Handbook of Nature Study",
+          "aliases": [],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "Anna Botsford Comstock (Cornell professor).",
+          "source": "https://en.wikipedia.org/wiki/Anna_Botsford_Comstock"
         }
       ],
       "notes": "Canonical is book title, note is author and Cornell link. Titles verified to exist; Cornell links from author Wikipedia pages."
@@ -26737,7 +26778,7 @@
           ],
           "tier": "SCHOOLER",
           "status": "open",
-          "note": "Economics 2023; Cornell BA 1968",
+          "note": "Economics 2023. Cornell BA 1967.",
           "source": "https://en.wikipedia.org/wiki/Claudia_Goldin"
         },
         {
@@ -26781,13 +26822,12 @@
           ],
           "tier": "GRIZZLY",
           "status": "open",
-          "note": "Chemistry 1936; chair of Cornell chemistry 1940-1966",
+          "note": "Chemistry 1936. At Cornell 1940-1966, chaired chemistry for about 10 years.",
           "source": "https://en.wikipedia.org/wiki/Peter_Debye"
         },
         {
           "canonical": "Kenneth G. Wilson",
           "aliases": [
-            "Wilson",
             "Kenneth Wilson",
             "Ken Wilson"
           ],
@@ -26810,8 +26850,7 @@
         {
           "canonical": "David M. Lee",
           "aliases": [
-            "David Lee",
-            "Lee"
+            "David Lee"
           ],
           "tier": "GRIZZLY",
           "status": "open",
@@ -26845,7 +26884,7 @@
           ],
           "tier": "GRIZZLY",
           "status": "open",
-          "note": "Economics 1998; Cornell professor 1985-1988",
+          "note": "Economics 1998. Visiting professor at Cornell 1978-1984, later A.D. White Professor-at-Large.",
           "source": "https://en.wikipedia.org/wiki/Amartya_Sen"
         },
         {
@@ -26909,7 +26948,7 @@
           ],
           "tier": "TOUCHDOWN",
           "status": "open",
-          "note": "Physiology or Medicine 1958; Cornell BS and PhD",
+          "note": "Physiology or Medicine 1958. Cornell PhD 1931.",
           "source": "https://en.wikipedia.org/wiki/George_Wells_Beadle"
         },
         {
@@ -26931,7 +26970,7 @@
           ],
           "tier": "TOUCHDOWN",
           "status": "open",
-          "note": "Chemistry 2014; Cornell BS, MS, PhD",
+          "note": "Chemistry 2014. Cornell MS and PhD.",
           "source": "https://en.wikipedia.org/wiki/W._E._Moerner"
         },
         {
@@ -26943,9 +26982,53 @@
           "status": "open",
           "note": "Chemistry 2014; Cornell PhD",
           "source": "https://en.wikipedia.org/wiki/Eric_Betzig"
+        },
+        {
+          "canonical": "Sheldon Glashow",
+          "aliases": [
+            "Glashow"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "Physics 1979. Cornell BA 1954.",
+          "source": "https://en.wikipedia.org/wiki/Sheldon_Glashow"
+        },
+        {
+          "canonical": "Jack Szostak",
+          "aliases": [
+            "Szostak",
+            "Jack W. Szostak"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "Physiology or Medicine 2009. Cornell PhD.",
+          "source": "https://en.wikipedia.org/wiki/Jack_W._Szostak"
+        },
+        {
+          "canonical": "Robert F. Engle",
+          "aliases": [
+            "Engle",
+            "Robert Engle"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "Economics 2003. Cornell MS 1966, PhD 1969.",
+          "source": "https://en.wikipedia.org/wiki/Robert_F._Engle"
+        },
+        {
+          "canonical": "Isidor Isaac Rabi",
+          "aliases": [
+            "Rabi",
+            "I. I. Rabi",
+            "Isidor Rabi"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "Physics 1944. Cornell undergraduate.",
+          "source": "https://en.wikipedia.org/wiki/Isidor_Isaac_Rabi"
         }
       ],
-      "notes": "Alumni and faculty only. Compiled from Wikipedia pages of each laureate showing the Cornell link; Cornell's own count is higher (it includes visitors and Weill Cornell), so some answers a player could give (e.g. visiting scholars) are not listed."
+      "notes": "Alumni and faculty only. Compiled from Wikipedia pages of each laureate showing the Cornell link; Cornell's own count is higher (it includes visitors and Weill Cornell), so some answers a player could give (e.g. visiting scholars) are not listed. Re-checked 2026-11-07: all entries fetch-verified on Wikipedia; no 2025 laureate has a Cornell tie."
     },
     {
       "id": "presidents",
@@ -27226,7 +27309,7 @@
           ],
           "tier": "GRIZZLY",
           "status": "open",
-          "note": "Mars rover lead scientist, astronomy",
+          "note": "Planetary scientist, led the Mars rovers; left Cornell in 2019 for Blue Origin.",
           "source": "https://en.wikipedia.org/wiki/Steven_W._Squyres"
         },
         {
@@ -27276,7 +27359,6 @@
         {
           "canonical": "Robert H. Frank",
           "aliases": [
-            "Frank",
             "Robert Frank"
           ],
           "tier": "GRIZZLY",
@@ -27503,9 +27585,7 @@
         },
         {
           "canonical": "Allan Bloom",
-          "aliases": [
-            "Bloom"
-          ],
+          "aliases": [],
           "tier": "TOUCHDOWN",
           "status": "open",
           "note": "The Closing of the American Mind, taught at Cornell",
@@ -27596,7 +27676,6 @@
         {
           "canonical": "Anna Botsford Comstock",
           "aliases": [
-            "Comstock",
             "Anna Comstock"
           ],
           "tier": "TOUCHDOWN",
@@ -27745,9 +27824,61 @@
           "status": "open",
           "note": "Robotics, formerly Cornell",
           "source": "https://en.wikipedia.org/wiki/Hod_Lipson"
+        },
+        {
+          "canonical": "John Henry Comstock",
+          "aliases": [
+            "John Comstock",
+            "J. H. Comstock"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "Founded Cornell entomology; Comstock Hall is named for him.",
+          "source": "https://en.wikipedia.org/wiki/John_Henry_Comstock"
+        },
+        {
+          "canonical": "Toni Morrison",
+          "aliases": [
+            "Morrison"
+          ],
+          "tier": "GRIZZLY",
+          "status": "open",
+          "note": "Cornell MA 1955 and A.D. White Professor-at-Large.",
+          "source": "https://en.wikipedia.org/wiki/Toni_Morrison"
+        },
+        {
+          "canonical": "Morris Bishop",
+          "aliases": [
+            "Bishop"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "Romance literature professor and Cornell historian.",
+          "source": "https://en.wikipedia.org/wiki/Morris_Bishop"
+        },
+        {
+          "canonical": "Carl Becker",
+          "aliases": [
+            "Becker",
+            "Carl L. Becker"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "Historian at Cornell 1917-1941; Becker House is named for him.",
+          "source": "https://en.wikipedia.org/wiki/Carl_L._Becker"
+        },
+        {
+          "canonical": "Clinton Rossiter",
+          "aliases": [
+            "Rossiter"
+          ],
+          "tier": "TOUCHDOWN",
+          "status": "open",
+          "note": "Political scientist at Cornell 1947-1970.",
+          "source": "https://en.wikipedia.org/wiki/Clinton_Rossiter"
         }
       ],
-      "notes": "Faculty only; students-only people excluded. Toni Morrison was a Cornell MA student, not faculty, so she is excluded. Bill Nye held the Rhodes University Professorship 2001-2006 per Wikipedia."
+      "notes": "Faculty only; students-only people excluded. Toni Morrison is included: besides her Cornell MA she held an A.D. White Professor-at-Large post. Bill Nye held the Rhodes University Professorship 2001-2006 per Wikipedia. Re-checked 2026-11-07: all entries fetch-verified on Wikipedia."
     },
     {
       "id": "rivals",
