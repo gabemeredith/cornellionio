@@ -2658,12 +2658,12 @@ insert into public.answers (prompt_id, id, canonical, tier, accepted) values
   ('cityparks', 'cayuga-nature-center', 'Cayuga Nature Center', 'GRIZZLY', true),
   ('cityparks', 'coy-glen', 'Coy Glen', 'TOUCHDOWN', true),
   ('cityparks', 'conway-park', 'Conway Park', 'TOUCHDOWN', true),
-  ('cityparks', 'southwest-park', 'Southwest Park', 'TOUCHDOWN', true),
+  ('cityparks', 'southwest-natural-area', 'Southwest Natural Area', 'TOUCHDOWN', true),
   ('cityparks', 'black-diamond-trail', 'Black Diamond Trail', 'TOUCHDOWN', true),
   ('cityparks', 'hammond-hill-state-forest', 'Hammond Hill State Forest', 'TOUCHDOWN', true),
-  ('cityparks', 'cornell-botanic-gardens-bird-sanctuary', 'Cornell Botanic Gardens Bird Sanctuary', 'TOUCHDOWN', true)
+  ('cityparks', 'fuertes-bird-sanctuary', 'Fuertes Bird Sanctuary', 'TOUCHDOWN', true)
 on conflict (prompt_id, id) do update set canonical = excluded.canonical, tier = excluded.tier, accepted = excluded.accepted;
-delete from public.answers where prompt_id = 'cityparks' and id not in ('stewart-park', 'cass-park', 'ithaca-falls', 'buttermilk-falls-state-park', 'robert-h-treman-state-park', 'taughannock-falls-state-park', 'beebe-lake', 'cascadilla-gorge', 'fall-creek-gorge', 'cornell-botanic-gardens', 'sapsucker-woods', 'six-mile-creek-natural-area', 'dewitt-park', 'washington-park', 'cayuga-waterfront-trail', 'allan-h-treman-state-marine-park', 'lighthouse-point', 'mundy-wildflower-garden', 'f-r-newman-arboretum', 'cayuga-nature-center', 'coy-glen', 'conway-park', 'southwest-park', 'black-diamond-trail', 'hammond-hill-state-forest', 'cornell-botanic-gardens-bird-sanctuary');
+delete from public.answers where prompt_id = 'cityparks' and id not in ('stewart-park', 'cass-park', 'ithaca-falls', 'buttermilk-falls-state-park', 'robert-h-treman-state-park', 'taughannock-falls-state-park', 'beebe-lake', 'cascadilla-gorge', 'fall-creek-gorge', 'cornell-botanic-gardens', 'sapsucker-woods', 'six-mile-creek-natural-area', 'dewitt-park', 'washington-park', 'cayuga-waterfront-trail', 'allan-h-treman-state-marine-park', 'lighthouse-point', 'mundy-wildflower-garden', 'f-r-newman-arboretum', 'cayuga-nature-center', 'coy-glen', 'conway-park', 'southwest-natural-area', 'black-diamond-trail', 'hammond-hill-state-forest', 'fuertes-bird-sanctuary');
 insert into public.prompts (id, text) values ('companies', 'Name a company founded or led by a Cornell alum') on conflict (id) do update set text = excluded.text;
 insert into public.answers (prompt_id, id, canonical, tier, accepted) values
   ('companies', 'qualcomm', 'Qualcomm', 'SCHOOLER', true),
@@ -2791,12 +2791,11 @@ insert into public.answers (prompt_id, id, canonical, tier, accepted) values
   ('fltowns', 'bath', 'Bath', 'TOUCHDOWN', true),
   ('fltowns', 'dansville', 'Dansville', 'TOUCHDOWN', true),
   ('fltowns', 'geneseo', 'Geneseo', 'TOUCHDOWN', true),
-  ('fltowns', 'cazenovia', 'Cazenovia', 'TOUCHDOWN', true),
   ('fltowns', 'weedsport', 'Weedsport', 'TOUCHDOWN', true),
   ('fltowns', 'dresden', 'Dresden', 'CORNELLIAN', true),
   ('fltowns', 'branchport', 'Branchport', 'CORNELLIAN', true)
 on conflict (prompt_id, id) do update set canonical = excluded.canonical, tier = excluded.tier, accepted = excluded.accepted;
-delete from public.answers where prompt_id = 'fltowns' and id not in ('syracuse', 'rochester', 'geneva', 'watkins-glen', 'skaneateles', 'canandaigua', 'auburn', 'corning', 'elmira', 'seneca-falls', 'penn-yan', 'hammondsport', 'waterloo', 'aurora', 'ovid', 'interlaken', 'union-springs', 'cortland', 'montour-falls', 'naples', 'dundee', 'moravia', 'homer', 'owego', 'lodi', 'king-ferry', 'romulus', 'sodus', 'palmyra', 'hornell', 'horseheads', 'bath', 'dansville', 'geneseo', 'cazenovia', 'weedsport', 'dresden', 'branchport');
+delete from public.answers where prompt_id = 'fltowns' and id not in ('syracuse', 'rochester', 'geneva', 'watkins-glen', 'skaneateles', 'canandaigua', 'auburn', 'corning', 'elmira', 'seneca-falls', 'penn-yan', 'hammondsport', 'waterloo', 'aurora', 'ovid', 'interlaken', 'union-springs', 'cortland', 'montour-falls', 'naples', 'dundee', 'moravia', 'homer', 'owego', 'lodi', 'king-ferry', 'romulus', 'sodus', 'palmyra', 'hornell', 'horseheads', 'bath', 'dansville', 'geneseo', 'weedsport', 'dresden', 'branchport');
 insert into public.prompts (id, text) values ('groceries', 'Name a grocery store or market in Ithaca') on conflict (id) do update set text = excluded.text;
 insert into public.answers (prompt_id, id, canonical, tier, accepted) values
   ('groceries', 'wegmans', 'Wegmans', 'FRESHMAN', true),
@@ -3672,9 +3671,9 @@ insert into public.answers (prompt_id, id, canonical, tier, accepted) values
   ('waterways', 'hemlock-lake', 'Hemlock Lake', 'TOUCHDOWN', true),
   ('waterways', 'conesus-lake', 'Conesus Lake', 'TOUCHDOWN', true),
   ('waterways', 'canadice-lake', 'Canadice Lake', 'CORNELLIAN', true),
-  ('waterways', 'cayuga-lake-flood-control-channel', 'Cayuga Lake Flood Control Channel', 'TOUCHDOWN', true)
+  ('waterways', 'cayuga-inlet-flood-control-channel', 'Cayuga Inlet Flood Control Channel', 'TOUCHDOWN', true)
 on conflict (prompt_id, id) do update set canonical = excluded.canonical, tier = excluded.tier, accepted = excluded.accepted;
-delete from public.answers where prompt_id = 'waterways' and id not in ('cayuga-lake', 'beebe-lake', 'fall-creek', 'cascadilla-creek', 'six-mile-creek', 'cayuga-inlet', 'buttermilk-creek', 'taughannock-creek', 'enfield-creek', 'salmon-creek', 'virgil-creek', 'seneca-lake', 'keuka-lake', 'owasco-lake', 'skaneateles-lake', 'canandaigua-lake', 'otisco-lake', 'honeoye-lake', 'hemlock-lake', 'conesus-lake', 'canadice-lake', 'cayuga-lake-flood-control-channel');
+delete from public.answers where prompt_id = 'waterways' and id not in ('cayuga-lake', 'beebe-lake', 'fall-creek', 'cascadilla-creek', 'six-mile-creek', 'cayuga-inlet', 'buttermilk-creek', 'taughannock-creek', 'enfield-creek', 'salmon-creek', 'virgil-creek', 'seneca-lake', 'keuka-lake', 'owasco-lake', 'skaneateles-lake', 'canandaigua-lake', 'otisco-lake', 'honeoye-lake', 'hemlock-lake', 'conesus-lake', 'canadice-lake', 'cayuga-inlet-flood-control-channel');
 insert into public.prompts (id, text) values ('reshalls', 'Name a Cornell residence hall') on conflict (id) do update set text = excluded.text;
 insert into public.answers (prompt_id, id, canonical, tier, accepted) values
   ('reshalls', 'clara-dickson-hall', 'Clara Dickson Hall', 'FRESHMAN', true),

@@ -22580,7 +22580,7 @@
           ],
           "tier": "FRESHMAN",
           "status": "open",
-          "source": "https://blogs.cornell.edu/hort/2020/09/04/crunchy-complex-cornell-releases-three-new-apples",
+          "source": "https://en.wikipedia.org/wiki/Cortland_(apple)",
           "note": "Released 1915."
         },
         {
@@ -22590,7 +22590,7 @@
           ],
           "tier": "FRESHMAN",
           "status": "open",
-          "source": "https://blogs.cornell.edu/hort/2020/09/04/crunchy-complex-cornell-releases-three-new-apples",
+          "source": "https://en.wikipedia.org/wiki/Empire_(apple)",
           "note": "Released 1966."
         },
         {
@@ -22600,8 +22600,8 @@
           ],
           "tier": "SCHOOLER",
           "status": "open",
-          "source": "https://blogs.cornell.edu/hort/2020/09/04/crunchy-complex-cornell-releases-three-new-apples",
-          "note": "Released 1923."
+          "source": "https://en.wikipedia.org/wiki/Macoun_apple",
+          "note": "Geneva cross 1909, released 1932."
         },
         {
           "canonical": "Jonagold",
@@ -22610,7 +22610,7 @@
           ],
           "tier": "SCHOOLER",
           "status": "open",
-          "source": "https://blogs.cornell.edu/hort/2020/09/04/crunchy-complex-cornell-releases-three-new-apples",
+          "source": "https://en.wikipedia.org/wiki/Jonagold",
           "note": "Released 1968."
         },
         {
@@ -22645,7 +22645,7 @@
           "tier": "GRIZZLY",
           "status": "open",
           "source": "https://cals.cornell.edu/news/2020/09/crunchy-complex-cornell-releases-three-new-apples",
-          "note": "Cornell NY 674; released 2016."
+          "note": "Cornell NY 674; released about 2009 to 2010."
         },
         {
           "canonical": "Jonamac",
@@ -22664,7 +22664,7 @@
           ],
           "tier": "GRIZZLY",
           "status": "open",
-          "source": "https://blogs.cornell.edu/hort/2020/09/04/crunchy-complex-cornell-releases-three-new-apples",
+          "source": "https://en.wikipedia.org/wiki/Liberty_(apple)",
           "note": "Released 1978."
         },
         {
@@ -22709,7 +22709,7 @@
           ],
           "tier": "TOUCHDOWN",
           "status": "open",
-          "source": "https://en.wikipedia.org/wiki/Cornell_AgriTech",
+          "source": "https://news.cornell.edu/node/277210",
           "note": "Geneva release, mid 1990s; from memory, source is general station page."
         },
         {
@@ -22719,7 +22719,7 @@
           ],
           "tier": "TOUCHDOWN",
           "status": "open",
-          "source": "https://en.wikipedia.org/wiki/Cornell_AgriTech",
+          "source": "https://ecommons.cornell.edu/bitstream/handle/1813/5117/FLS-103.pdf",
           "note": "Geneva release, 1983; from memory."
         },
         {
@@ -22729,7 +22729,7 @@
           ],
           "tier": "TOUCHDOWN",
           "status": "open",
-          "source": "https://en.wikipedia.org/wiki/Cornell_AgriTech",
+          "source": "https://en.wikipedia.org/wiki/Lodi_(apple)",
           "note": "Geneva release, 1924; from memory."
         },
         {
@@ -22749,7 +22749,7 @@
           ],
           "tier": "CORNELLIAN",
           "status": "open",
-          "source": "https://pomiferous.com/applebyname/monroe-id-9389",
+          "source": "https://journal.americanpomological.org/index.php/jofaps/article/view/2174",
           "note": "Geneva station release, 1949 (Jonathan x Rome Beauty)."
         }
       ],
@@ -24132,7 +24132,7 @@
           ],
           "tier": "FRESHMAN",
           "status": "open",
-          "source": "https://en.wikipedia.org/wiki/Cascadilla_Gorge"
+          "source": "https://en.wikipedia.org/wiki/Cornell_Botanic_Gardens"
         },
         {
           "canonical": "Fall Creek Gorge",
@@ -24178,7 +24178,7 @@
           ],
           "tier": "SCHOOLER",
           "status": "open",
-          "source": "https://en.wikipedia.org/wiki/Six_Mile_Creek_(Cayuga_Lake)"
+          "source": "https://en.wikipedia.org/wiki/Six_Mile_Creek_(Ithaca)"
         },
         {
           "canonical": "DeWitt Park",
@@ -24187,7 +24187,7 @@
           ],
           "tier": "SCHOOLER",
           "status": "open",
-          "source": "https://en.wikipedia.org/wiki/DeWitt_Park_Historic_District"
+          "source": "https://en.wikipedia.org/wiki/De_Witt_Park_Historic_District"
         },
         {
           "canonical": "Washington Park",
@@ -24221,7 +24221,8 @@
         {
           "canonical": "Lighthouse Point",
           "aliases": [
-            "Cayuga Lake Lighthouse Point"
+            "Cayuga Lake Lighthouse Point",
+            "Lighthouse Point Natural Area"
           ],
           "tier": "TOUCHDOWN",
           "status": "open",
@@ -24275,13 +24276,15 @@
           "source": "https://www.openstreetmap.org/search?query=Conway%20Park%20Ithaca%20NY"
         },
         {
-          "canonical": "Southwest Park",
+          "canonical": "Southwest Natural Area",
           "aliases": [
+            "Southwest Park",
             "Southwest Community Park"
           ],
           "tier": "TOUCHDOWN",
-          "status": "open",
-          "source": "https://www.openstreetmap.org/search?query=Southwest%20Park%20Ithaca%20NY"
+          "status": "unsure",
+          "source": "https://www.openstreetmap.org/search?query=Southwest%20Park%20Ithaca%20NY",
+          "note": "City of Ithaca natural area off Southwest Park Road; listed on Ithaca LocalWiki, city directory unreachable."
         },
         {
           "canonical": "Black Diamond Trail",
@@ -24290,7 +24293,7 @@
           ],
           "tier": "TOUCHDOWN",
           "status": "open",
-          "source": "https://en.wikipedia.org/wiki/Black_Diamond_Trail"
+          "source": "https://parks.ny.gov/parks/blackdiamond/details.aspx"
         },
         {
           "canonical": "Hammond Hill State Forest",
@@ -24299,20 +24302,22 @@
           ],
           "tier": "TOUCHDOWN",
           "status": "open",
-          "source": "https://en.wikipedia.org/wiki/Hammond_Hill_State_Forest"
+          "source": "https://ithacatrails.org/site/Hammond%20Hill%20State%20Forest",
+          "note": "Greater Ithaca: in the Town of Dryden."
         },
         {
-          "canonical": "Cornell Botanic Gardens Bird Sanctuary",
+          "canonical": "Fuertes Bird Sanctuary",
           "aliases": [
-            "Cornell Bird Sanctuary",
-            "Bird Sanctuary"
+            "Fuertes Sanctuary",
+            "Fuertes Bird Sanctuary at Stewart Park"
           ],
           "tier": "TOUCHDOWN",
           "status": "open",
-          "source": "https://www.openstreetmap.org/search?query=Bird%20Sanctuary%20Ithaca%20NY"
+          "source": "https://en.wikipedia.org/wiki/Stewart_Park_(Ithaca,_New_York)",
+          "note": "Inside Stewart Park, run by the City of Ithaca."
         }
       ],
-      "notes": "Sources are Wikipedia pages or OpenStreetMap searches; none checked against a 2026 closure notice. Park trails/natural areas are not known to have closed. Beebe Lake and Fall Creek Gorge also appear in other prompts by design. Unverified specifics: whether Lighthouse Point, Conway Park and Southwest Park are the exact names students use."
+      "notes": "Re-checked 2026-11-07 against Wikipedia, OpenStreetMap and Cornell Botanic Gardens. Greater-Ithaca inclusions on purpose: Taughannock Falls State Park and Cayuga Nature Center (Ulysses), Sapsucker Woods (Lansing/Dryden), Hammond Hill (Dryden). Beebe Lake and Fall Creek Gorge also appear in other prompts."
     },
     {
       "id": "companies",
@@ -25279,13 +25284,11 @@
           "tier": "SCHOOLER",
           "status": "open",
           "source": "https://en.wikipedia.org/wiki/Elmira,_New_York",
-          "note": "Chemung County. City south of the lakes, Mark Twain's later home."
+          "note": "Mark Twain's summer home and burial place."
         },
         {
           "canonical": "Seneca Falls",
-          "aliases": [
-            "Seneca"
-          ],
+          "aliases": [],
           "tier": "SCHOOLER",
           "status": "open",
           "source": "https://en.wikipedia.org/wiki/Seneca_Falls,_New_York",
@@ -25326,7 +25329,7 @@
           ],
           "tier": "GRIZZLY",
           "status": "open",
-          "source": "https://en.wikipedia.org/wiki/Aurora,_New_York",
+          "source": "https://en.wikipedia.org/wiki/Aurora,_Cayuga_County,_New_York",
           "note": "Cayuga County. Village on Cayuga Lake, former Wells College home."
         },
         {
@@ -25428,7 +25431,7 @@
           "tier": "GRIZZLY",
           "status": "open",
           "source": "https://en.wikipedia.org/wiki/Owego,_New_York",
-          "note": "Tioga County. Village on the Susquehanna, southwest of Ithaca."
+          "note": "Village in Tioga County, southeast of Ithaca."
         },
         {
           "canonical": "Lodi",
@@ -25477,7 +25480,7 @@
           "tier": "TOUCHDOWN",
           "status": "open",
           "source": "https://en.wikipedia.org/wiki/Palmyra_(village),_New_York",
-          "note": "Wayne County. Village known for the Hill Cumorah Pageant, named in Wikipedia's Finger Lakes article."
+          "note": "Village where the Book of Mormon was first printed (1830); former home of the Hill Cumorah Pageant."
         },
         {
           "canonical": "Hornell",
@@ -25516,29 +25519,18 @@
           ],
           "tier": "TOUCHDOWN",
           "status": "open",
-          "source": "https://en.wikipedia.org/wiki/Dansville_(village),_New_York",
+          "source": "https://en.wikipedia.org/wiki/Dansville,_Livingston_County,_New_York",
           "note": "Livingston County. Village at the southwest edge near Conesus and Hemlock Lakes."
         },
         {
           "canonical": "Geneseo",
           "aliases": [
-            "Geneseo NY",
-            "SUNY Geneseo"
+            "Geneseo NY"
           ],
           "tier": "TOUCHDOWN",
           "status": "open",
           "source": "https://en.wikipedia.org/wiki/Geneseo_(village),_New_York",
           "note": "Livingston County. Home of SUNY Geneseo, near Conesus Lake."
-        },
-        {
-          "canonical": "Cazenovia",
-          "aliases": [
-            "Cazenovia NY"
-          ],
-          "tier": "TOUCHDOWN",
-          "status": "open",
-          "source": "https://en.wikipedia.org/wiki/Cazenovia_(village),_New_York",
-          "note": "Madison County. Village at the eastern edge near Cazenovia Lake."
         },
         {
           "canonical": "Weedsport",
@@ -25557,8 +25549,8 @@
           ],
           "tier": "CORNELLIAN",
           "status": "open",
-          "source": "https://en.wikipedia.org/wiki/Dresden,_New_York",
-          "note": "Yates County. Hamlet on Seneca Lake."
+          "source": "https://en.wikipedia.org/wiki/Dresden,_Yates_County,_New_York",
+          "note": "Village in Yates County on Seneca Lake, south of Geneva."
         },
         {
           "canonical": "Branchport",
@@ -33565,7 +33557,7 @@
           ],
           "tier": "FRESHMAN",
           "status": "open",
-          "source": "https://en.wikipedia.org/wiki/Cornell_University"
+          "source": "https://en.wikipedia.org/wiki/Beebe_Lake_(New_York)"
         },
         {
           "canonical": "Fall Creek",
@@ -33592,7 +33584,7 @@
           ],
           "tier": "SCHOOLER",
           "status": "open",
-          "source": "https://en.wikipedia.org/wiki/Six_Mile_Creek_(Cayuga_Lake)"
+          "source": "https://en.wikipedia.org/wiki/Six_Mile_Creek_(Ithaca)"
         },
         {
           "canonical": "Cayuga Inlet",
@@ -33737,17 +33729,19 @@
           "source": "https://en.wikipedia.org/wiki/Canadice_Lake"
         },
         {
-          "canonical": "Cayuga Lake Flood Control Channel",
+          "canonical": "Cayuga Inlet Flood Control Channel",
           "aliases": [
             "Flood Control Channel",
-            "Flood Channel"
+            "Flood Channel",
+            "Cayuga Lake Flood Control Channel"
           ],
           "tier": "TOUCHDOWN",
           "status": "open",
-          "source": "https://en.wikipedia.org/wiki/Cayuga_Inlet"
+          "source": "https://pubs.usgs.gov/publication/ofr20171109",
+          "note": "Built by the Army Corps of Engineers, 1965 to 1970."
         }
       ],
-      "notes": "Sources are Wikipedia. Waterways do not close. Beebe Lake is man-made (a Fall Creek reservoir)."
+      "notes": "Sources are Wikipedia. Waterways do not close. Beebe Lake is man-made (a Fall Creek reservoir). Hemlock, Canadice, Conesus and Honeoye are Finger Lakes 60+ miles away, kept as low-tier extras."
     }
   ],
   "replacement_prompts": [
