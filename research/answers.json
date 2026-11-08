@@ -22492,9 +22492,10 @@
             "Stone"
           ],
           "tier": "GRIZZLY",
-          "status": "open",
+          "status": "closed",
           "kind": "building",
-          "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_buildings"
+          "source": "https://en.wikipedia.org/wiki/Stone_Hall_(Ithaca,_New_York)",
+          "note": "Demolished in 1986 to make way for Kennedy Hall."
         },
         {
           "canonical": "Livestock Pavilion",
@@ -22725,9 +22726,9 @@
             "Monroe Apple"
           ],
           "tier": "CORNELLIAN",
-          "status": "unsure",
-          "source": "https://en.wikipedia.org/wiki/Cornell_AgriTech",
-          "note": "Geneva release, 1970s; unconfirmed."
+          "status": "open",
+          "source": "https://pomiferous.com/applebyname/monroe-id-9389",
+          "note": "Geneva station release, 1949 (Jonathan x Rome Beauty)."
         }
       ],
       "notes": "Honeycrisp deliberately excluded (Minnesota)."
@@ -22975,8 +22976,8 @@
           ],
           "tier": "GRIZZLY",
           "status": "open",
-          "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
-          "note": "Football. Packers and Browns center, NFLPA president."
+          "source": "https://en.wikipedia.org/wiki/JC_Tretter",
+          "note": "Football. Packers and Browns center, later NFLPA president and executive director."
         },
         {
           "canonical": "Kevin Boothe",
@@ -23299,7 +23300,7 @@
           "tier": "TOUCHDOWN",
           "status": "open",
           "source": "https://en.wikipedia.org/wiki/Muhammad_Halim",
-          "note": "Track. Triple jumper for the US Virgin Islands, 2012 and 2016 Olympian."
+          "note": "Track. Triple jumper for the US Virgin Islands, 2012 Olympian."
         },
         {
           "canonical": "Saurabh Netravalkar",
@@ -23418,7 +23419,7 @@
             "Jenner"
           ],
           "tier": "GRIZZLY",
-          "note": "Hockey. Canada, Olympic gold 2014 and 2022.",
+          "note": "Hockey. Canada, four Olympic medals (gold 2014 and 2022).",
           "source": "https://en.wikipedia.org/wiki/Brianne_Jenner",
           "status": "open"
         },
@@ -23429,8 +23430,8 @@
             "Kristin ONeill"
           ],
           "tier": "TOUCHDOWN",
-          "note": "Hockey. Canada, 2026 Olympics.",
-          "source": "https://cornellbigred.com/news/2026/2/18/three-womens-ice-hockey-cornellians-set-to-square-off-for-olympic-gold.aspx",
+          "note": "Hockey. Canada, 2026 Olympic silver.",
+          "source": "https://en.wikipedia.org/wiki/Kristin_O'Neill",
           "status": "open"
         },
         {
@@ -23449,8 +23450,8 @@
             "Fortino"
           ],
           "tier": "TOUCHDOWN",
-          "note": "Hockey. Olympian, named to the 2026 Italian roster.",
-          "source": "https://cornellbigred.com/news/2026/1/26/womens-ice-hockey-fortino-13-named-to-2026-italian-olympic-roster.aspx",
+          "note": "Hockey. Two Olympic medals for Canada, then Italy in 2026.",
+          "source": "https://en.wikipedia.org/wiki/Laura_Fortino",
           "status": "open"
         },
         {
@@ -23510,7 +23511,7 @@
           ],
           "tier": "TOUCHDOWN",
           "note": "Rowing. USA, Paris 2024 double sculls.",
-          "source": "https://cornellbigred.com/news/2024/7/19/general-cornell-at-the-2024-olympics.aspx",
+          "source": "https://en.wikipedia.org/wiki/Sorin_Koszyk",
           "status": "open"
         },
         {
@@ -23519,20 +23520,12 @@
             "Grady"
           ],
           "tier": "TOUCHDOWN",
-          "note": "Rowing. USA men's four, 2020 and 2024 Olympics.",
-          "source": "https://cornellbigred.com/news/2024/7/19/general-cornell-at-the-2024-olympics.aspx",
-          "status": "open"
-        },
-        {
-          "canonical": "Hattie Taylor",
-          "aliases": [],
-          "tier": "TOUCHDOWN",
-          "note": "Rowing. Great Britain, Paris 2024.",
-          "source": "https://cornellbigred.com/news/2024/7/19/general-cornell-at-the-2024-olympics.aspx",
+          "note": "Rowing. USA men's four, 2024 Olympic gold.",
+          "source": "https://en.wikipedia.org/wiki/Michael_Grady_(rower)",
           "status": "open"
         }
       ],
-      "notes": "All taken from the Sports section of Wikipedia's List of Cornell University alumni. Excluded: Pablo Morales (listed with a Cornell J.D. but known as a Stanford swimmer; unverified), Kyle Dubas and Ryan Fitzpatrick (not Cornell), Edith Master and Travis Mayer (unclear Cornell link), Jamie Silverstein, and coaches/executives (Bettman, Manfred, etc). Re-checked 2026-11-07: fixed Dake (bronze, not gold), Seibald (2009), Diakomihalis (never an Olympian), Winkler (3 Olympics). Removed Lee Reherman (never played a pro game) and Dick Savitt (amateur, pre-Olympic tennis). Added 12 verified pros and Olympians, incl. 2026 Olympians."
+      "notes": "All taken from the Sports section of Wikipedia's List of Cornell University alumni. Excluded: Pablo Morales (listed with a Cornell J.D. but known as a Stanford swimmer; unverified), Kyle Dubas and Ryan Fitzpatrick (not Cornell), Edith Master and Travis Mayer (unclear Cornell link), Jamie Silverstein, and coaches/executives (Bettman, Manfred, etc). Re-checked 2026-11-07: fixed Dake (bronze, not gold), Seibald (2009), Diakomihalis (never an Olympian), Winkler (3 Olympics). Removed Lee Reherman (never played a pro game) and Dick Savitt (amateur, pre-Olympic tennis). Added 11 verified pros and Olympians, incl. 2026 Olympians. All 60 people fetch-verified on Wikipedia (Cornell link + pro or Olympic) on 2026-11-07."
     },
     {
       "id": "books",
@@ -24291,7 +24284,7 @@
           "tier": "SCHOOLER",
           "status": "open",
           "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
-          "note": "Co-founded by hotel school alums David Edgerton and James McLamore (both 1947)."
+          "note": "James McLamore and David Edgerton (Cornell Hotel School) bought Insta-Burger King and renamed it Burger King (1959)."
         },
         {
           "canonical": "Priceline",
@@ -24370,12 +24363,13 @@
           "canonical": "Kraft Foods",
           "aliases": [
             "Kraft",
-            "Kraft Heinz"
+            "Mondelez",
+            "Mondelez International"
           ],
           "tier": "GRIZZLY",
           "status": "open",
-          "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_alumni",
-          "note": "CEO Irene Rosenfeld (B.S. 1975, Ph.D. 1980)."
+          "source": "https://en.wikipedia.org/wiki/Irene_Rosenfeld",
+          "note": "Irene Rosenfeld (Cornell BA, MS, PhD) was CEO of Kraft Foods, then Mondelez, 2006 to 2017."
         },
         {
           "canonical": "Harley-Davidson",
@@ -25593,9 +25587,7 @@
           "aliases": [
             "Rens Mart",
             "Ren's Asian Groceries",
-            "Ren's Mart Asian Groceries",
-            "Ithaca Asian Market",
-            "Asian Market"
+            "Ren's Mart Asian Groceries"
           ],
           "tier": "GRIZZLY",
           "status": "unsure",
@@ -25619,7 +25611,6 @@
           "canonical": "Jason's Grocery & Deli",
           "aliases": [
             "Jasons Grocery",
-            "Jason's Deli",
             "Jasons",
             "Jason's Grocery",
             "Jason's"
@@ -25839,12 +25830,13 @@
           "aliases": [
             "Courtyard",
             "Courtyard Marriott",
-            "Courtyard Ithaca"
+            "Courtyard Ithaca",
+            "Courtyard Ithaca Airport"
           ],
           "tier": "TOUCHDOWN",
-          "status": "unsure",
-          "source": "https://www.openstreetmap.org/search?query=Courtyard%20by%20Marriott%20Ithaca%20NY",
-          "note": "Not in OSM; could not confirm an Ithaca Courtyard operating in 2026."
+          "status": "open",
+          "source": "https://www.hotelmanagement.net/own/delmonte-hotel-group-sells-courtyard-ithaca-airport",
+          "note": "Courtyard Ithaca Airport/University, 29 Thornwood Dr."
         },
         {
           "canonical": "Grayhaven Motel",
@@ -25865,33 +25857,26 @@
           "source": "https://thedormhotel.com/"
         },
         {
-          "canonical": "Hotel Hannah",
-          "aliases": [
-            "Hannah"
-          ],
-          "tier": "CORNELLIAN",
-          "status": "open",
-          "source": "https://www.openstreetmap.org/search?query=Hotel%20Hannah%20Ithaca%20NY"
-        },
-        {
           "canonical": "Meadow Court Inn",
           "aliases": [
             "Meadow Court"
           ],
           "tier": "TOUCHDOWN",
-          "status": "open",
-          "source": "https://www.openstreetmap.org/search?query=Meadow%20Court%20Inn%20Ithaca%20NY"
+          "status": "unsure",
+          "source": "https://www.openstreetmap.org/search?query=Meadow%20Court%20Inn%20Ithaca%20NY",
+          "note": "A booking listing showed renovations Oct 2025 to Oct 2026; current status unconfirmed."
         },
         {
-          "canonical": "Taughannock Farms Inn",
+          "canonical": "Inn at Taughannock Falls",
           "aliases": [
             "Taughannock Inn",
-            "Taughannock Farms"
+            "Taughannock Farms",
+            "Taughannock Farms Inn"
           ],
           "tier": "TOUCHDOWN",
           "status": "unsure",
-          "source": "https://www.openstreetmap.org/search?query=Taughannock%20Farms%20Inn%20Ithaca%20NY",
-          "note": "Outside the city in Trumansburg; not confirmed open for 2026 lodging."
+          "source": "https://tompkinschamber.org/inn-at-taughannock-falls",
+          "note": "Formerly Taughannock Farms Inn, now the Inn at Taughannock Falls (Trumansburg, greater Ithaca)."
         }
       ],
       "notes": "OpenStreetMap tourism=hotel/motel/guest_house (Overpass) plus official sites. No 2026 closure news found for any listed."
@@ -26467,8 +26452,8 @@
           "tier": "GRIZZLY",
           "status": "open",
           "kind": "museum",
-          "note": "Run by the Cornell-affiliated PRI. Saved by a fundraiser and open in 2026.",
-          "source": "https://en.wikipedia.org/wiki/Museum_of_the_Earth"
+          "note": "Run by the Cornell-affiliated PRI. Rescued by a fundraiser in Dec 2025; PRI committed to staying open through 2026; voted Best of Ithaca 2026 museum.",
+          "source": "https://www.cornellsun.com/article/2026/01/something-close-to-a-miracle-how-donations-and-community-efforts-saved-the-museum-of-the-earth"
         },
         {
           "canonical": "Cayuga Nature Center",
@@ -26567,13 +26552,13 @@
         {
           "canonical": "Plantations Path",
           "aliases": [
-            "Plantations Path"
+            "Cornell Plantations Path"
           ],
           "tier": "TOUCHDOWN",
-          "status": "unsure",
+          "status": "open",
           "kind": "natural area",
-          "source": "https://en.wikipedia.org/wiki/Cornell_Botanic_Gardens",
-          "note": "Documented under this name in older Cornell sources; current name not confirmed."
+          "source": "https://news.cornell.edu/node/280453",
+          "note": "Walking trail network from downtown through the gorges and gardens, opened 1994; guide hosted by Cornell Botanic Gardens."
         },
         {
           "canonical": "Olive Tjaden Gallery",
@@ -33290,12 +33275,14 @@
           "aliases": [
             "Zincks Night",
             "Zinck's",
-            "Zincks"
+            "Zincks",
+            "Spirit of Zinck's",
+            "International Spirit of Zinck's Night"
           ],
           "tier": "GRIZZLY",
-          "status": "unsure",
-          "source": "https://en.wikipedia.org/wiki/Cornell_University",
-          "note": "Weekly/annual trivia tradition in Ithaca bars; verify still held."
+          "status": "open",
+          "source": "https://alumni.cornell.edu/come-back/cornell-traditions/celebrate-cornell",
+          "note": "International Spirit of Zinck's Night: worldwide alumni gathering on the third Thursday of October."
         },
         {
           "canonical": "Hotel Ezra Cornell",
@@ -33304,9 +33291,9 @@
             "Ezra Cornell Hotel"
           ],
           "tier": "GRIZZLY",
-          "status": "unsure",
-          "source": "https://hotelschool.cornell.edu/",
-          "note": "Annual Hotel School student-run weekend; 2026 edition not verified."
+          "status": "open",
+          "source": "https://en.wikipedia.org/wiki/Hotel_Ezra_Cornell",
+          "note": "Student-run Hotel School conference held every spring since 1926."
         },
         {
           "canonical": "Cornell Days",
@@ -33320,36 +33307,15 @@
           "note": "May now be called Admitted Student Days; unconfirmed."
         },
         {
-          "canonical": "Ithaca Festival",
-          "aliases": [
-            "Ithaca Fest"
-          ],
-          "tier": "TOUCHDOWN",
-          "status": "unsure",
-          "source": "https://en.wikipedia.org/wiki/Ithaca,_New_York",
-          "note": "Citywide, not Cornell run; 2026 edition not verified."
-        },
-        {
           "canonical": "Reunion Weekend",
           "aliases": [
             "Reunion",
             "Alumni Reunion"
           ],
           "tier": "TOUCHDOWN",
-          "status": "unsure",
-          "source": "https://en.wikipedia.org/wiki/Cornell_University",
-          "note": "Annual alumni weekend in June; not verified for 2026."
-        },
-        {
-          "canonical": "Founders Day",
-          "aliases": [
-            "Founder's Day",
-            "Ezra Cornell Birthday"
-          ],
-          "tier": "CORNELLIAN",
-          "status": "unsure",
-          "source": "https://en.wikipedia.org/wiki/Cornell_University",
-          "note": "Unverified."
+          "status": "open",
+          "source": "https://alumni.cornell.edu/come-back/reunion/",
+          "note": "Cornell Reunion, every June."
         },
         {
           "canonical": "Move-In Day",
@@ -33568,7 +33534,7 @@
           "source": "https://en.wikipedia.org/wiki/Cayuga_Inlet"
         }
       ],
-      "notes": "Sources are Wikipedia. Waterways do not close. Lake Ontario and Susquehanna River are 'near Ithaca' only loosely, so they are lower tier extras; remove if you want a stricter prompt. Beebe Lake is man-made (a Fall Creek reservoir)."
+      "notes": "Sources are Wikipedia. Waterways do not close. Beebe Lake is man-made (a Fall Creek reservoir)."
     }
   ],
   "replacement_prompts": [

@@ -29,7 +29,7 @@ The data is in `answers.json`. Each answer has canonical, aliases, tier, status,
 - **Flavors:** all 23 current flavors match the official Cornell Dairy page. Barton Ripple (a 2023 one-off) and Sweet CORNell (2015) are closed. Removed "Sesquicentennial Twist" and "Trillium", which were never flavors.
 - **Presidents:** Kotlikoff is still president (15th, since March 21, 2025). No change.
 - **Streets:** now every named street in the City of Ithaca, Town of Ithaca and Cayuga Heights from OpenStreetMap (562). East Avenue counts as Feeney Way (renamed April 2021).
-- **Athletes:** fixed Dake (two bronzes, not gold), Seibald (2009 Tewaaraton), Diakomihalis (never an Olympian). Removed Lee Reherman (no pro games) and Dick Savitt (amateur). Added 12, including 2026 Olympians Rory Guilday, Brianne Jenner and Kristin O'Neill.
+- **Athletes:** fixed Dake (two bronzes, not gold), Seibald (2009 Tewaaraton), Diakomihalis (never an Olympian). Removed Lee Reherman (no pro games) and Dick Savitt (amateur). Added 11, including 2026 Olympians Rory Guilday, Brianne Jenner and Kristin O'Neill.
 - **Landmarks / museums:** all still standing and open. Real names: Fall Creek Suspension Bridge, Triphammer Footbridge, Cornell Fashion + Textile Collection, Olive Tjaden Gallery, Hirshland Exhibition Gallery. Plantations became Botanic Gardens in 2016.
 - **Rivals:** ECAC Hockey still 12 teams for 2026-27. "Penn State" is now rejected as the wrong school (it used to autocorrect to Penn).
 

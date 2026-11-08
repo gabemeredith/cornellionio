@@ -2462,7 +2462,7 @@ insert into public.answers (prompt_id, id, canonical, tier, accepted) values
   ('agquad', 'riley-robb-hall', 'Riley-Robb Hall', 'GRIZZLY', true),
   ('agquad', 'biotechnology-building', 'Biotechnology Building', 'GRIZZLY', true),
   ('agquad', 'savage-hall', 'Savage Hall', 'GRIZZLY', true),
-  ('agquad', 'stone-hall', 'Stone Hall', 'GRIZZLY', true),
+  ('agquad', 'stone-hall', 'Stone Hall', 'GRIZZLY', false),
   ('agquad', 'livestock-pavilion', 'Livestock Pavilion', 'TOUCHDOWN', true),
   ('agquad', 'corson-mudd-hall', 'Corson-Mudd Hall', 'TOUCHDOWN', true),
   ('agquad', 'bruckner-laboratory', 'Bruckner Laboratory', 'TOUCHDOWN', true),
@@ -2572,10 +2572,9 @@ insert into public.answers (prompt_id, id, canonical, tier, accepted) values
   ('athletes', 'sam-malinski', 'Sam Malinski', 'GRIZZLY', true),
   ('athletes', 'jeff-teat', 'Jeff Teat', 'GRIZZLY', true),
   ('athletes', 'sorin-koszyk', 'Sorin Koszyk', 'TOUCHDOWN', true),
-  ('athletes', 'michael-grady', 'Michael Grady', 'TOUCHDOWN', true),
-  ('athletes', 'hattie-taylor', 'Hattie Taylor', 'TOUCHDOWN', true)
+  ('athletes', 'michael-grady', 'Michael Grady', 'TOUCHDOWN', true)
 on conflict (prompt_id, id) do update set canonical = excluded.canonical, tier = excluded.tier, accepted = excluded.accepted;
-delete from public.answers where prompt_id = 'athletes' and id not in ('ken-dryden', 'ed-marinaro', 'kyle-dake', 'yianni-diakomihalis', 'joe-nieuwendyk', 'jc-tretter', 'kevin-boothe', 'riley-nash', 'matt-moulson', 'douglas-murray', 'colin-greening', 'ben-scrivens', 'joakim-ryan', 'rob-pannell', 'max-seibald', 'cj-kirst', 'karen-chen', 'rudy-winkler', 'jamie-greubel', 'rebecca-johnston', 'byron-bitz', 'ryan-o-byrne', 'ryan-vesce', 'david-leneveu', 'darren-eliot', 'kent-manderville', 'luke-tasker', 'jeff-mathews', 'bryan-walters', 'seth-payne', 'pete-gogolak', 'gary-wood', 'chad-levitt', 'greg-bloedorn', 'derrick-harmon', 'chris-man-on', 'nat-militzok', 'muhammad-halim', 'saurabh-netravalkar', 'hughie-jennings', 'pop-warner', 'bo-roberson', 'albert-hall', 'charles-moore', 'jon-anderson', 'alma-richards', 'edward-cook', 'david-munson', 'harry-porter', 'brianne-jenner', 'kristin-o-neill', 'rory-guilday', 'laura-fortino', 'taylor-knibb', 'morgan-barron', 'jeff-malott', 'sam-malinski', 'jeff-teat', 'sorin-koszyk', 'michael-grady', 'hattie-taylor');
+delete from public.answers where prompt_id = 'athletes' and id not in ('ken-dryden', 'ed-marinaro', 'kyle-dake', 'yianni-diakomihalis', 'joe-nieuwendyk', 'jc-tretter', 'kevin-boothe', 'riley-nash', 'matt-moulson', 'douglas-murray', 'colin-greening', 'ben-scrivens', 'joakim-ryan', 'rob-pannell', 'max-seibald', 'cj-kirst', 'karen-chen', 'rudy-winkler', 'jamie-greubel', 'rebecca-johnston', 'byron-bitz', 'ryan-o-byrne', 'ryan-vesce', 'david-leneveu', 'darren-eliot', 'kent-manderville', 'luke-tasker', 'jeff-mathews', 'bryan-walters', 'seth-payne', 'pete-gogolak', 'gary-wood', 'chad-levitt', 'greg-bloedorn', 'derrick-harmon', 'chris-man-on', 'nat-militzok', 'muhammad-halim', 'saurabh-netravalkar', 'hughie-jennings', 'pop-warner', 'bo-roberson', 'albert-hall', 'charles-moore', 'jon-anderson', 'alma-richards', 'edward-cook', 'david-munson', 'harry-porter', 'brianne-jenner', 'kristin-o-neill', 'rory-guilday', 'laura-fortino', 'taylor-knibb', 'morgan-barron', 'jeff-malott', 'sam-malinski', 'jeff-teat', 'sorin-koszyk', 'michael-grady');
 insert into public.prompts (id, text) values ('books', 'Name a book by a Cornell alum or professor') on conflict (id) do update set text = excluded.text;
 insert into public.answers (prompt_id, id, canonical, tier, accepted) values
   ('books', 'charlotte-s-web', 'Charlotte''s Web', 'FRESHMAN', true),
@@ -2829,11 +2828,10 @@ insert into public.answers (prompt_id, id, canonical, tier, accepted) values
   ('hotels', 'courtyard-by-marriott', 'Courtyard by Marriott', 'TOUCHDOWN', true),
   ('hotels', 'grayhaven-motel', 'Grayhaven Motel', 'TOUCHDOWN', true),
   ('hotels', 'the-dorm-hotel', 'The Dorm Hotel', 'TOUCHDOWN', true),
-  ('hotels', 'hotel-hannah', 'Hotel Hannah', 'CORNELLIAN', true),
   ('hotels', 'meadow-court-inn', 'Meadow Court Inn', 'TOUCHDOWN', true),
-  ('hotels', 'taughannock-farms-inn', 'Taughannock Farms Inn', 'TOUCHDOWN', true)
+  ('hotels', 'inn-at-taughannock-falls', 'Inn at Taughannock Falls', 'TOUCHDOWN', true)
 on conflict (prompt_id, id) do update set canonical = excluded.canonical, tier = excluded.tier, accepted = excluded.accepted;
-delete from public.answers where prompt_id = 'hotels' and id not in ('the-statler-hotel', 'hotel-ithaca', 'canopy-by-hilton-ithaca-downtown', 'ithaca-marriott-downtown-on-the-commons', 'hilton-garden-inn', 'the-argos-inn', 'the-william-henry-miller-inn', 'la-tourelle-inn-spa', 'best-western-university-inn', 'hampton-inn', 'homewood-suites', 'fairfield-inn-suites', 'country-inn-suites', 'quality-inn', 'rodeway-inn-suites', 'super-8', 'holiday-inn-express-suites', 'courtyard-by-marriott', 'grayhaven-motel', 'the-dorm-hotel', 'hotel-hannah', 'meadow-court-inn', 'taughannock-farms-inn');
+delete from public.answers where prompt_id = 'hotels' and id not in ('the-statler-hotel', 'hotel-ithaca', 'canopy-by-hilton-ithaca-downtown', 'ithaca-marriott-downtown-on-the-commons', 'hilton-garden-inn', 'the-argos-inn', 'the-william-henry-miller-inn', 'la-tourelle-inn-spa', 'best-western-university-inn', 'hampton-inn', 'homewood-suites', 'fairfield-inn-suites', 'country-inn-suites', 'quality-inn', 'rodeway-inn-suites', 'super-8', 'holiday-inn-express-suites', 'courtyard-by-marriott', 'grayhaven-motel', 'the-dorm-hotel', 'meadow-court-inn', 'inn-at-taughannock-falls');
 insert into public.prompts (id, text) values ('landmarks', 'Name a Cornell campus landmark, statue, or bridge') on conflict (id) do update set text = excluded.text;
 insert into public.answers (prompt_id, id, canonical, tier, accepted) values
   ('landmarks', 'mcgraw-tower', 'McGraw Tower', 'FRESHMAN', true),
@@ -3625,12 +3623,10 @@ insert into public.answers (prompt_id, id, canonical, tier, accepted) values
   ('traditions', 'zinck-s-night', 'Zinck''s Night', 'GRIZZLY', true),
   ('traditions', 'hotel-ezra-cornell', 'Hotel Ezra Cornell', 'GRIZZLY', true),
   ('traditions', 'cornell-days', 'Cornell Days', 'TOUCHDOWN', true),
-  ('traditions', 'ithaca-festival', 'Ithaca Festival', 'TOUCHDOWN', true),
   ('traditions', 'reunion-weekend', 'Reunion Weekend', 'TOUCHDOWN', true),
-  ('traditions', 'founders-day', 'Founders Day', 'CORNELLIAN', true),
   ('traditions', 'move-in-day', 'Move-In Day', 'TOUCHDOWN', true)
 on conflict (prompt_id, id) do update set canonical = excluded.canonical, tier = excluded.tier, accepted = excluded.accepted;
-delete from public.answers where prompt_id = 'traditions' and id not in ('slope-day', 'dragon-day', 'homecoming', 'chimes', 'senior-convocation', 'senior-days', 'moonlight-breakfast', 'clubfest', 'weeks-of-welcome', 'touchdown-the-big-red-bear', 'harvard-hockey-game', 'zinck-s-night', 'hotel-ezra-cornell', 'cornell-days', 'ithaca-festival', 'reunion-weekend', 'founders-day', 'move-in-day');
+delete from public.answers where prompt_id = 'traditions' and id not in ('slope-day', 'dragon-day', 'homecoming', 'chimes', 'senior-convocation', 'senior-days', 'moonlight-breakfast', 'clubfest', 'weeks-of-welcome', 'touchdown-the-big-red-bear', 'harvard-hockey-game', 'zinck-s-night', 'hotel-ezra-cornell', 'cornell-days', 'reunion-weekend', 'move-in-day');
 insert into public.prompts (id, text) values ('waterways', 'Name a lake, creek, or river near Ithaca') on conflict (id) do update set text = excluded.text;
 insert into public.answers (prompt_id, id, canonical, tier, accepted) values
   ('waterways', 'cayuga-lake', 'Cayuga Lake', 'FRESHMAN', true),
