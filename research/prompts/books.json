@@ -1,0 +1,468 @@
+{
+  "id": "books",
+  "text": "Name a book by a Cornell alum or professor",
+  "refresh_every_days": 730,
+  "checked": "2026-11-07",
+  "where_to_look": [
+    "Wikipedia pages of each author"
+  ],
+  "notes": "Canonical is book title, note is author and Cornell link. Titles verified to exist; Cornell links from author Wikipedia pages.",
+  "answers": [
+    {
+      "canonical": "Charlotte's Web",
+      "aliases": [
+        "Charlottes Web"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "E.B. White (Cornell 1921)",
+      "source": "https://en.wikipedia.org/wiki/E._B._White"
+    },
+    {
+      "canonical": "Stuart Little",
+      "aliases": [],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "E.B. White (Cornell 1921)",
+      "source": "https://en.wikipedia.org/wiki/E._B._White"
+    },
+    {
+      "canonical": "The Trumpet of the Swan",
+      "aliases": [
+        "Trumpet of the Swan"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "E.B. White",
+      "source": "https://en.wikipedia.org/wiki/E._B._White"
+    },
+    {
+      "canonical": "The Elements of Style",
+      "aliases": [
+        "Elements of Style",
+        "Strunk and White",
+        "Strunk & White"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "William Strunk Jr. (Cornell professor) and E.B. White",
+      "source": "https://en.wikipedia.org/wiki/The_Elements_of_Style"
+    },
+    {
+      "canonical": "Lolita",
+      "aliases": [],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Vladimir Nabokov (Cornell professor)",
+      "source": "https://en.wikipedia.org/wiki/Lolita"
+    },
+    {
+      "canonical": "Pale Fire",
+      "aliases": [],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Vladimir Nabokov",
+      "source": "https://en.wikipedia.org/wiki/Pale_Fire"
+    },
+    {
+      "canonical": "Pnin",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Vladimir Nabokov, set at a college like Cornell",
+      "source": "https://en.wikipedia.org/wiki/Pnin_(novel)"
+    },
+    {
+      "canonical": "Speak, Memory",
+      "aliases": [
+        "Speak Memory"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Vladimir Nabokov",
+      "source": "https://en.wikipedia.org/wiki/Speak,_Memory"
+    },
+    {
+      "canonical": "Slaughterhouse-Five",
+      "aliases": [
+        "Slaughterhouse 5",
+        "Slaughterhouse Five",
+        "Slaughterhouse"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Kurt Vonnegut (attended Cornell)",
+      "source": "https://en.wikipedia.org/wiki/Slaughterhouse-Five"
+    },
+    {
+      "canonical": "Cat's Cradle",
+      "aliases": [
+        "Cats Cradle"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Kurt Vonnegut",
+      "source": "https://en.wikipedia.org/wiki/Cat%27s_Cradle"
+    },
+    {
+      "canonical": "Breakfast of Champions",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Kurt Vonnegut",
+      "source": "https://en.wikipedia.org/wiki/Breakfast_of_Champions"
+    },
+    {
+      "canonical": "Player Piano",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Kurt Vonnegut",
+      "source": "https://en.wikipedia.org/wiki/Player_Piano_(novel)"
+    },
+    {
+      "canonical": "Gravity's Rainbow",
+      "aliases": [
+        "Gravitys Rainbow"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Thomas Pynchon (Cornell BA 1959)",
+      "source": "https://en.wikipedia.org/wiki/Gravity%27s_Rainbow"
+    },
+    {
+      "canonical": "The Crying of Lot 49",
+      "aliases": [
+        "Crying of Lot 49",
+        "Lot 49"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Thomas Pynchon",
+      "source": "https://en.wikipedia.org/wiki/The_Crying_of_Lot_49"
+    },
+    {
+      "canonical": "Cosmos",
+      "aliases": [],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Carl Sagan (Cornell professor)",
+      "source": "https://en.wikipedia.org/wiki/Cosmos_(Sagan_book)"
+    },
+    {
+      "canonical": "Contact",
+      "aliases": [],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Carl Sagan",
+      "source": "https://en.wikipedia.org/wiki/Contact_(novel)"
+    },
+    {
+      "canonical": "Pale Blue Dot",
+      "aliases": [],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Carl Sagan",
+      "source": "https://en.wikipedia.org/wiki/Pale_Blue_Dot_(book)"
+    },
+    {
+      "canonical": "The Demon-Haunted World",
+      "aliases": [
+        "Demon Haunted World",
+        "Demon-Haunted World"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Carl Sagan",
+      "source": "https://en.wikipedia.org/wiki/The_Demon-Haunted_World"
+    },
+    {
+      "canonical": "The Dragons of Eden",
+      "aliases": [
+        "Dragons of Eden"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Carl Sagan",
+      "source": "https://en.wikipedia.org/wiki/The_Dragons_of_Eden"
+    },
+    {
+      "canonical": "Beloved",
+      "aliases": [],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Toni Morrison (Cornell MA 1955)",
+      "source": "https://en.wikipedia.org/wiki/Beloved_(novel)"
+    },
+    {
+      "canonical": "Song of Solomon",
+      "aliases": [],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Toni Morrison",
+      "source": "https://en.wikipedia.org/wiki/Song_of_Solomon_(novel)"
+    },
+    {
+      "canonical": "The Bluest Eye",
+      "aliases": [
+        "Bluest Eye"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Toni Morrison",
+      "source": "https://en.wikipedia.org/wiki/The_Bluest_Eye"
+    },
+    {
+      "canonical": "Sula",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Toni Morrison",
+      "source": "https://en.wikipedia.org/wiki/Sula_(novel)"
+    },
+    {
+      "canonical": "The Good Earth",
+      "aliases": [
+        "Good Earth"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Pearl S. Buck (Cornell MA)",
+      "source": "https://en.wikipedia.org/wiki/The_Good_Earth"
+    },
+    {
+      "canonical": "The Brief Wondrous Life of Oscar Wao",
+      "aliases": [
+        "Oscar Wao",
+        "Brief Wondrous Life of Oscar Wao"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Junot Diaz (Cornell MFA)",
+      "source": "https://en.wikipedia.org/wiki/The_Brief_Wondrous_Life_of_Oscar_Wao"
+    },
+    {
+      "canonical": "Drown",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Junot Diaz",
+      "source": "https://en.wikipedia.org/wiki/Drown_(short_story_collection)"
+    },
+    {
+      "canonical": "This Is How You Lose Her",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Junot Diaz",
+      "source": "https://en.wikipedia.org/wiki/This_Is_How_You_Lose_Her"
+    },
+    {
+      "canonical": "Birds of America",
+      "aliases": [],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "note": "Lorrie Moore (Cornell MFA)",
+      "source": "https://en.wikipedia.org/wiki/Birds_of_America_(short_story_collection)"
+    },
+    {
+      "canonical": "Self-Help",
+      "aliases": [
+        "Self Help"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "note": "Lorrie Moore",
+      "source": "https://en.wikipedia.org/wiki/Self-Help_(short_story_collection)"
+    },
+    {
+      "canonical": "Last Night at the Lobster",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Stewart O'Nan (Cornell alum)",
+      "source": "https://en.wikipedia.org/wiki/Last_Night_at_the_Lobster"
+    },
+    {
+      "canonical": "Foreign Affairs",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Alison Lurie (Cornell professor), Pulitzer 1985",
+      "source": "https://en.wikipedia.org/wiki/Foreign_Affairs_(novel)"
+    },
+    {
+      "canonical": "The War Between the Tates",
+      "aliases": [
+        "War Between the Tates"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Alison Lurie",
+      "source": "https://en.wikipedia.org/wiki/The_War_Between_the_Tates"
+    },
+    {
+      "canonical": "Garbage",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "A. R. Ammons (Cornell professor)",
+      "source": "https://en.wikipedia.org/wiki/A._R._Ammons"
+    },
+    {
+      "canonical": "Been Down So Long It Looks Like Up to Me",
+      "aliases": [
+        "Been Down So Long"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Richard Farina (attended Cornell)",
+      "source": "https://en.wikipedia.org/wiki/Been_Down_So_Long_It_Looks_Like_Up_to_Me"
+    },
+    {
+      "canonical": "Surely You're Joking, Mr. Feynman!",
+      "aliases": [
+        "Surely Youre Joking",
+        "Surely You're Joking Mr Feynman",
+        "Surely Youre Joking Mr Feynman"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Richard Feynman (taught at Cornell)",
+      "source": "https://en.wikipedia.org/wiki/Surely_You%27re_Joking,_Mr._Feynman!"
+    },
+    {
+      "canonical": "Undeniable",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Bill Nye (Cornell BS 1977)",
+      "source": "https://en.wikipedia.org/wiki/Bill_Nye"
+    },
+    {
+      "canonical": "Nudge",
+      "aliases": [],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Richard Thaler (Cornell professor 1978-1995) and Cass Sunstein",
+      "source": "https://en.wikipedia.org/wiki/Nudge_(book)"
+    },
+    {
+      "canonical": "Misbehaving",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Richard Thaler",
+      "source": "https://en.wikipedia.org/wiki/Richard_Thaler"
+    },
+    {
+      "canonical": "Imagined Communities",
+      "aliases": [
+        "The Imagined Communities"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Benedict Anderson (Cornell professor)",
+      "source": "https://en.wikipedia.org/wiki/Imagined_Communities"
+    },
+    {
+      "canonical": "The Closing of the American Mind",
+      "aliases": [
+        "Closing of the American Mind"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Allan Bloom (taught at Cornell)",
+      "source": "https://en.wikipedia.org/wiki/The_Closing_of_the_American_Mind"
+    },
+    {
+      "canonical": "The Joy of x",
+      "aliases": [
+        "Joy of x",
+        "The Joy of X"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Steven Strogatz (Cornell professor)",
+      "source": "https://en.wikipedia.org/wiki/Steven_Strogatz"
+    },
+    {
+      "canonical": "Sync",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Steven Strogatz",
+      "source": "https://en.wikipedia.org/wiki/Steven_Strogatz"
+    },
+    {
+      "canonical": "Roving Mars",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Steve Squyres (Cornell professor)",
+      "source": "https://en.wikipedia.org/wiki/Steven_W._Squyres"
+    },
+    {
+      "canonical": "Death and the King's Horseman",
+      "aliases": [
+        "Death and the Kings Horseman"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Wole Soyinka (Cornell professor, later)",
+      "source": "https://en.wikipedia.org/wiki/Death_and_the_King%27s_Horseman"
+    },
+    {
+      "canonical": "The Winner-Take-All Society",
+      "aliases": [
+        "Winner Take All Society"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Robert H. Frank (Cornell professor)",
+      "source": "https://en.wikipedia.org/wiki/Robert_H._Frank"
+    },
+    {
+      "canonical": "Infinite Powers",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Steven Strogatz (Cornell professor).",
+      "source": "https://en.wikipedia.org/wiki/Steven_Strogatz"
+    },
+    {
+      "canonical": "Nonlinear Dynamics and Chaos",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Steven Strogatz (Cornell professor).",
+      "source": "https://en.wikipedia.org/wiki/Steven_Strogatz"
+    },
+    {
+      "canonical": "The Zookeeper's Wife",
+      "aliases": [
+        "Zookeepers Wife"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Diane Ackerman (Cornell MFA and PhD).",
+      "source": "https://en.wikipedia.org/wiki/Diane_Ackerman"
+    },
+    {
+      "canonical": "The Western Canon",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Harold Bloom (Cornell BA).",
+      "source": "https://en.wikipedia.org/wiki/Harold_Bloom"
+    },
+    {
+      "canonical": "Handbook of Nature Study",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Anna Botsford Comstock (Cornell professor).",
+      "source": "https://en.wikipedia.org/wiki/Anna_Botsford_Comstock"
+    }
+  ]
+}

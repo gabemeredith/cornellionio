@@ -26,12 +26,12 @@ every cheat attempt blocked. Codes from this project are 8 digits; the game acce
 npx supabase login                     # opens the browser once
 npx supabase link --project-ref YOUR-PROJECT-REF
 npx supabase db push                   # creates tables, rules, and functions
-npm run seed                           # rebuilds supabase/seed.sql from research/answers.json
+npm run seed                           # rebuilds supabase/seed.sql from research/prompts/
 psql "$(npx supabase status -o env | grep DB_URL)" -f supabase/seed.sql   # or paste seed.sql into the SQL editor
 ```
 
 The answers table must match what the game ships, so re-run `npm run seed` and reload it
-whenever `research/answers.json` changes.
+whenever anything in `research/prompts/` changes.
 
 ## 3. Email sign-in settings (dashboard)
 

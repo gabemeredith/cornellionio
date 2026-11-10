@@ -60,7 +60,7 @@ describe('2026 food refresh', () => {
     expect(scoreGuess("red's place", P.food)).toMatchObject({ accepted: false, reject: 'closed' });
   });
 
-  // Nov 8 2026 audit: facts re-checked against official pages (see research/answers.json notes).
+  // Nov 8 2026 audit: facts re-checked against official pages (see the notes in research/prompts/).
   it('Nov 8 prompts: real answers count, invented or retired ones do not', () => {
     const ok = (g, id) => expect(scoreGuess(g, P[id]), `${id}: ${g}`).toMatchObject({ accepted: true, corrected: false });
     const no = (g, id) => expect(scoreGuess(g, P[id]).accepted, `${id}: ${g}`).toBe(false);

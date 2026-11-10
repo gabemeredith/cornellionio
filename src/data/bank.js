@@ -1,12 +1,13 @@
-// Turns the researched answer lists (research/answers.json) into game prompts, and picks each day's 7.
-import research from '../../research/answers.json';
+// Turns the researched answer lists (research/prompts/<id>.json) into game prompts, and picks each day's 7.
 import overrides from '../../research/tier-overrides.json';
 import schedule from '../../research/schedule.json';
 import { toPrompt } from './prepare.js';
 import { cornellDay } from './api.js';
 import { PROMPTS_PER_DAY } from '../scoring/tiers.js';
 
-export const BANK = [...research.prompts, ...(research.replacement_prompts ?? [])].map((p) => toPrompt(p, overrides));
+// Vite bundles every prompt file; sorted by file name so the date-seeded pick below is stable.
+const files = import.meta.glob('../../research/prompts/*.json', { eager: true, import: 'default' });
+export const BANK = Object.keys(files).sort().map((f) => toPrompt(files[f], overrides));
 const byId = Object.fromEntries(BANK.map((p) => [p.id, p]));
 export const SCHEDULE = Object.fromEntries(Object.entries(schedule).filter(([k]) => /^\d{4}-\d{2}-\d{2}$/.test(k)));
 

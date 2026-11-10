@@ -1,0 +1,379 @@
+{
+  "id": "fltowns",
+  "text": "Name a town or city in the Finger Lakes (outside Tompkins County)",
+  "refresh_every_days": 730,
+  "checked": "2026-11-07",
+  "where_to_look": [
+    "Wikipedia Finger Lakes article and town pages"
+  ],
+  "notes": "Towns come from Wikipedia's Finger Lakes article and the individual town pages. Tompkins County places (Ithaca, Trumansburg, Dryden, Lansing, Groton) are excluded. Syracuse and Rochester are borderline and accepted as asked.",
+  "answers": [
+    {
+      "canonical": "Syracuse",
+      "aliases": [
+        "Cuse",
+        "Salt City"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Syracuse,_New_York",
+      "note": "Onondaga County. Edge of the region, home of Syracuse University."
+    },
+    {
+      "canonical": "Rochester",
+      "aliases": [
+        "Roc"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Rochester,_New_York",
+      "note": "Monroe County. Borderline, on the northwestern edge of the Finger Lakes region."
+    },
+    {
+      "canonical": "Geneva",
+      "aliases": [
+        "Geneva NY"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Geneva,_New_York",
+      "note": "Ontario County. Top of Seneca Lake, home of Hobart and William Smith."
+    },
+    {
+      "canonical": "Watkins Glen",
+      "aliases": [
+        "Watkins"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Watkins_Glen,_New_York",
+      "note": "Schuyler County. Foot of Seneca Lake, Watkins Glen State Park and the racetrack."
+    },
+    {
+      "canonical": "Skaneateles",
+      "aliases": [
+        "Skan"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Skaneateles,_New_York",
+      "note": "Onondaga County. Village on Skaneateles Lake."
+    },
+    {
+      "canonical": "Canandaigua",
+      "aliases": [
+        "Canandaigua NY"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Canandaigua,_New_York",
+      "note": "Ontario County. City on Canandaigua Lake."
+    },
+    {
+      "canonical": "Auburn",
+      "aliases": [
+        "Auburn NY"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Auburn,_New_York",
+      "note": "Cayuga County. City at the top of Owasco Lake, Harriet Tubman home."
+    },
+    {
+      "canonical": "Corning",
+      "aliases": [
+        "Corning NY"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Corning,_New_York",
+      "note": "Steuben County. Home of Corning Inc and the Corning Museum of Glass."
+    },
+    {
+      "canonical": "Elmira",
+      "aliases": [
+        "Elmira NY"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Elmira,_New_York",
+      "note": "Mark Twain's summer home and burial place."
+    },
+    {
+      "canonical": "Seneca Falls",
+      "aliases": [],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Seneca_Falls,_New_York",
+      "note": "Seneca County. Birthplace of the women's rights movement."
+    },
+    {
+      "canonical": "Penn Yan",
+      "aliases": [],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Penn_Yan,_New_York",
+      "note": "Yates County. Village on Keuka Lake."
+    },
+    {
+      "canonical": "Hammondsport",
+      "aliases": [
+        "Hammondsport NY"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Hammondsport,_New_York",
+      "note": "Steuben County. Village at the foot of Keuka Lake, Glenn Curtiss hometown."
+    },
+    {
+      "canonical": "Waterloo",
+      "aliases": [
+        "Waterloo NY"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Waterloo,_New_York",
+      "note": "Seneca County. Birthplace of Memorial Day."
+    },
+    {
+      "canonical": "Aurora",
+      "aliases": [
+        "Aurora NY"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Aurora,_Cayuga_County,_New_York",
+      "note": "Cayuga County. Village on Cayuga Lake, former Wells College home."
+    },
+    {
+      "canonical": "Ovid",
+      "aliases": [
+        "Ovid NY"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Ovid,_New_York",
+      "note": "Seneca County. Town between Cayuga and Seneca Lakes."
+    },
+    {
+      "canonical": "Interlaken",
+      "aliases": [
+        "Interlaken NY"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Interlaken,_New_York",
+      "note": "Seneca County. Village between the two lakes."
+    },
+    {
+      "canonical": "Union Springs",
+      "aliases": [
+        "Union Springs NY"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Union_Springs,_New_York",
+      "note": "Cayuga County. Village on the east shore of Cayuga Lake."
+    },
+    {
+      "canonical": "Cortland",
+      "aliases": [
+        "Cortland NY",
+        "Cortlandville"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Cortland,_New_York",
+      "note": "Cortland County. City east of Ithaca, home of SUNY Cortland."
+    },
+    {
+      "canonical": "Montour Falls",
+      "aliases": [
+        "Montour"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Montour_Falls,_New_York",
+      "note": "Schuyler County. Village near Seneca Lake with Chequaga Falls."
+    },
+    {
+      "canonical": "Naples",
+      "aliases": [
+        "Naples NY"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Naples,_New_York",
+      "note": "Ontario County. Village known for grape pie, near Canandaigua Lake."
+    },
+    {
+      "canonical": "Dundee",
+      "aliases": [
+        "Dundee NY"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Dundee,_New_York",
+      "note": "Yates County. Village between Keuka and Seneca Lakes."
+    },
+    {
+      "canonical": "Moravia",
+      "aliases": [
+        "Moravia NY"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Moravia,_New_York",
+      "note": "Cayuga County. Village near Owasco Lake, Millard Fillmore's birthplace."
+    },
+    {
+      "canonical": "Homer",
+      "aliases": [
+        "Homer NY"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Homer,_New_York",
+      "note": "Cortland County. Village north of Cortland."
+    },
+    {
+      "canonical": "Owego",
+      "aliases": [
+        "Owego NY"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Owego,_New_York",
+      "note": "Village in Tioga County, southeast of Ithaca."
+    },
+    {
+      "canonical": "Lodi",
+      "aliases": [
+        "Lodi NY"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Lodi,_New_York",
+      "note": "Seneca County. Town on the east shore of Seneca Lake."
+    },
+    {
+      "canonical": "King Ferry",
+      "aliases": [],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/King_Ferry,_New_York",
+      "note": "Cayuga County. Hamlet in the town of Genoa, on Cayuga Lake."
+    },
+    {
+      "canonical": "Romulus",
+      "aliases": [
+        "Romulus NY"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Romulus,_New_York",
+      "note": "Seneca County. Town between the lakes, former Seneca Army Depot."
+    },
+    {
+      "canonical": "Sodus",
+      "aliases": [
+        "Sodus NY",
+        "Sodus Point"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Sodus,_New_York",
+      "note": "Wayne County. Edge of the region on Lake Ontario."
+    },
+    {
+      "canonical": "Palmyra",
+      "aliases": [
+        "Palmyra NY"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Palmyra_(village),_New_York",
+      "note": "Village where the Book of Mormon was first printed (1830); former home of the Hill Cumorah Pageant."
+    },
+    {
+      "canonical": "Hornell",
+      "aliases": [
+        "Hornell NY"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Hornell,_New_York",
+      "note": "Steuben County. Railroad city just southwest of the region."
+    },
+    {
+      "canonical": "Horseheads",
+      "aliases": [
+        "Horseheads NY"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Horseheads_(village),_New_York",
+      "note": "Chemung County. Village north of Elmira."
+    },
+    {
+      "canonical": "Bath",
+      "aliases": [
+        "Bath NY"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Bath_(village),_New_York",
+      "note": "Steuben County. Village south of Keuka Lake."
+    },
+    {
+      "canonical": "Dansville",
+      "aliases": [
+        "Dansville NY"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Dansville,_Livingston_County,_New_York",
+      "note": "Livingston County. Village at the southwest edge near Conesus and Hemlock Lakes."
+    },
+    {
+      "canonical": "Geneseo",
+      "aliases": [
+        "Geneseo NY"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Geneseo_(village),_New_York",
+      "note": "Livingston County. Home of SUNY Geneseo, near Conesus Lake."
+    },
+    {
+      "canonical": "Weedsport",
+      "aliases": [
+        "Weedsport NY"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Weedsport,_New_York",
+      "note": "Cayuga County. Village north of Auburn."
+    },
+    {
+      "canonical": "Dresden",
+      "aliases": [
+        "Dresden NY"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Dresden,_Yates_County,_New_York",
+      "note": "Village in Yates County on Seneca Lake, south of Geneva."
+    },
+    {
+      "canonical": "Branchport",
+      "aliases": [
+        "Branchport NY"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Branchport,_New_York",
+      "note": "Yates County. Hamlet on the Keuka Lake west branch."
+    }
+  ]
+}

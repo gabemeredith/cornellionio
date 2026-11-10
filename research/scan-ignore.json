@@ -1,0 +1,5 @@
+{
+  "_about": "Names a code scan keeps finding that someone already decided are NOT answers, per prompt. The scan skips them so each decision is made once. Add a name here instead of re-reviewing it every run.",
+  "athletes": ["Lee Reherman", "Dick Savitt"],
+  "alumni": ["The Ring of McAllister", "Notable alumni of the Sphinx Head Society", "Cornell University Press"]
+}

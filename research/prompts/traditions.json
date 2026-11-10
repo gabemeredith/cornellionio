@@ -1,0 +1,224 @@
+{
+  "id": "traditions",
+  "text": "Name a Cornell tradition or annual event",
+  "refresh_every_days": 365,
+  "checked": "2026-11-07",
+  "where_to_look": [
+    "scl.cornell.edu annual events page",
+    "Cornell Daily Sun"
+  ],
+  "notes": "Core list from scl.cornell.edu annual events page; Slope Day and Dragon Day 2026 confirmed.",
+  "answers": [
+    {
+      "canonical": "Slope Day",
+      "aliases": [
+        "Slope",
+        "Slope Day Concert"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/slope-day",
+      "note": "2026 edition May 6 with The Chainsmokers.",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Dragon Day",
+      "aliases": [
+        "Dragon",
+        "Dragon Parade"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://www.cornellsun.com/article/2026/03/in-photos-125th-dragon-day",
+      "note": "125th edition March 27, 2026."
+    },
+    {
+      "canonical": "Homecoming",
+      "aliases": [
+        "Homecoming Weekend",
+        "Homecoming Spirit Week"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/get-involved/campus-activities/annual-events-traditions",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Chimes",
+      "aliases": [
+        "Chimes Concert",
+        "Chimes Concerts",
+        "Chimesmasters",
+        "McGraw Tower Chimes"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/get-involved/campus-activities/annual-events-traditions",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Senior Convocation",
+      "aliases": [
+        "Convocation"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://scl.cornell.edu/get-involved/campus-activities/annual-events-traditions",
+      "note": "2026 keynote Jane Lynch.",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Senior Days",
+      "aliases": [
+        "Senior Week"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://scl.cornell.edu/get-involved/campus-activities/annual-events-traditions",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Moonlight Breakfast",
+      "aliases": [
+        "Moonlight"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://scl.cornell.edu/get-involved/campus-activities/annual-events-traditions",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "ClubFest",
+      "aliases": [
+        "Club Fest",
+        "Club Fair"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://scl.cornell.edu/get-involved/campus-activities/annual-events-traditions",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Weeks of Welcome",
+      "aliases": [
+        "WOW",
+        "Welcome Week",
+        "Orientation Week"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://scl.cornell.edu/get-involved/campus-activities/annual-events-traditions"
+    },
+    {
+      "canonical": "Touchdown the Big Red Bear",
+      "aliases": [
+        "Touchdown",
+        "Big Red Bear"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://scl.cornell.edu/get-involved/campus-activities/annual-events-traditions",
+      "note": "Mascot tradition.",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Harvard Hockey Game",
+      "aliases": [
+        "Harvard Hockey",
+        "Fish Throwing",
+        "Fish Throw",
+        "Lynah Faithful Fish Toss",
+        "Lynah Fish"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Lynah_Rink",
+      "note": "Fish thrown at Harvard at Lynah; officially discouraged but it continues (Jan 24, 2026)."
+    },
+    {
+      "canonical": "Zinck's Night",
+      "aliases": [
+        "Zincks Night",
+        "Zinck's",
+        "Zincks",
+        "Spirit of Zinck's",
+        "International Spirit of Zinck's Night"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://alumni.cornell.edu/come-back/cornell-traditions/celebrate-cornell",
+      "note": "International Spirit of Zinck's Night: worldwide alumni gathering on the third Thursday of October."
+    },
+    {
+      "canonical": "Hotel Ezra Cornell",
+      "aliases": [
+        "HEC",
+        "Ezra Cornell Hotel"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Hotel_Ezra_Cornell",
+      "note": "Student-run Hotel School conference held every spring since 1926."
+    },
+    {
+      "canonical": "Cornell Days",
+      "aliases": [
+        "Cornell Day",
+        "Admitted Student Days"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://cornellsun.com/article/2026/03/cornell-accepts-5-776-students-to-class-of-2030",
+      "note": "Admitted-student visit days in April (2026: April 11, 12, 18, 19)."
+    },
+    {
+      "canonical": "Reunion Weekend",
+      "aliases": [
+        "Reunion",
+        "Alumni Reunion"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://alumni.cornell.edu/come-back/reunion/",
+      "note": "Cornell Reunion, every June."
+    },
+    {
+      "canonical": "Move-In Day",
+      "aliases": [
+        "Move In Day",
+        "Move In",
+        "Orientation"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/get-involved/campus-activities/annual-events-traditions",
+      "note": "Part of Weeks of Welcome; broad event."
+    },
+    {
+      "canonical": "Commencement",
+      "aliases": [
+        "Graduation"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Every May in Schoellkopf.",
+      "source": "https://commencement.cornell.edu/"
+    },
+    {
+      "canonical": "New Student Convocation",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Welcome ceremony for first-years each August.",
+      "source": "https://scl.cornell.edu/node/49486"
+    },
+    {
+      "canonical": "Red Hot Hockey",
+      "aliases": [],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Cornell vs BU hockey at Madison Square Garden every two years (last Nov 29, 2025).",
+      "source": "https://sites.bu.edu/wtbu/2025/11/28/mens-hockey-heads-to-msg-for-red-hot-hockey-showdown"
+    }
+  ]
+}

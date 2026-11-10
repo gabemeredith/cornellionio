@@ -10,7 +10,10 @@ src/scene/Scene.jsx      the pixel world: stacked PNG layers, camera, bear, cloc
 src/scene/layout.js      world coordinates shared by the art script AND the scene
 src/scene/camera.js      camera math (shared by Scene and App, which places the panel by the tower)
 src/auth/auth.js         Cornell login (Supabase magic link to @cornell.edu)
-src/data/                dev-only sample day
+src/data/                the answer bank (bundles research/prompts/*.json) and the daily schedule
+research/prompts/        one JSON file per prompt: answers plus freshness (see research/README.md)
+scripts/research.mjs     the research desk: due queue, scan, 2026 guard, agent briefs, search, confirm, validation
+scripts/scan/            code scrapers (official pages, Wikipedia, OpenStreetMap), the 2026 guard, the LLM fallback
 scripts/build-sprites.mjs  draws every PNG in public/sprites/ (npm run sprites)
 public/sprites/          the actual art the game shows
 supabase/                Postgres schema + score-answer edge function (stub)

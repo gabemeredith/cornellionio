@@ -1,0 +1,366 @@
+{
+  "id": "venues",
+  "text": "Name a Cornell athletic venue or gym",
+  "refresh_every_days": 365,
+  "checked": "2026-11-06",
+  "where_to_look": [
+    "https://cornellbigred.com/ facilities list",
+    "scl.cornell.edu fitness centers page"
+  ],
+  "notes": "Source: cornellbigred.com facilities list (30 facilities) and scl.cornell.edu fitness centers. Nov 2026.",
+  "answers": [
+    {
+      "canonical": "Schoellkopf Field",
+      "aliases": [
+        "Schoellkopf",
+        "Schoelly",
+        "Schoellkopf Stadium"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://cornellbigred.com/facilities/schoellkopf-field/18",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Lynah Rink",
+      "aliases": [
+        "Lynah"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://cornellbigred.com/facilities/lynah-rink/9",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Barton Hall",
+      "aliases": [
+        "Barton"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://cornellbigred.com/facilities/barton-hall/2",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Helen Newman Hall",
+      "aliases": [
+        "Helen Newman",
+        "HN",
+        "Helen Newman Fitness Center"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://cornellbigred.com/facilities/helen-newman-hall/70",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Teagle Hall",
+      "aliases": [
+        "Teagle",
+        "Teagle Gymnasium",
+        "Teagle Gym",
+        "Teagle Downstairs",
+        "Teagle Upstairs"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://cornellbigred.com/facilities/teagle-hall/75",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Noyes Community Recreation Center",
+      "aliases": [
+        "Noyes",
+        "Noyes Rec Center",
+        "Noyes Fitness Center",
+        "Noyes Gym"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://cornellbigred.com/facilities/noyes-community-recreation-center/72",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Appel Commons",
+      "aliases": [
+        "Appel",
+        "Appel Fitness Center"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://scl.cornell.edu/recreation/fitness-centers",
+      "note": "Appel Fitness Center listed as a class location on Cornell Fitness Centers page."
+    },
+    {
+      "canonical": "Toni Morrison Fitness Center",
+      "aliases": [
+        "Toni Morrison",
+        "Toni Morrison Gym",
+        "Toni Mo"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://scl.cornell.edu/recreation/facility/toni-morrison-fitness-center",
+      "note": "Reopened for academic year Oct 4, 2025; basement of Toni Morrison Hall."
+    },
+    {
+      "canonical": "Newman Arena",
+      "aliases": [
+        "Bartels Hall",
+        "Bartels",
+        "Newman Arena at Bartels Hall"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://cornellbigred.com/facilities/newman-arena-at-bartels-hall/12",
+      "note": "Arena inside Bartels Hall (also listed as facility 69).",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Teagle Pool",
+      "aliases": [
+        "Teagle Natatorium"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://cornellbigred.com/facilities/teagle-pool/20",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Booth Field",
+      "aliases": [
+        "Booth"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://cornellbigred.com/facilities/booth-field/2132",
+      "note": "Baseball home since April 2023.",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Hoy Field",
+      "aliases": [
+        "Hoy"
+      ],
+      "tier": "GRIZZLY",
+      "status": "closed",
+      "source": "https://cornellbigred.com/facilities/booth-field/2132",
+      "note": "Former baseball home; team moved to Booth Field mid-2023 season (Hoy opened about 1922)."
+    },
+    {
+      "canonical": "Berman Field",
+      "aliases": [
+        "Berman"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://cornellbigred.com/facilities/berman-field/4",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Kane Sports Complex",
+      "aliases": [
+        "Kane",
+        "Kane Complex",
+        "Simon Track",
+        "William E. Simon Track",
+        "Kroch Throwing Fields"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://cornellbigred.com/facilities/kane-sports-complex/16",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Lindseth Climbing Center",
+      "aliases": [
+        "Lindseth",
+        "Climbing Wall",
+        "Lindseth Climbing Wall"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://cornellbigred.com/facilities/lindseth-climbing-center/71",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Friedman Wrestling Center",
+      "aliases": [
+        "Friedman Wrestling"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://cornellbigred.com/facilities/friedman-wrestling-center/8",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Friedman Strength and Conditioning Center",
+      "aliases": [
+        "Friedman Strength",
+        "Friedman Center",
+        "Friedman"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://cornellbigred.com/facilities/friedman-strength-conditioning-center/68",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Belkin Squash Courts",
+      "aliases": [
+        "Belkin",
+        "Belkin Squash"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://cornellbigred.com/facilities/belkin-squash-courts/3",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Reis Tennis Center",
+      "aliases": [
+        "Reis"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://cornellbigred.com/facilities/reis-tennis-center/15",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Cornell Rowing Center",
+      "aliases": [
+        "Rowing Center",
+        "Boathouse"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://cornellbigred.com/facilities/cornell-rowing-center/6",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Oxley Equestrian Center",
+      "aliases": [
+        "Oxley",
+        "Oxley Polo Arena",
+        "Cornell Polo Arena"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://cornellbigred.com/facilities/oxley-equestrian-center/14",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Niemand-Robison Softball Field",
+      "aliases": [
+        "Niemand-Robison",
+        "Niemand Robison",
+        "Softball Field"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://cornellbigred.com/facilities/niemand-robison-softball-field/13",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Robert Trent Jones Golf Course",
+      "aliases": [
+        "RTJ",
+        "Robert Trent Jones",
+        "Cornell Golf Course",
+        "Trent Jones"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://cornellbigred.com/facilities/robert-trent-jones-golf-course/17",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Moakley Course",
+      "aliases": [
+        "Moakley",
+        "Moakley Golf Course"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://cornellbigred.com/facilities/moakley-course/11",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Merrill Family Sailing Center",
+      "aliases": [
+        "Sailing Center",
+        "Merrill Sailing Center"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://cornellbigred.com/facilities/merrill-family-sailing-center/52",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Cornell Field Hockey Complex",
+      "aliases": [
+        "Field Hockey Complex",
+        "Field Hockey Field"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://cornellbigred.com/facilities/cornell-field-hockey-complex/2154",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Ramin Multipurpose Room",
+      "aliases": [
+        "Ramin Room",
+        "Ramin"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://cornellbigred.com/facilities/ramin-multipurpose-room/73",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "McGovern Fields",
+      "aliases": [
+        "McGovern"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://cornellbigred.com/facilities/mcgovern-fields/36",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Robison Alumni Fields",
+      "aliases": [
+        "Robison Fields",
+        "Robison Alumni Field"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "source": "https://cornellbigred.com/facilities/robison-alumni-fields/74",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Stifel Fencing Salle",
+      "aliases": [
+        "Stifel",
+        "Fencing Salle"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "source": "https://cornellbigred.com/facilities/stifel-fencing-salle/1",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Meinig Fieldhouse",
+      "aliases": [
+        "Meinig",
+        "Meinig Field House"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://news.cornell.edu/stories/2026/10/state-university-challenges-we-must-rise-meet",
+      "checked": "2026-11-10",
+      "note": "Indoor facility, broke ground Nov 2024. In use by Oct 2026: the President gave the State of the University address there Oct 15, 2026, the first event in the new building."
+    }
+  ]
+}

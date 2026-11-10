@@ -1,0 +1,278 @@
+{
+  "id": "cityparks",
+  "text": "Name a park or natural area in Ithaca",
+  "refresh_every_days": 365,
+  "checked": "2026-11-07",
+  "where_to_look": [
+    "City of Ithaca parks page",
+    "OpenStreetMap leisure=park/nature_reserve",
+    "https://cornellbotanicgardens.org/"
+  ],
+  "notes": "Re-checked 2026-11-07 against Wikipedia, OpenStreetMap and Cornell Botanic Gardens. Greater-Ithaca inclusions on purpose: Taughannock Falls State Park and Cayuga Nature Center (Ulysses), Sapsucker Woods (Lansing/Dryden), Hammond Hill (Dryden). Beebe Lake and Fall Creek Gorge also appear in other prompts.",
+  "answers": [
+    {
+      "canonical": "Stewart Park",
+      "aliases": [
+        "Stewart"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Stewart_Park_(Ithaca,_New_York)"
+    },
+    {
+      "canonical": "Cass Park",
+      "aliases": [
+        "Cass"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Ithaca,_New_York"
+    },
+    {
+      "canonical": "Ithaca Falls",
+      "aliases": [
+        "Ithaca Falls Natural Area"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Ithaca_Falls"
+    },
+    {
+      "canonical": "Buttermilk Falls State Park",
+      "aliases": [
+        "Buttermilk Falls",
+        "Buttermilk",
+        "Buttermilk Park"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Buttermilk_Falls_State_Park"
+    },
+    {
+      "canonical": "Robert H. Treman State Park",
+      "aliases": [
+        "Treman State Park",
+        "Treman",
+        "Enfield Glen",
+        "Robert Treman",
+        "Enfield Falls",
+        "Treman Park"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Robert_H._Treman_State_Park"
+    },
+    {
+      "canonical": "Taughannock Falls State Park",
+      "aliases": [
+        "Taughannock Falls",
+        "Taughannock",
+        "Taughannock Park"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Taughannock_Falls_State_Park"
+    },
+    {
+      "canonical": "Beebe Lake",
+      "aliases": [
+        "Beebe"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Cornell_University"
+    },
+    {
+      "canonical": "Cascadilla Gorge",
+      "aliases": [
+        "Cascadilla Gorge Trail",
+        "Cascadilla Creek Gorge"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Cornell_Botanic_Gardens"
+    },
+    {
+      "canonical": "Fall Creek Gorge",
+      "aliases": [
+        "Fall Creek Gorge Trail",
+        "Fall Creek Gorge Natural Area"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Fall_Creek_(New_York)"
+    },
+    {
+      "canonical": "Cornell Botanic Gardens",
+      "aliases": [
+        "Botanic Gardens",
+        "Botanical Gardens",
+        "Cornell Plantations",
+        "Cornell Botanical Gardens",
+        "Plantations"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Cornell_Botanic_Gardens"
+    },
+    {
+      "canonical": "Sapsucker Woods",
+      "aliases": [
+        "Sapsucker Woods Sanctuary",
+        "Cornell Lab of Ornithology Sanctuary",
+        "Sapsucker"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Cornell_Lab_of_Ornithology"
+    },
+    {
+      "canonical": "Six Mile Creek Natural Area",
+      "aliases": [
+        "Six Mile Creek",
+        "Sixmile Creek",
+        "Six Mile Creek Trail",
+        "Sixmile Creek Natural Area"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Six_Mile_Creek_(Ithaca)"
+    },
+    {
+      "canonical": "DeWitt Park",
+      "aliases": [
+        "De Witt Park"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/De_Witt_Park_Historic_District"
+    },
+    {
+      "canonical": "Washington Park",
+      "aliases": [],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Ithaca,_New_York"
+    },
+    {
+      "canonical": "Cayuga Waterfront Trail",
+      "aliases": [
+        "Waterfront Trail"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Ithaca,_New_York"
+    },
+    {
+      "canonical": "Allan H. Treman State Marine Park",
+      "aliases": [
+        "Treman Marine Park",
+        "Allan Treman State Marine Park",
+        "Treman Marina",
+        "State Marine Park",
+        "Allan Treman"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Allan_H._Treman_State_Marine_Park"
+    },
+    {
+      "canonical": "Lighthouse Point",
+      "aliases": [
+        "Cayuga Lake Lighthouse Point",
+        "Lighthouse Point Natural Area"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://www.openstreetmap.org/search?query=Lighthouse%20Point%20Ithaca%20NY"
+    },
+    {
+      "canonical": "Mundy Wildflower Garden",
+      "aliases": [
+        "Mundy Wildflower",
+        "Mundy Garden"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Cornell_Botanic_Gardens"
+    },
+    {
+      "canonical": "F.R. Newman Arboretum",
+      "aliases": [
+        "Newman Arboretum",
+        "Cornell Arboretum",
+        "Arboretum",
+        "FR Newman Arboretum"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Cornell_Botanic_Gardens"
+    },
+    {
+      "canonical": "Cayuga Nature Center",
+      "aliases": [
+        "Cayuga Nature Centre"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Cayuga_Nature_Center"
+    },
+    {
+      "canonical": "Coy Glen",
+      "aliases": [
+        "Coy Glen Natural Area"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Cornell_Botanic_Gardens"
+    },
+    {
+      "canonical": "Conway Park",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://www.openstreetmap.org/search?query=Conway%20Park%20Ithaca%20NY"
+    },
+    {
+      "canonical": "Southwest Natural Area",
+      "aliases": [
+        "Southwest Park",
+        "Southwest Community Park"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "source": "https://www.openstreetmap.org/search?query=Southwest%20Park%20Ithaca%20NY",
+      "note": "City of Ithaca natural area off Southwest Park Road; listed on Ithaca LocalWiki, city directory unreachable."
+    },
+    {
+      "canonical": "Black Diamond Trail",
+      "aliases": [
+        "Black Diamond"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://parks.ny.gov/parks/blackdiamond/details.aspx"
+    },
+    {
+      "canonical": "Hammond Hill State Forest",
+      "aliases": [
+        "Hammond Hill"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://ithacatrails.org/site/Hammond%20Hill%20State%20Forest",
+      "note": "Greater Ithaca: in the Town of Dryden."
+    },
+    {
+      "canonical": "Fuertes Bird Sanctuary",
+      "aliases": [
+        "Fuertes Sanctuary",
+        "Fuertes Bird Sanctuary at Stewart Park"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Stewart_Park_(Ithaca,_New_York)",
+      "note": "Inside Stewart Park, run by the City of Ithaca."
+    }
+  ]
+}

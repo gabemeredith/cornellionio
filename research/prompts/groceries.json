@@ -1,0 +1,178 @@
+{
+  "id": "groceries",
+  "text": "Name a grocery store or market in Ithaca",
+  "refresh_every_days": 90,
+  "checked": "2026-11-08",
+  "where_to_look": [
+    "OpenStreetMap Overpass shop=supermarket/convenience/greengrocer in the Ithaca bbox",
+    "https://www.14850.com/",
+    "Yelp listing hours updated this year (read only, no scraping)"
+  ],
+  "notes": "Trader Joe's DOES exist in Ithaca (opened Feb 2021, S Meadow St). Dec 2025 inspection article names Wegmans, Walmart, Aldi, Tops, Trader Joe's, BJ's (BJ's is physically in Lansing). Not included: P&C (closed, year unconfirmed), Lansing Market (closed, year unconfirmed). Unsure items rely on an undated SNAP directory.",
+  "answers": [
+    {
+      "canonical": "Wegmans",
+      "aliases": [
+        "Wegman's",
+        "Wegs"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://www.wegmans.com/stores/ithaca-ny.html"
+    },
+    {
+      "canonical": "Tops",
+      "aliases": [
+        "Tops Friendly Markets",
+        "Tops Market",
+        "Tops Supermarket"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://www.yahoo.com/news/articles/grocery-store-inspection-marks-ithaca-100711054.html"
+    },
+    {
+      "canonical": "GreenStar",
+      "aliases": [
+        "Green Star",
+        "GreenStar Co-op",
+        "Greenstar Cooperative Market",
+        "Greenstar Food Co-op",
+        "GreenStar Natural Foods Market"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://business.tompkinschamber.org/list/member/greenstar-food-co-op-11325"
+    },
+    {
+      "canonical": "Aldi",
+      "aliases": [],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://www.yahoo.com/news/articles/grocery-store-inspection-marks-ithaca-100711054.html"
+    },
+    {
+      "canonical": "Trader Joe's",
+      "aliases": [
+        "Trader Joes",
+        "TJs",
+        "Trader Joe"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://www.yahoo.com/news/articles/grocery-store-inspection-marks-ithaca-100711054.html"
+    },
+    {
+      "canonical": "Walmart",
+      "aliases": [
+        "Wal-Mart",
+        "Walmart Supercenter"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://www.yahoo.com/news/articles/grocery-store-inspection-marks-ithaca-100711054.html"
+    },
+    {
+      "canonical": "Target",
+      "aliases": [],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://www.masonam.com/wp-content/uploads/2024/07/The-Shops-at-Ithaca-Mall_Sell-Sheet.pdf"
+    },
+    {
+      "canonical": "BJ's Wholesale Club",
+      "aliases": [
+        "BJs",
+        "BJ's",
+        "BJs Wholesale"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://www.yahoo.com/news/articles/grocery-store-inspection-marks-ithaca-100711054.html"
+    },
+    {
+      "canonical": "Ithaca Farmers Market",
+      "aliases": [
+        "Farmers Market",
+        "Farmer's Market",
+        "Ithaca Farmers' Market",
+        "Ithaca Farmers Market at Steamboat Landing"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://www.fingerlakes1.com/2026/04/06/ithaca-farmers-market-returns-with-major-upgrades/"
+    },
+    {
+      "canonical": "Dollar General",
+      "aliases": [
+        "Dollar General Market"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://www.dollargeneral.com/store-directory/ny/ithaca"
+    },
+    {
+      "canonical": "Ren's Mart",
+      "aliases": [
+        "Rens Mart",
+        "Ren's Asian Groceries",
+        "Ren's Mart Asian Groceries"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://www.yelp.com/biz/ren-s-mart-asian-groceries-ithaca",
+      "note": "Asian supermarket at 701 W Buffalo St (former GreenStar space); Yelp listing updated Sept 2026 shows daily hours."
+    },
+    {
+      "canonical": "Win Li Oriental Supermarket",
+      "aliases": [
+        "Win Li",
+        "Winli",
+        "Win Li Supermarket",
+        "Win-Li"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "source": "https://feedam.org/snap-stores/ny/ithaca",
+      "note": "374 Elmira Rd. Newest evidence is a Nov 2024 state inspection; 2026 status unconfirmed."
+    },
+    {
+      "canonical": "Jason's Grocery & Deli",
+      "aliases": [
+        "Jasons Grocery",
+        "Jasons",
+        "Jason's Grocery",
+        "Jason's"
+      ],
+      "tier": "GRIZZLY",
+      "status": "unsure",
+      "source": "https://feedam.org/snap-stores/ny/ithaca",
+      "note": "Collegetown (301 College Ave); no 2026 confirmation."
+    },
+    {
+      "canonical": "Green Castle",
+      "aliases": [
+        "Green Castle Collegetown",
+        "Greencastle",
+        "Green Castle Deli"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "source": "https://feedam.org/snap-stores/ny/ithaca",
+      "note": "Collegetown (321 Eddy St); no 2026 confirmation."
+    },
+    {
+      "canonical": "Dandy Mini Mart",
+      "aliases": [
+        "Dandy",
+        "Dandy's",
+        "Dandy Mart",
+        "Dandy Mini-Mart"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://www.ithaca.com/news/dandy-mart-moves-into-ithaca-market-with-purchase-of-two-independent-grocers/article_2b4e474c-8b5f-11e8-b981-9f39dd5e09f3.html",
+      "note": "805 W Buffalo St; state health inspection Dec 2025."
+    }
+  ]
+}

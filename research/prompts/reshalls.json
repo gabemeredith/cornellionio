@@ -1,0 +1,550 @@
+{
+  "id": "reshalls",
+  "text": "Name a Cornell residence hall",
+  "replaces": "acappella or artsquad",
+  "refresh_every_days": 180,
+  "checked": "2026-11-06",
+  "where_to_look": [
+    "scl.cornell.edu first-year and upper-level housing pages for the coming year",
+    "Cornell Daily Sun housing news (construction can pull a hall for a year)"
+  ],
+  "notes": "Checked scl.cornell.edu halls pages; added missing units, McFaddin unsure.",
+  "answers": [
+    {
+      "canonical": "Clara Dickson Hall",
+      "aliases": [
+        "Dickson",
+        "Clara Dickson"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/first-year-undergraduates/residence-halls",
+      "note": "Listed as first-year hall and (north wing) upper-level. Major renovation was floated in 2023, no 2026-27 closure found.",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Mary Donlon Hall",
+      "aliases": [
+        "Donlon"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/first-year-undergraduates/residence-halls",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Balch Hall",
+      "aliases": [
+        "Balch"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/first-year-undergraduates/residence-halls",
+      "note": "Renovation finished by fall 2024; first-year women only.",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Court-Kay-Bauer Hall",
+      "aliases": [
+        "CKB",
+        "Court Kay Bauer",
+        "Court",
+        "Kay",
+        "Bauer"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/first-year-undergraduates/residence-halls",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Mews Hall",
+      "aliases": [
+        "Mews"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/first-year-undergraduates/residence-halls",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Jameson Hall",
+      "aliases": [
+        "Jameson"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/first-year-undergraduates/residence-halls",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "High Rise 5",
+      "aliases": [
+        "High Rise",
+        "HR5"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/first-year-undergraduates/residence-halls",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Low Rise 6",
+      "aliases": [
+        "Low Rise",
+        "LR6"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/first-year-undergraduates/residence-halls",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Low Rise 7",
+      "aliases": [
+        "LR7"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/first-year-undergraduates/residence-halls",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Toni Morrison Hall",
+      "aliases": [
+        "Morrison",
+        "Toni Morrison"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Opened 2021.",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Ganędagǫ: Hall",
+      "aliases": [
+        "Ganedago",
+        "Ganedago Hall"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Opened 2021, honors the Cayuga Nation.",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Ruth Bader Ginsburg Hall",
+      "aliases": [
+        "RBG Hall",
+        "Ginsburg"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Opened 2022.",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/first-year-undergraduates/residence-halls",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Barbara McClintock Hall",
+      "aliases": [
+        "McClintock"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Opened 2022.",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/first-year-undergraduates/residence-halls",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Hu Shih Hall",
+      "aliases": [
+        "Hu Shih",
+        "Shih"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Opened 2022.",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/first-year-undergraduates/residence-halls",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Townhouse Apartments",
+      "aliases": [
+        "Townhouses",
+        "Townies"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Alice Cook House",
+      "aliases": [
+        "Cook",
+        "Boldt",
+        "Boldt Hall",
+        "Boldt Tower",
+        "North Baker"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing",
+      "note": "West Campus house; includes Baker Tower, Boldt Tower, Boldt Hall, North Baker.",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Carl Becker House",
+      "aliases": [
+        "Becker"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Flora Rose House",
+      "aliases": [
+        "Rose",
+        "Founders",
+        "Lyon Hall",
+        "Mennen",
+        "Founders Hall",
+        "Mennen Hall"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing",
+      "note": "West Campus house; includes Gothic buildings Founders, Lyon, Mennen, South Baker.",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Hans Bethe House",
+      "aliases": [
+        "Bethe"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "William Keeton House",
+      "aliases": [
+        "Keeton"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Baker Tower",
+      "aliases": [
+        "Baker",
+        "Gothics",
+        "Baker Dorms"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Gothic building within Alice Cook House (West Campus).",
+      "source": "https://en.wikipedia.org/wiki/Cornell_West_Campus"
+    },
+    {
+      "canonical": "Cascadilla Hall",
+      "aliases": [
+        "Cascadilla",
+        "Casc"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Sheldon Court",
+      "aliases": [
+        "Sheldon"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Schuyler House",
+      "aliases": [
+        "Schuyler"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "112 Edgemoor",
+      "aliases": [
+        "Edgemoor"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "301 College Avenue",
+      "aliases": [
+        "301 College"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing",
+      "note": "Available for student housing in 2026-2027 (Cornell Daily Sun).",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "109 McGraw Place",
+      "aliases": [
+        "McGraw Place"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Risley Residential College",
+      "aliases": [
+        "Risley"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Ujamaa Residential College",
+      "aliases": [
+        "Ujamaa"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Akwe:kon",
+      "aliases": [
+        "Akwekon"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Just About Music",
+      "aliases": [
+        "JAM"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Ecology House",
+      "aliases": [
+        "Eco House"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Holland International Living Center",
+      "aliases": [
+        "HILC"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Latino Living Center",
+      "aliases": [
+        "LLC"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Loving House",
+      "aliases": [
+        "Loving"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Multicultural Living Learning Unit",
+      "aliases": [
+        "McLLU"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Language House",
+      "aliases": [],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Veterans House",
+      "aliases": [],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Equity & Engagement Community",
+      "aliases": [
+        "EEC"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Sober Living Community",
+      "aliases": [],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Watermargin",
+      "aliases": [],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "note": "Co-op.",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Prospect of Whitby",
+      "aliases": [
+        "Whitby"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "note": "Co-op.",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Triphammer Cooperative",
+      "aliases": [
+        "Triphammer Co-op"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Redbud Cooperative",
+      "aliases": [
+        "Von Cramm",
+        "Von Cramm Hall",
+        "Redbud Cooperative in Von Cramm Hall"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Wari Cooperative",
+      "aliases": [
+        "Wari"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "660 Stewart",
+      "aliases": [],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "note": "Co-op.",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "McFaddin Hall",
+      "aliases": [
+        "McFaddin"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "West Campus Gothic paired with Hans Bethe House. Pulled from Fall 2026-27 housing selection for major exterior construction (summer 2026 into fall 2026); may return in spring selection. Not confirmed reopened.",
+      "source": "https://www.cornellsun.com/article/2025/09/mcfaddin-hall-will-not-house-students-for-fall-2026-due-to-upcoming-construction"
+    },
+    {
+      "canonical": "104 Mary Ann Wood Drive",
+      "aliases": [
+        "Mary Ann Wood",
+        "104 Mary Ann Wood"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "note": "South Campus residence hall.",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Wait Avenue Cooperative",
+      "aliases": [
+        "302 Wait Avenue",
+        "Wait Ave Co-op",
+        "302 Wait"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "note": "Co-op.",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Wait Terrace",
+      "aliases": [
+        "308 Wait Avenue",
+        "308 Wait"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "note": "Co-op.",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing",
+      "checked": "2026-11-10"
+    }
+  ]
+}

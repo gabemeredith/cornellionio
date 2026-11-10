@@ -1,0 +1,311 @@
+{
+  "id": "flavors",
+  "text": "Name a Cornell Dairy Bar ice cream flavor",
+  "refresh_every_days": 120,
+  "checked": "2026-11-10",
+  "where_to_look": [
+    "https://dairy.cornell.edu/ (official flavor list)"
+  ],
+  "notes": "Source: official Cornell Dairy flavor page (24 flavors: 22 ice creams, 2 sorbets), re-checked 2026-11-07. All 23 currently listed flavors match exactly. Barton Ripple (2023 limited) and Sweet CORNell (2015) are closed. Removed two unsupported entries: Sesquicentennial Twist and Trillium.",
+  "answers": [
+    {
+      "canonical": "Traditional Vanilla",
+      "aliases": [
+        "Vanilla",
+        "Traditional Vanilla",
+        "Plain Vanilla"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Traditional Chocolate",
+      "aliases": [
+        "Chocolate",
+        "Traditional Chocolate"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Big Red Bear Tracks",
+      "aliases": [
+        "Bear Tracks",
+        "Big Red Bear Track",
+        "Bear Track"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Cascadilla Cookies & Cream",
+      "aliases": [
+        "Cascadilla",
+        "Cookies and Cream",
+        "Cascadilla Cookies and Cream"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Slippery Slope Strawberry",
+      "aliases": [
+        "Slippery Slope",
+        "Strawberry"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Bavarian Raspberry Fudge",
+      "aliases": [
+        "Bavarian Raspberry",
+        "Bavarian",
+        "Raspberry Fudge"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Ezra's Morning Cup",
+      "aliases": [
+        "Ezra Morning Cup",
+        "Morning Cup",
+        "Ezras Morning Cup",
+        "Coffee",
+        "Ezra's"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Dragon Day Mint Cookies & Cream",
+      "aliases": [
+        "Dragon Day",
+        "Dragon Day Cookies and Cream",
+        "Mint Cookies and Cream",
+        "Dragon Day Mint"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Collegetown Cookie Dough",
+      "aliases": [
+        "Cookie Dough",
+        "Collegetown"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Caramel Three Chimes",
+      "aliases": [
+        "Three Chimes",
+        "Caramel Chimes",
+        "Caramel"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Chocolate Gorges",
+      "aliases": [
+        "Gorges",
+        "Chocolate Gorge"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Clocktower Pumpkin",
+      "aliases": [
+        "Clock Tower Pumpkin",
+        "Pumpkin",
+        "Clocktower"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors",
+      "note": "Seasonal.",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Holiday Merrymint",
+      "aliases": [
+        "Merrymint",
+        "Merry Mint",
+        "Merriment",
+        "Holiday Merriment"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors",
+      "note": "Seasonal.",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Beebe Black Raspberry",
+      "aliases": [
+        "Black Raspberry",
+        "Beebe"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Triple Play Chocolate",
+      "aliases": [
+        "Triple Play"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Coco-Nutty Professor",
+      "aliases": [
+        "Coco Nutty Professor",
+        "Cocoa Nutty Professor",
+        "Nutty Professor",
+        "Coconut",
+        "Coco-Nutty",
+        "Coconutty Professor"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Peanut Butter Mini Falls",
+      "aliases": [
+        "Mini Falls",
+        "Peanut Butter",
+        "PB Mini Falls"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Itha-Kahlua Fudge",
+      "aliases": [
+        "Ithakahlua",
+        "Itha Kahlua",
+        "Kahlua Fudge",
+        "Itha-Kahlua",
+        "Kahlua"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "French Vanilla",
+      "aliases": [
+        "French Vanilla Ice Cream"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Cornell Maple Walnut",
+      "aliases": [
+        "Maple Walnut",
+        "Maple"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors",
+      "note": "Seasonal.",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Alumni Swirl",
+      "aliases": [
+        "Alumni"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors",
+      "note": "Seasonal: made for Reunion weekend in June.",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Lemonade Sorbet",
+      "aliases": [
+        "Lemonade",
+        "Lemon",
+        "Lemon Sorbet"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Seneca Sunset Sorbet",
+      "aliases": [
+        "Seneca Sunset",
+        "Sunset Sorbet",
+        "Mango",
+        "Mango Sorbet"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-dairy/products/ice-cream/flavors",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Barton Ripple",
+      "aliases": [
+        "Barton"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "closed",
+      "source": "https://scl.cornell.edu/news-events/news/barton-ripple-cornell-dairy-bar",
+      "note": "Limited-time flavor made for the Dead & Company show at Barton Hall in May 2023. The official flavor page lists it as currently unavailable."
+    },
+    {
+      "canonical": "Sweet CORNell",
+      "aliases": [
+        "Sweet Cornell",
+        "Sweet Corn"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "closed",
+      "note": "One-off 2015 sesquicentennial flavor (sweet corn with salted caramel). No longer made.",
+      "source": "https://www.news.cornell.edu/stories/2015/04/sweet-cornell-ice-cream-debuts-hits-spot"
+    }
+  ]
+}

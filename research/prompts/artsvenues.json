@@ -1,0 +1,222 @@
+{
+  "id": "artsvenues",
+  "text": "Name a theater, music venue, or arts space in Ithaca",
+  "refresh_every_days": 120,
+  "checked": "2026-11-07",
+  "where_to_look": [
+    "OpenStreetMap Overpass amenity=theatre/cinema/arts_centre",
+    "Venue sites and 2026 event listings (Songkick, Playbill)"
+  ],
+  "notes": "OSM amenity=theatre/cinema (Overpass), official sites, Songkick/Playbill 2026 listings.",
+  "answers": [
+    {
+      "canonical": "State Theatre of Ithaca",
+      "aliases": [
+        "State Theatre",
+        "The State",
+        "State Theater"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "http://www.stateofithaca.com/"
+    },
+    {
+      "canonical": "Bailey Hall",
+      "aliases": [
+        "Bailey"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://events.cornell.edu/"
+    },
+    {
+      "canonical": "Schwartz Center for the Performing Arts",
+      "aliases": [
+        "Schwartz Center",
+        "Schwartz",
+        "Schwartz Performing Arts Center"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://schwartz.cornell.edu/"
+    },
+    {
+      "canonical": "Cornell Cinema",
+      "aliases": [
+        "Willard Straight Theatre",
+        "Willard Straight Theater",
+        "Straight Theatre",
+        "Straight Theater",
+        "Willard Straight Hall Theater"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://cinema.cornell.edu/"
+    },
+    {
+      "canonical": "Cinemapolis",
+      "aliases": [
+        "Cinemapolis Ithaca"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://cinemapolis.org/"
+    },
+    {
+      "canonical": "The Haunt",
+      "aliases": [
+        "Haunt",
+        "Haunt Ithaca"
+      ],
+      "tier": "SCHOOLER",
+      "status": "closed",
+      "source": "https://nysmusic.com/?p=362160",
+      "note": "Closed in 2021; the building at 702 Willow Ave was demolished for the City Harbor development."
+    },
+    {
+      "canonical": "Hangar Theatre",
+      "aliases": [
+        "Hangar",
+        "Hangar Theater"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://hangartheatre.org"
+    },
+    {
+      "canonical": "Kitchen Theatre Company",
+      "aliases": [
+        "Kitchen Theatre",
+        "Kitchen Theater",
+        "The Kitchen"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://playbill.com/job/kitchen-theatre-2026-2027-season-07-31-26-08-02-26-08-03-26/7ed9f7f5-7b58-456b-8f52-55bfb59029eb"
+    },
+    {
+      "canonical": "Johnson Museum of Art",
+      "aliases": [
+        "Johnson Museum",
+        "The Johnson",
+        "Herbert F. Johnson Museum of Art",
+        "Johnson"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://museum.cornell.edu/"
+    },
+    {
+      "canonical": "Risley Theatre",
+      "aliases": [
+        "Risley Theater",
+        "Risley"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://www.openstreetmap.org/search?query=Risley%20Theatre%20Ithaca%20NY"
+    },
+    {
+      "canonical": "Statler Auditorium",
+      "aliases": [
+        "Statler Ballroom"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://www.openstreetmap.org/search?query=Statler%20Auditorium%20Ithaca%20NY"
+    },
+    {
+      "canonical": "The Cherry Arts",
+      "aliases": [
+        "Cherry Arts",
+        "Cherry Artspace",
+        "The Cherry",
+        "Cherry"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://thecherry.org/"
+    },
+    {
+      "canonical": "Angry Mom Records",
+      "aliases": [
+        "Angry Mom"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://songkick.com/venues/1949764-angry-mom-records",
+      "note": "Record shop and venue on the Commons (115 The Commons)."
+    },
+    {
+      "canonical": "Sage Chapel",
+      "aliases": [
+        "Sage"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://www.openstreetmap.org/search?query=Sage%20Chapel%20Ithaca%20NY"
+    },
+    {
+      "canonical": "Lincoln Hall",
+      "aliases": [
+        "Lincoln"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://www.openstreetmap.org/search?query=Lincoln%20Hall%20Ithaca%20NY"
+    },
+    {
+      "canonical": "Ford Hall (Ithaca College)",
+      "aliases": [
+        "Ithaca College Ford Theater",
+        "Ford Hall",
+        "Ford Theatre",
+        "Ford Theatre at Ithaca College"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://www.ithaca.edu/",
+      "note": "735-seat concert hall in Ithaca College's Whalen Center for Music."
+    },
+    {
+      "canonical": "Hockett Family Recital Hall",
+      "aliases": [
+        "Hockett"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://www.openstreetmap.org/search?query=Hockett%20Family%20Recital%20Hall%20Ithaca%20NY"
+    },
+    {
+      "canonical": "Barnes Hall",
+      "aliases": [
+        "Barnes"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Cornell concert auditorium.",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_buildings"
+    },
+    {
+      "canonical": "Barton Hall",
+      "aliases": [
+        "Barton"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Cornell field house used for big concerts.",
+      "source": "https://www.songkick.com/venues/2066-barton-hall"
+    },
+    {
+      "canonical": "Hoerner Theatre",
+      "aliases": [
+        "Dillingham Center",
+        "Hoerner"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Ithaca College theatre in the Dillingham Center.",
+      "source": "https://www.ithaca.edu/"
+    }
+  ]
+}

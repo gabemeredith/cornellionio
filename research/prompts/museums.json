@@ -1,0 +1,368 @@
+{
+  "id": "museums",
+  "text": "Name a Cornell museum, garden, or natural area",
+  "refresh_every_days": 365,
+  "checked": "2026-11-07",
+  "where_to_look": [
+    "Official Cornell museum and Botanic Gardens pages"
+  ],
+  "notes": "Re-checked 2026-11-07 against official Cornell and Botanic Gardens pages: all open. Renamed the Fashion + Textile Collection, Olive Tjaden Gallery and Hirshland Exhibition Gallery to their real names. Museum of the Earth reopened Jan 2026 after a rescue fundraiser.",
+  "answers": [
+    {
+      "canonical": "Johnson Museum of Art",
+      "aliases": [
+        "Johnson Museum",
+        "Herbert F. Johnson Museum of Art",
+        "The Johnson",
+        "Johnson",
+        "Herbert Johnson Museum",
+        "Johnson Art Museum"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "kind": "museum",
+      "source": "https://en.wikipedia.org/wiki/Herbert_F._Johnson_Museum_of_Art"
+    },
+    {
+      "canonical": "Cornell Botanic Gardens",
+      "aliases": [
+        "Botanic Gardens",
+        "Cornell Plantations",
+        "Plantations",
+        "Botanical Gardens",
+        "Cornell Botanical Gardens"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "kind": "Garden",
+      "note": "Renamed from Cornell Plantations in 2016.",
+      "source": "https://en.wikipedia.org/wiki/Cornell_Botanic_Gardens"
+    },
+    {
+      "canonical": "Beebe Lake",
+      "aliases": [
+        "Beebe"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "kind": "natural area",
+      "source": "https://en.wikipedia.org/wiki/Beebe_Lake"
+    },
+    {
+      "canonical": "Cornell Lab of Ornithology",
+      "aliases": [
+        "Lab of Ornithology",
+        "Lab of O",
+        "Cornell Ornithology",
+        "Ornithology Lab",
+        "Lab of Orn",
+        "Lab of O Visitor Center",
+        "Bird Lab"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "kind": "museum",
+      "source": "https://en.wikipedia.org/wiki/Cornell_Lab_of_Ornithology"
+    },
+    {
+      "canonical": "Sapsucker Woods",
+      "aliases": [
+        "Sapsucker Woods Sanctuary",
+        "Sapsucker"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "kind": "natural area",
+      "source": "https://en.wikipedia.org/wiki/Cornell_Lab_of_Ornithology"
+    },
+    {
+      "canonical": "F.R. Newman Arboretum",
+      "aliases": [
+        "Newman Arboretum",
+        "Arboretum",
+        "Cornell Arboretum",
+        "FR Newman Arboretum",
+        "Newman"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "kind": "Garden",
+      "source": "https://en.wikipedia.org/wiki/Cornell_Botanic_Gardens"
+    },
+    {
+      "canonical": "Minns Garden",
+      "aliases": [
+        "Minns",
+        "Minns Gardens"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "kind": "Garden",
+      "source": "https://en.wikipedia.org/wiki/Cornell_Botanic_Gardens"
+    },
+    {
+      "canonical": "Mullestein Winter Garden",
+      "aliases": [
+        "Mullestein",
+        "Winter Garden"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "kind": "Garden",
+      "source": "https://en.wikipedia.org/wiki/Cornell_Botanic_Gardens"
+    },
+    {
+      "canonical": "Robison York State Herb Garden",
+      "aliases": [
+        "Herb Garden",
+        "Robison Herb Garden",
+        "York State Herb Garden"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "kind": "Garden",
+      "source": "https://en.wikipedia.org/wiki/Cornell_Botanic_Gardens"
+    },
+    {
+      "canonical": "Museum of the Earth",
+      "aliases": [
+        "Paleontological Research Institution",
+        "PRI",
+        "Museum of Earth"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "kind": "museum",
+      "note": "Run by the Cornell-affiliated PRI. Rescued by a fundraiser in Dec 2025; PRI committed to staying open through 2026; voted Best of Ithaca 2026 museum.",
+      "source": "https://www.cornellsun.com/article/2026/01/something-close-to-a-miracle-how-donations-and-community-efforts-saved-the-museum-of-the-earth"
+    },
+    {
+      "canonical": "Cayuga Nature Center",
+      "aliases": [
+        "Nature Center"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "kind": "natural area",
+      "note": "Run by PRI. Grounds and TreeTops open; lodge closed since 2025.",
+      "source": "https://en.wikipedia.org/wiki/Paleontological_Research_Institution"
+    },
+    {
+      "canonical": "Fuertes Observatory",
+      "aliases": [
+        "Fuertes",
+        "Observatory",
+        "Cornell Observatory"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "kind": "museum",
+      "source": "https://en.wikipedia.org/wiki/Fuertes_Observatory"
+    },
+    {
+      "canonical": "Cornell Fashion + Textile Collection",
+      "aliases": [
+        "Cornell Fashion and Textile Collection",
+        "Fashion and Textile Collection",
+        "Cornell Costume and Textile Collection",
+        "Costume and Textile Collection",
+        "Costume Collection",
+        "Textile Collection"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "kind": "museum",
+      "source": "https://human.cornell.edu/hcd/about/facilities/fashion-textile-collection"
+    },
+    {
+      "canonical": "Bailey Hortorium",
+      "aliases": [
+        "Liberty Hyde Bailey Hortorium",
+        "Hortorium",
+        "LH Bailey Hortorium"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "kind": "museum",
+      "source": "https://en.wikipedia.org/wiki/Liberty_Hyde_Bailey_Hortorium"
+    },
+    {
+      "canonical": "Cornell Insect Collection",
+      "aliases": [
+        "Insect Collection",
+        "Cornell University Insect Collection"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "kind": "museum",
+      "source": "https://entomology.cals.cornell.edu/"
+    },
+    {
+      "canonical": "Cornell Orchards",
+      "aliases": [
+        "Orchards"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "kind": "Garden",
+      "source": "https://cals.cornell.edu/",
+      "note": "The orchards are active; the Cornell Orchards store closed in Jan 2020."
+    },
+    {
+      "canonical": "Cascadilla Gorge",
+      "aliases": [
+        "Cascadilla"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "kind": "natural area",
+      "note": "Gorge trail from Collegetown to campus.",
+      "source": "https://en.wikipedia.org/wiki/Cascadilla_Gorge"
+    },
+    {
+      "canonical": "Fall Creek Gorge",
+      "aliases": [
+        "Fall Creek",
+        "Fall Creek Gorge Trail"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "kind": "natural area",
+      "source": "https://en.wikipedia.org/wiki/Fall_Creek_(New_York)"
+    },
+    {
+      "canonical": "Plantations Path",
+      "aliases": [
+        "Cornell Plantations Path"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "kind": "natural area",
+      "source": "https://news.cornell.edu/node/280453",
+      "note": "Walking trail network from downtown through the gorges and gardens, opened 1994; guide hosted by Cornell Botanic Gardens."
+    },
+    {
+      "canonical": "Olive Tjaden Gallery",
+      "aliases": [
+        "Tjaden Gallery",
+        "Tjaden Hall Gallery",
+        "Tjaden"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "kind": "museum",
+      "note": "Art gallery in Tjaden Hall (AAP).",
+      "source": "https://aap.cornell.edu/resources/galleries-exhibition-opportunities/department-galleries-exhibitions"
+    },
+    {
+      "canonical": "Hirshland Exhibition Gallery",
+      "aliases": [
+        "Hirshland Gallery",
+        "Kroch Library Exhibition Gallery",
+        "Kroch Gallery",
+        "Kroch Exhibits",
+        "Rare and Manuscript Collections"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "kind": "museum",
+      "source": "https://rare.library.cornell.edu/exhibitions"
+    },
+    {
+      "canonical": "Dilmun Hill Student Farm",
+      "aliases": [
+        "Dilmun Hill",
+        "Dilmun"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "kind": "Garden",
+      "note": "Student farm.",
+      "source": "https://dilmunhill.cals.cornell.edu/"
+    },
+    {
+      "canonical": "Nevin Welcome Center",
+      "aliases": [
+        "Nevin Center",
+        "Nevin"
+      ],
+      "tier": "TOUCHDOWN",
+      "kind": "Garden",
+      "source": "https://cornellbotanicgardens.org/explore/gardens",
+      "status": "open"
+    },
+    {
+      "canonical": "Mundy Wildflower Garden",
+      "aliases": [
+        "Mundy Garden",
+        "Mundy"
+      ],
+      "tier": "TOUCHDOWN",
+      "kind": "Garden",
+      "source": "https://cornellbotanicgardens.org/location/mundy-wildflower-garden/",
+      "status": "open"
+    },
+    {
+      "canonical": "Comstock Knoll",
+      "aliases": [
+        "Comstock Knoll Rhododendron Collection"
+      ],
+      "tier": "TOUCHDOWN",
+      "kind": "Garden",
+      "source": "https://cornellbotanicgardens.org/explore/gardens",
+      "status": "open"
+    },
+    {
+      "canonical": "Cornell University Museum of Vertebrates",
+      "aliases": [
+        "Museum of Vertebrates",
+        "CUMV",
+        "Cornell Museum of Vertebrates"
+      ],
+      "tier": "TOUCHDOWN",
+      "kind": "museum",
+      "source": "https://cumv.cornell.edu/",
+      "status": "open"
+    },
+    {
+      "canonical": "Wilder Brain Collection",
+      "aliases": [
+        "Brain Collection",
+        "Wilder Brains",
+        "Cornell Brain Collection"
+      ],
+      "tier": "TOUCHDOWN",
+      "kind": "museum",
+      "source": "https://psychology.cornell.edu/news/brains-collection-slightly-spooky-artifact-earlier-era",
+      "status": "open"
+    },
+    {
+      "canonical": "Liberty Hyde Bailey Conservatory",
+      "aliases": [
+        "Bailey Conservatory",
+        "LH Bailey Conservatory",
+        "Cornell Conservatory"
+      ],
+      "tier": "TOUCHDOWN",
+      "kind": "Garden",
+      "source": "https://conservatory.cals.cornell.edu/plant-science-destinations",
+      "status": "open"
+    },
+    {
+      "canonical": "Experimental Gallery",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "kind": "museum",
+      "source": "https://aap.cornell.edu/resources/galleries-exhibition-opportunities/department-galleries-exhibitions",
+      "status": "open"
+    },
+    {
+      "canonical": "Triphammer Falls",
+      "aliases": [],
+      "tier": "GRIZZLY",
+      "kind": "natural area",
+      "source": "https://news.cornell.edu/node/278090",
+      "status": "open"
+    }
+  ]
+}

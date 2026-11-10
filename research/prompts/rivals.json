@@ -1,0 +1,190 @@
+{
+  "id": "rivals",
+  "text": "Name an Ivy League or ECAC Hockey school (other than Cornell)",
+  "refresh_every_days": 365,
+  "checked": "2026-11-07",
+  "where_to_look": [
+    "ECAC Hockey members page",
+    "Ivy League members page"
+  ],
+  "notes": "ECAC Hockey page lists 12 members (Brown, Clarkson, Colgate, Cornell, Dartmouth, Harvard, Princeton, Quinnipiac, RPI, St. Lawrence, Union, Yale); no 2026-27 membership change found on it (last 16K chars unread). Columbia and Penn are Ivy only. Penn State deliberately not aliased. Re-checked 2026-11-07: ECAC Hockey still 12 teams for 2026-27. Penn State added as a rejected decoy (\"wrong school\").",
+  "answers": [
+    {
+      "canonical": "Harvard",
+      "aliases": [
+        "Harvard University",
+        "Harvard Crimson"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "kind": "school",
+      "source": "https://en.wikipedia.org/wiki/ECAC_Hockey",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Yale",
+      "aliases": [
+        "Yale University",
+        "Yale Bulldogs"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "kind": "school",
+      "source": "https://en.wikipedia.org/wiki/ECAC_Hockey",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Princeton",
+      "aliases": [
+        "Princeton University",
+        "Princeton Tigers"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "kind": "school",
+      "source": "https://en.wikipedia.org/wiki/ECAC_Hockey",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Penn",
+      "aliases": [
+        "UPenn",
+        "University of Pennsylvania",
+        "U Penn",
+        "Pennsylvania"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "kind": "school",
+      "source": "https://en.wikipedia.org/wiki/Ivy_League",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Columbia",
+      "aliases": [
+        "Columbia University",
+        "Columbia Lions"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "kind": "school",
+      "source": "https://en.wikipedia.org/wiki/Ivy_League",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Brown",
+      "aliases": [
+        "Brown University",
+        "Brown Bears"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "kind": "school",
+      "source": "https://en.wikipedia.org/wiki/ECAC_Hockey",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Dartmouth",
+      "aliases": [
+        "Dartmouth College",
+        "Dartmouth Big Green"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "kind": "school",
+      "source": "https://en.wikipedia.org/wiki/ECAC_Hockey",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Colgate",
+      "aliases": [
+        "Colgate University",
+        "Colgate Raiders"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "kind": "school",
+      "source": "https://en.wikipedia.org/wiki/ECAC_Hockey",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Quinnipiac",
+      "aliases": [
+        "Quinnipiac University",
+        "Quinnipiac Bobcats",
+        "Q Pac"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "kind": "school",
+      "source": "https://en.wikipedia.org/wiki/ECAC_Hockey",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Clarkson",
+      "aliases": [
+        "Clarkson University",
+        "Clarkson Golden Knights"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "kind": "school",
+      "source": "https://en.wikipedia.org/wiki/ECAC_Hockey",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "St. Lawrence",
+      "aliases": [
+        "Saint Lawrence",
+        "St Lawrence",
+        "SLU",
+        "St. Lawrence University",
+        "St. Lawrence Saints"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "kind": "school",
+      "source": "https://en.wikipedia.org/wiki/ECAC_Hockey",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Union",
+      "aliases": [
+        "Union College",
+        "Union Dutchmen",
+        "Union Garnet Chargers"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "kind": "school",
+      "source": "https://en.wikipedia.org/wiki/ECAC_Hockey",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Rensselaer",
+      "aliases": [
+        "RPI",
+        "Rensselaer Polytechnic Institute",
+        "Rensselaer Engineers"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "kind": "school",
+      "source": "https://en.wikipedia.org/wiki/ECAC_Hockey",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Penn State",
+      "aliases": [
+        "Pennsylvania State",
+        "Pennsylvania State University",
+        "Penn St"
+      ],
+      "tier": "FRESHMAN",
+      "kind": "not_alum",
+      "note": "Decoy: not Ivy, not ECAC Hockey. Without this entry, \"Penn State\" autocorrects to Penn.",
+      "source": "https://en.wikipedia.org/wiki/Ivy_League",
+      "status": "open"
+    }
+  ]
+}

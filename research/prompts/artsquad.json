@@ -1,0 +1,268 @@
+{
+  "id": "artsquad",
+  "text": "Name a building on the Arts Quad",
+  "refresh_every_days": 365,
+  "checked": "2026-11-06",
+  "where_to_look": [
+    "Wikipedia list of Cornell buildings",
+    "Cornell Chronicle renovation news"
+  ],
+  "notes": "Checked Wikipedia Arts Quad and renovation news; no renames.",
+  "answers": [
+    {
+      "canonical": "Goldwin Smith Hall",
+      "aliases": [
+        "Goldwin Smith",
+        "GS",
+        "Goldwin"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "kind": "building",
+      "source": "https://en.wikipedia.org/wiki/Arts_Quad"
+    },
+    {
+      "canonical": "McGraw Hall",
+      "aliases": [
+        "McGraw"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "kind": "building",
+      "note": "Stone Row. Interior gut renovation (>$110M, facade kept) planned from 2025, completion expected Dec 2027; building itself still stands.",
+      "source": "https://www.thecornellreview.org/cornell-mcgraw-hall-renovations-begin-2025/"
+    },
+    {
+      "canonical": "Morrill Hall",
+      "aliases": [
+        "Morrill"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "kind": "building",
+      "note": "Stone Row, oldest building (1866).",
+      "source": "https://en.wikipedia.org/wiki/Arts_Quad"
+    },
+    {
+      "canonical": "White Hall",
+      "aliases": [
+        "White"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "kind": "building",
+      "note": "Stone Row.",
+      "source": "https://en.wikipedia.org/wiki/Arts_Quad"
+    },
+    {
+      "canonical": "Lincoln Hall",
+      "aliases": [
+        "Lincoln"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "kind": "building",
+      "source": "https://en.wikipedia.org/wiki/Arts_Quad"
+    },
+    {
+      "canonical": "Klarman Hall",
+      "aliases": [
+        "Klarman"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "kind": "building",
+      "note": "Opened 2016, attached to and surrounded on three sides by Goldwin Smith. No rename.",
+      "source": "https://en.wikipedia.org/wiki/Arts_Quad"
+    },
+    {
+      "canonical": "Sibley Hall",
+      "aliases": [
+        "Sibley",
+        "Sibley Dome"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "kind": "building",
+      "source": "https://career.cornell.edu/blog/2024/06/28/renovations-to-revitalize-sibley-dome-as-a-vibrant-hub-for-aap/",
+      "note": "Dome renovation for AAP began June 2024."
+    },
+    {
+      "canonical": "Olin Library",
+      "aliases": [
+        "Olin"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "kind": "building",
+      "note": "South end of the quad.",
+      "source": "https://en.wikipedia.org/wiki/Arts_Quad"
+    },
+    {
+      "canonical": "Uris Library",
+      "aliases": [
+        "Uris"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "kind": "building",
+      "note": "South end of the quad.",
+      "source": "https://en.wikipedia.org/wiki/Arts_Quad"
+    },
+    {
+      "canonical": "McGraw Tower",
+      "aliases": [
+        "Clocktower",
+        "Clock Tower",
+        "Libe Tower",
+        "the Chimes"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "kind": "building",
+      "note": "Attached to Uris; south end.",
+      "source": "https://en.wikipedia.org/wiki/Arts_Quad"
+    },
+    {
+      "canonical": "Stimson Hall",
+      "aliases": [
+        "Stimson"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "kind": "building",
+      "source": "https://en.wikipedia.org/wiki/Arts_Quad"
+    },
+    {
+      "canonical": "Tjaden Hall",
+      "aliases": [
+        "Tjaden"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "kind": "building",
+      "source": "https://en.wikipedia.org/wiki/Arts_Quad"
+    },
+    {
+      "canonical": "Kroch Library",
+      "aliases": [
+        "Kroch"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "kind": "building",
+      "note": "Underground extension of Olin, beneath the quad's south end.",
+      "source": "https://en.wikipedia.org/wiki/Arts_Quad"
+    },
+    {
+      "canonical": "Herbert F. Johnson Museum of Art",
+      "aliases": [
+        "Johnson Museum",
+        "Johnson",
+        "The Johnson",
+        "Art Museum",
+        "the Ice Cube",
+        "the Sharpener"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "kind": "building",
+      "note": "Just OFF the quad next to Tjaden, on the slope. Lenient accept.",
+      "source": "https://en.wikipedia.org/wiki/Arts_Quad"
+    },
+    {
+      "canonical": "Rand Hall",
+      "aliases": [
+        "Rand"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "kind": "building",
+      "note": "Behind Sibley at the north edge; houses Mui Ho Fine Arts Library. Does NOT front the quad. Lenient accept.",
+      "source": "https://www.library.cornell.edu/libraries"
+    },
+    {
+      "canonical": "Milstein Hall",
+      "aliases": [
+        "Milstein"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "kind": "building",
+      "note": "Connects Sibley and Rand on the north edge; does not front the quad. Lenient accept.",
+      "source": "https://en.wikipedia.org/wiki/Arts_Quad"
+    },
+    {
+      "canonical": "Boardman Hall",
+      "aliases": [
+        "Boardman"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "closed",
+      "kind": "building",
+      "note": "Replaced by Olin Library (1959); original Law School home (1892).",
+      "source": "https://en.wikipedia.org/wiki/Arts_Quad"
+    },
+    {
+      "canonical": "Ezra Cornell statue",
+      "aliases": [
+        "Ezra",
+        "Ezra Cornell",
+        "Ezra statue"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "kind": "landmark",
+      "note": "Between Morrill and McGraw.",
+      "source": "https://en.wikipedia.org/wiki/Arts_Quad"
+    },
+    {
+      "canonical": "Andrew Dickson White statue",
+      "aliases": [
+        "A.D. White statue",
+        "AD White",
+        "Andrew Dickson White"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "kind": "landmark",
+      "note": "In front of Goldwin Smith.",
+      "source": "https://en.wikipedia.org/wiki/Arts_Quad"
+    },
+    {
+      "canonical": "Red and white footprints",
+      "aliases": [
+        "Footprints",
+        "Ezra and AD White footprints"
+      ],
+      "tier": "GRIZZLY",
+      "status": "unsure",
+      "kind": "landmark",
+      "note": "Painted footprints between the two statues (campus legend). Not mentioned in Wikipedia Arts Quad article; unverified.",
+      "source": "https://en.wikipedia.org/wiki/Arts_Quad"
+    },
+    {
+      "canonical": "Stone Row",
+      "aliases": [
+        "Stone Row"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "kind": "landmark",
+      "note": "Collective name for Morrill, McGraw, White.",
+      "source": "https://en.wikipedia.org/wiki/Arts_Quad"
+    },
+    {
+      "canonical": "Libe Slope",
+      "aliases": [
+        "Slope",
+        "Libe"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "kind": "landmark",
+      "note": "Borders the quad's west side; Slope Day.",
+      "source": "https://en.wikipedia.org/wiki/Arts_Quad"
+    }
+  ]
+}

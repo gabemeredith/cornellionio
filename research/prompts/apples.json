@@ -1,0 +1,191 @@
+{
+  "id": "apples",
+  "text": "Name an apple variety developed at Cornell",
+  "refresh_every_days": 730,
+  "checked": "2026-11-07",
+  "where_to_look": [
+    "Cornell AgriTech / Cornell horticulture apple releases"
+  ],
+  "notes": "Honeycrisp deliberately excluded (Minnesota).",
+  "answers": [
+    {
+      "canonical": "Cortland",
+      "aliases": [
+        "Cortland Apple"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Cortland_(apple)",
+      "note": "Released 1915."
+    },
+    {
+      "canonical": "Empire",
+      "aliases": [
+        "Empire Apple"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Empire_(apple)",
+      "note": "Released 1966."
+    },
+    {
+      "canonical": "Macoun",
+      "aliases": [
+        "Macoun Apple"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Macoun_apple",
+      "note": "Geneva cross 1909, released 1932."
+    },
+    {
+      "canonical": "Jonagold",
+      "aliases": [
+        "Jonagold Apple"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Jonagold",
+      "note": "Released 1968."
+    },
+    {
+      "canonical": "SnapDragon",
+      "aliases": [
+        "Snap Dragon",
+        "NY1",
+        "NY 1"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://blogs.cornell.edu/hort/2020/09/04/crunchy-complex-cornell-releases-three-new-apples",
+      "note": "NY 1, commercialized 2013."
+    },
+    {
+      "canonical": "RubyFrost",
+      "aliases": [
+        "Ruby Frost",
+        "NY2",
+        "NY 2"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://blogs.cornell.edu/hort/2020/09/04/crunchy-complex-cornell-releases-three-new-apples"
+    },
+    {
+      "canonical": "Autumn Crisp",
+      "aliases": [
+        "AutumnCrisp",
+        "NY 674"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://cals.cornell.edu/news/2020/09/crunchy-complex-cornell-releases-three-new-apples",
+      "note": "Cornell NY 674; released about 2009 to 2010."
+    },
+    {
+      "canonical": "Jonamac",
+      "aliases": [
+        "Jona Mac"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://blogs.cornell.edu/hort/2020/09/04/crunchy-complex-cornell-releases-three-new-apples",
+      "note": "Released 1972."
+    },
+    {
+      "canonical": "Liberty",
+      "aliases": [
+        "Liberty Apple"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Liberty_(apple)",
+      "note": "Released 1978."
+    },
+    {
+      "canonical": "Cordera",
+      "aliases": [
+        "NY56",
+        "NY 56"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://blogs.cornell.edu/hort/2020/09/04/crunchy-complex-cornell-releases-three-new-apples",
+      "note": "Released 2020, named for breeder Robert Lamb."
+    },
+    {
+      "canonical": "Pink Luster",
+      "aliases": [
+        "PinkLuster",
+        "NY73",
+        "NY 73"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://blogs.cornell.edu/hort/2020/09/04/crunchy-complex-cornell-releases-three-new-apples",
+      "note": "Released 2020."
+    },
+    {
+      "canonical": "Firecracker",
+      "aliases": [
+        "Fire Cracker",
+        "NY109",
+        "NY 109"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://blogs.cornell.edu/hort/2020/09/04/crunchy-complex-cornell-releases-three-new-apples",
+      "note": "Released 2020."
+    },
+    {
+      "canonical": "Fortune",
+      "aliases": [
+        "Fortune Apple"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://news.cornell.edu/node/277210",
+      "note": "Geneva release, mid 1990s; from memory, source is general station page."
+    },
+    {
+      "canonical": "Freedom",
+      "aliases": [
+        "Freedom Apple"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://ecommons.cornell.edu/bitstream/handle/1813/5117/FLS-103.pdf",
+      "note": "Geneva release, 1983; from memory."
+    },
+    {
+      "canonical": "Lodi",
+      "aliases": [
+        "Lodi Apple"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Lodi_(apple)",
+      "note": "Geneva release, 1924; from memory."
+    },
+    {
+      "canonical": "Milton",
+      "aliases": [
+        "Milton Apple"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Cornell_AgriTech",
+      "note": "Geneva release, 1923; from memory."
+    },
+    {
+      "canonical": "Monroe",
+      "aliases": [
+        "Monroe Apple"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "source": "https://journal.americanpomological.org/index.php/jofaps/article/view/2174",
+      "note": "Geneva station release, 1949 (Jonathan x Rome Beauty)."
+    }
+  ]
+}

@@ -9,7 +9,9 @@
     "preview": "vite preview",
     "test": "vitest run",
     "sprites": "node scripts/build-sprites.mjs",
-    "seed": "node scripts/build-seed.mjs"
+    "seed": "node scripts/research.mjs check && node scripts/build-seed.mjs && node scripts/research.mjs index",
+    "research": "node scripts/research.mjs",
+    "scan": "node scripts/research.mjs scan"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.45.0",
@@ -19,6 +21,7 @@
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^4.7.0",
+    "node-html-parser": "^6.1.13",
     "pngjs": "^7.0.0",
     "vite": "^5.4.0",
     "vitest": "^2.1.0"

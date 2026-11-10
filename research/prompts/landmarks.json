@@ -1,0 +1,447 @@
+{
+  "id": "landmarks",
+  "text": "Name a Cornell campus landmark, statue, or bridge",
+  "refresh_every_days": 365,
+  "checked": "2026-11-07",
+  "where_to_look": [
+    "Cornell Chronicle and Cornell Daily Sun (demolitions, renames)"
+  ],
+  "notes": "Re-checked 2026-11-07 against Cornell news, Wikipedia and Cornell Sun: every answer stands in 2026 (Day Hall was never demolished; McGraw Hall interior work runs to about 2027). Renamed to Fall Creek Suspension Bridge and Triphammer Footbridge. Added major buildings and natural landmarks.",
+  "answers": [
+    {
+      "canonical": "McGraw Tower",
+      "aliases": [
+        "McGraw Clocktower",
+        "Clock Tower",
+        "Clocktower",
+        "McGraw Clock Tower",
+        "Cornell Clocktower",
+        "The Chimes"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Home of the Chimes. Adjacent McGraw Hall is under interior renovation until about 2027.",
+      "source": "https://en.wikipedia.org/wiki/McGraw_Tower"
+    },
+    {
+      "canonical": "Libe Slope",
+      "aliases": [
+        "Library Slope",
+        "Slope",
+        "Libe"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Cornell_University"
+    },
+    {
+      "canonical": "Ho Plaza",
+      "aliases": [],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Ho_Plaza"
+    },
+    {
+      "canonical": "Willard Straight Hall",
+      "aliases": [
+        "Willard Straight",
+        "Straight",
+        "WSH",
+        "The Straight"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Willard_Straight_Hall"
+    },
+    {
+      "canonical": "Fall Creek Suspension Bridge",
+      "aliases": [
+        "Suspension Bridge",
+        "Cornell Suspension Bridge",
+        "Footbridge"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://www.bridgemeister.com/bridge.php?bid=356"
+    },
+    {
+      "canonical": "Beebe Lake",
+      "aliases": [
+        "Beebe"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Beebe_Lake"
+    },
+    {
+      "canonical": "Ezra Cornell statue",
+      "aliases": [
+        "Ezra Cornell",
+        "Ezra Statue",
+        "Ezra"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Ezra_Cornell"
+    },
+    {
+      "canonical": "A.D. White statue",
+      "aliases": [
+        "Andrew Dickson White statue",
+        "AD White Statue",
+        "Andrew D. White statue",
+        "White Statue",
+        "AD White",
+        "Andrew Dickson White"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Andrew_Dickson_White"
+    },
+    {
+      "canonical": "Sage Chapel",
+      "aliases": [
+        "Sage"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Sage_Chapel"
+    },
+    {
+      "canonical": "Schoellkopf Crescent",
+      "aliases": [
+        "Crescent",
+        "Schoellkopf",
+        "Schoellkopf Field",
+        "Schoellkopf Stadium",
+        "The Crescent"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Schoellkopf_Field"
+    },
+    {
+      "canonical": "Thurston Avenue Bridge",
+      "aliases": [
+        "Thurston Bridge",
+        "Thurston Ave Bridge",
+        "Thurston"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Thurston_Avenue_Bridge"
+    },
+    {
+      "canonical": "Stewart Avenue Bridge",
+      "aliases": [
+        "Stewart Ave Bridge",
+        "Stewart Bridge",
+        "Stewart"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Cascadilla_Gorge"
+    },
+    {
+      "canonical": "College Avenue Bridge",
+      "aliases": [
+        "College Ave Bridge",
+        "College Bridge",
+        "Collegetown Bridge"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Cascadilla_Gorge"
+    },
+    {
+      "canonical": "Triphammer Footbridge",
+      "aliases": [
+        "Triphammer Bridge",
+        "Triphammer"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://news.cornell.edu/node/278090"
+    },
+    {
+      "canonical": "Sackett Bridge",
+      "aliases": [
+        "Sackett Footbridge",
+        "Sackett"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "source": "https://www.cornell.edu/"
+    },
+    {
+      "canonical": "Touchdown the Bear statue",
+      "aliases": [
+        "Touchdown",
+        "Touchdown Statue",
+        "Big Red Bear",
+        "Big Red Bear statue",
+        "Bear statue",
+        "Touchdown Bear"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Touchdown_(mascot)",
+      "note": "Bronze bear by Brian Caverly on 1915 Plaza by Teagle Hall, dedicated Homecoming 2015."
+    },
+    {
+      "canonical": "Uris Library",
+      "aliases": [
+        "Uris Libe",
+        "Uris"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Uris_Library"
+    },
+    {
+      "canonical": "Day Hall",
+      "aliases": [
+        "Day"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Day_Hall_(Cornell_University)"
+    },
+    {
+      "canonical": "Barton Hall",
+      "aliases": [
+        "Barton"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Barton_Hall_(Cornell_University)"
+    },
+    {
+      "canonical": "Statler Hotel",
+      "aliases": [
+        "Statler Hall",
+        "Statler"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Statler_Hotel"
+    },
+    {
+      "canonical": "Balch Arch",
+      "aliases": [
+        "Balch Archway",
+        "Balch Hall arch",
+        "Balch"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Balch_Hall"
+    },
+    {
+      "canonical": "Arts Quad",
+      "aliases": [
+        "Quad",
+        "The Quad",
+        "Arts Quad"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Arts_Quad"
+    },
+    {
+      "canonical": "Goldwin Smith Hall",
+      "aliases": [
+        "Goldwin Smith",
+        "Goldwin",
+        "GS"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Goldwin_Smith_Hall"
+    },
+    {
+      "canonical": "Stone Row",
+      "aliases": [
+        "Stone Row buildings"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Arts_Quad",
+      "note": "Morrill, McGraw and White halls."
+    },
+    {
+      "canonical": "Bailey Hall",
+      "aliases": [
+        "Bailey"
+      ],
+      "tier": "GRIZZLY",
+      "source": "https://en.wikipedia.org/wiki/Bailey_Hall_(Cornell_University)",
+      "status": "open"
+    },
+    {
+      "canonical": "Lynah Rink",
+      "aliases": [
+        "Lynah"
+      ],
+      "tier": "GRIZZLY",
+      "source": "https://en.wikipedia.org/wiki/Lynah_Rink",
+      "status": "open"
+    },
+    {
+      "canonical": "Olin Library",
+      "aliases": [
+        "Olin",
+        "Olin Libe"
+      ],
+      "tier": "GRIZZLY",
+      "source": "https://en.wikipedia.org/wiki/Olin_Library",
+      "status": "open"
+    },
+    {
+      "canonical": "Mann Library",
+      "aliases": [
+        "Mann"
+      ],
+      "tier": "TOUCHDOWN",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_buildings",
+      "status": "open"
+    },
+    {
+      "canonical": "Johnson Museum of Art",
+      "aliases": [
+        "Johnson Museum",
+        "Herbert F. Johnson Museum of Art",
+        "The Johnson"
+      ],
+      "tier": "GRIZZLY",
+      "source": "https://museum.cornell.edu/",
+      "status": "open"
+    },
+    {
+      "canonical": "Anabel Taylor Hall",
+      "aliases": [
+        "Anabel Taylor",
+        "Annabel Taylor Hall"
+      ],
+      "tier": "TOUCHDOWN",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_buildings",
+      "status": "open"
+    },
+    {
+      "canonical": "Sibley Hall",
+      "aliases": [
+        "Sibley",
+        "Sibley Dome"
+      ],
+      "tier": "TOUCHDOWN",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_buildings",
+      "status": "open"
+    },
+    {
+      "canonical": "Morrill Hall",
+      "aliases": [
+        "Morrill"
+      ],
+      "tier": "TOUCHDOWN",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_buildings",
+      "status": "open"
+    },
+    {
+      "canonical": "Klarman Hall",
+      "aliases": [
+        "Klarman"
+      ],
+      "tier": "TOUCHDOWN",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_buildings",
+      "status": "open"
+    },
+    {
+      "canonical": "Gates Hall",
+      "aliases": [
+        "Gates"
+      ],
+      "tier": "TOUCHDOWN",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_buildings",
+      "status": "open"
+    },
+    {
+      "canonical": "Duffield Hall",
+      "aliases": [
+        "Duffield"
+      ],
+      "tier": "TOUCHDOWN",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_buildings",
+      "status": "open"
+    },
+    {
+      "canonical": "Rockefeller Hall",
+      "aliases": [
+        "Rockefeller",
+        "Rock Hall"
+      ],
+      "tier": "TOUCHDOWN",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_buildings",
+      "status": "open"
+    },
+    {
+      "canonical": "Martha Van Rensselaer Hall",
+      "aliases": [
+        "MVR",
+        "Martha Van"
+      ],
+      "tier": "TOUCHDOWN",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_buildings",
+      "status": "open"
+    },
+    {
+      "canonical": "Triphammer Falls",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "source": "https://news.cornell.edu/node/278090",
+      "status": "open"
+    },
+    {
+      "canonical": "Beebe Dam",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "source": "https://news.cornell.edu/node/278090",
+      "status": "open"
+    },
+    {
+      "canonical": "Cascadilla Gorge",
+      "aliases": [
+        "Cascadilla"
+      ],
+      "tier": "GRIZZLY",
+      "source": "https://en.wikipedia.org/wiki/Cascadilla_Gorge",
+      "status": "open"
+    },
+    {
+      "canonical": "Fall Creek Gorge",
+      "aliases": [
+        "Fall Creek"
+      ],
+      "tier": "GRIZZLY",
+      "source": "https://en.wikipedia.org/wiki/Fall_Creek_(New_York)",
+      "status": "open"
+    },
+    {
+      "canonical": "War Memorial",
+      "aliases": [
+        "Cornell War Memorial"
+      ],
+      "tier": "TOUCHDOWN",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_buildings",
+      "status": "open"
+    },
+    {
+      "canonical": "Fuertes Observatory",
+      "aliases": [
+        "Fuertes"
+      ],
+      "tier": "TOUCHDOWN",
+      "source": "https://en.wikipedia.org/wiki/Fuertes_Observatory",
+      "status": "open"
+    }
+  ]
+}

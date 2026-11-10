@@ -1,19 +1,43 @@
-# Cornellion answer research (Nov 2026)
+# Cornellion answer research
 
-The data is in `answers.json`. Each answer has canonical, aliases, tier, status, an optional note, and source. Dining answers also have `kind` (`dining_room` or `cafe`). Alumni answers have `kind` (`alum`, `faculty_not_alum`, `not_alum`, `fictional`) and no status.
+Every prompt lives in its own file, `prompts/<id>.json`. **[INDEX.md](INDEX.md)** lists them all
+with counts, when each was last checked, when it is due again, and when it next plays.
 
-## Counts
+## Keeping answers current
 
-| id | answers | breakdown |
-|---|---|---|
-| libraries | 22 | 18 open, 2 renamed, 1 closed, 1 unsure |
-| dining | 35 | 11 dining rooms (10 open, RPCC closed) + 24 cafes (Ivy Room closed, Green Dragon and Carol's unsure) |
-| gorges | 25 | all open (Plantations renamed Botanic Gardens) |
-| artsquad | 22 | 17 buildings (incl. 3 adjacent, lenient) + 5 landmarks; Boardman demolished |
-| alumni | 62 | 48 alumni, 1 fictional, 13 reject (11 faculty/founders, 2 Ithaca College) |
-| acappella | 17 | 15 active, 2 defunct |
-| food | 71 | 58 open, 4 unsure, 9 closed |
-| replacement: reshalls | 46 | all on official 2025-26 housing pages |
+Each prompt records how fast it goes stale (`refresh_every_days`: 60 for restaurants up to 1095 for
+waterways) and when it was last fully checked (`checked`). A single answer can carry its own newer
+`checked` date, and `verified` when someone confirmed it in person.
+
+```sh
+npm run research                          # what to re-check next, most urgent first (+ rewrites INDEX.md)
+npm run research -- brief food            # focused worklist for one prompt: sources, open questions, stale answers
+npm run research -- find "moosewood"      # is it in the game? which prompt, what status, checked when?
+npm run research -- confirm food "Moosewood" --owner --status open   # record a confirmation in one line
+npm run research -- confirm hotels        # mark a whole list as reviewed today
+npm run research -- check                 # validate every file (also part of npm test and npm run seed)
+```
+
+### Code scanners, then the LLM
+
+```sh
+npm run scan                              # check 22 prompts against official pages, Wikipedia, OpenStreetMap (no LLM)
+npm run scan -- --apply                   # also record what the scan saw (only `checked` dates change)
+npm run scan -- --agent                   # hand what code could not settle to a Claude agent, then run the 2026 guard
+npm run research -- guard --revert        # undo any change since the last commit without 2026 evidence
+```
+
+A scraper that breaks fails loudly (a `!!!` banner and exit code 2) instead of reporting "no
+changes". Reports land in `scan/<id>.json` (gitignored). New names come out in the exact answer
+shape, ready to paste once someone sets the tier and aliases. Names that are not answers go in
+`scan-ignore.json` so they are never raised again.
+
+So a refresh only spends time on what is actually due: lists past their window, announced closing
+dates that have passed, and `unsure` answers on prompts that play soon. The full playbook is the
+`refresh-cornell-data` skill; agents follow [BRIEF.md](BRIEF.md). Change logs are in `log/<id>.md`.
+
+The starting `checked` dates (Nov 6 to 8, 2026) come from git history: the last commit that changed
+each prompt's answers.
 
 ## Closed, renamed, or corrected
 

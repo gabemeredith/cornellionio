@@ -1,0 +1,302 @@
+{
+  "id": "colleges",
+  "text": "Name a Cornell college or school",
+  "refresh_every_days": 365,
+  "checked": "2026-11-06",
+  "where_to_look": [
+    "cornell.edu Colleges and Schools page"
+  ],
+  "notes": "Built from the official cornell.edu Colleges and Schools page (12 undergraduate units, 9 graduate/professional units, SC Johnson listed in both). Dyson appears twice on the page; entered once. Renamed schools (Bowers CIS, Hotel School, Johnson School, Engineering) kept as aliases of current names.",
+  "answers": [
+    {
+      "canonical": "College of Arts and Sciences",
+      "aliases": [
+        "Arts and Sciences",
+        "A&S",
+        "Arts & Sciences",
+        "Arts College",
+        "AS"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://www.cornell.edu/academics/colleges.cfm",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Cornell David A. Duffield College of Engineering",
+      "aliases": [
+        "Engineering",
+        "College of Engineering",
+        "Engineering School",
+        "Duffield College of Engineering",
+        "Eng"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://www.cornell.edu/academics/colleges.cfm",
+      "note": "Official current name per cornell.edu.",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "College of Agriculture and Life Sciences",
+      "aliases": [
+        "CALS",
+        "Ag School",
+        "Ag College",
+        "Agriculture and Life Sciences",
+        "Aggie School"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://www.cornell.edu/academics/colleges.cfm",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "College of Human Ecology",
+      "aliases": [
+        "Human Ecology",
+        "Human Ec",
+        "HumEc",
+        "Hum Ec",
+        "CHE"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://www.cornell.edu/academics/colleges.cfm",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "School of Industrial and Labor Relations",
+      "aliases": [
+        "ILR",
+        "ILR School",
+        "Industrial and Labor Relations",
+        "Labor Relations"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://www.cornell.edu/academics/colleges.cfm",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "College of Architecture, Art and Planning",
+      "aliases": [
+        "AAP",
+        "Architecture Art and Planning",
+        "Architecture School",
+        "Architecture College"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://www.cornell.edu/academics/colleges.cfm",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Nolan School of Hotel Administration",
+      "aliases": [
+        "Hotel School",
+        "SHA",
+        "Hotel Administration",
+        "Hotelie School",
+        "School of Hotel Administration",
+        "Nolan School",
+        "Nolan"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://www.cornell.edu/academics/colleges.cfm",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Charles H. Dyson School of Applied Economics and Management",
+      "aliases": [
+        "Dyson",
+        "Dyson School",
+        "AEM",
+        "Applied Economics and Management",
+        "Dyson School of Applied Economics and Management"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://www.cornell.edu/academics/colleges.cfm",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Cornell Ann S. Bowers College of Computing and Information Science",
+      "aliases": [
+        "Bowers",
+        "Bowers CIS",
+        "CIS",
+        "Computing and Information Science",
+        "Bowers College",
+        "College of Computing and Information Science",
+        "Computing College"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://www.cornell.edu/academics/colleges.cfm",
+      "note": "Formerly Cornell Bowers CIS; CIS is kept as an alias.",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Cornell Jeb E. Brooks School of Public Policy",
+      "aliases": [
+        "Brooks School",
+        "Brooks",
+        "Public Policy School",
+        "Brooks School of Public Policy",
+        "Jeb E. Brooks School of Public Policy"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://www.cornell.edu/academics/colleges.cfm",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Cornell SC Johnson College of Business",
+      "aliases": [
+        "SC Johnson",
+        "SC Johnson College",
+        "Business School",
+        "College of Business",
+        "Cornell Business School",
+        "Johnson College of Business"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://www.cornell.edu/academics/colleges.cfm",
+      "note": "Umbrella for Nolan, Dyson and Johnson Graduate School.",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Johnson Graduate School of Management",
+      "aliases": [
+        "Samuel Curtis Johnson Graduate School of Management",
+        "Johnson School",
+        "Johnson Graduate School",
+        "Johnson",
+        "Cornell MBA",
+        "MBA School",
+        "JGSM",
+        "Johnson Business School"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://www.cornell.edu/academics/colleges.cfm",
+      "note": "Official page lists it as Johnson Graduate School of Management.",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Cornell Law School",
+      "aliases": [
+        "Law School",
+        "Law",
+        "Myron Taylor Hall",
+        "Cornell Law"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://www.cornell.edu/academics/colleges.cfm",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "College of Veterinary Medicine",
+      "aliases": [
+        "Vet School",
+        "Vet Med",
+        "Vet College",
+        "Veterinary Medicine",
+        "Vet",
+        "CVM"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://www.cornell.edu/academics/colleges.cfm",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Graduate School",
+      "aliases": [
+        "Cornell Graduate School",
+        "Grad School",
+        "Cornell Grad School"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://www.cornell.edu/academics/colleges.cfm",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Cornell Tech",
+      "aliases": [
+        "Cornell Tech NYC",
+        "Roosevelt Island campus",
+        "Cornell Tech Campus"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://www.cornell.edu/academics/colleges.cfm",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Weill Cornell Medicine",
+      "aliases": [
+        "WCM",
+        "Cornell Medical College",
+        "Weill Medical College",
+        "Cornell Med School",
+        "Medical College",
+        "Med School",
+        "Weill Cornell",
+        "Weill Cornell Medical College"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://www.cornell.edu/academics/colleges.cfm",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Weill Cornell Graduate School of Medical Sciences",
+      "aliases": [
+        "WCGS",
+        "WCGSMS",
+        "Weill Cornell Graduate School",
+        "Graduate School of Medical Sciences"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://www.cornell.edu/academics/colleges.cfm",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "Weill Cornell Medicine-Qatar",
+      "aliases": [
+        "WCM-Q",
+        "WCMQ",
+        "Weill Cornell Qatar",
+        "Weill Cornell Medicine Qatar",
+        "Cornell Qatar",
+        "Cornell in Qatar"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "source": "https://www.cornell.edu/academics/colleges.cfm",
+      "checked": "2026-11-10"
+    },
+    {
+      "canonical": "School of Continuing Education and Summer Sessions",
+      "aliases": [
+        "Summer Sessions",
+        "Continuing Education",
+        "Cornell Summer Sessions",
+        "SCE",
+        "Cornell Summer School"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://www.cornell.edu/academics/colleges.cfm",
+      "note": "Listed on cornell.edu as Continuing Education; not a degree-granting college.",
+      "checked": "2026-11-10"
+    }
+  ]
+}
