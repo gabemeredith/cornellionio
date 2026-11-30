@@ -1,0 +1,957 @@
+{
+  "id": "courses-bio",
+  "text": "Name a Cornell biology (BIO) course listed in Fall 2026",
+  "refresh_every_days": 120,
+  "checked": "2026-11-30",
+  "where_to_look": [
+    "https://classes.cornell.edu/api/2.0/search/classes.json?roster=FA26&subject=BIOG (official class roster API; regenerate with node scripts/build-courses.mjs)"
+  ],
+  "notes": "Generated from the official Fall 2026 class roster (BIOG, BIOMG, BIOEE, BIONB, BIOMI, BIOAP, BIOCB, BIOMS), undergraduate and 5000-level only. Skipped independent study, research, thesis, TA, internship and colloquium listings. Players can type the number with or without the subject (\"3110\", \"CS 3110\") or the course title. Famous intro courses tiered by hand; the rest by level.",
+  "answers": [
+    {
+      "canonical": "BIOMI 1100",
+      "aliases": [
+        "BIOMI1100",
+        "Locker Rooms, Kitchens and Bedrooms: The Microbiology of College Life",
+        "Locker Rooms, Kitchens and Bedrooms"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Locker Rooms, Kitchens and Bedrooms: The Microbiology of College Life",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOMI/1100",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOAP 1100",
+      "aliases": [
+        "BIOAP1100",
+        "Domestic Animal Biology"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Domestic Animal Biology",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOAP/1100",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOG 1111",
+      "aliases": [
+        "BIOG1111",
+        "1111",
+        "Paths to Success in the Biological Sciences Major"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Paths to Success in the Biological Sciences Major",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOG/1111",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOG 1140",
+      "aliases": [
+        "BIOG1140",
+        "1140",
+        "Foundations of Biology"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Foundations of Biology",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOG/1140",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOEE 1150",
+      "aliases": [
+        "BIOEE1150",
+        "1150",
+        "Techniques of Avian Specimen Preparation"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Techniques of Avian Specimen Preparation",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOEE/1150",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOG 1180",
+      "aliases": [
+        "BIOG1180",
+        "1180",
+        "Ethics in Life Sciences"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Ethics in Life Sciences",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOG/1180",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIONB 1220",
+      "aliases": [
+        "BIONB1220",
+        "1220",
+        "FWS: Special Topics in Neurobiology and Behavior"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "FWS: Special Topics in Neurobiology and Behavior",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIONB/1220",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOG 1250",
+      "aliases": [
+        "BIOG1250",
+        "1250",
+        "Biology Seminar"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Biology Seminar",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOG/1250",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOMG 1350",
+      "aliases": [
+        "BIOMG1350",
+        "1350",
+        "Introductory Biology: Cell and Developmental Biology"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Introductory Biology: Cell and Developmental Biology",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOMG/1350",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOG 1440",
+      "aliases": [
+        "BIOG1440",
+        "1440",
+        "Introductory Biology: Comparative Physiology"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Introductory Biology: Comparative Physiology",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOG/1440",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOG 1445",
+      "aliases": [
+        "BIOG1445",
+        "1445",
+        "Introduction to Comparative Anatomy and Physiology, Individualized Instruction"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Introduction to Comparative Anatomy and Physiology, Individualized Instruction",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOG/1445",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOG 1500",
+      "aliases": [
+        "BIOG1500",
+        "1500",
+        "Investigative Biology Laboratory"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Investigative Biology Laboratory",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOG/1500",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOEE 1540",
+      "aliases": [
+        "BIOEE1540",
+        "BIOEE 1560",
+        "BIOEE1560",
+        "EAS 1540",
+        "EAS1540",
+        "EAS 1560",
+        "EAS1560",
+        "1540",
+        "1560",
+        "Introductory Oceanography"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Introductory Oceanography (also BIOEE 1560)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOEE/1540",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOEE 1610",
+      "aliases": [
+        "BIOEE1610",
+        "1610",
+        "Introductory Biology: Ecology and the Environment"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Introductory Biology: Ecology and the Environment (also BIOEE 1610)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOEE/1610",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOEE 1780",
+      "aliases": [
+        "BIOEE1780",
+        "1780",
+        "An Introduction to Evolutionary Biology and Diversity"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "An Introduction to Evolutionary Biology and Diversity (also BIOEE 1780)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOEE/1780",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOCB 2010",
+      "aliases": [
+        "BIOCB2010",
+        "BIOCB 6010",
+        "BIOCB6010",
+        "2010",
+        "Introduction to Computational Biology"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Introduction to Computational Biology",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOCB/2010",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOMI 2100",
+      "aliases": [
+        "BIOMI2100",
+        "2100",
+        "Genesis"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Genesis",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOMI/2100",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOG 2200",
+      "aliases": [
+        "BIOG2200",
+        "2200",
+        "Biology Scholars Program Sophomore Seminar"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Biology Scholars Program Sophomore Seminar",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOG/2200",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIONB 2210",
+      "aliases": [
+        "BIONB2210",
+        "2210",
+        "Neurobiology and Behavior I: Introduction to Behavior",
+        "Neurobiology and Behavior I"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Neurobiology and Behavior I: Introduction to Behavior (also BIONB 2210)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIONB/2210",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOG 2400",
+      "aliases": [
+        "BIOG2400",
+        "2400",
+        "Developing a Reflective Study Group Leader Practice"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Developing a Reflective Study Group Leader Practice",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOG/2400",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOMI 2500",
+      "aliases": [
+        "BIOMI2500",
+        "2500",
+        "Public Health Microbiology"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Public Health Microbiology",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOMI/2500",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOEE 2525",
+      "aliases": [
+        "BIOEE2525",
+        "2525",
+        "Ecology and Conservation of Wildlife in the Neotropics"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Ecology and Conservation of Wildlife in the Neotropics",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOEE/2525",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOMG 2800",
+      "aliases": [
+        "BIOMG2800",
+        "2800",
+        "Lectures in Genetics and Genomics"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Lectures in Genetics and Genomics",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOMG/2800",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOMG 2801",
+      "aliases": [
+        "BIOMG2801",
+        "2801",
+        "Laboratory in Genetics and Genomics"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Laboratory in Genetics and Genomics",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOMG/2801",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOMI 2900",
+      "aliases": [
+        "BIOMI2900",
+        "2900",
+        "General Microbiology Lectures"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "General Microbiology Lectures (also BIOMI 2900)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOMI/2900",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOMI 2911",
+      "aliases": [
+        "BIOMI2911",
+        "2911",
+        "General Microbiology Laboratory"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "General Microbiology Laboratory",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOMI/2911",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOG 2990",
+      "aliases": [
+        "BIOG2990",
+        "2990",
+        "Introduction to Research Methods in Biology"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Introduction to Research Methods in Biology",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOG/2990",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOAP 3110",
+      "aliases": [
+        "BIOAP3110",
+        "BIOMS 3110",
+        "BIOMS3110",
+        "VTBMS 3460",
+        "VTBMS3460",
+        "3110",
+        "Principles of Animal Physiology"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Principles of Animal Physiology (also BIOMS 3110)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOAP/3110",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOAP 3190",
+      "aliases": [
+        "BIOAP3190",
+        "BIOMS 3190",
+        "BIOMS3190",
+        "3190",
+        "Laboratory in Physiology"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Laboratory in Physiology (also BIOMS 3190)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOAP/3190",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOMI 3210",
+      "aliases": [
+        "BIOMI3210",
+        "3210",
+        "The Gut Microbiome"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "The Gut Microbiome",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOMI/3210",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOEE 3233",
+      "aliases": [
+        "BIOEE3233",
+        "ENVS 3233",
+        "ENVS3233",
+        "3233",
+        "Advanced Field Lectures in Biodiversity"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Advanced Field Lectures in Biodiversity",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOEE/3233",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOMG 3300",
+      "aliases": [
+        "BIOMG3300",
+        "BIOMG 6300",
+        "BIOMG6300",
+        "Principles of Biochemistry, Individualized Instruction"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Principles of Biochemistry, Individualized Instruction",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOMG/3300",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIONB 3300",
+      "aliases": [
+        "BIONB3300",
+        "BME 3300",
+        "BME3300",
+        "COGST 3300",
+        "COGST3300",
+        "PSYCH 3300",
+        "PSYCH3300",
+        "Introduction to Computational Neuroscience"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Introduction to Computational Neuroscience",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIONB/3300",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOMG 3310",
+      "aliases": [
+        "BIOMG3310",
+        "BIOMG 6311",
+        "BIOMG6311",
+        "3310",
+        "Principles of Biochemistry: Proteins and Metabolism",
+        "Principles of Biochemistry"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Principles of Biochemistry: Proteins and Metabolism",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOMG/3310",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOMG 3340",
+      "aliases": [
+        "BIOMG3340",
+        "3340",
+        "Computer Graphics and Molecular Biology"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Computer Graphics and Molecular Biology",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOMG/3340",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOMI 3500",
+      "aliases": [
+        "BIOMI3500",
+        "EAS 3555",
+        "EAS3555",
+        "3500",
+        "Marine Microbes and Disease in a Changing Ocean"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Marine Microbes and Disease in a Changing Ocean",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOMI/3500",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOEE 3610",
+      "aliases": [
+        "BIOEE3610",
+        "3610",
+        "Advanced Ecology"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Advanced Ecology",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOEE/3610",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOEE 3730",
+      "aliases": [
+        "BIOEE3730",
+        "3730",
+        "Biodiversity and Biology of the Marine Invertebrates"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Biodiversity and Biology of the Marine Invertebrates",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOEE/3730",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOEE 3731",
+      "aliases": [
+        "BIOEE3731",
+        "3731",
+        "Methods in Marine Invertebrate Biodiversity"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Methods in Marine Invertebrate Biodiversity",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOEE/3731",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOMG 3850",
+      "aliases": [
+        "BIOMG3850",
+        "BIOMG 6850",
+        "BIOMG6850",
+        "3850",
+        "Developmental Biology and Disease"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Developmental Biology and Disease",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOMG/3850",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIONB 3920",
+      "aliases": [
+        "BIONB3920",
+        "3920",
+        "Drugs and the Brain"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Drugs and the Brain",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIONB/3920",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOMI 3940",
+      "aliases": [
+        "BIOMI3940",
+        "BIOMI 5940",
+        "BIOMI5940",
+        "FDSC 3940",
+        "FDSC3940",
+        "FDSC 5940",
+        "FDSC5940",
+        "3940",
+        "5940",
+        "Applied and Food Microbiology"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Applied and Food Microbiology (also BIOMI 5940)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOMI/3940",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOMG 4000",
+      "aliases": [
+        "BIOMG4000",
+        "BIOMG 6000",
+        "BIOMG6000",
+        "Genomics: Technology, Data, and Applications"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Genomics: Technology, Data, and Applications",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOMG/4000",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOAP 4000",
+      "aliases": [
+        "BIOAP4000",
+        "Cancer Genetics and Epigenetics"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Cancer Genetics and Epigenetics",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOAP/4000",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOMI 4090",
+      "aliases": [
+        "BIOMI4090",
+        "BIOMS 4090",
+        "BIOMS4090",
+        "BIOMI 6090",
+        "BIOMI6090",
+        "BIOMS 6090",
+        "BIOMS6090",
+        "4090",
+        "Principles of Virology"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Principles of Virology (also BIOMS 4090)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOMI/4090",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOMS 4150",
+      "aliases": [
+        "BIOMS4150",
+        "BIOMS 6150",
+        "BIOMS6150",
+        "4150",
+        "Essential Immunology"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Essential Immunology",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOMS/4150",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIONB 4200",
+      "aliases": [
+        "BIONB4200",
+        "Topics in Neurobiology and Behavior"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Topics in Neurobiology and Behavior",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIONB/4200",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOMI 4200",
+      "aliases": [
+        "BIOMI4200",
+        "BIOMI 6200",
+        "BIOMI6200",
+        "Core Concepts in Molecular Bacteriology"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Core Concepts in Molecular Bacteriology",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOMI/4200",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOAP 4270",
+      "aliases": [
+        "BIOAP4270",
+        "ANSC 4270",
+        "ANSC4270",
+        "ANSC 6270",
+        "ANSC6270",
+        "BIOAP 6270",
+        "BIOAP6270",
+        "4270",
+        "Endocrinology: Biology of Hormones"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Endocrinology: Biology of Hormones",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOAP/4270",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOMG 4311",
+      "aliases": [
+        "BIOMG4311",
+        "BIOMG 6310",
+        "BIOMG6310",
+        "4311",
+        "Proteins: Structure, Function and Evolution"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Proteins: Structure, Function and Evolution",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOMG/4311",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIONB 4320",
+      "aliases": [
+        "BIONB4320",
+        "4320",
+        "Neural Circuits for Motor Control in Health and Disease"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Neural Circuits for Motor Control in Health and Disease",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIONB/4320",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOMG 4331",
+      "aliases": [
+        "BIOMG4331",
+        "BIOMG 6330",
+        "BIOMG6330",
+        "4331",
+        "DNA Biology"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "DNA Biology",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOMG/4331",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOMG 4370",
+      "aliases": [
+        "BIOMG4370",
+        "BIOMG 6370",
+        "BIOMG6370",
+        "TOX 4370",
+        "TOX4370",
+        "4370",
+        "Molecular Basis of Aging Biology"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Molecular Basis of Aging Biology",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOMG/4370",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOMG 4380",
+      "aliases": [
+        "BIOMG4380",
+        "BIOMG 6380",
+        "BIOMG6380",
+        "RNA World: RNAinBiology, Medicine & Origin of Life",
+        "RNA World"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "RNA World: RNAinBiology, Medicine & Origin of Life",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOMG/4380",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIONB 4380",
+      "aliases": [
+        "BIONB4380",
+        "Computational Methods for Neurobiology & Behavior"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Computational Methods for Neurobiology & Behavior",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIONB/4380",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOCB 4381",
+      "aliases": [
+        "BIOCB4381",
+        "BIOCB 6381",
+        "BIOCB6381",
+        "4381",
+        "Biomedical Data Mining and Modeling"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Biomedical Data Mining and Modeling",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOCB/4381",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOMG 4400",
+      "aliases": [
+        "BIOMG4400",
+        "BIOMG 6400",
+        "BIOMG6400",
+        "4400",
+        "Laboratory in Biochemistry and Molecular Biology"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Laboratory in Biochemistry and Molecular Biology",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOMG/4400",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOEE 4570",
+      "aliases": [
+        "BIOEE4570",
+        "4570",
+        "Limnology: Ecology of Lakes, Lectures"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Limnology: Ecology of Lakes, Lectures",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOEE/4570",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOEE 4571",
+      "aliases": [
+        "BIOEE4571",
+        "4571",
+        "Limnology: Ecology of Lakes, Laboratory"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Limnology: Ecology of Lakes, Laboratory",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOEE/4571",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOEE 4610",
+      "aliases": [
+        "BIOEE4610",
+        "4610",
+        "Ecological and Evolutionary Statistics"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Ecological and Evolutionary Statistics",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOEE/4610",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIONB 4720",
+      "aliases": [
+        "BIONB4720",
+        "4720",
+        "Visual Ecology"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Visual Ecology",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIONB/4720",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOEE 4752",
+      "aliases": [
+        "BIOEE4752",
+        "4752",
+        "Ornithology, Worldwide Avian Diversity Laboratory"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Ornithology, Worldwide Avian Diversity Laboratory",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOEE/4752",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOEE 4760",
+      "aliases": [
+        "BIOEE4760",
+        "4760",
+        "Ichthyology: Biology of Fishes, Lectures"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Ichthyology: Biology of Fishes, Lectures",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOEE/4760",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOEE 4761",
+      "aliases": [
+        "BIOEE4761",
+        "4761",
+        "Ichthyology: Biology of Fishes, Laboratory"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Ichthyology: Biology of Fishes, Laboratory",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOEE/4761",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOMG 4810",
+      "aliases": [
+        "BIOMG4810",
+        "BIOCB 4810",
+        "BIOCB4810",
+        "BIOCB 6810",
+        "BIOCB6810",
+        "BIOMG 6810",
+        "BIOMG6810",
+        "4810",
+        "Principles of Population Genetics"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Principles of Population Genetics (also BIOCB 4810)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOMG/4810",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOMI 4850",
+      "aliases": [
+        "BIOMI4850",
+        "BIOMI 6850",
+        "BIOMI6850",
+        "4850",
+        "Bacterial Genetics"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Bacterial Genetics (also BIOMI 4850)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOMI/4850",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BIOMG 4870",
+      "aliases": [
+        "BIOMG4870",
+        "BIOMG 6871",
+        "BIOMG6871",
+        "4870",
+        "Human Genomics"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Human Genomics",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/BIOMG/4870",
+      "checked": "2026-11-30"
+    }
+  ]
+}

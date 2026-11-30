@@ -1,0 +1,943 @@
+{
+  "id": "slopeday",
+  "text": "Name an artist who performed at Slope Day",
+  "refresh_every_days": 365,
+  "checked": "2026-11-30",
+  "where_to_look": [
+    "https://en.wikipedia.org/wiki/Slope_Day",
+    "https://www.cornellsun.com/ (annual Slope Day lineup announcements each spring)",
+    "https://slopeday.cornell.edu/"
+  ],
+  "notes": "Built from Wikipedia's Slope Day performer list plus Cornell Daily Sun 2026 articles. All answers are historical so status is open. Excludes acts announced but not performing (Kehlani 2025, Matt Nathanson 2004), the Grateful Dead 1977 (Barton Hall, not Slope Day), 2020 (no performers), and obscure pre-1960 dance orchestras. Recent headliners tiered higher than older ones.",
+  "answers": [
+    {
+      "canonical": "The Chainsmokers",
+      "aliases": [
+        "Chainsmokers"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Headliner May 6, 2026. Performed (historical).",
+      "source": "https://www.cornellsun.com/article/2026/04/a-blast-from-the-past-the-chainsmokers-to-headline-slope-day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Daya",
+      "aliases": [],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Special guest 2026, May 6. Performed (historical).",
+      "source": "https://www.cornellsun.com/article/2026/04/a-blast-from-the-past-the-chainsmokers-to-headline-slope-day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "SIDEPROJECT",
+      "aliases": [
+        "Side Project"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Student DJ group, opened May 6, 2026 after winning the April 9 audience-vote DJ competition. Performed (historical).",
+      "source": "https://cornellsun.com/article/2026/04/student-dj-group-sideproject-to-perform-at-slope-day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Gunna",
+      "aliases": [],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Replacement headliner 2025 (Kehlani was announced then dropped). Performed May 7, 2025 (historical).",
+      "source": "https://www.cornellsun.com/article/2025/05/gunna-to-replace-kehlani-as-slope-day-headliner-following-rescinded-invitation",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Louis the Child",
+      "aliases": [
+        "Louis The Child"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Supporting act 2025, May 7. Performed (historical).",
+      "source": "https://cornellsun.com/article/2025/05/in-photos-slope-day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "A Boogie Wit da Hoodie",
+      "aliases": [
+        "A Boogie",
+        "A Boogie wit da Hoodie"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Headliner May 8, 2024; also performed at virtual Slope Day 2021 (Wikipedia). Performed (historical).",
+      "source": "https://cornellsun.com/2024/03/23/a-boogie-wit-da-hoodie-flo-rida-to-perform-at-slope-day-2024/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Flo Rida",
+      "aliases": [
+        "Flo-Rida"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "2024, May 8. Performed (historical).",
+      "source": "https://cornellsun.com/2024/03/23/a-boogie-wit-da-hoodie-flo-rida-to-perform-at-slope-day-2024/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "COIN",
+      "aliases": [
+        "Coin"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Headliner May 10, 2023. Performed (historical).",
+      "source": "https://cornellsun.com/2023/04/10/slope-day-programming-board-announces-coin-as-2023-headliner/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Snakehips",
+      "aliases": [
+        "Snake Hips"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "2023, May 10. Performed (historical).",
+      "source": "https://cornellsun.com/2023/04/10/slope-day-programming-board-announces-coin-as-2023-headliner/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "DDG",
+      "aliases": [],
+      "tier": "GRIZZLY",
+      "status": "unsure",
+      "note": "Listed for 2023 on Wikipedia (citing a Sun article), but the Sun announcement and recap name only COIN, Snakehips, Coco & Clair Clair and student opener After Six. Unconfirmed, may not have performed.",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Dok2",
+      "aliases": [
+        "Dok 2",
+        "Dok-2"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "Listed for 2023 on Wikipedia (citing a Sun article), but the Sun announcement and recap name only COIN, Snakehips, Coco & Clair Clair and student opener After Six. Unconfirmed, may not have performed.",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Coco & Clair Clair",
+      "aliases": [
+        "Coco and Clair Clair",
+        "Clair Clair",
+        "Coco Clair Clair"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "2023, May 10; confirmed in Sun announcement and later Sun recap. Performed (historical).",
+      "source": "https://cornellsun.com/2023/04/10/slope-day-programming-board-announces-coin-as-2023-headliner/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Aminé",
+      "aliases": [
+        "Amine"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Headliner May 11, 2022. Performed (historical).",
+      "source": "https://cornellsun.com/2022/04/25/students-react-to-artist-lineup-for-first-in-person-slope-day-in-two-years/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Loud Luxury",
+      "aliases": [],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "2022, May 11. Performed (historical).",
+      "source": "https://cornellsun.com/2022/04/25/students-react-to-artist-lineup-for-first-in-person-slope-day-in-two-years/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Luna Li",
+      "aliases": [],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Opener 2022, May 11; confirmed in Sun lineup article. Performed (historical).",
+      "source": "https://cornellsun.com/2022/04/25/students-react-to-artist-lineup-for-first-in-person-slope-day-in-two-years/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Kyle",
+      "aliases": [],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Virtual Slope Day 2021. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Swae Lee",
+      "aliases": [
+        "Swae"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Virtual Slope Day 2021. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Rico Nasty",
+      "aliases": [],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Virtual Slope Day 2021. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Matoma",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Virtual Slope Day 2021. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Steve Aoki",
+      "aliases": [
+        "Aoki"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Headliner 2019. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cousin Stizz",
+      "aliases": [
+        "Stizz"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "2019. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "EZI",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "2019. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Galantis",
+      "aliases": [],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Headliner 2018. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Young Bombs",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "2018. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Dreezy",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "2018. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Big Gigantic",
+      "aliases": [],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Headliner 2017. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "MisterWives",
+      "aliases": [
+        "Mister Wives"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "2017. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Brasstracks",
+      "aliases": [
+        "Brass Tracks"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "2017. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "S'natra",
+      "aliases": [
+        "Snatra"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "2017. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Walk the Moon",
+      "aliases": [
+        "Walk The Moon"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Headliner 2016. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cash Cash",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "2016. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "R. City",
+      "aliases": [
+        "R City",
+        "R.City"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "2016. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Chance the Rapper",
+      "aliases": [
+        "Chance",
+        "Chance The Rapper"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Headliner 2015. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Magic!",
+      "aliases": [
+        "Magic"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "2015. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Ludacris",
+      "aliases": [],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Headliner 2014. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Matt and Kim",
+      "aliases": [
+        "Matt & Kim"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "2014. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "3LAU",
+      "aliases": [
+        "3lau",
+        "Three Lau"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "2014. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Kendrick Lamar",
+      "aliases": [
+        "Kendrick"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Headliner 2013. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Hoodie Allen",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "2013. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "5 & A Dime",
+      "aliases": [
+        "5 and a Dime",
+        "Five and a Dime"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "2013. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Taio Cruz",
+      "aliases": [],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Headliner 2012. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Neon Trees",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "2012. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "The Wailers",
+      "aliases": [
+        "Wailers"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "2012. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Nelly",
+      "aliases": [],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Headliner 2011. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Ra Ra Riot",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "2011. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "The Cool Kids",
+      "aliases": [
+        "Cool Kids"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "2011. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Drake",
+      "aliases": [],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Headliner 2010. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Francis and the Lights",
+      "aliases": [
+        "Francis and The Lights",
+        "Francis & the Lights"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "2010. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "k-os",
+      "aliases": [
+        "Kos",
+        "K-os"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "2010. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Pussycat Dolls",
+      "aliases": [
+        "The Pussycat Dolls"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Headliner 2009. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Asher Roth",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "2009. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "The Apples in Stereo",
+      "aliases": [
+        "Apples in Stereo"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "2009. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Gym Class Heroes",
+      "aliases": [],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Headliner 2008. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Ted Leo and the Pharmacists",
+      "aliases": [
+        "Ted Leo",
+        "Ted Leo & the Pharmacists"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "2008. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Hot Hot Heat",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "2008. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "T.I.",
+      "aliases": [
+        "TI",
+        "T.I",
+        "Tip"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Headliner 2007. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "TV on the Radio",
+      "aliases": [
+        "TVOTR",
+        "TV On The Radio"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "2007. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Catch 22",
+      "aliases": [
+        "Catch-22"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "2007. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Ben Folds",
+      "aliases": [
+        "Ben Folds Five"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Headliner 2006. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Talib Kweli",
+      "aliases": [
+        "Kweli"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "2006. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Acceptance",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "2006. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Snoop Dogg",
+      "aliases": [
+        "Snoop",
+        "Snoop Doggy Dogg",
+        "Snoop Lion"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Headliner 2005. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "The Game",
+      "aliases": [
+        "Game"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "2005. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "The Starting Line",
+      "aliases": [
+        "Starting Line"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "2005. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Kanye West",
+      "aliases": [
+        "Kanye",
+        "Ye"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Headliner 2004. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "O.A.R.",
+      "aliases": [
+        "OAR",
+        "Of A Revolution"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "2004. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Dilated Peoples",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "2004. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Rusted Root",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "2003. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Fat Joe",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "2003. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Nada Surf",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "2002, before the Programming Board era. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Stroke 9",
+      "aliases": [
+        "Stroke Nine"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "Listed for 2001 on Wikipedia with no citation; no second source found. Unconfirmed.",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Pilfers",
+      "aliases": [
+        "The Pilfers"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "Listed for 2000 on Wikipedia with no citation; no second source found. Unconfirmed.",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Robert Cray",
+      "aliases": [
+        "Robert Cray Band"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "1987. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "The Del Fuegos",
+      "aliases": [
+        "Del Fuegos"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "1986. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Southside Johnny and the Asbury Jukes",
+      "aliases": [
+        "Southside Johnny",
+        "Asbury Jukes"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "1985. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Ramones",
+      "aliases": [
+        "The Ramones"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "Listed for 1984 on Wikipedia with no citation; no second source found. Unconfirmed.",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Harold Melvin & the Blue Notes",
+      "aliases": [
+        "Harold Melvin and the Blue Notes",
+        "Blue Notes"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "Listed for 1984 on Wikipedia with no citation; no second source found. Unconfirmed.",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Commander Cody and His Lost Planet Airmen",
+      "aliases": [
+        "Commander Cody"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "1977, Libe Slope. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Duke Ellington",
+      "aliases": [
+        "Ellington"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "1947. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Glenn Miller",
+      "aliases": [
+        "Glenn Miller Orchestra"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "1940. Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Lucky Strike",
+      "aliases": [],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Student band, Battle of the Bands winner, opened Slope Day 2025. Performed (historical).",
+      "source": "https://cornellsun.com/article/2025/05/in-photos-slope-day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Two (Asian) Friends",
+      "aliases": [
+        "Two Asian Friends",
+        "2 Asian Friends"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Student DJs, Slope Day 2025. Performed (historical).",
+      "source": "https://cornellsun.com/article/2025/05/in-photos-slope-day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "FREQ",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Student DJ, Slope Day 2025. Performed (historical).",
+      "source": "https://cornellsun.com/article/2025/05/in-photos-slope-day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Paragon",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Student band, noon set Slope Day 2024; also played Ho Plaza in 2023. Performed (historical).",
+      "source": "https://cornellsun.com/2024/05/06/solar-flare-the-suns-slope-day-essentials-2024",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Safe in Sound",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "Student band, reportedly played SlopeFest 2024 (single unnamed insider). Unconfirmed.",
+      "source": "https://cornellsun.com/2024/05/06/solar-flare-the-suns-slope-day-essentials-2024",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "After Six",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Student pop/R&B band, opened Slope Day 2023. Performed (historical).",
+      "source": "https://cornellsun.com/2023/05/12/slope-day-2023-i-love-that/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Jake Chadson",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Fraternity DJ announced to perform at Slope Day 2023 (Sun headline). Performed (historical).",
+      "source": "https://cornellsun.com/2023/04/20/ryan-lombardi-fraternity-dj-to-perform-at-2023-slope-day-praised-as-best-lineup-ever",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "The Fuse",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Student rock band on Ho Plaza, Slope Day 2023 per Cornell admissions blog. Performed (historical).",
+      "source": "https://admissions.cornell.edu/community/blog/slope-day-2023-experience",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "The B Willie Smith Band",
+      "aliases": [
+        "B Willie Smith Band",
+        "B. Willie Smith"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "May 1981 per Wikipedia (cited there). Performed (historical).",
+      "source": "https://en.wikipedia.org/wiki/Slope_Day",
+      "checked": "2026-11-30"
+    }
+  ]
+}

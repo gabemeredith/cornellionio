@@ -1,0 +1,498 @@
+{
+  "id": "dance",
+  "text": "Name a Cornell student dance group",
+  "refresh_every_days": 120,
+  "checked": "2026-11-30",
+  "where_to_look": [
+    "cornell.campusgroups.com (Performing Arts and Dance listings)",
+    "Cornell Dancers' Alliance groups page (cornelldancersalliance.com/groups)",
+    "Cornell Daily Sun showcase coverage (Fall Step, PAO, Base in Yo Face, Rhythms of China)",
+    "Groups' Instagram accounts",
+    "scl.cornell.edu/clubfest performer lists"
+  ],
+  "notes": "Built from the CampusGroups directory plus 2024-2026 Sun coverage. Cornell says 36+ dance groups; about 25 confirmed here (Wushu removed as martial arts). Directory-only groups with no recent activity are unsure. Non-Cornell and faculty PMA dance classes excluded. Greek step shows (Greek Freak) not listed as groups.",
+  "answers": [
+    {
+      "canonical": "BreakFree",
+      "aliases": [
+        "Break Free",
+        "Cornell BreakFree"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Open-style crew, founded 2006; won collegiate division at World of Dance Dec 2025; 18th showcase The Haunting. Audition-only crew with free open workshops.",
+      "source": "https://cornellsun.com/article/2026/05/brpl8mfukhbl",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Bhangra",
+      "aliases": [
+        "Bhangra",
+        "Cornell Bhangra Team",
+        "Pao Bhangra"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Punjabi folk dance, founded 1997; hosts Pao Bhangra (PAO XXIII, 2026).",
+      "source": "https://cornellsun.com/article/2026/03/pao-xxiii-experiencing-cornell-bhangra-s-intoxicating-annual-showcase",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Sitara",
+      "aliases": [
+        "Sitara",
+        "Cornell Sitara Dance"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Bollywood fused with hip hop, classical and contemporary; guest at Base showcase.",
+      "source": "https://www.cornellsun.com/article/2026/06/dance-or-doomed-the-intensity-of-being-on-a-dance-team-at-cornell",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Big Red Raas",
+      "aliases": [
+        "Raas",
+        "Cornell Raas",
+        "Cornell Big Red Raas"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Garba-raas (Gujarati folk) team; one of the big three Indian dance groups. Listed on CampusGroups.",
+      "source": "https://cornellsun.com/2023/03/01/indian-dance-groups-showcase-talent-bring-cultural-awareness-to-campus/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell University Dance Team",
+      "aliases": [
+        "Cornell Dance Team",
+        "CUDT",
+        "Dance Team",
+        "Big Red Dance Team"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Founded 2017; varsity sport since summer 2024; performs at games and competes at UDA Nationals.",
+      "source": "https://www.cornellsun.com/article/2025/09/cornell-dance-team-s-journey-from-club-sport-to-national-ranked-team",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "E.Motion",
+      "aliases": [
+        "Emotion",
+        "E Motion",
+        "Cornell E.Motion",
+        "Cornell Emotion"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "K-pop dance team with audition and non-audition teams; featured at Culture Fest 2026.",
+      "source": "https://cornellsun.com/article/2026/04/around-the-world-in-2-hours-inside-alana-s-culture-fest",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "BASE Productions",
+      "aliases": [
+        "BASE",
+        "Base Dance Team",
+        "Base Productions Dance Team",
+        "Base in Yo Face"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Hip hop and contemporary, student choreographed; spring showcase Base in Yo Face at State Theatre.",
+      "source": "https://www.cornellsun.com/article/2026/06/dance-or-doomed-the-intensity-of-being-on-a-dance-team-at-cornell",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Sabor Latino Dance Ensemble",
+      "aliases": [
+        "Sabor Latino",
+        "Sabor",
+        "Sabor Latino Dance"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Latin dance ensemble, roughly 34 years running; performed at Spring 2025 ClubFest.",
+      "source": "https://cornell.campusgroups.com/SaborLatino/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Salsa Pa'lante",
+      "aliases": [
+        "Salsa Palante",
+        "Salsa Pa lante",
+        "Salsa Casineros",
+        "Casineros",
+        "Salsa Pa'lante Casineros"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Cuban salsa (casino) group; Bailando en el Barrio spring 2025 showcase.",
+      "source": "https://www.cornellsun.com/article/2025/05/bailando-en-el-barrio-behind-the-curtain-at-cornell-s-salsa-pa-lante-s-spring-showcase",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Anjali",
+      "aliases": [
+        "Cornell Anjali",
+        "Anjali at Cornell",
+        "Anjali Dance"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Competitive South Asian classical team, 15 years old; top three at two 2026 national competitions, Alaiyosai showcase May 3 2026.",
+      "source": "https://www.cornellsun.com/article/2026/05/tqhgjguyt18j",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Amber Dance Troupe",
+      "aliases": [
+        "Amber",
+        "Amber Dance"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Chinese dance troupe; Rhythms of China spring 2026 with Illuminations at Bailey Hall.",
+      "source": "https://cornellsun.com/article/2026/03/rhythms-of-china-illuminations-and-amber-dance-troupe-s-spring-showcase",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Illuminations",
+      "aliases": [
+        "Illuminations Dance",
+        "Cornell Illuminations"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Chinese cultural dance troupe; Rhythms of China spring 2026.",
+      "source": "https://cornellsun.com/article/2026/03/rhythms-of-china-illuminations-and-amber-dance-troupe-s-spring-showcase",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "DanceSport at Cornell",
+      "aliases": [
+        "DanceSport",
+        "Dance Sport",
+        "Cornell Ballroom",
+        "Cornell Ballroom Dance Club",
+        "Ballroom Dance Club",
+        "Cornell Ballroom Team",
+        "Ballroom"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Ballroom group with free classes; performed at Spring 2025 ClubFest.",
+      "source": "https://cornell.campusgroups.com/DanceSport/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Ballet Club",
+      "aliases": [
+        "Ballet Club",
+        "CBC",
+        "Cornell Ballet"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Debut Swan Lake Feb 2025.",
+      "source": "https://cornellsun.com/2025/02/24/cornell-ballet-club-takes-the-stage-with-debut-swan-lake-performance",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Assorted Aces",
+      "aliases": [
+        "The Assorted Aces",
+        "Aces"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Founded 2016, beginner-focused dance troupe; 2026 showcase set for April 25 in Barton Hall.",
+      "source": "https://crowdfunding.cornell.edu/project/48019",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Shadows Dance Troupe",
+      "aliases": [
+        "Shadows",
+        "Shadows Dance"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Hosts the Fall Step Collective showcase.",
+      "source": "https://www.cornellsun.com/article/2024/11/cornell-dance-troupes-celebrate-senior-class-diversity-in-dance-at-fall-step-collective",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Rise Dance Group",
+      "aliases": [
+        "Rise",
+        "Rise Dance",
+        "RISE"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Performed at Fall Step 2024.",
+      "source": "https://www.cornellsun.com/article/2024/11/cornell-dance-troupes-celebrate-senior-class-diversity-in-dance-at-fall-step-collective",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "On Tap Dance Troupe",
+      "aliases": [
+        "On Tap",
+        "Cornell On Tap",
+        "Tap Dance Troupe"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Tap dance; performed at Fall Step 2024.",
+      "source": "https://www.cornellsun.com/article/2024/11/cornell-dance-troupes-celebrate-senior-class-diversity-in-dance-at-fall-step-collective",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Pandora Dance Troupe",
+      "aliases": [
+        "Pandora",
+        "Pandora Dance",
+        "Spring into Motion"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Contemporary, ballet, jazz, lyrical, hip hop; fall showcase and Spring into Motion benefit.",
+      "source": "https://www.cornellsun.com/article/2024/11/cornell-dance-troupes-celebrate-senior-class-diversity-in-dance-at-fall-step-collective",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Impact Dance Troupe",
+      "aliases": [
+        "Impact",
+        "Impact Dance",
+        "Cornell Impact"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Described as Cornell's oldest dance troupe. Listed on CampusGroups.",
+      "source": "https://cornell.campusgroups.com/impact/home/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Teszia Belly Dance Troupe",
+      "aliases": [
+        "Teszia",
+        "Teszia Belly Dance",
+        "Belly Dance",
+        "Cornell Belly Dance"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Belly dance; performed at Spring 2025 ClubFest.",
+      "source": "https://scl.cornell.edu/clubfest",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Caribbean Students' Association Dance Ensemble",
+      "aliases": [
+        "CSA Dance Ensemble",
+        "CCSADE",
+        "Caribbean Dance Ensemble",
+        "CSA Dance"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Caribbean dance ensemble; Spring 2025 ClubFest performer.",
+      "source": "https://cornell.campusgroups.com/ccsade/home/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Pole Posse",
+      "aliases": [
+        "Cornell Pole Posse",
+        "Pole Dance"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Pole dance club; Valentine's event Feb 2025.",
+      "source": "https://cornellsun.com/article/2025/02/pole-posse-valentines-event-coverage",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Dancers' Alliance at Cornell",
+      "aliases": [
+        "Cornell Dancers Alliance",
+        "Dancers Alliance",
+        "CDA",
+        "Dancer's Alliance"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Umbrella organization for campus dance groups; runs CDA Dance Fest.",
+      "source": "https://cornell.campusgroups.com/DancersAlli/club_signup",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Free Space Dance",
+      "aliases": [
+        "Free Space",
+        "Free Space Dance Club"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Open dance community of 300+ undergrad and grad students per its CampusGroups page.",
+      "source": "https://cornell.campusgroups.com/space",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Phenomenon Step Club",
+      "aliases": [
+        "Phenomenon",
+        "Phenom Step",
+        "Phenomenon Step"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "Step team listed on CampusGroups; no 2025-2026 activity found.",
+      "source": "https://cornell.campusgroups.com/PhenomStep/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "African Dance Repertoire",
+      "aliases": [
+        "ADR",
+        "African Dance"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "Listed on CampusGroups; no 2025-2026 activity found.",
+      "source": "https://cornell.campusgroups.com/club_signup?category_tags=&group_type=15471&view=all",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Absolute Zero Break Dance Club",
+      "aliases": [
+        "Absolute Zero",
+        "Absolute Zero Breakdance",
+        "Absolute Zero Break Dance"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "Breaking club listed on CampusGroups; no 2025-2026 activity found.",
+      "source": "https://cornell.campusgroups.com/AZero/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell SoLyra JPop Dance Club",
+      "aliases": [
+        "SoLyra",
+        "Solyra JPop",
+        "JPop Dance Club",
+        "J-Pop Dance"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "J-pop dance club listed on CampusGroups; no 2025-2026 activity found.",
+      "source": "https://cornell.campusgroups.com/club_signup?category_tags=&group_type=15471&view=all",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Line Dancing Club at Cornell",
+      "aliases": [
+        "Line Dancing Club",
+        "Line Dancing",
+        "Line Dance Club"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "Listed on CampusGroups; no 2025-2026 activity found.",
+      "source": "https://cornell.campusgroups.com/club_signup?category_tags=&group_type=15471&view=all",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Lion Dance at Cornell",
+      "aliases": [
+        "Cornell Lion Dance",
+        "Lion Dance",
+        "Lion Dance Team"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "Chinese lion dance group listed on CampusGroups; no 2025-2026 activity found.",
+      "source": "https://cornell.campusgroups.com/club_signup?category_tags=&group_type=15471&view=all",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Tango at Cornell",
+      "aliases": [
+        "Cornell Tango",
+        "Tango Club",
+        "Argentine Tango"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "Argentine tango club listed on CampusGroups; no 2025-2026 activity found.",
+      "source": "https://cornell.campusgroups.com/club_signup?category_tags=&group_type=15471&view=all",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Deixa Sambar",
+      "aliases": [
+        "Samba",
+        "Cornell Samba"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "Samba group listed on CampusGroups; no 2025-2026 activity found.",
+      "source": "https://cornell.campusgroups.com/club_signup?category_tags=&group_type=15471&view=all",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Yamatai",
+      "aliases": [
+        "Yamatai",
+        "Yamatai Taiko",
+        "Taiko at Cornell"
+      ],
+      "tier": "SCHOOLER",
+      "status": "unsure",
+      "note": "Taiko team (PULSE: Legacy, April 2026) that also includes dance pieces; kept unsure as mainly drumming.",
+      "source": "https://www.cornellsun.com/article/2026/04/power-passion-and-resonance-at-cornell-yamatai-s-pulse-legacy",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Air Bhangra",
+      "aliases": [
+        "Air Bhangra Cornell"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "unsure",
+      "note": "Named as a Fall Step 2024 performer; relation to Cornell Bhangra unclear.",
+      "source": "https://www.cornellsun.com/article/2024/11/cornell-dance-troupes-celebrate-senior-class-diversity-in-dance-at-fall-step-collective",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Black Student Majorette Ensemble",
+      "aliases": [
+        "Majorette Ensemble",
+        "BSE",
+        "Cornell Majorettes"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "unsure",
+      "note": "Founded 2023; no 2025-2026 coverage found.",
+      "source": "https://cornellsun.com/2023/03/20/new-black-student-majorette-ensemble-aims-to-break-historical-barriers-empower-women-of-color/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Graduate Swing Dance Society",
+      "aliases": [
+        "Swing Dance Society",
+        "Cornell Swing",
+        "Swing Dance Club"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "Weekly swing in the Big Red Barn per 2020 listing; current status unknown.",
+      "source": "https://gradschool.cornell.edu/event/swing-dance-5/2020-03-09",
+      "checked": "2026-11-30"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+## 2026-11-30 created
+Counts: 54 open, 3 closed, 2 unsure (59 total).
+Main sources: Downtown Ithaca Alliance shopping directory (downtownithaca.com/directory/shopping), Ithaca Voice and Cornell Sun 2026 Commons coverage (Sunny Days closure, Feel Goods opening), DIA news March 2026 (Adorn), Cornell Store locations page, PM Press blog (Autumn Leaves, Dec 2025).
+Judgment calls: DeWitt Mall and Cayuga/Aurora/Tioga side-street shops included as "immediately off the Commons". Smoke shops, dispensary and convenience stores included as shops. Salons, spas, optical, restaurants, Cinemapolis (120 E Green St, not on the Commons) excluded.
+Could not verify: most "open" entries rely on the live DIA directory, not a dated 2026 article. Ithaca Voice March 2026 vacancy study and 2022 retail articles hit rate limits. Overpass was unreachable. The "nine businesses opened or announced" in spring 2026 are mostly unnamed in sources found, so some new shops are likely missing. Closures from late 2025 to early 2026 other than Sunny Days were not named in sources.

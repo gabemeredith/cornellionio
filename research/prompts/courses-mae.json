@@ -1,0 +1,549 @@
+{
+  "id": "courses-mae",
+  "text": "Name a Cornell Mechanical Engineering (MAE) course listed in Fall 2026",
+  "refresh_every_days": 120,
+  "checked": "2026-11-30",
+  "where_to_look": [
+    "https://classes.cornell.edu/api/2.0/search/classes.json?roster=FA26&subject=MAE (official class roster API; regenerate with node scripts/build-courses.mjs)"
+  ],
+  "notes": "Generated from the official Fall 2026 class roster (MAE), undergraduate and 5000-level only. Skipped independent study, research, thesis, TA, internship and colloquium listings. Players can type the number with or without the subject (\"3110\", \"CS 3110\") or the course title. Famous intro courses tiered by hand; the rest by level.",
+  "answers": [
+    {
+      "canonical": "MAE 1170",
+      "aliases": [
+        "MAE1170",
+        "ENGRI 1170",
+        "ENGRI1170",
+        "1170",
+        "Introduction to Mechanical Engineering"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Introduction to Mechanical Engineering",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/MAE/1170",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "MAE 2020",
+      "aliases": [
+        "MAE2020",
+        "ENGRD 2020",
+        "ENGRD2020",
+        "2020",
+        "Statics and Mechanics of Solids"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Statics and Mechanics of Solids",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/MAE/2020",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "MAE 2030",
+      "aliases": [
+        "MAE2030",
+        "2030",
+        "Dynamics"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Dynamics",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/MAE/2030",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "MAE 2210",
+      "aliases": [
+        "MAE2210",
+        "ENGRD 2210",
+        "ENGRD2210",
+        "2210",
+        "Thermodynamics"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Thermodynamics",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/MAE/2210",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "MAE 3050",
+      "aliases": [
+        "MAE3050",
+        "3050",
+        "Introduction to Aeronautics"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Introduction to Aeronautics",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/MAE/3050",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "MAE 3120",
+      "aliases": [
+        "MAE3120",
+        "MSE 4020",
+        "MSE4020",
+        "MSE 5820",
+        "MSE5820",
+        "3120",
+        "Mechanical Properties of Materials, Processing, and Design"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Mechanical Properties of Materials, Processing, and Design",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/MAE/3120",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "MAE 3230",
+      "aliases": [
+        "MAE3230",
+        "3230",
+        "Introductory Fluid Mechanics"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Introductory Fluid Mechanics",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/MAE/3230",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "MAE 3260",
+      "aliases": [
+        "MAE3260",
+        "3260",
+        "System Dynamics"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "System Dynamics",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/MAE/3260",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "MAE 3270",
+      "aliases": [
+        "MAE3270",
+        "3270",
+        "Mechanics of Engineering Materials"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Mechanics of Engineering Materials",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/MAE/3270",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "MAE 4060",
+      "aliases": [
+        "MAE4060",
+        "MAE 5065",
+        "MAE5065",
+        "4060",
+        "5065",
+        "Introduction to Spaceflight Mechanics"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Introduction to Spaceflight Mechanics (also MAE 5065)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/MAE/4060",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "MAE 4080",
+      "aliases": [
+        "MAE4080",
+        "MAE 5080",
+        "MAE5080",
+        "4080",
+        "5080",
+        "Scientific Machine Learning for Physical Modeling and Discovery"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Scientific Machine Learning for Physical Modeling and Discovery (also MAE 5080)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/MAE/4080",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "MAE 4110",
+      "aliases": [
+        "MAE4110",
+        "MAE 5110",
+        "MAE5110",
+        "4110",
+        "5110",
+        "Legged Robots: Learning, Dynamics, and Control",
+        "Legged Robots"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Legged Robots: Learning, Dynamics, and Control (also MAE 5110)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/MAE/4110",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "MAE 4240",
+      "aliases": [
+        "MAE4240",
+        "MAE 5240",
+        "MAE5240",
+        "MSE 4510",
+        "MSE4510",
+        "MSE 5510",
+        "MSE5510",
+        "4240",
+        "5240",
+        "Materials Processing and Manufacturing"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Materials Processing and Manufacturing (also MAE 5240)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/MAE/4240",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "MAE 4272",
+      "aliases": [
+        "MAE4272",
+        "4272",
+        "Fluids and Heat Transfer Laboratory"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Fluids and Heat Transfer Laboratory",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/MAE/4272",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "MAE 4291",
+      "aliases": [
+        "MAE4291",
+        "4291",
+        "Supervised Senior Design Experience"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Supervised Senior Design Experience",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/MAE/4291",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "MAE 4300",
+      "aliases": [
+        "MAE4300",
+        "4300",
+        "Engineers and Society"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Engineers and Society",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/MAE/4300",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "MAE 4341",
+      "aliases": [
+        "MAE4341",
+        "MAE 5340",
+        "MAE5340",
+        "4341",
+        "5340",
+        "Innovative Product Design via Digital Manufacturing"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Innovative Product Design via Digital Manufacturing (also MAE 5340)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/MAE/4341",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "MAE 4351",
+      "aliases": [
+        "MAE4351",
+        "CHEME 5730",
+        "CHEME5730",
+        "MSE 5070",
+        "MSE5070",
+        "4351",
+        "Interdisciplinary Design Concepts"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Interdisciplinary Design Concepts",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/MAE/4351",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "MAE 4480",
+      "aliases": [
+        "MAE4480",
+        "BME 4490",
+        "BME4490",
+        "4480",
+        "Biomechanics Laboratory"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Biomechanics Laboratory",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/MAE/4480",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "MAE 4650",
+      "aliases": [
+        "MAE4650",
+        "MAE 5650",
+        "MAE5650",
+        "BME 4410",
+        "BME4410",
+        "BME 5410",
+        "BME5410",
+        "4650",
+        "5650",
+        "Biofluid Mechanics"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Biofluid Mechanics (also MAE 5650)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/MAE/4650",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "MAE 4660",
+      "aliases": [
+        "MAE4660",
+        "BME 4010",
+        "BME4010",
+        "4660",
+        "Biomedical Engineering Analysis of Metabolic and Structural Systems"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Biomedical Engineering Analysis of Metabolic and Structural Systems",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/MAE/4660",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "MAE 4700",
+      "aliases": [
+        "MAE4700",
+        "MAE 5700",
+        "MAE5700",
+        "4700",
+        "5700",
+        "Finite Element Analysis for Mechanical and Aerospace Design"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Finite Element Analysis for Mechanical and Aerospace Design (also MAE 5700)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/MAE/4700",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "MAE 4730",
+      "aliases": [
+        "MAE4730",
+        "MAE 5730",
+        "MAE5730",
+        "4730",
+        "5730",
+        "Intermediate Dynamics"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Intermediate Dynamics (also MAE 5730)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/MAE/4730",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "MAE 4760",
+      "aliases": [
+        "MAE4760",
+        "CS 4750",
+        "CS4750",
+        "CS 5750",
+        "CS5750",
+        "ECE 4770",
+        "ECE4770",
+        "4760",
+        "Foundations of Robotics"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Foundations of Robotics",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/MAE/4760",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "MAE 4780",
+      "aliases": [
+        "MAE4780",
+        "MAE 5780",
+        "MAE5780",
+        "4780",
+        "5780",
+        "Feedback Control Systems"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Feedback Control Systems (also MAE 5780)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/MAE/4780",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "MAE 4810",
+      "aliases": [
+        "MAE4810",
+        "MAE 5810",
+        "MAE5810",
+        "CEE 4810",
+        "CEE4810",
+        "CEE 5810",
+        "CEE5810",
+        "ECE 4240",
+        "ECE4240",
+        "ECE 5240",
+        "ECE5240",
+        "4810",
+        "5810",
+        "Robot Perception"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Robot Perception (also MAE 5810)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/MAE/4810",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "MAE 4870",
+      "aliases": [
+        "MAE4870",
+        "MAE 4871",
+        "MAE4871",
+        "MAE 5870",
+        "MAE5870",
+        "4870",
+        "4871",
+        "5870",
+        "Fundamentals of Electric-Drive Vehicle Engineering"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Fundamentals of Electric-Drive Vehicle Engineering (also MAE 4871, MAE 5870)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/MAE/4870",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "MAE 5010",
+      "aliases": [
+        "MAE5010",
+        "5010",
+        "Future Energy Systems"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Future Energy Systems",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/MAE/5010",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "MAE 5250",
+      "aliases": [
+        "MAE5250",
+        "5250",
+        "Computer-Aided Manufacture"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Computer-Aided Manufacture",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/MAE/5250",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "MAE 5270",
+      "aliases": [
+        "MAE5270",
+        "5270",
+        "Design Failure Modes and Effects Analysis (DFMEA)"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Design Failure Modes and Effects Analysis (DFMEA)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/MAE/5270",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "MAE 5459",
+      "aliases": [
+        "MAE5459",
+        "BEE 5459",
+        "BEE5459",
+        "CHEME 5870",
+        "CHEME5870",
+        "ECE 5870",
+        "ECE5870",
+        "5459",
+        "Energy Seminar I"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Energy Seminar I",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/MAE/5459",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "MAE 5520",
+      "aliases": [
+        "MAE5520",
+        "5520",
+        "Advanced Heat Transfer"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Advanced Heat Transfer",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/MAE/5520",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "MAE 5910",
+      "aliases": [
+        "MAE5910",
+        "CEE 5240",
+        "CEE5240",
+        "ECE 5120",
+        "ECE5120",
+        "ORIE 5140",
+        "ORIE5140",
+        "SYSEN 5100",
+        "SYSEN5100",
+        "5910",
+        "Model Based Systems Engineering"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Model Based Systems Engineering",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/MAE/5910",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "MAE 5930",
+      "aliases": [
+        "MAE5930",
+        "SYSEN 5300",
+        "SYSEN5300",
+        "SYSEN 6300",
+        "SYSEN6300",
+        "5930",
+        "Systems Engineering and Six Sigma for the Design and Operation of Reliable Systems"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Systems Engineering and Six Sigma for the Design and Operation of Reliable Systems",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/MAE/5930",
+      "checked": "2026-11-30"
+    }
+  ]
+}

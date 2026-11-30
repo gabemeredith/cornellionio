@@ -1,0 +1,332 @@
+{
+  "id": "publications",
+  "text": "Name a Cornell student publication, radio station, or media group",
+  "refresh_every_days": 180,
+  "checked": "2026-11-30",
+  "where_to_look": [
+    "https://cornell.campusgroups.com/ (filter Publication/Media)",
+    "https://cals.cornell.edu/communication/undergraduate/undergraduate-opportunities",
+    "Each publication's own site (look for 2026 issues)",
+    "https://cornellmediaguild.org/"
+  ],
+  "notes": "Student-run outlets only. Cornell Chronicle (university-run) and Ezra magazine (alumni/university) excluded as not student-run. Entries without 2025/2026 evidence are unsure. Candidates not found at all (Rainy Day aside) such as Cornell Business Review, Cornell Political Review, Red Letter Daze, Turnstile, Cornell American were not added. Second pass: WRFI itself (community, not student-run) not added.",
+  "answers": [
+    {
+      "canonical": "The Cornell Daily Sun",
+      "aliases": [
+        "Cornell Sun",
+        "Daily Sun",
+        "The Sun",
+        "Sun",
+        "CDS",
+        "The Cornell Sun"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Independent student daily since 1880; publishing in Oct 2026.",
+      "source": "https://www.cornellsun.com/article/2026/10/twenty-student-organizations-to-host-justice-for-survivors-protest-at-cornell",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "WVBR",
+      "aliases": [
+        "WVBR-FM",
+        "93.5 WVBR",
+        "WVBR 93.5",
+        "Cornell Media Guild",
+        "Cornell Radio Guild",
+        "VBR"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Student-run commercial station (93.5 FM), run by the Cornell Media Guild.",
+      "source": "https://cornellmediaguild.org/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "The Cornell Lunatic",
+      "aliases": [
+        "Cornell Lunatic",
+        "Lunatic",
+        "The Lunatic"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Humor magazine founded 1978. Site shows 2026 copyright and a Sept 2026 'Best Of' issue.",
+      "source": "https://www.cornelllunatic.com/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Slope Media",
+      "aliases": [
+        "Slope Media Group",
+        "Slope Magazine",
+        "Slope"
+      ],
+      "tier": "SCHOOLER",
+      "status": "unsure",
+      "note": "Listed by Cornell CALS as a student media org, but no 2025 or 2026 issue found (latest seen 2019 print issues).",
+      "source": "https://www.slopemedia.org/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "The Cornell Review",
+      "aliases": [
+        "Cornell Review",
+        "The Review"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Conservative student paper, founded 1984; posts dated to Nov 18, 2026.",
+      "source": "https://www.thecornellreview.org/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Collegetown Magazine",
+      "aliases": [
+        "Collegetown Mag"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Long-form student magazine, first print run Dec 2025.",
+      "source": "https://www.news.cornell.edu/stories/2025/12/undergrads-launch-magazine-featuring-depth-stories",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Kitsch",
+      "aliases": [
+        "Kitsch Magazine",
+        "Kitsch Mag"
+      ],
+      "tier": "GRIZZLY",
+      "status": "unsure",
+      "note": "Student magazine founded 2003; could not confirm any 2025 or 2026 issue.",
+      "source": "https://en.wikipedia-on-ipfs.org/wiki/Kitsch_(magazine)",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Rainy Day",
+      "aliases": [
+        "Rainy Day Magazine",
+        "Rainy Day Literary Magazine"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Cornell's longest-running literary magazine (since 1969); live campusgroups page, 2026 footer.",
+      "source": "https://cornell.campusgroups.com/rainyday/news/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "State of the Pod",
+      "aliases": [
+        "SOTP",
+        "State of the Pod Podcast"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Student podcast production team; live Cornell campusgroups page.",
+      "source": "https://cornell.campusgroups.com/sotp/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Big Red Sports Network",
+      "aliases": [
+        "BRSN",
+        "Cornell BRSN"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Student sports media org (ESPN+ broadcasts, podcasts); site posts dated Dec 2025, applications open.",
+      "source": "https://www.cornellbrsn.com/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Radio",
+      "aliases": [
+        "CornellRadio",
+        "Cornell Radio Station",
+        "CornellRadio.net"
+      ],
+      "tier": "GRIZZLY",
+      "status": "unsure",
+      "note": "Student-run online radio, Media Guild subsidiary; site shows only a 2024 footer.",
+      "source": "https://www.cornellradio.net/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "The Research Paper",
+      "aliases": [
+        "TRP",
+        "Cornell Undergraduate Research Magazine",
+        "CURM"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Undergraduate research magazine; live campusgroups page.",
+      "source": "https://cornell.campusgroups.com/TRP/home/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Undergraduate Research Journal",
+      "aliases": [
+        "CURJ"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Peer-reviewed undergrad journal since 2022; homepage lists Vol 4 No 1 published May 13, 2025 (seen via search listing; host did not resolve for the fetch tool).",
+      "source": "https://journals.library.cornell.edu/index.php/CURJ/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell International Affairs Review",
+      "aliases": [
+        "CIAR",
+        "Cornell IAR"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Vol 19 Issue II published Spring 2026.",
+      "source": "https://cornelliar.org/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Undergraduate Economics Review",
+      "aliases": [
+        "CUER"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Called for Spring 2026 submissions (Feb 2026).",
+      "source": "https://blog.smu.edu/ecocareers/2026/02/23/call-for-submissions-cornell-undergraduate-economics-review-cuer/research-academia/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Law Review",
+      "aliases": [
+        "CLR"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Student-edited law journal; law school, not undergrad.",
+      "source": "https://scholarship.law.cornell.edu/clr/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "The Cornellian",
+      "aliases": [
+        "Cornellian Yearbook",
+        "Cornell Yearbook"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "Student yearbook; no 2026 evidence found.",
+      "source": "https://www.cornellsun.com/article/2020/02/student-publications-seek-to-inform-engage-and-entertain",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "The Cornell Diplomat",
+      "aliases": [
+        "Cornell Diplomat"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "International affairs magazine, first issue 2018; nothing newer found.",
+      "source": "https://www.cornellsun.com/article/2020/02/student-publications-seek-to-inform-engage-and-entertain",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Book Review",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "Biannual student book reviews (2020 Sun); no recent evidence.",
+      "source": "https://www.cornellsun.com/article/2020/02/student-publications-seek-to-inform-engage-and-entertain",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "The Triple Helix",
+      "aliases": [
+        "Triple Helix",
+        "Cornell Triple Helix"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "Undergraduate science and law journal; no recent evidence.",
+      "source": "https://ras.research.cornell.edu/undergrad/Student_Orgs.html",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "The Thread",
+      "aliases": [
+        "Thread Magazine",
+        "Thread",
+        "Thread Cornell"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Student fashion, arts and culture magazine; spring 2026 issue launched May 2, 2026 with a gala (Sun, May 18, 2026).",
+      "source": "https://www.cornellsun.com/article/2026/05/f39ixws4enck",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Crème de Cornell",
+      "aliases": [
+        "Creme de Cornell"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "Food magazine from 2010 (2020 Sun); no recent evidence.",
+      "source": "https://www.cornellsun.com/article/2020/02/student-publications-seek-to-inform-engage-and-entertain",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "The Cornell Progressive",
+      "aliases": [
+        "Cornell Progressive"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "closed",
+      "note": "Liberal counterpart to the Review; inactive since about 2016 per Wikipedia.",
+      "source": "https://en.wikipedia.com/wiki/The_Cornell_Progressive",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Elaïnos",
+      "aliases": [
+        "Elainos",
+        "Elaïnos Journal",
+        "Cornell Undergraduate Classics Journal"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Student-run classical studies journal founded Spring 2025; Volume 1 released May 9, 2025.",
+      "source": "https://classics.cornell.edu/news/cornell-undergraduate-classics-journal-releases-its-first-volume",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "EPOCH",
+      "aliases": [
+        "Epoch Magazine",
+        "Epoch Literary Magazine"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Literary magazine edited by students and faculty of Cornell's MFA Creative Writing program (graduate); site lists 2026-27 editors.",
+      "source": "https://www.epochliterary.com/about",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "WRFIxSun Podcast",
+      "aliases": [
+        "WRFI x Sun",
+        "WRFIxSun",
+        "Sun WRFI Podcast"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "Weekly podcast by The Cornell Daily Sun with Ithaca station WRFI, launched Feb 2025; no 2026 episode seen.",
+      "source": "https://www.cornellsun.com/article/2025/02/wrfixsun-podcast-from-capitol-hill-to-city-hall-heres-what-you-need-to-know-this-week",
+      "checked": "2026-11-30"
+    }
+  ]
+}

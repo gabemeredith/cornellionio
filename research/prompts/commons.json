@@ -1,0 +1,706 @@
+{
+  "id": "commons",
+  "text": "Name a shop on or near the Ithaca Commons (not a restaurant)",
+  "refresh_every_days": 60,
+  "checked": "2026-11-30",
+  "where_to_look": [
+    "https://www.downtownithaca.com/directory/shopping/",
+    "Ithaca Voice and Cornell Sun Commons closing/opening stories",
+    "https://www.downtownithaca.com/ (news archive by month)",
+    "Each shop's own site or Instagram"
+  ],
+  "notes": "Retail on or immediately off the Commons (E/W/N/S State, Aurora, Cayuga, Tioga blocks and the DeWitt Mall). Open status rests mainly on the live Downtown Ithaca Alliance directory; individual 2026 confirmation was not possible for most. Excluded: restaurants, cafes, bars, salons, spas, optical, Cinemapolis (120 E Green St, off the Commons). Overpass was unreachable.",
+  "answers": [
+    {
+      "canonical": "The Cornell Store on the Commons",
+      "aliases": [
+        "Cornell Store",
+        "Cornell Store Commons",
+        "Cornell Store downtown",
+        "Cornell Store Ithaca Commons"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "102 The Commons; branch of the campus store, opened 2016.",
+      "source": "https://www.cornellstore.com/store-locations-hours",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Autumn Leaves Used Books",
+      "aliases": [
+        "Autumn Leaves",
+        "Autumn Leaves Bookstore",
+        "Autumn Leaves Books"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "115 The Commons; owned by PM Press since 2023.",
+      "source": "https://blog.pmpress.org/2025/12/05/ithacas-hidden-gem-autumn-leaves-books/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Angry Mom Records",
+      "aliases": [
+        "Angry Mom",
+        "Angry Moms"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Record shop at 115 The Commons, upstairs in the Autumn Leaves building.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Buffalo Street Books",
+      "aliases": [
+        "Buffalo Street",
+        "Buffalo St Books"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Co-op bookstore in the DeWitt Mall, 215 N Cayuga St, one block off the Commons.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "The Outdoor Store",
+      "aliases": [
+        "Outdoor Store",
+        "Ithaca's Outdoor Store",
+        "Ithaca Outdoor Store"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "206 The Commons; sporting and outdoor gear.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Home Green Home",
+      "aliases": [
+        "HGH"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "126 The Commons; eco home goods and gifts.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Benjamin Peters",
+      "aliases": [
+        "Ben Peters"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "120 The Commons; men's clothing and footwear.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Mockingbird Paperie",
+      "aliases": [
+        "Mockingbird",
+        "Mockingbird Paper",
+        "Ithacards"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "144 The Commons; paper goods and invitations.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Petrune",
+      "aliases": [
+        "Petrune Ithaca"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "128 The Commons; clothing and gifts.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cellar d'Or",
+      "aliases": [
+        "Cellar dOr",
+        "Cellar d'Or Wine Boutique",
+        "Cellar d'Or Wine and Cider Shop"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "136 The Commons; wine and cider shop.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Homegrown Skate Shop",
+      "aliases": [
+        "Homegrown Skate",
+        "Homegrown"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "104 The Commons; skateboards.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Loose Threads",
+      "aliases": [
+        "3-D Light Loose Threads",
+        "3D Light"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Listed as 3-D Light-Loose Threads, 118 The Commons; clothing and gifts.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Schooley's Jewelers",
+      "aliases": [
+        "Schooleys",
+        "Schooley's",
+        "Schooleys Jewelers"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "152 The Commons.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Mansour Jewelers",
+      "aliases": [
+        "Mansour",
+        "Mansours"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "140 The Commons.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Multi-Faceted Minerals",
+      "aliases": [
+        "Multifaceted Minerals",
+        "Minerals shop"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "218 The Commons; crystals and minerals.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "The Brain Shoppe",
+      "aliases": [
+        "Brain Shoppe",
+        "The Brain Shop",
+        "Brain Shop"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "210 The Commons; books and gifts.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "American Crafts by Robbie Dein",
+      "aliases": [
+        "American Crafts",
+        "Robbie Dein"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "158 The Commons; handmade crafts and jewelry.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "The Artisan Cove",
+      "aliases": [
+        "Artisan Cove"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "110 E State St; handmade gifts by local makers.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Seed Bomb",
+      "aliases": [
+        "Seedbomb"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "111 E State St; clothing and gifts.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Riverwood",
+      "aliases": [
+        "Riverwood Ithaca"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "116 E State St; clothing, gifts and outdoor goods.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Hamilton & Adams",
+      "aliases": [
+        "Hamilton and Adams",
+        "Hamilton Adams"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "150 E State St; clothing.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Adorn",
+      "aliases": [
+        "Adorn Boutique",
+        "Adorn Ithaca"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "148 E State St; women's boutique opened March 12, 2026.",
+      "source": "https://www.downtownithaca.com/2026/03/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Feel Goods",
+      "aliases": [
+        "Feel Goods Ithaca"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "171 E State St; makerspace and clothing store that opened on the Commons in 2026 after moving from Taughannock Blvd.",
+      "source": "https://ithacavoice.org/2026/04/is-the-ithaca-commons-at-a-crossroads/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Oracle Chocolates",
+      "aliases": [
+        "Oracle Chocolate",
+        "Oracle"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "134 E State St; chocolate shop.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Serendipity Boutique",
+      "aliases": [
+        "Serendipity"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "205 N Aurora St; clothing and jewelry.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Handwork",
+      "aliases": [
+        "Handwork Ithaca",
+        "Handwork Gallery"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "102 W State St; local crafts, gifts and jewelry.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Breathe",
+      "aliases": [
+        "Breathe Ithaca"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "171 Center Ithaca building on E State St; clothing, gifts and jewelry.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "15 Steps",
+      "aliases": [
+        "Fifteen Steps"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "note": "171 Center Ithaca building; accessories, gifts and jewelry.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Alphabet Soup",
+      "aliases": [
+        "Alphabet Soup Ithaca"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "171 Center Ithaca building; children's books and gifts.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Commons Market",
+      "aliases": [
+        "Commons Mart"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "122 N Aurora St; convenience store.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "William Jane Dispensary",
+      "aliases": [
+        "William Jane",
+        "William Jane Cannabis"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "119 E State St; licensed cannabis dispensary.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Zaza Smoke Shop",
+      "aliases": [
+        "Zaza",
+        "Zaza Smoke"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "101 E State St; smoke shop.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Exscape Smoke Shop",
+      "aliases": [
+        "Exscape",
+        "Escape Smoke Shop"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "156 The Commons; smoke shop.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cayuga Smoke Shop",
+      "aliases": [
+        "Cayuga Smoke"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "207 N Aurora St; smoke shop.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Ithaca Mini Mart",
+      "aliases": [
+        "Mini Mart"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "124 S Cayuga St; convenience store.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Sam's Wine & Spirits",
+      "aliases": [
+        "Sams Wine",
+        "Sam's Wine and Spirits",
+        "Sams Liquor"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "126 S Cayuga St; liquor store.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cat's Pajamas",
+      "aliases": [
+        "Cats Pajamas"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "DeWitt Mall, 215 N Cayuga St; clothing and gifts.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Ithacamade",
+      "aliases": [
+        "Ithaca Made"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "DeWitt Mall; local makers' gifts.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Fibers",
+      "aliases": [
+        "Fibers Ithaca"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "DeWitt Mall; clothing, gifts and jewelry.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Pastimes",
+      "aliases": [
+        "Pastimes Ithaca"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "DeWitt Mall; books and accessories.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cayuga Coins",
+      "aliases": [
+        "Cayuga Coin"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "DeWitt Mall, Suite 72.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Ithaca Guitar Works",
+      "aliases": [
+        "Guitar Works"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "DeWitt Mall, Suite 68; guitar shop.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Tiny Wines",
+      "aliases": [
+        "Tiny Wine"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "DeWitt Mall; wine shop.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "GreenStar DeWitt Mall",
+      "aliases": [
+        "GreenStar DeWitt",
+        "GreenStar Downtown"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Small GreenStar co-op location in the DeWitt Mall; GreenStar's main market is on W Seneca/Buffalo St, not the Commons.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Old Steel Bicycle Repair and Recyclery",
+      "aliases": [
+        "Old Steel",
+        "Old Steel Bicycle",
+        "Old Steel Bikes"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "101 S Cayuga St; bike shop.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Comics for Collectors",
+      "aliases": [
+        "Comics Collectors"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "124 W State St; comic book shop.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Odyssey Bookstore",
+      "aliases": [
+        "Odyssey Books",
+        "Odyssey"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "115 W Green St.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Book Sale Gallery",
+      "aliases": [
+        "Friends of the Library Book Sale",
+        "Adult Outlet"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "103 W MLK Jr St; used book outlet.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Art and Found",
+      "aliases": [
+        "Art & Found"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "215 N Cayuga St; reuse/art supplies.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Bool's Flower Shop",
+      "aliases": [
+        "Bools Flower Shop",
+        "Bools Flowers",
+        "Bool's Flowers"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "209 N Aurora St; florist.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Contemporary Trends",
+      "aliases": [
+        "Contemporary Trends Ithaca"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "121-123 N Aurora St; gifts.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Envious Vegan Hand Bags",
+      "aliases": [
+        "Envious Vegan"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "123 S Cayuga St.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Lena Gadgets",
+      "aliases": [
+        "Lena"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "101 S Cayuga St; accessories.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Visit Ithaca Downtown Visitor Center",
+      "aliases": [
+        "Downtown Visitor Center",
+        "Visitor Center"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "110 N Tioga St; gift shop and visitor center.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Sunny Days of Ithaca",
+      "aliases": [
+        "Sunny Days",
+        "Sunny Days Ithaca"
+      ],
+      "tier": "GRIZZLY",
+      "status": "closed",
+      "note": "Closed Sept 2026 after 12 years at 171 E State St; now online only.",
+      "source": "https://cornellsun.com/article/2026/07/sunny-days-of-ithaca-set-to-close-after-12-years-of-business-on-the-commons",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Trader K's",
+      "aliases": [
+        "Trader Ks",
+        "Trader K"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "closed",
+      "note": "Secondhand clothing at 119 E State St; closed spring 2022 after 26 years.",
+      "source": "https://www.downtownithaca.com/?p=33569",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "F. Oliver's Oils and Vinegars",
+      "aliases": [
+        "F Olivers",
+        "F. Oliver's",
+        "Olivers Oils",
+        "F Oliver's"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "closed",
+      "note": "Closed July 2022 (staffing); gourmet oils and vinegars shop.",
+      "source": "https://ithacavoice.org/2022/07/f-olivers-closes-ithaca-location-due-to-staffing-troubles-community-asked-for-ideas-to-fill-vacancy/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Mushroom Spirits Distillery",
+      "aliases": [
+        "Mushroom Spirits"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "Listed at 130 E Seneca St by DIA; distillery tasting room, borderline retail.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Ithaca Deli",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "Convenience store/deli at 130 E Seneca St; borderline restaurant.",
+      "source": "https://www.downtownithaca.com/directory/shopping/",
+      "checked": "2026-11-30"
+    }
+  ]
+}

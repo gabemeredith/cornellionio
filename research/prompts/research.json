@@ -1,0 +1,979 @@
+{
+  "id": "research",
+  "text": "Name a Cornell research lab, center, or facility",
+  "refresh_every_days": 365,
+  "checked": "2026-11-30",
+  "where_to_look": [
+    "https://research-and-innovation.cornell.edu/find-a-center-institute-lab-or-program",
+    "https://engineering.cornell.edu/research-and-faculty/centers-and-facilities",
+    "Each center's own site",
+    "https://news.cornell.edu/"
+  ],
+  "notes": "Built from the Cornell Office of Research and Innovation directory (about 250 units) plus the colleges' own lists. Kept well-known or plausibly guessable units, tiered by profile. Weill Cornell Medicine (NYC) units kept to a few headline institutes. Cornell Tech and generic departments excluded. Cornell Cooperative Extension excluded (county extension offices, not a lab or center). Most sources are live official pages; few units post dated 2026 news, so statuses rest on current directory listings.",
+  "answers": [
+    {
+      "canonical": "Cornell Lab of Ornithology",
+      "aliases": [
+        "Lab of Ornithology",
+        "Lab of O",
+        "Cornell Lab of O",
+        "CLO",
+        "Cornell Ornithology",
+        "Cornell Ornithology Lab",
+        "Lab of Orn"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://www.birds.cornell.edu/home/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell High Energy Synchrotron Source",
+      "aliases": [
+        "CHESS",
+        "Cornell Synchrotron",
+        "Synchrotron"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://www.chess.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell NanoScale Science and Technology Facility",
+      "aliases": [
+        "CNF",
+        "Cornell NanoScale Facility",
+        "Cornell Nanoscale Facility",
+        "NanoScale Facility",
+        "Nanofab"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://www.cnf.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell AgriTech",
+      "aliases": [
+        "AgriTech",
+        "Geneva Experiment Station",
+        "NYSAES",
+        "Cornell Geneva",
+        "Geneva Station",
+        "New York State Agricultural Experiment Station"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Geneva, NY campus.",
+      "source": "https://cals.cornell.edu/cornell-agritech/about-agritech/news-events",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Shoals Marine Laboratory",
+      "aliases": [
+        "Shoals",
+        "SML",
+        "Shoals Marine Lab",
+        "Appledore Island"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Run with UNH on Appledore Island, Maine.",
+      "source": "https://www.shoalsmarinelaboratory.org/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Atkinson Center for Sustainability",
+      "aliases": [
+        "Atkinson Center",
+        "Cornell Atkinson",
+        "Atkinson",
+        "Atkinson Center for a Sustainable Future"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://www.atkinson.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Center for Materials Research",
+      "aliases": [
+        "CCMR",
+        "Center for Materials Research",
+        "Materials Research Center"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://www.ccmr.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Kavli Institute at Cornell for Nanoscale Science",
+      "aliases": [
+        "Kavli Institute",
+        "KIC",
+        "Kavli",
+        "Kavli Cornell"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://www.kicnano.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Center for Astrophysics and Planetary Science",
+      "aliases": [
+        "CCAPS",
+        "Center for Astrophysics and Planetary Science",
+        "Cornell Astrophysics",
+        "Cornell Astronomy",
+        "Department of Astronomy"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://research.astro.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Fuertes Observatory",
+      "aliases": [
+        "Fuertes",
+        "Fuertes Telescope",
+        "Cornell Observatory",
+        "Cornell Astronomical Society Observatory",
+        "Cornell Observatory North Campus"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Friday open houses run by the Cornell Astronomical Society.",
+      "source": "https://events.cornell.edu/event/fuertes-observatory-open-house-4745",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Center for Advanced Computing",
+      "aliases": [
+        "CAC",
+        "Center for Advanced Computing",
+        "Cornell Advanced Computing"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://www.cac.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Laboratory of Atomic and Solid State Physics",
+      "aliases": [
+        "LASSP",
+        "Lab of Atomic and Solid State Physics",
+        "Atomic and Solid State Physics"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://www.lassp.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Laboratory for Accelerator-based Sciences and Education",
+      "aliases": [
+        "CLASSE",
+        "Lab for Accelerator-based Sciences"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://www.classe.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Electron Storage Ring",
+      "aliases": [
+        "CESR",
+        "Electron Storage Ring",
+        "Storage Ring"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://www.lepp.cornell.edu/Research/CESR/WebHome.html",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Laboratory of Plasma Studies",
+      "aliases": [
+        "LPS",
+        "Plasma Studies",
+        "Plasma Lab",
+        "Lab of Plasma Studies"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://www.lps.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Center for Bright Beams",
+      "aliases": [
+        "CBB",
+        "Bright Beams"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://cbb.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "PARADIM",
+      "aliases": [
+        "Platform for the Accelerated Realization Analysis and Discovery of Interface Materials",
+        "Paradim Cornell"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "source": "https://paradim.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Artificial Intelligence Materials Institute",
+      "aliases": [
+        "AI-MI",
+        "AIMI",
+        "AI Materials Institute"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "source": "https://aimi.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Center for Alkaline-based Energy Solutions",
+      "aliases": [
+        "CABES",
+        "Alkaline Energy Center"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "source": "https://cabes.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Energy Systems Institute",
+      "aliases": [
+        "CESI",
+        "Energy Systems Institute"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://energy.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Weill Institute for Cell and Molecular Biology",
+      "aliases": [
+        "WICMB",
+        "Weill Institute",
+        "Weill Cell and Molecular Biology",
+        "Weill Hall Institute"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Ithaca, in Weill Hall. Not Weill Cornell Medicine.",
+      "source": "https://wicmb.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Institute of Biotechnology",
+      "aliases": [
+        "Biotech Institute",
+        "Institute of Biotechnology",
+        "Cornell Biotech",
+        "Biotechnology Institute"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://www.biotech.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Biotechnology Resource Center",
+      "aliases": [
+        "BRC",
+        "Cornell BRC"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://www.biotech.cornell.edu/facilities-brc",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Boyce Thompson Institute",
+      "aliases": [
+        "BTI",
+        "Boyce Thompson"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Plant science institute next to campus.",
+      "source": "https://bti.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Center for Immunology",
+      "aliases": [
+        "Center for Immunology",
+        "Cornell Immunology"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://centerforimmunology.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Center for Antimicrobial Resistance Research and Education",
+      "aliases": [
+        "AMR Center",
+        "Cornell AMR Center",
+        "Center for Antimicrobial Resistance"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://amrcenter.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Center for Innovative Proteomics",
+      "aliases": [
+        "Proteomics Center",
+        "Cornell Proteomics"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://proteomics.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Reproductive Sciences Center",
+      "aliases": [
+        "CoRe",
+        "Reproductive Sciences Center",
+        "Cornell Reproduction Center"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://reproduction.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Center for Vertebrate Genomics",
+      "aliases": [
+        "CVG",
+        "Vertebrate Genomics"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://cvg.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Stem Cell Program",
+      "aliases": [
+        "Stem Cell Program",
+        "Cornell Stem Cell"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://www.stemcell.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell ME/CFS Collaborative Research Center",
+      "aliases": [
+        "Center for Enervating NeuroImmune Disease",
+        "ME/CFS Center",
+        "CENID",
+        "Cornell ME CFS Center"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://neuroimmune.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell K. Lisa Yang Center for Conservation Bioacoustics",
+      "aliases": [
+        "Yang Center",
+        "K. Lisa Yang Center",
+        "Center for Conservation Bioacoustics",
+        "Conservation Bioacoustics",
+        "Yang Center for Conservation Bioacoustics",
+        "Cornell Bioacoustics",
+        "Bioacoustics Research Program"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Formerly the Bioacoustics Research Program, part of the Lab of Ornithology.",
+      "source": "https://www.birds.cornell.edu/ccb/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell K. Lisa Yang Center for Wildlife Health",
+      "aliases": [
+        "Yang Center for Wildlife Health",
+        "Cornell Wildlife Health Center",
+        "Wildlife Health Center"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://wildlife.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Macaulay Library",
+      "aliases": [
+        "Macaulay",
+        "Macaulay Library of Natural Sounds",
+        "Library of Natural Sounds",
+        "Macaulay Library Cornell"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Archive of bird and animal audio and video at the Lab of Ornithology.",
+      "source": "https://www.birds.cornell.edu/home/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Biological Field Station",
+      "aliases": [
+        "CBFS",
+        "Biological Field Station",
+        "Shackelton Point",
+        "Oneida Lake Field Station",
+        "Cornell Field Station"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "On Oneida Lake.",
+      "source": "https://cals.cornell.edu/biological-field-station-shackelton-point",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell University Agricultural Experiment Station",
+      "aliases": [
+        "CUAES",
+        "Ag Experiment Station",
+        "Agricultural Experiment Station",
+        "Cornell Ag Experiment Station"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://cuaes.cals.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Institute for Digital Agriculture",
+      "aliases": [
+        "CIDA",
+        "Digital Agriculture Institute",
+        "Institute for Digital Agriculture"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://digitalagriculture.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Center for Research on Programmable Plant Systems",
+      "aliases": [
+        "CROPPS",
+        "Programmable Plant Systems"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://cropps.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Dairy Center of Excellence",
+      "aliases": [
+        "Dairy Center of Excellence",
+        "Cornell Dairy Center"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://dairy.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Soil Health Laboratory",
+      "aliases": [
+        "Soil Health Lab",
+        "Soil Health Laboratory",
+        "Cornell Soil Lab"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://soilhealthlab.cals.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Insect Diagnostic Laboratory",
+      "aliases": [
+        "Insect Diagnostic Lab",
+        "IDL",
+        "Cornell Insect Diagnostic Lab"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://cals.cornell.edu/insect-diagnostic-laboratory",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Plant Disease Diagnostic Laboratory",
+      "aliases": [
+        "Plant Clinic",
+        "Plant Disease Diagnostic Lab",
+        "Cornell Plant Clinic",
+        "PDDL"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://plantclinic.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Craft Beverage Institute",
+      "aliases": [
+        "Craft Beverage Institute",
+        "Cornell Craft Beverage"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://cals.cornell.edu/cornell-craft-beverage-institute",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Institute for Food Safety at Cornell University",
+      "aliases": [
+        "Institute for Food Safety",
+        "Cornell Food Safety"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://cals.cornell.edu/institute-for-food-safety",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Tata-Cornell Institute for Agriculture and Nutrition",
+      "aliases": [
+        "TCi",
+        "Tata-Cornell Institute",
+        "Tata Cornell"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://tci.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Northeast Regional Climate Center",
+      "aliases": [
+        "NRCC",
+        "Cornell Climate Center"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://www.nrcc.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AguaClara",
+      "aliases": [
+        "AguaClara Cornell",
+        "AguaClara Reach"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Student-led water treatment research team.",
+      "source": "https://aguaclara.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "DeFrees Hydraulics Laboratory",
+      "aliases": [
+        "DeFrees Hydraulics Lab",
+        "DeFrees",
+        "Hydraulics Lab"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://www.cee.cornell.edu/cee/facilities/defrees-hydraulics-lab",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Institute for Computational Sustainability",
+      "aliases": [
+        "ICS Cornell",
+        "Computational Sustainability"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://computational-sustainability.cis.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Center for Applied Mathematics",
+      "aliases": [
+        "Center for Applied Mathematics",
+        "CAM",
+        "Applied Math Center"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://www.cam.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Program of Computer Graphics",
+      "aliases": [
+        "Cornell Computer Graphics",
+        "Computer Graphics Program",
+        "PCG"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://www.graphics.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Center for Social Sciences",
+      "aliases": [
+        "CCSS",
+        "Center for Social Sciences"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://socialsciences.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Roper Center for Public Opinion Research",
+      "aliases": [
+        "Roper Center",
+        "Roper"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://ropercenter.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Population Center",
+      "aliases": [
+        "CPC",
+        "Population Center"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://www.cpc.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Bronfenbrenner Center for Translational Research",
+      "aliases": [
+        "BCTR",
+        "Bronfenbrenner Center"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://www.bctr.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Institute for Research on Children",
+      "aliases": [
+        "CIRC",
+        "Institute for Research on Children"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://human.cornell.edu/psychology/institute-research-children",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Human Neuroscience Institute",
+      "aliases": [
+        "HNI",
+        "Cornell Human Neuroscience Institute"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://human.cornell.edu/psychology/human-neuroscience-institute",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell MRI Facility",
+      "aliases": [
+        "CMRIF",
+        "MRI Facility",
+        "Cornell MRI",
+        "Magnetic Resonance Imaging Facility"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://mri.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Phonetics Lab",
+      "aliases": [
+        "Phonetics Lab"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://conf.ling.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Language Resource Center",
+      "aliases": [
+        "LRC",
+        "Cornell Language Resource Center"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://www.lrc.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Civic Ecology Lab",
+      "aliases": [
+        "Civic Ecology"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "source": "https://civicecology.org/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Electroacoustic Music Center",
+      "aliases": [
+        "CEMC",
+        "Electroacoustic Music Center"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://music.cornell.edu/cornell-electroacoustic-music-center-cemc",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Einaudi Center for International Studies",
+      "aliases": [
+        "Einaudi Center",
+        "Einaudi",
+        "Mario Einaudi Center"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://einaudi.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Society for the Humanities",
+      "aliases": [
+        "Humanities Society",
+        "A.D. White House Society for the Humanities"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://societyhumanities.as.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Legal Information Institute",
+      "aliases": [
+        "LII",
+        "Cornell LII",
+        "Cornell Legal Information Institute",
+        "law.cornell.edu"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://www.law.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Baker Institute for Animal Health",
+      "aliases": [
+        "Baker Institute",
+        "Cornell Baker Institute"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://www.vet.cornell.edu/departments-centers-and-institutes/baker-institute",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Animal Health Diagnostic Center",
+      "aliases": [
+        "AHDC",
+        "Cornell Animal Health Diagnostic Center",
+        "Vet Diagnostic Center"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://ahdc.vet.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Feline Health Center",
+      "aliases": [
+        "Feline Health Center",
+        "Cornell Cat Center"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://www.vet.cornell.edu/fhc/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Sprecher Institute for Comparative Cancer Research",
+      "aliases": [
+        "Sprecher Institute",
+        "Comparative Cancer Research Institute"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://www.vet.cornell.edu/departments-centers-and-institutes/sprecher-institute-comparative-cancer-research",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Center for Health Equity",
+      "aliases": [
+        "CCHEq",
+        "Center for Health Equity"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://centerforhealthequity.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Institute for the Study of the Continents",
+      "aliases": [
+        "INSTOC"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://www.geo.cornell.edu/instoc/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Institute of Archaeology and Material Studies",
+      "aliases": [
+        "CIAMS",
+        "Institute of Archaeology and Material Studies"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://ciams.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Migrations Initiative",
+      "aliases": [
+        "Migrations Initiative"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://migrations.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Center on Democracy",
+      "aliases": [
+        "Center on Democracy",
+        "Cornell Democracy Center"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://democracy.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Technology Farm",
+      "aliases": [
+        "Cornell Agriculture and Food Technology Park",
+        "Technology Farm",
+        "Ag and Food Technology Park",
+        "Agriculture and Food Technology Park"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Geneva, NY business park next to AgriTech.",
+      "source": "https://thetechnologyfarm.com/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Feil Family Brain and Mind Research Institute",
+      "aliases": [
+        "Brain and Mind Research Institute",
+        "BMRI",
+        "Cornell Brain and Mind Research Institute",
+        "Weill Cornell Brain and Mind"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Weill Cornell Medicine, New York City.",
+      "source": "https://brainandmind.weill.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Englander Institute for Precision Medicine",
+      "aliases": [
+        "Englander Institute",
+        "IPM Weill"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Weill Cornell Medicine, New York City.",
+      "source": "https://ipm.weill.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Sandra and Edward Meyer Cancer Center",
+      "aliases": [
+        "Meyer Cancer Center"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Weill Cornell Medicine, New York City.",
+      "source": "https://meyercancer.weill.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Arecibo Observatory",
+      "aliases": [
+        "Arecibo",
+        "Arecibo Telescope",
+        "Arecibo Radio Telescope",
+        "National Astronomy and Ionosphere Center",
+        "NAIC"
+      ],
+      "tier": "SCHOOLER",
+      "status": "closed",
+      "note": "Cornell ran it for the NSF until 2011; the telescope collapsed Dec 1, 2020 and was decommissioned.",
+      "source": "https://www.nationalacademies.org/read/26982/chapter/7",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Plantations",
+      "aliases": [
+        "Plantations"
+      ],
+      "tier": "SCHOOLER",
+      "status": "renamed",
+      "note": "Now Cornell Botanic Gardens.",
+      "source": "https://research-and-innovation.cornell.edu/find-a-center-institute-lab-or-program",
+      "checked": "2026-11-30"
+    }
+  ]
+}

@@ -1,0 +1,469 @@
+{
+  "id": "ithacafests",
+  "text": "Name a festival or annual event in Ithaca (not run by Cornell)",
+  "refresh_every_days": 365,
+  "checked": "2026-11-30",
+  "where_to_look": [
+    "https://visitithaca.com/events/annual-events-festivals",
+    "https://www.downtownithaca.com/events/",
+    "Ithaca.com festival guide in the student survival guide",
+    "https://www.porchfest.org/",
+    "https://grassrootsfest.org/"
+  ],
+  "notes": "Recurring community festivals in Ithaca and nearby, not run by Cornell (Cornell events belong in traditions). Annual events with 2025 or 2026 evidence are open; the old Brew Fest is unsure. Ithaca Farmers Market is included as a recurring borderline. Wine Festival dates conflict across listings. Second pass added Finger Lakes Runners Club races, Trumansburg WinterFest, Fire & Ice. Not found with 2025-26 evidence (left out): Ithaca Fringe (site gone), Light in Winter, Ice Fest, Streets Alive, Night Bazaar, Spencer Picnic, Cayuga Lake Triathlon.",
+  "answers": [
+    {
+      "canonical": "Ithaca Festival",
+      "aliases": [
+        "Ithaca Fest",
+        "Ithaca Festival Parade",
+        "Ithaca Parade",
+        "Ithaca Fest Parade"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://www.downtownithaca.com/events/2026-05-28/",
+      "checked": "2026-11-30",
+      "note": "49th edition May 28 to 31, 2026; 50th set for June 3 to 6, 2027."
+    },
+    {
+      "canonical": "Apple Harvest Festival",
+      "aliases": [
+        "Apple Fest",
+        "Ithaca Apple Fest",
+        "Apple Harvest",
+        "Ithaca Apple Harvest Festival",
+        "Applefest"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://www.downtownithaca.com/apple-harvest-festival/",
+      "checked": "2026-11-30",
+      "note": "44th annual, Sept 25 to 27, 2026, on the Commons."
+    },
+    {
+      "canonical": "Porchfest",
+      "aliases": [
+        "Ithaca Porchfest",
+        "Porch Fest"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://www.porchfest.org/",
+      "checked": "2026-11-30",
+      "note": "Sept 20, 2026 in Fall Creek and Northside."
+    },
+    {
+      "canonical": "Chili Cook-Off",
+      "aliases": [
+        "Chili Fest",
+        "Ithaca Chili Fest",
+        "Chili Cookoff",
+        "Downtown Ithaca Chili Cook-Off",
+        "Chilifest"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://www.fingerlakes1.com/2026/03/09/ithaca-chili-cook-off-draws-big-crowds/",
+      "checked": "2026-11-30",
+      "note": "28th annual, March 7, 2026."
+    },
+    {
+      "canonical": "GrassRoots Festival",
+      "aliases": [
+        "Finger Lakes GrassRoots Festival",
+        "GrassRoots",
+        "Grassroots Fest",
+        "Finger Lakes GrassRoots Festival of Music and Dance",
+        "Grassroots Festival of Music and Dance"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://bandsthatjam.com/post/grassroots-2026-34th-annual-lineup/",
+      "checked": "2026-11-30",
+      "note": "34th annual, July 16 to 19, 2026, Trumansburg Fairgrounds."
+    },
+    {
+      "canonical": "Ithaca Reggae Fest",
+      "aliases": [
+        "Reggae Fest",
+        "Ithaca Reggaefest"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://www.ithacareggaefest.com/",
+      "checked": "2026-11-30",
+      "note": "8th annual June 26 to 28, 2026 at Stewart Park (Eventbrite listing); official site now announces the 9th annual, June 25 to 27, 2027. Old visitithaca event page is dead."
+    },
+    {
+      "canonical": "Ithaca Pride Festival",
+      "aliases": [
+        "Ithaca Pride",
+        "Pride in the Park",
+        "Downtown Ithaca Pride",
+        "Pride Festival"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://cornellsun.com/article/2026/06/what-to-expect-for-ithaca-pride-festival-2026",
+      "checked": "2026-11-30",
+      "note": "June 12 to 14, 2026."
+    },
+    {
+      "canonical": "Ithaca Farmers Market",
+      "aliases": [
+        "Farmers Market",
+        "Ithaca Farmers' Market",
+        "Steamboat Landing Market",
+        "Ithaca Farmers Market Pavilion"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://fingerlakeseventguide.com/events/event/ithaca-farmers-market-saturday-at-the-pavilion/",
+      "checked": "2026-11-30",
+      "note": "Recurring weekly market rather than a one-off festival; counted as borderline."
+    },
+    {
+      "canonical": "Ithaca Is Books Festival",
+      "aliases": [
+        "Ithaca Is Books",
+        "Ithaca is Books Fest"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://www.ithaca.com/special_sections/student_survival_guide/essential-festivals-for-the-2026-2027-school-year/article_4b960aac-dcf2-4e34-9309-23e839753590.html",
+      "checked": "2026-11-30",
+      "note": "Sept 10 to 13, 2026; expected back in 2027."
+    },
+    {
+      "canonical": "International Rutabaga Curling Championship",
+      "aliases": [
+        "Rutabaga Curl",
+        "Rutabaga Curling",
+        "International Rutabaga Curl",
+        "Rutabaga Curling Championship",
+        "Rutabaga Curl Championship"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://www.ithaca.com/special_sections/student_survival_guide/essential-festivals-for-the-2026-2027-school-year/article_4b960aac-dcf2-4e34-9309-23e839753590.html",
+      "checked": "2026-11-30",
+      "note": "Held at the Farmers Market in mid-December; listed for Dec 19, 2026."
+    },
+    {
+      "canonical": "Winter Holiday Bash",
+      "aliases": [
+        "Holiday Bash",
+        "Downtown Winter Holiday Bash",
+        "Elf Hop Silent Disco"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://www.downtownithaca.com/events/",
+      "checked": "2026-11-30",
+      "note": "Annual December event on the Commons (Santa, silent discos, Cookie Walk); listed by the DIA events page and the Ithaca.com 2026-27 guide. Exact 2026 date unconfirmed (old city page was dead)."
+    },
+    {
+      "canonical": "Downtown Halloween Celebration",
+      "aliases": [
+        "Halloween in Downtown Ithaca",
+        "Downtown Ithaca Halloween",
+        "Downtown Halloween",
+        "Commons Halloween"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://www.downtownithaca.com/wp-content/uploads/DIA-2026-27-Annual-Guide-For-Email.pdf",
+      "checked": "2026-11-30",
+      "note": "Oct 30, 2026, 4 to 6:30 pm."
+    },
+    {
+      "canonical": "Comfort Food Trail",
+      "aliases": [
+        "Comfort Food Cook-Off",
+        "Comfort Food Cook Off"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://www.downtownithaca.com/wp-content/uploads/DIA-2026-27-Annual-Guide-For-Email.pdf",
+      "checked": "2026-11-30",
+      "note": "Jan 16 to Feb 1, 2026 winter dining event."
+    },
+    {
+      "canonical": "Juneteenth Festival",
+      "aliases": [
+        "Juneteenth",
+        "Ithaca Juneteenth",
+        "Southside Juneteenth",
+        "Juneteenth Block Party",
+        "Juneteenth Celebration"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://www.cornellsun.com/article/2026/06/what-black-excellence-looks-like-southside-community-center-holds-annual-juneteenth-festival",
+      "checked": "2026-11-30",
+      "note": "Southside Community Center festival, June 2026."
+    },
+    {
+      "canonical": "Beginnings Summer Concert Series",
+      "aliases": [
+        "Summer Concert Series",
+        "Beginnings Concert Series",
+        "Thursday Concerts on the Commons",
+        "Concerts on the Commons"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://www.lifeinthefingerlakes.com/downtown-ithaca-alliance-reveals-2026-beginnings-summer-concert-series-lineup/",
+      "checked": "2026-11-30",
+      "note": "Free Thursdays June 11 to Sept 3, 2026."
+    },
+    {
+      "canonical": "Gallery Night Ithaca",
+      "aliases": [
+        "Gallery Night"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://www.downtownithaca.com/wp-content/uploads/DIA-2026-27-Annual-Guide-For-Email.pdf",
+      "checked": "2026-11-30",
+      "note": "First Wednesdays and third Fridays, April to October 2026."
+    },
+    {
+      "canonical": "Ithaca Artist Market",
+      "aliases": [
+        "Artist Market"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://www.ithaca.com/special_sections/student_survival_guide/essential-festivals-for-the-2026-2027-school-year/article_4b960aac-dcf2-4e34-9309-23e839753590.html",
+      "checked": "2026-11-30",
+      "note": "35th annual one-day August market at the Farmers Market pavilion; 2027 listed."
+    },
+    {
+      "canonical": "Trumansburg Fair",
+      "aliases": [
+        "Trumansburg Fairgrounds Fair",
+        "Tburg Fair"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://www.ithaca.com/special_sections/student_survival_guide/essential-festivals-for-the-2026-2027-school-year/article_4b960aac-dcf2-4e34-9309-23e839753590.html",
+      "checked": "2026-11-30",
+      "note": "Aug 25 to 30 per Ithaca.com guide."
+    },
+    {
+      "canonical": "Hupstate Circus Festival",
+      "aliases": [
+        "Hupstate Circus",
+        "Hupstate"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://www.iloveny.com/thebeat/post/hupstate-circus-inc-proudly-presents-the-hupstate-circus-festival/",
+      "checked": "2026-11-30",
+      "note": "Sept 4 to 7, 2026 in Ithaca."
+    },
+    {
+      "canonical": "Tap & Craft Festival",
+      "aliases": [
+        "Tap and Craft Festival",
+        "Tap & Craft",
+        "Tap and Craft",
+        "Ithaca Tap and Craft Festival"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://statlerhotel.cornell.edu/events/tompkins-county/tap-craft-festival-ithaca",
+      "checked": "2026-11-30",
+      "note": "Beer festival listed Aug 28, 2026 at Steamboat Landing (Statler only lists it; not Cornell-run)."
+    },
+    {
+      "canonical": "Finger Lakes Wine Festival",
+      "aliases": [
+        "Wine Festival",
+        "FL Wine Festival",
+        "Watkins Glen Wine Festival",
+        "Finger Lakes Wine Fest"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://pourtrail.com/us/new-york/festivals/finger-lakes-wine-festival-2026",
+      "checked": "2026-11-30",
+      "note": "Watkins Glen, summer 2026; listings disagree on exact dates."
+    },
+    {
+      "canonical": "Spring Writes Literary Festival",
+      "aliases": [
+        "Spring Writes"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://www.downtownithaca.com/events/",
+      "checked": "2026-11-30",
+      "note": "28th annual."
+    },
+    {
+      "canonical": "Ithaca Short Film Festival",
+      "aliases": [
+        "Short Film Festival"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "source": "https://events.ithaca.edu/event/ithaca-short-film-festival-2025",
+      "checked": "2026-11-30",
+      "note": "9th annual held April 26, 2025 (Ithaca College events page); no 2026 edition found."
+    },
+    {
+      "canonical": "Finger Lakes Environmental Film Festival",
+      "aliases": [
+        "FLEFF",
+        "Environmental Film Festival"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://www.ithaca.edu/fleff",
+      "checked": "2026-11-30",
+      "note": "29th annual, March 27 to April 12, 2026; run by Ithaca College and Cinemapolis, not Cornell."
+    },
+    {
+      "canonical": "Ithaca Brew Fest",
+      "aliases": [
+        "Brew Fest",
+        "Ithaca Brewfest",
+        "Ithaca Beer Fest"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "source": "https://cornellsun.com/2010/09/06/town-gown-unite-for-brew-fest",
+      "checked": "2026-11-30",
+      "note": "Held at Stewart Park around 2008 to 2010; no 2025 or 2026 edition found, probably defunct."
+    },
+    {
+      "canonical": "Skunk Cabbage Classic",
+      "aliases": [
+        "Skunk Cabbage",
+        "Skunk Cabbage Race",
+        "Skunk Cabbage 10K"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://fingerlakesrunners.org/race/skunk-cabbage-classic-2027/",
+      "checked": "2026-11-30",
+      "note": "Finger Lakes Runners Club road race, April 4, 2027 at Barton Hall; 2026 results posted May 2026."
+    },
+    {
+      "canonical": "Ithaca Turkey Trot",
+      "aliases": [
+        "Turkey Trot",
+        "Ithaca Turkey Trot 5K",
+        "Thanksgiving Turkey Trot"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://fingerlakesrunners.org/race/turkey-trot-2026/",
+      "checked": "2026-11-30",
+      "note": "Thanksgiving morning race at Ithaca High School, Nov 26, 2026 (Finger Lakes Runners Club)."
+    },
+    {
+      "canonical": "Ithaca 5&10",
+      "aliases": [
+        "Ithaca 5 and 10",
+        "Ithaca 5 & 10",
+        "Ithaca Five and Ten"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://fingerlakesrunners.org/race/ithaca-5-10-2026/",
+      "checked": "2026-11-30",
+      "note": "Finger Lakes Runners Club race listed for 2026."
+    },
+    {
+      "canonical": "Forge the Gorge",
+      "aliases": [
+        "Forge The Gorge Race"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://fingerlakesrunners.org/race/forge-the-gorge-2026/",
+      "checked": "2026-11-30",
+      "note": "Finger Lakes Runners Club event listed for 2026."
+    },
+    {
+      "canonical": "Two Hollows Monster Marathon",
+      "aliases": [
+        "Monster Marathon",
+        "Two Hollows Marathon",
+        "Two Hollows"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "source": "https://fingerlakesrunners.org/race/monster-marathon-2026/",
+      "checked": "2026-11-30",
+      "note": "Trail marathon and half at Kennedy State Forest, listed 2026."
+    },
+    {
+      "canonical": "Danby Down & Dirty",
+      "aliases": [
+        "Danby Down and Dirty",
+        "Danby Down n Dirty"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://fingerlakesrunners.org/race/danby-down-and-dirty-2026/",
+      "checked": "2026-11-30",
+      "note": "Finger Lakes Runners Club trail race listed 2026."
+    },
+    {
+      "canonical": "Trumansburg WinterFest",
+      "aliases": [
+        "WinterFest",
+        "Winterfest",
+        "Trumansburg Winterfest",
+        "Tburg Winterfest"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://www.tompkinscountyny.gov/All-Departments/Planning-and-Sustainability/Tourism/Events",
+      "checked": "2026-11-30",
+      "note": "County tourism calendar lists its 30th year on Dec 5, 2026 in Trumansburg."
+    },
+    {
+      "canonical": "Festival of Fire & Ice",
+      "aliases": [
+        "Festival of Fire and Ice",
+        "Fire and Ice Festival",
+        "Fire & Ice Festival",
+        "Ithaca Children's Garden Fire and Ice"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://www.tompkinscountyny.gov/All-Departments/Planning-and-Sustainability/Tourism/Events",
+      "checked": "2026-11-30",
+      "note": "Ithaca Children's Garden winter festival, Feb 6, 2027 per county calendar (6th annual in 2018)."
+    },
+    {
+      "canonical": "Fairy Fest",
+      "aliases": [
+        "Ithaca Fairy Fest",
+        "Downtown Fairy Fest"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "unsure",
+      "source": "https://www.tompkinscountyny.gov/All-Departments/Planning-and-Sustainability/Tourism/Events",
+      "checked": "2026-11-30",
+      "note": "Downtown Ithaca family event, listed Mar 20, 2027; DIA page confirms the March 2023 edition."
+    },
+    {
+      "canonical": "Winter's Wild Waterfront Series",
+      "aliases": [
+        "Winters Wild Waterfront"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://fingerlakesrunners.org/race/winters-wild-waterfront-series-1-2027/",
+      "checked": "2026-11-30",
+      "note": "Winter running series, 2027 listed."
+    }
+  ]
+}

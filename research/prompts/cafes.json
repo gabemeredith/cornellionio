@@ -1,0 +1,841 @@
+{
+  "id": "cafes",
+  "text": "Name a coffee shop, cafe, or bubble tea spot in Ithaca",
+  "refresh_every_days": 60,
+  "checked": "2026-11-30",
+  "where_to_look": [
+    "https://scl.cornell.edu/residential-life/dining/eateries-menus/cafes-food-courts-coffeehouses",
+    "https://downtownithaca.com/dine/",
+    "https://www.14850.com/",
+    "https://www.cornellsun.com/section/dining",
+    "OpenStreetMap Overpass amenity=cafe, shop=coffee/bubble_tea in the Ithaca bbox",
+    "Each shop's own site or Instagram",
+    "https://www.14850.com/tag/coffee/"
+  ],
+  "notes": "Overpass API was unreachable from the research sandbox, so the list was built from Cornell Dining's cafe page, Sun 2024-2026 articles, downtownithaca.com, and a May 2026 coffee guide. Chains are BEARLY. Borderline bakeries and downtown directory cafes are kept at CORNELLIAN. Unconfirmed or old shops are unsure, not scored. Second pass (2026-11-30): Overpass still unreachable (both mirrors, curl and WebFetch); WebSearch budget ran out partway, so no Reddit or new-opening sweep was possible.",
+  "answers": [
+    {
+      "canonical": "Collegetown Bagels",
+      "aliases": [
+        "CTB",
+        "Collegetown Bagel",
+        "Collegetown Bagels Cafe"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://mycoffeeexplorer.com/guides/ithaca-ny",
+      "checked": "2026-11-30",
+      "note": "420 College Ave, plus a downtown shop at 301 E State St (City Centre) and others."
+    },
+    {
+      "canonical": "Gimme! Coffee",
+      "aliases": [
+        "Gimme",
+        "Gimme Coffee",
+        "Gimme Coffee Roasters"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://mycoffeeexplorer.com/guides/ithaca-ny",
+      "checked": "2026-11-30",
+      "note": "Worker-owned co-op. N Cayuga St, W State St, and a cafe in Gates Hall on campus."
+    },
+    {
+      "canonical": "Forty Weight Coffee Roasters",
+      "aliases": [
+        "Forty Weight",
+        "40 Weight",
+        "40 Weight Coffee",
+        "Forty Weight Coffee"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://mycoffeeexplorer.com/guides/ithaca-ny",
+      "checked": "2026-11-30",
+      "note": "307 College Ave, Collegetown."
+    },
+    {
+      "canonical": "Fresh Marché",
+      "aliases": [
+        "Fresh Marche",
+        "Chatty Cathy",
+        "Chatty Cathy Coffee",
+        "Fresh Marche Collegetown"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://www.cornellsun.com/article/2026/03/chatty-cathy-rebrands-into-fresh-marche-in-collegetown",
+      "checked": "2026-11-30",
+      "note": "Formerly Chatty Cathy (Eddy St); rebranded and moved to 304 College Ave in 2025. Second shop at 220 E State St on the Commons. Typing Chatty Cathy counts."
+    },
+    {
+      "canonical": "Qahwah House",
+      "aliases": [
+        "Qahwah",
+        "Qahwa House",
+        "Qahwah House Ithaca"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://www.cornellsun.com/article/2026/02/qahwah-house-to-open-in-collegetown-on-tuesday-bringing-arabic-coffee-to-ithaca",
+      "checked": "2026-11-30",
+      "note": "139 Dryden Rd, Collegetown; opened Feb 2026. Yemeni coffee chain, but a local favorite so not BEARLY."
+    },
+    {
+      "canonical": "DE Mohka Coffee",
+      "aliases": [
+        "DE Mohka",
+        "Mohka",
+        "Mohka Coffee",
+        "Dryden Mohka"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://cornellsun.com/2024/09/10/eateries-new-off-campus-joints-gems/",
+      "checked": "2026-11-30",
+      "note": "Yemeni coffee shop, 210 Dryden Rd (Sun, Sept 2024); no 2026 confirmation seen."
+    },
+    {
+      "canonical": "Kung Fu Tea",
+      "aliases": [
+        "KFT",
+        "Kung Fu",
+        "Kungfu Tea"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://www.cornellsun.com/article/2026/03/ithaca-reviews-let-s-try-qahwah-house-coffee",
+      "checked": "2026-11-30",
+      "note": "143 Dryden Rd. Still next door to Qahwah House in Mar 2026 Sun. Chain, but treated as the Collegetown boba staple."
+    },
+    {
+      "canonical": "U Tea",
+      "aliases": [
+        "U-Tea",
+        "UTea",
+        "You Tea"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://cornellsun.com/2024/09/10/eateries-new-off-campus-joints-gems/",
+      "checked": "2026-11-30",
+      "note": "205 Dryden Rd, bubble tea. Latest source seen is Sun 2024."
+    },
+    {
+      "canonical": "Ninja Chicken & Friends",
+      "aliases": [
+        "Ninja Chicken",
+        "Ninja"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://cornellsun.com/2024/09/10/eateries-new-off-campus-joints-gems/",
+      "checked": "2026-11-30",
+      "note": "114 Dryden Rd, fried chicken and bubble tea, opened June 2024. Owner confirmed open Nov 2026 in food prompt."
+    },
+    {
+      "canonical": "Taichi Bubble Tea",
+      "aliases": [
+        "Tai Chi Bubble Tea",
+        "Taichi",
+        "Tai Chi"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://downtownithaca.com/dine/",
+      "checked": "2026-11-30",
+      "note": "Ithaca location listed in the downtown directory; also poke and ramen."
+    },
+    {
+      "canonical": "Dream Tea & Poke",
+      "aliases": [
+        "Dream Tea",
+        "Dream Tea and Poke",
+        "Dream Tea Poke"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://downtownithaca.com/dine/",
+      "checked": "2026-11-30",
+      "note": "130 E Seneca St, downtown. Bubble tea and poke."
+    },
+    {
+      "canonical": "Mango Mango",
+      "aliases": [
+        "Mango Mango Dessert"
+      ],
+      "tier": "GRIZZLY",
+      "status": "closed",
+      "source": "https://cornellsun.com/2024/09/10/eateries-new-off-campus-joints-gems/",
+      "checked": "2026-11-30",
+      "note": "Collegetown dessert and boba spot, closed January 2024."
+    },
+    {
+      "canonical": "Panda Tea Lounge",
+      "aliases": [
+        "Panda Tea",
+        "Panda Lounge"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "source": "https://cornellsun.com/2018/10/24/spilling-the-tea-all-the-boba-in-town-ranked",
+      "checked": "2026-11-30",
+      "note": "Collegetown boba, #4 in a 2018 Sun ranking; no mention since in Sun, downtownithaca or 2026 Collegetown coverage. Not confirmed. Likely gone."
+    },
+    {
+      "canonical": "Old Teahouse",
+      "aliases": [
+        "Old Tea House"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "source": "https://localwiki.org/ithaca/Old_Teahouse",
+      "checked": "2026-11-30",
+      "note": "111 Dryden Rd boba/tea spot; only old listings found. Not in 2024 or 2026 Collegetown coverage. Not confirmed."
+    },
+    {
+      "canonical": "Ithaca Coffee Company",
+      "aliases": [
+        "ICC",
+        "Ithaca Coffee",
+        "Ithaca Coffee Co"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://www.fingerlakes1.com/2025/01/06/ithaca-coffee-company-shifts-focus-to-new-location/",
+      "checked": "2026-11-30",
+      "note": "Closed its Triphammer cafe in early 2025; cafe and roastery now at 702 Hancock St."
+    },
+    {
+      "canonical": "Bank Coffee",
+      "aliases": [
+        "Bank Coffee Ithaca",
+        "The Bank Coffee"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://mycoffeeexplorer.com/guides/ithaca-ny",
+      "checked": "2026-11-30",
+      "note": "154 E State St on the Commons; Sun reviewed Feb 2025."
+    },
+    {
+      "canonical": "Press Cafe",
+      "aliases": [
+        "Press Bay Cafe",
+        "Press Bay Alley Cafe",
+        "Press"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://mycoffeeexplorer.com/guides/ithaca-ny",
+      "checked": "2026-11-30",
+      "note": "118 W Green St, Press Bay Alley."
+    },
+    {
+      "canonical": "Alley Cat Cafe",
+      "aliases": [
+        "Alley Cat",
+        "Alleycat Cafe",
+        "Cat Cafe",
+        "Alley Cat Cat Cafe"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://cnycentral.com/news/local/your-town-2026-the-alley-cat-cafe-in-downtown-ithaca",
+      "checked": "2026-11-30",
+      "note": "112 N Cayuga St, cat cafe, featured in 2026."
+    },
+    {
+      "canonical": "Cafe Dewitt",
+      "aliases": [
+        "Cafe DeWitt",
+        "Dewitt Cafe",
+        "DeWitt Mall Cafe"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://mycoffeeexplorer.com/guides/ithaca-ny",
+      "checked": "2026-11-30",
+      "note": "215 N Cayuga St, Dewitt Mall."
+    },
+    {
+      "canonical": "Botanist Coffeehouse",
+      "aliases": [
+        "Botanist",
+        "The Botanist",
+        "Botanist Coffee"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://mycoffeeexplorer.com/guides/ithaca-ny",
+      "checked": "2026-11-30",
+      "note": "1201 N Tioga St, Fall Creek."
+    },
+    {
+      "canonical": "Coal Yard Cafe",
+      "aliases": [
+        "Coal Yard",
+        "Coalyard Cafe",
+        "Coal Yard Coffee"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://mycoffeeexplorer.com/guides/ithaca-ny",
+      "checked": "2026-11-30",
+      "note": "143 Maple Ave, Fall Creek."
+    },
+    {
+      "canonical": "Copper Horse Coffee Roasters",
+      "aliases": [
+        "Copper Horse",
+        "Copper Horse Coffee"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://mycoffeeexplorer.com/guides/ithaca-ny",
+      "checked": "2026-11-30",
+      "note": "Roaster east of downtown with a weekday cafe at Cornell Law School."
+    },
+    {
+      "canonical": "Ithaca Bakery",
+      "aliases": [
+        "Ithaca Bakery Cafe"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://www.ithacabakery.com/",
+      "checked": "2026-11-30",
+      "note": "Sister of CTB, Triphammer Marketplace area."
+    },
+    {
+      "canonical": "Paris Baguette",
+      "aliases": [
+        "Paris Baguette Ithaca"
+      ],
+      "tier": "BEARLY",
+      "status": "open",
+      "source": "https://downtownithaca.com/dine/",
+      "checked": "2026-11-30",
+      "note": "125 E State St. Korean-French chain bakery cafe."
+    },
+    {
+      "canonical": "Insomnia Cookies",
+      "aliases": [
+        "Insomnia"
+      ],
+      "tier": "BEARLY",
+      "status": "open",
+      "source": "https://www.cornellsun.com/article/2026/03/the-future-of-mukbangs-is-right-here-in-collegetown",
+      "checked": "2026-11-30",
+      "note": "Collegetown cookie shop, named as current in Sun Mar 2026. Bakery rather than cafe; a stretch."
+    },
+    {
+      "canonical": "Wide Awake Bakery",
+      "aliases": [
+        "Wide Awake",
+        "Wide Awake Bread"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://www.openstreetmap.org/node/13289358601",
+      "checked": "2026-11-30",
+      "note": "Franklin St bakery cafe."
+    },
+    {
+      "canonical": "Woodpepper Bakery",
+      "aliases": [
+        "Woodpepper",
+        "Wood Pepper",
+        "Woodpepper Bread"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://downtownithaca.com/dine/",
+      "checked": "2026-11-30",
+      "note": "Bakery on downtownithaca directory."
+    },
+    {
+      "canonical": "Mama Said Hand Pies",
+      "aliases": [
+        "Mama Said",
+        "Mama Said Pies"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://downtownithaca.com/dine/",
+      "checked": "2026-11-30",
+      "note": "Bakery; counter-service, borderline cafe."
+    },
+    {
+      "canonical": "Angelhearts Donuts",
+      "aliases": [
+        "Angelhearts",
+        "Angel Hearts Donuts"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://www.14850.com/tag/coffee/",
+      "checked": "2026-11-30",
+      "note": "Reopened Oct 2025 at 110 W Green St, focused on donuts and handmade espresso drinks (14850). Original diner location closed."
+    },
+    {
+      "canonical": "Rosie's Cafe & Parlor",
+      "aliases": [
+        "Rosie's",
+        "Rosies",
+        "Rosie's Cafe"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://downtownithaca.com/dine/",
+      "checked": "2026-11-30",
+      "note": "Listed as a cafe on the downtown directory."
+    },
+    {
+      "canonical": "The Nocturnal Café",
+      "aliases": [
+        "Nocturnal Cafe",
+        "Nocturnal",
+        "Nocturnal Cafe Ithaca"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://downtownithaca.com/dine/",
+      "checked": "2026-11-30",
+      "note": "Listed as a cafe on the downtown directory."
+    },
+    {
+      "canonical": "Hound and Mare",
+      "aliases": [
+        "Hound & Mare",
+        "Hound and Mare Cafe"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://downtownithaca.com/dine/",
+      "checked": "2026-11-30",
+      "note": "Listed as a cafe on the downtown directory."
+    },
+    {
+      "canonical": "Moon Reader Manga Cafe",
+      "aliases": [
+        "Moon Reader",
+        "Moon Reader Cafe",
+        "Manga Cafe"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://downtownithaca.com/dine/",
+      "checked": "2026-11-30",
+      "note": "Manga reading cafe on downtown directory."
+    },
+    {
+      "canonical": "Le Café",
+      "aliases": [
+        "Le Cafe"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://cornellsun.com/2024/09/10/eateries-new-off-campus-joints-gems/",
+      "checked": "2026-11-30",
+      "note": "Korean-style cafe in Collegetown, same owner as Koko (Sun 2024). Different place from Le Café Cent-Dix, the French bistro on N Aurora St."
+    },
+    {
+      "canonical": "Brewer's Cafe and Taproom",
+      "aliases": [
+        "Brewers Cafe",
+        "Brewer's Cafe"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "source": "https://stacker.com/stories/new-york/ithaca/highest-rated-cafes-ithaca-area-diners",
+      "checked": "2026-11-30",
+      "note": "1384 Dryden Rd; Stacker listing only, status unconfirmed."
+    },
+    {
+      "canonical": "Adam's Corners Cafe",
+      "aliases": [
+        "Adams Corners Cafe",
+        "Adam's Corners"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "source": "https://cayugaheights.gov/come-for-the-food-stay-for-the-hospitality-adams-corners-cafe/",
+      "checked": "2026-11-30",
+      "note": "Cayuga Heights cafe; page undated."
+    },
+    {
+      "canonical": "Kelly's Dock-Side Cafe",
+      "aliases": [
+        "Kelly's Dockside",
+        "Kellys Dockside Cafe",
+        "Kelly's Dockside Cafe"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "closed",
+      "source": "https://pureoldies941.com/news/258852-kellys-dockside-cafe-preps-for-closure-selling-inventory",
+      "checked": "2026-11-30",
+      "note": "West End cafe, closed fall 2025 when owner retired (see food prompt)."
+    },
+    {
+      "canonical": "Starbucks",
+      "aliases": [
+        "Starbucks Coffee",
+        "Sbux"
+      ],
+      "tier": "BEARLY",
+      "status": "open",
+      "source": "https://www.cornellsun.com/article/2025/11/no-wheels-no-problem-ithaca-s-sweetest-spots",
+      "checked": "2026-11-30",
+      "note": "Collegetown and Commons stores closed 2022-2023 (union dispute); Cornell dropped Starbucks for La Colombe in 2025. Any remaining Starbucks is out by the mall or Lansing Target; kept as an accepted chain guess since students still type it. Could not confirm a store this pass."
+    },
+    {
+      "canonical": "Dunkin'",
+      "aliases": [
+        "Dunkin",
+        "Dunkin Donuts",
+        "Dunkin' Donuts"
+      ],
+      "tier": "BEARLY",
+      "status": "open",
+      "source": "https://www.dunkindonuts.com/en/locations",
+      "checked": "2026-11-30",
+      "note": "Chain shops around Ithaca. Dunkin locator would not load in this pass, so individual stores are unverified; kept as an accepted chain guess."
+    },
+    {
+      "canonical": "Panera Bread",
+      "aliases": [
+        "Panera"
+      ],
+      "tier": "BEARLY",
+      "status": "unsure",
+      "source": "https://www.panerabread.com/en-us/cafe-locator.html",
+      "checked": "2026-11-30",
+      "note": "Chain cafe; locator would not load, no Ithaca store confirmed. Kept unsure (still scores)."
+    },
+    {
+      "canonical": "Amit Bhatia Libe Café",
+      "aliases": [
+        "Libe Cafe",
+        "Libe Café",
+        "Libe",
+        "Olin Cafe",
+        "Olin Library Cafe",
+        "Amit Bhatia Libe Cafe"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/dining/eateries-menus/cafes-food-courts-coffeehouses",
+      "checked": "2026-11-30",
+      "note": "Olin Library. Serves La Colombe (Sun Sept 2025)."
+    },
+    {
+      "canonical": "Mattin's Café",
+      "aliases": [
+        "Mattin's",
+        "Mattins",
+        "Mattin's Cafe",
+        "Duffield Cafe"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/dining/eateries-menus/cafes-food-courts-coffeehouses",
+      "checked": "2026-11-30",
+      "note": "Duffield Hall."
+    },
+    {
+      "canonical": "Temple of Zeus",
+      "aliases": [
+        "Zeus",
+        "Zeus Cafe",
+        "Temple"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://cornellsun.com/2022/03/07/lets-talk-coffee-on-campus/",
+      "checked": "2026-11-30",
+      "note": "Klarman Hall; run by Arts & Sciences, not Cornell Dining."
+    },
+    {
+      "canonical": "Goldie's Café",
+      "aliases": [
+        "Goldie's",
+        "Goldies",
+        "Goldie's Cafe",
+        "PSB Cafe"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/dining/eateries-menus/cafes-food-courts-coffeehouses",
+      "checked": "2026-11-30",
+      "note": "Physical Sciences Building."
+    },
+    {
+      "canonical": "Green Dragon",
+      "aliases": [
+        "Green Dragon Cafe",
+        "Dragon",
+        "Dragon Annex"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://cornellsun.com/2024/09/18/green-dragon-cafe-reopens-in-milstein-annex",
+      "checked": "2026-11-30",
+      "note": "AAP student-run cafe. Closed from Sibley in 2024 for renovations, reopened Sept 2024 in a temporary spot in the Milstein Annex ('Dragon Annex'). Still on the Cornell Dining cafe list with no closure notice (Nov 2026), so kept open."
+    },
+    {
+      "canonical": "Rusty's",
+      "aliases": [
+        "Rustys",
+        "Rusty's Cafe",
+        "Uris Cafe"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://www.cornellsun.com/article/2025/09/the-switch-from-starbucks-is-la-colombe-worth-your-brbs",
+      "checked": "2026-11-30",
+      "note": "Uris Hall; serves La Colombe (Sun Sept 2025)."
+    },
+    {
+      "canonical": "Café Jennie",
+      "aliases": [
+        "Cafe Jennie",
+        "Jennie",
+        "Cornell Store Cafe"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/dining/eateries-menus/cafes-food-courts-coffeehouses",
+      "checked": "2026-11-30",
+      "note": "The Cornell Store; serves Peet's."
+    },
+    {
+      "canonical": "Novick's Café",
+      "aliases": [
+        "Novick's",
+        "Novicks",
+        "Novick's Cafe"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/dining/eateries-menus/cafes-food-courts-coffeehouses",
+      "checked": "2026-11-30",
+      "note": "Ruth Bader Ginsburg Hall, North Campus."
+    },
+    {
+      "canonical": "Crossings Café",
+      "aliases": [
+        "Crossings",
+        "Crossings Cafe"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/dining/eateries-menus/cafes-food-courts-coffeehouses",
+      "checked": "2026-11-30",
+      "note": "Toni Morrison Hall, North Campus; known for bubble tea."
+    },
+    {
+      "canonical": "Bus Stop Bagels",
+      "aliases": [
+        "Bus Stop",
+        "BSB"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/dining/eateries-menus/cafes-food-courts-coffeehouses",
+      "checked": "2026-11-30",
+      "note": "Kennedy Hall."
+    },
+    {
+      "canonical": "Martha's Café",
+      "aliases": [
+        "Martha's",
+        "Marthas",
+        "Martha's Cafe",
+        "MVR Cafe"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/dining/eateries-menus/cafes-food-courts-coffeehouses",
+      "checked": "2026-11-30",
+      "note": "Martha Van Rensselaer Hall."
+    },
+    {
+      "canonical": "Mann Café",
+      "aliases": [
+        "Mann Cafe",
+        "Manndible",
+        "Manndible Cafe"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/dining/eateries-menus/cafes-food-courts-coffeehouses",
+      "checked": "2026-11-30",
+      "note": "Mann Library. Manndible was the older name."
+    },
+    {
+      "canonical": "Atrium Café",
+      "aliases": [
+        "Atrium Cafe",
+        "Sage Atrium",
+        "Sage Cafe"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/dining/eateries-menus/cafes-food-courts-coffeehouses",
+      "checked": "2026-11-30",
+      "note": "Sage Hall."
+    },
+    {
+      "canonical": "College of Veterinary Medicine Café",
+      "aliases": [
+        "Vet School Cafe",
+        "Vet Cafe",
+        "Schurman Cafe",
+        "Vet College Cafe"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/residential-life/dining/eateries-menus/cafes-food-courts-coffeehouses",
+      "checked": "2026-11-30",
+      "note": "Schurman Hall."
+    },
+    {
+      "canonical": "Mac's Cafe",
+      "aliases": [
+        "Macs Cafe",
+        "Mac's",
+        "Statler Mac's"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://statlerhotel.cornell.edu/food-drink/macs-cafe",
+      "checked": "2026-11-30",
+      "note": "Nolan School of Hotel Administration, Statler complex."
+    },
+    {
+      "canonical": "Carol's Café",
+      "aliases": [
+        "Carol's",
+        "Carols",
+        "Carol's Cafe",
+        "Balch Cafe"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "closed",
+      "source": "https://scl.cornell.edu/residential-life/dining/eateries-menus/cafes-food-courts-coffeehouses",
+      "checked": "2026-11-30",
+      "note": "Former Balch Hall cafe; not on the current Cornell Dining list, closure year unverified."
+    },
+    {
+      "canonical": "Fork and Gavel Café",
+      "aliases": [
+        "Fork and Gavel",
+        "Fork & Gavel",
+        "Law School Cafe",
+        "Myron Taylor Cafe"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "source": "https://scl.cornell.edu/residential-life/dining/eateries-menus/cafes-food-courts-coffeehouses",
+      "checked": "2026-11-30",
+      "note": "Law school cafe; not on the current Cornell Dining list, status unverified."
+    },
+    {
+      "canonical": "Jerry's Café",
+      "aliases": [
+        "Jerrys Cafe",
+        "Jerry's",
+        "ILR Cafe"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "source": "https://cornellsun.com/article/2026/04/new-ilr-cafe-unveils-proposed-menu",
+      "checked": "2026-11-30",
+      "note": "New ILR cafe in King Shaw Hall, not expected to open until January 2027."
+    },
+    {
+      "canonical": "Big Red Barn",
+      "aliases": [
+        "The Barn",
+        "Barn"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Cafe and graduate/professional student community center; listed on the Cornell Dining cafe page.",
+      "source": "https://scl.cornell.edu/residential-life/dining/eateries-menus/cafes-food-courts-coffeehouses",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Dairy Bar",
+      "aliases": [
+        "Dairy Bar",
+        "Cornell Dairy"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Stocking Hall cafe featuring Cornell dairy items; listed on the Cornell Dining cafe page. Borderline (ice cream).",
+      "source": "https://scl.cornell.edu/residential-life/dining/eateries-menus/cafes-food-courts-coffeehouses",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "FairPour Coffee Roasters",
+      "aliases": [
+        "FairPour",
+        "Fair Pour"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "W State St. Also in the food prompt.",
+      "source": "https://www.openstreetmap.org/node/12580022534",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Ooy's Cafe and Deli",
+      "aliases": [
+        "Ooys",
+        "Ooy's"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "N Aurora St. Also in the food prompt. Deli-leaning.",
+      "source": "https://www.openstreetmap.org/node/9167323000",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "The Strand Cafe",
+      "aliases": [
+        "Strand Cafe"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "115 Seneca Way; listed as a cafe on the downtown directory (page says it may be out of date).",
+      "source": "https://downtownithaca.com/dine/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Le Café Cent-Dix",
+      "aliases": [
+        "Cent Dix",
+        "Cent-Dix",
+        "Le Cafe Cent Dix"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "110 N Aurora St; French bistro with Cafe in the name. Players may type it. Also in the food prompt.",
+      "source": "https://downtownithaca.com/dine/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cafe Pacific",
+      "aliases": [
+        "Pacific Cafe"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "unsure",
+      "note": "Collegetown boba shop in a 2018 Sun ranking; no recent mention found.",
+      "source": "https://cornellsun.com/2018/10/24/spilling-the-tea-all-the-boba-in-town-ranked",
+      "checked": "2026-11-30"
+    }
+  ]
+}

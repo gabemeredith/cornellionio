@@ -1,0 +1,430 @@
+{
+  "id": "ctown",
+  "text": "Name an off-campus apartment building or complex in Collegetown or Ithaca",
+  "refresh_every_days": 180,
+  "checked": "2026-11-30",
+  "where_to_look": [
+    "https://ithacavoice.org/ (development coverage, seasonal construction gallery)",
+    "https://www.cornellsun.com/ housing articles",
+    "https://ithacarenting.com/ and https://www.faneorg.com/collegetown-properties.html",
+    "https://offcampus.housing.cornell.edu/ listings",
+    "City of Ithaca planning board agendas",
+    "OpenStreetMap building names"
+  ],
+  "notes": "Named apartment buildings in Collegetown, Fall Creek-adjacent, downtown and near campus. Excluded: landlords (Ithaca Renting, Fane, Travis Hyde, Student Agencies as company), Cornell-owned housing (301 College Ave, Maplewood, Sheldon Court; see reshalls), projects under construction (The Bear 215 College Ave, Prestige Ithaca 309 College Ave, Theory Ithaca due 2027, The Ruby proposed). Could not confirm Lofts at Six Mile, 312 College Ave, State Street Lofts, Hilltop. Many 'open' statuses rest on current listing pages, not news.",
+  "answers": [
+    {
+      "canonical": "Collegetown Terrace",
+      "aliases": [
+        "CT Terrace",
+        "Collegetown Terrace Apartments",
+        "CT"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "115 S Quarry St per Cornell off-campus housing portal (buildings also on Valentine Pl, e.g. 120 Valentine Pl, opened 2017 phase III); Novarr-Mackesey.",
+      "source": "https://offcampus.housing.cornell.edu/city/ithaca-college-ny/listing/collegetown-terrace-236694",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Eddygate",
+      "aliases": [
+        "Eddygate Apartments",
+        "Eddygate Park",
+        "Eddygate Park Apartments"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "110 Dryden Rd; listed with 2025-26 leasing specials.",
+      "source": "https://www.apartments.com/eddygate-ithaca-ny/5jx0k3q",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Collegetown Crossing",
+      "aliases": [
+        "CT Crossing",
+        "307 College Ave",
+        "307 College"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "307 College Ave; opened 2016 (Sun, 2016). Listing page seen with current rents.",
+      "source": "https://www.apartments.com/off-campus-housing/ny/ithaca/cornell-university/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Dryden South",
+      "aliases": [
+        "Dryden South Apartments",
+        "205 Dryden"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "205 Dryden Rd; listings say built 2016; limited availability 2026-27.",
+      "source": "https://www.apartments.com/dryden-south-sublets-available-fall-2026-ithaca-ny/yeje6qs/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Collegetown Plaza",
+      "aliases": [
+        "Plaza",
+        "111 Dryden",
+        "Collegetown Plaza Apartments"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "111 Dryden Rd, nine stories, built 1989, Ithaca Renting Company.",
+      "source": "https://ithacarenting.com/collegetown/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Collegetown Court",
+      "aliases": [
+        "Court",
+        "208 Dryden",
+        "Collegetown Court Apartments"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "208 Dryden Rd, opened 1985.",
+      "source": "https://ithacarenting.com/collegetown/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Collegetown Center",
+      "aliases": [
+        "151 Dryden",
+        "Collegetown Center Apartments"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "151 Dryden Rd, built 1999.",
+      "source": "https://ithacarenting.com/collegetown/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Student Agencies Apartments",
+      "aliases": [
+        "Student Agencies Building",
+        "Student Agencies",
+        "409 College Ave",
+        "409 College",
+        "SA Apartments"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "409 College Ave; opened 2021 (Sun, Sep 2021); units listed for 2026.",
+      "source": "https://www.apartments.com/the-student-agencies-building-ithaca-ny/857h561",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Catherine Commons",
+      "aliases": [
+        "Central Collegetown Catherine Commons",
+        "304 College Ave",
+        "Cat Commons"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "College Ave; newer building marketed for 2025-26.",
+      "source": "https://www.apartments.com/central-collegetown-catherine-commons-ithaca-ny/pe71bbt/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "College Townhouses",
+      "aliases": [
+        "College Townhouse",
+        "College Townhomes",
+        "Central Collegetown College Townhouse"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Named in Sun Dec 2025 coverage; listing marked now leasing 2025-26.",
+      "source": "https://www.apartments.com/central-collegetown-college-townhouse-ithaca-ny/vpd725d/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Ridgetop Apartments",
+      "aliases": [
+        "Ridgetop",
+        "Ridgetop Collegetown",
+        "325 Eddy"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "325-327 Eddy St; leasing for 2026-27.",
+      "source": "https://www.apartments.com/ridgetop-apartments-in-collegetown-ithaca-ny/5q2s6jm/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Aces Apartments",
+      "aliases": [
+        "Aces",
+        "Aces Collegetown"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Eddy St and Williams St; renting 2026-27 per listing.",
+      "source": "https://www.forrentuniversity.com/ny/ithaca/aces-apartments/e0gs10n",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "The Ivy",
+      "aliases": [
+        "Ivy Collegetown",
+        "Ivy at Collegetown",
+        "325 College Ave"
+      ],
+      "tier": "SCHOOLER",
+      "status": "unsure",
+      "note": "325 College Ave (Robertson), 8 stories; Ithaca Voice Jul 2026 said racing toward Aug 2026 opening. No post-opening source found. Separate older \"Ivy\" at 111 S Cayuga St (Ithaca Renting) also exists; both count.",
+      "source": "https://www.cornellsun.com/article/2025/12/the-ivy-to-establish-new-luxury-housing-in-collegetown-opens-fall-2026",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "The Summit",
+      "aliases": [
+        "Summit",
+        "The Summit at 201 Oak",
+        "201 Oak Ave",
+        "Summit Collegetown"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "46 units at 201 Oak Ave; opening to tenants Aug 2026, nearly all rented (Ithaca Voice, Jul 2026).",
+      "source": "https://ithacavoice.org/2026/07/cornell-collegetown-construction/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "The Pinnacle",
+      "aliases": [
+        "Pinnacle Apartments",
+        "The Pinnacle Apartments",
+        "The Breeze",
+        "121 Lake St"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "121-125 Lake St (former Ithaca Gun site), Visum Development, 77 units. Formerly named The Breeze. Units listed Available Now in 2026; opened 2026.",
+      "source": "https://www.homes.com/property/121-125-lake-st-ithaca-ny/h9jhelqrf1vk4",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Lux Apartments",
+      "aliases": [
+        "The Lux",
+        "Lux and Lofts",
+        "The Lux and Lofts",
+        "Lux Ithaca",
+        "Lux"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Listed on apartments.com as The Lux; address and leasing status not verifiable (page blocked).",
+      "source": "https://www.apartments.com/the-lux-ithaca-ny/l77lpwf/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "City Centre",
+      "aliases": [
+        "City Centre Ithaca",
+        "CityCentre",
+        "Ithaca City Centre"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Downtown apartment building; recent reviews say mostly students.",
+      "source": "https://citycentreithaca.com/reviews/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CityView",
+      "aliases": [
+        "City View",
+        "CityView Apartments",
+        "118 Prospect"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "118 Prospect St, Ithaca Renting Company.",
+      "source": "https://ithacarenting.com/downtown/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cayuga Place",
+      "aliases": [
+        "Cayuga Place Apartments",
+        "131 E Green"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "131 E. Green St, downtown; short-term leases offered.",
+      "source": "https://www.cayugaplace.com/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cayuga Lofts",
+      "aliases": [
+        "Cayuga Lofts Apartments"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "217 S. Cayuga St, sister of Cayuga Place.",
+      "source": "https://livehhcayuga.com/apply/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Harold's Square",
+      "aliases": [
+        "Harolds Square",
+        "Harold's Square Apartments"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Downtown mixed-use building with apartments.",
+      "source": "https://www.haroldssquare.com/residential",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Commons West",
+      "aliases": [
+        "Commons West Apartments"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "107 E. State St.",
+      "source": "https://ithacarenting.com/downtown/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Old Cigar Factory",
+      "aliases": [
+        "Cigar Factory",
+        "Old Cigar Factory Apartments"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "112 E. State St.",
+      "source": "https://ithacarenting.com/downtown/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Whiton Hall",
+      "aliases": [
+        "Whiton"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "222 S. Aurora St.",
+      "source": "https://ithacarenting.com/downtown/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Fairview Apartments",
+      "aliases": [
+        "Fairview",
+        "Fairview Square",
+        "Fairview Square Apartments",
+        "100 Fairview Sq"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "100 Fairview Square, 210 units, 0.1 mi from Collegetown.",
+      "source": "https://offcampushousing.ithaca.edu/city/ithaca-college-ny/listing/fairview-apartments-7696",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Fairview Manor",
+      "aliases": [
+        "518 Dryden Rd",
+        "Fairview Manor Apartments"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "518-522 Dryden Rd; sister of Fairview Apartments.",
+      "source": "https://www.apartments.com/fairview-apartments-ithaca-ny/v1v2rsf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "210 Dryden Road",
+      "aliases": [
+        "210 Dryden",
+        "210 Dryden Rd"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Address-named building (Ithaca Renting).",
+      "source": "https://offcampus.housing.cornell.edu/city/ithaca-college-ny/listing/210-dryden-road-236547",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "202 Dryden Road",
+      "aliases": [
+        "202 Dryden",
+        "202 Dryden Rd"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Address-named building (Ithaca Renting).",
+      "source": "https://ithacarenting.com/collegetown/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "214 Dryden Road",
+      "aliases": [
+        "214 Dryden",
+        "214 Dryden Rd"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "note": "Address-named building (Ithaca Renting).",
+      "source": "https://ithacarenting.com/collegetown/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Linderman Creek Apartments",
+      "aliases": [
+        "Linderman Creek",
+        "Linderman"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "201 Cypress Court, seven acres, 1-3 bedrooms, unit available per operator site (Conifer).",
+      "source": "https://coniferllc.com/properties/linderman-creek-apartments/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Colonial Studios",
+      "aliases": [
+        "109 E State"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "109 E. State St, Ithaca Renting downtown list.",
+      "source": "https://ithacarenting.com/downtown/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Commons Studios",
+      "aliases": [
+        "212 E State"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "212 E. State St, Ithaca Renting downtown list.",
+      "source": "https://ithacarenting.com/downtown/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "105 Dryden Court",
+      "aliases": [
+        "105 Dryden Ct"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Address-named building, Ithaca Renting Collegetown list.",
+      "source": "https://ithacarenting.com/collegetown/",
+      "checked": "2026-11-30"
+    }
+  ]
+}

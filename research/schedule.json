@@ -143,5 +143,41 @@
     "cityparks",
     "artsvenues",
     "acappella"
+  ],
+  "2026-12-01": [
+    "slopeday",
+    "bars",
+    "courses-cs",
+    "tcat",
+    "greek",
+    "cafes",
+    "studyspots"
+  ],
+  "2026-12-02": [
+    "projectteams",
+    "diningdishes",
+    "courses-bio",
+    "trails",
+    "screen",
+    "commons",
+    "dance"
+  ],
+  "2026-12-03": [
+    "lecturehalls",
+    "courses-aem",
+    "clubsports",
+    "funspots",
+    "publications",
+    "ctown",
+    "ithacafests"
+  ],
+  "2026-12-04": [
+    "courses-mae",
+    "courses-ns",
+    "perfgroups",
+    "research",
+    "farms",
+    "culture",
+    "acappella"
   ]
 }

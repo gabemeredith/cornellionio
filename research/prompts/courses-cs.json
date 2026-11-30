@@ -1,0 +1,685 @@
+{
+  "id": "courses-cs",
+  "text": "Name a Cornell Computer Science (CS) course listed in Fall 2026",
+  "refresh_every_days": 120,
+  "checked": "2026-11-30",
+  "where_to_look": [
+    "https://classes.cornell.edu/api/2.0/search/classes.json?roster=FA26&subject=CS (official class roster API; regenerate with node scripts/build-courses.mjs)"
+  ],
+  "notes": "Generated from the official Fall 2026 class roster (CS), undergraduate and 5000-level only. Skipped independent study, research, thesis, TA, internship and colloquium listings. Players can type the number with or without the subject (\"3110\", \"CS 3110\") or the course title. Famous intro courses tiered by hand; the rest by level.",
+  "answers": [
+    {
+      "canonical": "CS 1110",
+      "aliases": [
+        "CS1110",
+        "1110",
+        "Introduction to Computing: A Design and Development Perspective"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Introduction to Computing: A Design and Development Perspective",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/CS/1110",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CS 1112",
+      "aliases": [
+        "CS1112",
+        "1112",
+        "Introduction to Computing: An Engineering and Science Perspective"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Introduction to Computing: An Engineering and Science Perspective",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/CS/1112",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CS 1132",
+      "aliases": [
+        "CS1132",
+        "1132",
+        "Short Course in MATLAB"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Short Course in MATLAB",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/CS/1132",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CS 1133",
+      "aliases": [
+        "CS1133",
+        "1133",
+        "Short Course in Python"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Short Course in Python",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/CS/1133",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CS 1710",
+      "aliases": [
+        "CS1710",
+        "COGST 1101",
+        "COGST1101",
+        "HD 1102",
+        "HD1102",
+        "LING 1170",
+        "LING1170",
+        "PHIL 1620",
+        "PHIL1620",
+        "PSYCH 1102",
+        "PSYCH1102",
+        "1710",
+        "Introduction to Cognitive Science"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Introduction to Cognitive Science",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/CS/1710",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CS 2024",
+      "aliases": [
+        "CS2024",
+        "2024",
+        "C++ Programming"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "C++ Programming",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/CS/2024",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CS 2110",
+      "aliases": [
+        "CS2110",
+        "ENGRD 2110",
+        "ENGRD2110",
+        "2110",
+        "Object-Oriented Programming and Data Structures"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Object-Oriented Programming and Data Structures",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/CS/2110",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CS 2112",
+      "aliases": [
+        "CS2112",
+        "ENGRD 2112",
+        "ENGRD2112",
+        "2112",
+        "Object-Oriented Design and Data Structures - Honors"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Object-Oriented Design and Data Structures - Honors",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/CS/2112",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CS 2800",
+      "aliases": [
+        "CS2800",
+        "2800",
+        "Mathematical Foundations of Computing"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Mathematical Foundations of Computing",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/CS/2800",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CS 2850",
+      "aliases": [
+        "CS2850",
+        "ECON 2850",
+        "ECON2850",
+        "INFO 2850",
+        "INFO2850",
+        "2850",
+        "Networks"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Networks",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/CS/2850",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CS 3110",
+      "aliases": [
+        "CS3110",
+        "3110",
+        "Functional Programming and Data Structures"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Functional Programming and Data Structures",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/CS/3110",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CS 3410",
+      "aliases": [
+        "CS3410",
+        "3410",
+        "Computer System Organization and Programming"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Computer System Organization and Programming",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/CS/3410",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CS 3420",
+      "aliases": [
+        "CS3420",
+        "ECE 3140",
+        "ECE3140",
+        "3420",
+        "Embedded Systems"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Embedded Systems",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/CS/3420",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CS 3700",
+      "aliases": [
+        "CS3700",
+        "CS 5700",
+        "CS5700",
+        "3700",
+        "5700",
+        "Foundations of AI Reasoning and Decision-Making"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Foundations of AI Reasoning and Decision-Making (also CS 5700)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/CS/3700",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CS 3780",
+      "aliases": [
+        "CS3780",
+        "CS 5780",
+        "CS5780",
+        "3780",
+        "5780",
+        "Introduction to Machine Learning"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Introduction to Machine Learning (also CS 5780)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/CS/3780",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CS 4210",
+      "aliases": [
+        "CS4210",
+        "MATH 4250",
+        "MATH4250",
+        "MATH 5250",
+        "MATH5250",
+        "4210",
+        "Numerical Analysis and Differential Equations"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Numerical Analysis and Differential Equations",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/CS/4210",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CS 4320",
+      "aliases": [
+        "CS4320",
+        "CS 5320",
+        "CS5320",
+        "4320",
+        "5320",
+        "Introduction to Database Systems"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Introduction to Database Systems (also CS 5320)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/CS/4320",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CS 4321",
+      "aliases": [
+        "CS4321",
+        "CS 5321",
+        "CS5321",
+        "4321",
+        "5321",
+        "Practicum in Database Systems"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Practicum in Database Systems (also CS 5321)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/CS/4321",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CS 4414",
+      "aliases": [
+        "CS4414",
+        "CS 5416",
+        "CS5416",
+        "4414",
+        "5416",
+        "Systems Programming"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Systems Programming (also CS 5416)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/CS/4414",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CS 4420",
+      "aliases": [
+        "CS4420",
+        "ECE 4750",
+        "ECE4750",
+        "ECE 5740",
+        "ECE5740",
+        "4420",
+        "Computer Architecture"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Computer Architecture",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/CS/4420",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CS 4620",
+      "aliases": [
+        "CS4620",
+        "CS 5620",
+        "CS5620",
+        "4620",
+        "5620",
+        "Introduction to Computer Graphics"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Introduction to Computer Graphics (also CS 5620)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/CS/4620",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CS 4621",
+      "aliases": [
+        "CS4621",
+        "CS 5621",
+        "CS5621",
+        "4621",
+        "5621",
+        "Computer Graphics Practicum"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Computer Graphics Practicum (also CS 5621)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/CS/4621",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CS 4701",
+      "aliases": [
+        "CS4701",
+        "4701",
+        "Practicum in Artificial Intelligence"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Practicum in Artificial Intelligence",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/CS/4701",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CS 4744",
+      "aliases": [
+        "CS4744",
+        "COGST 4240",
+        "COGST4240",
+        "LING 4424",
+        "LING4424",
+        "LING 6424",
+        "LING6424",
+        "4744",
+        "Computational Linguistics I"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Computational Linguistics I",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/CS/4744",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CS 4750",
+      "aliases": [
+        "CS4750",
+        "CS 5750",
+        "CS5750",
+        "ECE 4770",
+        "ECE4770",
+        "MAE 4760",
+        "MAE4760",
+        "4750",
+        "5750",
+        "Foundations of Robotics"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Foundations of Robotics (also CS 5750)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/CS/4750",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CS 4787",
+      "aliases": [
+        "CS4787",
+        "CS 5777",
+        "CS5777",
+        "4787",
+        "5777",
+        "Principles of Large-Scale Machine Learning Systems"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Principles of Large-Scale Machine Learning Systems (also CS 5777)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/CS/4787",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CS 4789",
+      "aliases": [
+        "CS4789",
+        "CS 5789",
+        "CS5789",
+        "4789",
+        "5789",
+        "Introduction to Reinforcement Learning"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Introduction to Reinforcement Learning (also CS 5789)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/CS/4789",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CS 4814",
+      "aliases": [
+        "CS4814",
+        "CS 5814",
+        "CS5814",
+        "4814",
+        "5814",
+        "Introduction to Computational Complexity"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Introduction to Computational Complexity (also CS 5814)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/CS/4814",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CS 4820",
+      "aliases": [
+        "CS4820",
+        "CS 5820",
+        "CS5820",
+        "4820",
+        "5820",
+        "Introduction to Analysis of Algorithms"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Introduction to Analysis of Algorithms (also CS 5820)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/CS/4820",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CS 5112",
+      "aliases": [
+        "CS5112",
+        "5112",
+        "Algorithms and Data Structures for Applications"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Algorithms and Data Structures for Applications",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/CS/5112",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CS 5154",
+      "aliases": [
+        "CS5154",
+        "5154",
+        "Software Testing"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Software Testing",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/CS/5154",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CS 5306",
+      "aliases": [
+        "CS5306",
+        "INFO 5306",
+        "INFO5306",
+        "5306",
+        "Crowdsourcing and Human Computation"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Crowdsourcing and Human Computation",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/CS/5306",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CS 5342",
+      "aliases": [
+        "CS5342",
+        "INFO 5320",
+        "INFO5320",
+        "5342",
+        "Trust and Safety: Platforms, Policies, Products",
+        "Trust and Safety"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Trust and Safety: Platforms, Policies, Products",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/CS/5342",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CS 5414",
+      "aliases": [
+        "CS5414",
+        "5414",
+        "Distributed Computing Principles"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Distributed Computing Principles",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/CS/5414",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CS 5424",
+      "aliases": [
+        "CS5424",
+        "DESIGN 5345",
+        "DESIGN5345",
+        "ECE 5413",
+        "ECE5413",
+        "INFO 5345",
+        "INFO5345",
+        "5424",
+        "Developing and Designing Interactive Devices"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Developing and Designing Interactive Devices",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/CS/5424",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CS 5470",
+      "aliases": [
+        "CS5470",
+        "5470",
+        "Systems for Large-Scale ML"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Systems for Large-Scale ML",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/CS/5470",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CS 5650",
+      "aliases": [
+        "CS5650",
+        "DESIGN 5340",
+        "DESIGN5340",
+        "INFO 5340",
+        "INFO5340",
+        "5650",
+        "Virtual and Augmented Reality"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Virtual and Augmented Reality",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/CS/5650",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CS 5672",
+      "aliases": [
+        "CS5672",
+        "5672",
+        "Frontiers of Computer Vision"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Frontiers of Computer Vision",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/CS/5672",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CS 5682",
+      "aliases": [
+        "CS5682",
+        "INFO 6410",
+        "INFO6410",
+        "5682",
+        "HCI and Design"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "HCI and Design",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/CS/5682",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CS 5727",
+      "aliases": [
+        "CS5727",
+        "ORIE 5380",
+        "ORIE5380",
+        "5727",
+        "Optimization Methods"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Optimization Methods",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/CS/5727",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CS 5754",
+      "aliases": [
+        "CS5754",
+        "ECE 5755",
+        "ECE5755",
+        "5754",
+        "Modern Computer Systems and Architecture"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Modern Computer Systems and Architecture",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/CS/5754",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CS 5785",
+      "aliases": [
+        "CS5785",
+        "ECE 5414",
+        "ECE5414",
+        "ORIE 5750",
+        "ORIE5750",
+        "5785",
+        "Applied Machine Learning"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Applied Machine Learning",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/CS/5785",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CS 5787",
+      "aliases": [
+        "CS5787",
+        "5787",
+        "Deep Learning"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Deep Learning",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/CS/5787",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CS 5854",
+      "aliases": [
+        "CS5854",
+        "ORIE 5138",
+        "ORIE5138",
+        "5854",
+        "Networks and Markets"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Networks and Markets",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/CS/5854",
+      "checked": "2026-11-30"
+    }
+  ]
+}

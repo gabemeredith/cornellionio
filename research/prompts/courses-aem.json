@@ -1,0 +1,1130 @@
+{
+  "id": "courses-aem",
+  "text": "Name a Cornell Dyson (AEM) course listed in Fall 2026",
+  "refresh_every_days": 120,
+  "checked": "2026-11-30",
+  "where_to_look": [
+    "https://classes.cornell.edu/api/2.0/search/classes.json?roster=FA26&subject=AEM (official class roster API; regenerate with node scripts/build-courses.mjs)"
+  ],
+  "notes": "Generated from the official Fall 2026 class roster (AEM), undergraduate and 5000-level only. Skipped independent study, research, thesis, TA, internship and colloquium listings. Players can type the number with or without the subject (\"3110\", \"CS 3110\") or the course title. Famous intro courses tiered by hand; the rest by level.",
+  "answers": [
+    {
+      "canonical": "AEM 1101",
+      "aliases": [
+        "AEM1101",
+        "1101",
+        "Dyson Foundations: Business for a Better World",
+        "Dyson Foundations"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Dyson Foundations: Business for a Better World",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/1101",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 1600",
+      "aliases": [
+        "AEM1600",
+        "1600",
+        "The Business of Modern Medicine"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "The Business of Modern Medicine",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/1600",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 2010",
+      "aliases": [
+        "AEM2010",
+        "2010",
+        "Spreadsheet Modeling for Management and Economics"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Spreadsheet Modeling for Management and Economics",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/2010",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 2011",
+      "aliases": [
+        "AEM2011",
+        "2011",
+        "Spreadsheet Modeling for Non-Dyson Majors"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Spreadsheet Modeling for Non-Dyson Majors",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/2011",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 2100",
+      "aliases": [
+        "AEM2100",
+        "2100",
+        "Introductory Statistics"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Introductory Statistics",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/2100",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 2200",
+      "aliases": [
+        "AEM2200",
+        "2200",
+        "Business Management and Organization"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Business Management and Organization",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/2200",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 2210",
+      "aliases": [
+        "AEM2210",
+        "2210",
+        "Financial Accounting"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Financial Accounting",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/2210",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 2225",
+      "aliases": [
+        "AEM2225",
+        "2225",
+        "Financial Accounting For Dyson Majors"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Financial Accounting For Dyson Majors",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/2225",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 2240",
+      "aliases": [
+        "AEM2240",
+        "2240",
+        "Finance for Dyson Majors"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Finance for Dyson Majors",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/2240",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 2241",
+      "aliases": [
+        "AEM2241",
+        "2241",
+        "Finance"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Finance",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/2241",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 2350",
+      "aliases": [
+        "AEM2350",
+        "2350",
+        "Introduction To The Economics Of Development"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Introduction To The Economics Of Development",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/2350",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 2400",
+      "aliases": [
+        "AEM2400",
+        "2400",
+        "Marketing"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Marketing",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/2400",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 2500",
+      "aliases": [
+        "AEM2500",
+        "ENVS 2500",
+        "ENVS2500",
+        "2500",
+        "Environmental and Resource Economics"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Environmental and Resource Economics",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/2500",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 2600",
+      "aliases": [
+        "AEM2600",
+        "AEM 5600",
+        "AEM5600",
+        "2600",
+        "5600",
+        "Managerial Economics"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Managerial Economics (also AEM 5600)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/2600",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 2700",
+      "aliases": [
+        "AEM2700",
+        "2700",
+        "Management Communication"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Management Communication",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/2700",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 2810",
+      "aliases": [
+        "AEM2810",
+        "2810",
+        "The Economics of Vice and Corruption"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "The Economics of Vice and Corruption",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/2810",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 2818",
+      "aliases": [
+        "AEM2818",
+        "2818",
+        "Sustainable Arguments"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Sustainable Arguments",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/2818",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 2820",
+      "aliases": [
+        "AEM2820",
+        "2820",
+        "Introduction to Database Management Systems"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Introduction to Database Management Systems",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/2820",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 2840",
+      "aliases": [
+        "AEM2840",
+        "AEM 5840",
+        "AEM5840",
+        "2840",
+        "5840",
+        "Python Programming for Data Analysis and Business Modeling"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Python Programming for Data Analysis and Business Modeling (also AEM 5840)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/2840",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 3000",
+      "aliases": [
+        "AEM3000",
+        "3000",
+        "Collaboration and Strategic Impact"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Collaboration and Strategic Impact",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/3000",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 3005",
+      "aliases": [
+        "AEM3005",
+        "3005",
+        "Skills and Strategies for Executive Management"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Skills and Strategies for Executive Management",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/3005",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 3020",
+      "aliases": [
+        "AEM3020",
+        "ALS 3020",
+        "ALS3020",
+        "3020",
+        "Farm Business Management"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Farm Business Management",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/3020",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 3050",
+      "aliases": [
+        "AEM3050",
+        "3050",
+        "Negotiation Strategies and Skills"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Negotiation Strategies and Skills",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/3050",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 3100",
+      "aliases": [
+        "AEM3100",
+        "3100",
+        "Business Statistics"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Business Statistics",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/3100",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 3200",
+      "aliases": [
+        "AEM3200",
+        "3200",
+        "Business Law"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Business Law",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/3200",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 3205",
+      "aliases": [
+        "AEM3205",
+        "COGST 3205",
+        "COGST3205",
+        "3205",
+        "Ethics in Business and Organizations"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Ethics in Business and Organizations",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/3205",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 3220",
+      "aliases": [
+        "AEM3220",
+        "AEM 5220",
+        "AEM5220",
+        "3220",
+        "5220",
+        "Digital Business Strategy"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Digital Business Strategy (also AEM 5220)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/3220",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 3245",
+      "aliases": [
+        "AEM3245",
+        "AEM 6245",
+        "AEM6245",
+        "3245",
+        "Organizational Behavior"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Organizational Behavior",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/3245",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 3249",
+      "aliases": [
+        "AEM3249",
+        "3249",
+        "Entrepreneurial Marketing and Strategy"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Entrepreneurial Marketing and Strategy",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/3249",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 3255",
+      "aliases": [
+        "AEM3255",
+        "AEM 5255",
+        "AEM5255",
+        "ILROB 3255",
+        "ILROB3255",
+        "3255",
+        "5255",
+        "Creativity Sprint: An Entrepreneurship Hackathon",
+        "Creativity Sprint"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Creativity Sprint: An Entrepreneurship Hackathon (also AEM 5255)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/3255",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 3310",
+      "aliases": [
+        "AEM3310",
+        "3310",
+        "Introduction to Business Regulation"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Introduction to Business Regulation",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/3310",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 3320",
+      "aliases": [
+        "AEM3320",
+        "AEM 6325",
+        "AEM6325",
+        "3320",
+        "Leadership and Management in Sports"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Leadership and Management in Sports",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/3320",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 3330",
+      "aliases": [
+        "AEM3330",
+        "3330",
+        "The Startup and Venture Capital Experience"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "The Startup and Venture Capital Experience",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/3330",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 3360",
+      "aliases": [
+        "AEM3360",
+        "3360",
+        "Corporate Financial Reporting I"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Corporate Financial Reporting I",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/3360",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 3385",
+      "aliases": [
+        "AEM3385",
+        "3385",
+        "Social Entrepreneurship Practicum: Anabel's Grocery",
+        "Social Entrepreneurship Practicum"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Social Entrepreneurship Practicum: Anabel's Grocery",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/3385",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 3388",
+      "aliases": [
+        "AEM3388",
+        "ASIAN 3380",
+        "ASIAN3380",
+        "ASIAN 6680",
+        "ASIAN6680",
+        "CAPS 3387",
+        "CAPS3387",
+        "GOVT 3384",
+        "GOVT3384",
+        "GOVT 6384",
+        "GOVT6384",
+        "ILRGL 3380",
+        "ILRGL3380",
+        "ILRGL 5380",
+        "ILRGL5380",
+        "3388",
+        "The Asian Century: The Rise of China and India",
+        "The Asian Century"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "The Asian Century: The Rise of China and India",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/3388",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 3547",
+      "aliases": [
+        "AEM3547",
+        "GDEV 3547",
+        "GDEV3547",
+        "GOVT 3547",
+        "GOVT3547",
+        "ILRGL 3547",
+        "ILRGL3547",
+        "3547",
+        "WIM: America, Business and International Political Economy"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "WIM: America, Business and International Political Economy",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/3547",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 4000",
+      "aliases": [
+        "AEM4000",
+        "4000",
+        "Grand Challenges Project"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Grand Challenges Project",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/4000",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 4001",
+      "aliases": [
+        "AEM4001",
+        "4001",
+        "Grand Challenges Abroad I"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Grand Challenges Abroad I",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/4001",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 4006",
+      "aliases": [
+        "AEM4006",
+        "4006",
+        "Grand Challenges in U.S. Communities"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Grand Challenges in U.S. Communities",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/4006",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 4110",
+      "aliases": [
+        "AEM4110",
+        "AEM 5111",
+        "AEM5111",
+        "4110",
+        "5111",
+        "Introduction to Econometrics"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Introduction to Econometrics (also AEM 5111)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/4110",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 4225",
+      "aliases": [
+        "AEM4225",
+        "AEM 5225",
+        "AEM5225",
+        "4225",
+        "5225",
+        "Systems and Analytics in Accounting"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Systems and Analytics in Accounting (also AEM 5225)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/4225",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 4231",
+      "aliases": [
+        "AEM4231",
+        "AEM 5231",
+        "AEM5231",
+        "4231",
+        "5231",
+        "Behavioral Finance I"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Behavioral Finance I (also AEM 5231)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/4231",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 4232",
+      "aliases": [
+        "AEM4232",
+        "AEM 5232",
+        "AEM5232",
+        "4232",
+        "5232",
+        "Behavioral Finance II"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Behavioral Finance II (also AEM 5232)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/4232",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 4290",
+      "aliases": [
+        "AEM4290",
+        "4290",
+        "International Financial Management"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "International Financial Management",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/4290",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 4401",
+      "aliases": [
+        "AEM4401",
+        "AEM 6401",
+        "AEM6401",
+        "4401",
+        "Field Research Methods in International Developmnt"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Field Research Methods in International Developmnt",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/4401",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 4415",
+      "aliases": [
+        "AEM4415",
+        "AEM 5415",
+        "AEM5415",
+        "4415",
+        "5415",
+        "Pre-Engagement with Social Enterprises in Emerging Markets"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Pre-Engagement with Social Enterprises in Emerging Markets (also AEM 5415)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/4415",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 4435",
+      "aliases": [
+        "AEM4435",
+        "AEM 5435",
+        "AEM5435",
+        "4435",
+        "5435",
+        "Data Driven Marketing"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Data Driven Marketing (also AEM 5435)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/4435",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 4460",
+      "aliases": [
+        "AEM4460",
+        "4460",
+        "Food Marketing Fellows"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Food Marketing Fellows",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/4460",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 4470",
+      "aliases": [
+        "AEM4470",
+        "AEM 5470",
+        "AEM5470",
+        "4470",
+        "5470",
+        "Retail and Supply Chain Strategy"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Retail and Supply Chain Strategy (also AEM 5470)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/4470",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 4485",
+      "aliases": [
+        "AEM4485",
+        "AEM 6485",
+        "AEM6485",
+        "NS 4480",
+        "NS4480",
+        "NS 6480",
+        "NS6480",
+        "4485",
+        "Economics of Food and Malnutrition"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Economics of Food and Malnutrition",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/4485",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 4510",
+      "aliases": [
+        "AEM4510",
+        "AEM 5510",
+        "AEM5510",
+        "ECON 3865",
+        "ECON3865",
+        "4510",
+        "5510",
+        "Environmental Economics"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Environmental Economics (also AEM 5510)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/4510",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 4516",
+      "aliases": [
+        "AEM4516",
+        "AEM 5516",
+        "AEM5516",
+        "4516",
+        "5516",
+        "Cost-Benefit Analysis for Sustainability"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Cost-Benefit Analysis for Sustainability (also AEM 5516)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/4516",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 4520",
+      "aliases": [
+        "AEM4520",
+        "NACCT 5520",
+        "NACCT5520",
+        "4520",
+        "Advanced Accounting"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Advanced Accounting",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/4520",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 4530",
+      "aliases": [
+        "AEM4530",
+        "NACCT 5530",
+        "NACCT5530",
+        "4530",
+        "Auditing and Assurance"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Auditing and Assurance",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/4530",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 4531",
+      "aliases": [
+        "AEM4531",
+        "NBA 5531",
+        "NBA5531",
+        "4531",
+        "Federal Income Taxation"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Federal Income Taxation",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/4531",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 4532",
+      "aliases": [
+        "AEM4532",
+        "NACCT 5532",
+        "NACCT5532",
+        "4532",
+        "Fraud Examination"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Fraud Examination",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/4532",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 4533",
+      "aliases": [
+        "AEM4533",
+        "AEM 6533",
+        "AEM6533",
+        "LAW 6533",
+        "LAW6533",
+        "4533",
+        "Federal Income Taxation of Low Income Taxpayers"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Federal Income Taxation of Low Income Taxpayers",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/4533",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 4545",
+      "aliases": [
+        "AEM4545",
+        "ECON 3545",
+        "ECON3545",
+        "4545",
+        "Money and Finance in the Digital Age"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Money and Finance in the Digital Age",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/4545",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 4570",
+      "aliases": [
+        "AEM4570",
+        "AEM 5570",
+        "AEM5570",
+        "4570",
+        "5570",
+        "Corporate Finance"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Corporate Finance (also AEM 5570)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/4570",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 4590",
+      "aliases": [
+        "AEM4590",
+        "4590",
+        "Financial Markets and Institutions"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Financial Markets and Institutions",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/4590",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 4615",
+      "aliases": [
+        "AEM4615",
+        "AEM 5615",
+        "AEM5615",
+        "4615",
+        "5615",
+        "Digital Platform Strategy"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Digital Platform Strategy (also AEM 5615)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/4615",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 4650",
+      "aliases": [
+        "AEM4650",
+        "AEM 5650",
+        "AEM5650",
+        "4650",
+        "5650",
+        "Strategic Management of Technology and Innovation"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Strategic Management of Technology and Innovation (also AEM 5650)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/4650",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 4660",
+      "aliases": [
+        "AEM4660",
+        "4660",
+        "Business Simulation"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Business Simulation",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/4660",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 4665",
+      "aliases": [
+        "AEM4665",
+        "4665",
+        "Business Management Simulation"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Business Management Simulation",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/4665",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 4670",
+      "aliases": [
+        "AEM4670",
+        "AEM 5670",
+        "AEM5670",
+        "4670",
+        "5670",
+        "Investments"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Investments (also AEM 5670)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/4670",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 4876",
+      "aliases": [
+        "AEM4876",
+        "LAW 7890",
+        "LAW7890",
+        "4876",
+        "Financial and Tax Literacy in Athletics"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Financial and Tax Literacy in Athletics",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/4876",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 4880",
+      "aliases": [
+        "AEM4880",
+        "AEM 6880",
+        "AEM6880",
+        "ANSC 4880",
+        "ANSC4880",
+        "ANSC 6880",
+        "ANSC6880",
+        "CEE 5820",
+        "CEE5820",
+        "CHEME 4880",
+        "CHEME4880",
+        "CHEME 6780",
+        "CHEME6780",
+        "FDSC 4880",
+        "FDSC4880",
+        "FDSC 6880",
+        "FDSC6880",
+        "GDEV 4880",
+        "GDEV4880",
+        "GDEV 6880",
+        "GDEV6880",
+        "4880",
+        "Global Food, Energy, and Water Nexus – Engage the US, China, and India for Sustainable Future"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Global Food, Energy, and Water Nexus – Engage the US, China, and India for Sustainable Future (also AEM 4880)",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/4880",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 4961",
+      "aliases": [
+        "AEM4961",
+        "AEM 6960",
+        "AEM6960",
+        "GDEV 4961",
+        "GDEV4961",
+        "GDEV 6960",
+        "GDEV6960",
+        "NTRES 4961",
+        "NTRES4961",
+        "NTRES 6960",
+        "NTRES6960",
+        "4961",
+        "Perspectives in Global Development"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Perspectives in Global Development",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/4961",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 4975",
+      "aliases": [
+        "AEM4975",
+        "4975",
+        "Undergraduate Experience in Entrepreneurship"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Undergraduate Experience in Entrepreneurship",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/4975",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 5300",
+      "aliases": [
+        "AEM5300",
+        "5300",
+        "CEMS Block Seminar"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "CEMS Block Seminar",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/5300",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 5305",
+      "aliases": [
+        "AEM5305",
+        "5305",
+        "Global Citizenship Seminar"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Global Citizenship Seminar",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/5305",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 5310",
+      "aliases": [
+        "AEM5310",
+        "5310",
+        "Global Strategy"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Global Strategy",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/5310",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 5550",
+      "aliases": [
+        "AEM5550",
+        "5550",
+        "Marketing Strategy"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Marketing Strategy",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/5550",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AEM 5700",
+      "aliases": [
+        "AEM5700",
+        "5700",
+        "MPS Management Communication"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "MPS Management Communication",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/AEM/5700",
+      "checked": "2026-11-30"
+    }
+  ]
+}

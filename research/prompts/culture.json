@@ -1,0 +1,1325 @@
+{
+  "id": "culture",
+  "text": "Name a Cornell cultural or identity student organization",
+  "refresh_every_days": 180,
+  "checked": "2026-11-30",
+  "where_to_look": [
+    "cornell.campusgroups.com (search by category: cultural, ALANA)",
+    "Cornell Daily Sun (ALANA Culture Fest each April)",
+    "ALANA umbrella orgs: BSU, LAL, CAPSU, SAC, NAISAC",
+    "asianamericanstudies.cornell.edu/student-life",
+    "Orgs own sites and Instagram"
+  ],
+  "notes": "Built from the live Cornell Asian American Studies page, the 2022-23 official org roster, and 2026 Sun coverage (Culture Fest, Lunar New Year, MECA, Hillel). Campusgroups is login walled so 2026 rosters were not seen; orgs with no 2026 evidence are unsure. Graduate, law and business school identity groups mostly left out except a few. Hundreds of small groups exist; only the notable ones are listed.",
+  "answers": [
+    {
+      "canonical": "Black Students United",
+      "aliases": [
+        "BSU",
+        "Black Student Union",
+        "Cornell BSU"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "ALANA umbrella for Black student orgs. Active per Sun 2026.",
+      "source": "https://www.cornellsun.com/article/2026/04/learning-beyond-the-classroom-at-alana-s-culture-fest",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "La Asociación Latina",
+      "aliases": [
+        "LAL",
+        "La Asociacion Latina",
+        "Latino Association"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "ALANA umbrella for Latinx orgs. Active per Sun 2026.",
+      "source": "https://www.cornellsun.com/article/2026/04/learning-beyond-the-classroom-at-alana-s-culture-fest",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Asian Pacific Student Union",
+      "aliases": [
+        "CAPSU",
+        "APSU",
+        "Cornell Asian Pacific Islander Student Union",
+        "APISU",
+        "APIUSU"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "ALANA umbrella for Asian and Pacific Islander orgs. Active per Sun 2026.",
+      "source": "https://www.cornellsun.com/article/2026/04/learning-beyond-the-classroom-at-alana-s-culture-fest",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "South Asian Council",
+      "aliases": [
+        "SAC"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "ALANA umbrella for South Asian orgs. Active per Sun 2026.",
+      "source": "https://www.cornellsun.com/article/2026/04/learning-beyond-the-classroom-at-alana-s-culture-fest",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Native American and Indigenous Students at Cornell",
+      "aliases": [
+        "NAISAC",
+        "NASAC",
+        "Native American Students at Cornell",
+        "Native American Students Association"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "ALANA umbrella (formerly NASAC). Active per Sun 2026.",
+      "source": "https://www.cornellsun.com/article/2026/04/learning-beyond-the-classroom-at-alana-s-culture-fest",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "ALANA Intercultural Programming Board",
+      "aliases": [
+        "ALANA",
+        "ALANA Board",
+        "ALANA Intercultural Board"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Umbrella that funds Culture Fest, April 2026.",
+      "source": "https://www.cornellsun.com/article/2026/04/learning-beyond-the-classroom-at-alana-s-culture-fest",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Hillel at Cornell",
+      "aliases": [
+        "Cornell Hillel",
+        "Hillel",
+        "Grinspoon Hillel"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Broke ground on new building March 2026.",
+      "source": "https://cornellsun.com/article/2026/03/cornell-hillel-begins-construction-on-jewish-student-center",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Chabad at Cornell",
+      "aliases": [
+        "Cornell Chabad",
+        "Chabad",
+        "Roitman Chabad Center",
+        "Chabad Society"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Roitman Chabad Center. Listed on 2022-23 roster; no 2026 article found.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Center for Jewish Living",
+      "aliases": [
+        "CJL",
+        "Cornell Center for Jewish Living"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Listed on Cornell diversity page.",
+      "source": "https://diversity.cornell.edu/networks-and-orgs",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Muslim Educational and Cultural Association",
+      "aliases": [
+        "MECA",
+        "Cornell MECA"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Eid banquet April 2026, 200+ members.",
+      "source": "https://cornellsun.com/article/2026/04/students-gather-to-mark-ramadan-s-end-at-meca-s-annual-eid-banquet",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Haven: The LGBTQ Student Union",
+      "aliases": [
+        "Haven",
+        "Haven LGBTQ",
+        "Cornell Haven",
+        "Haven LGBTQ+ Student Union"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Issued statement Sept 2025 per Sun. Listed on 2022-23 roster.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Pan-African Students Association",
+      "aliases": [
+        "PASA",
+        "Cornell Pan-African Students Association"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Hosted panel Feb 2026.",
+      "source": "https://cornellsun.com/article/2026/02/cornell-settlement-fuels-anxiety-over-dwindling-percentages-of-minority-students",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Nigerian Students Association",
+      "aliases": [
+        "NSA",
+        "Nigerian Students Association at Cornell"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "At Culture Fest April 2026.",
+      "source": "https://cornellsun.com/article/2026/04/around-the-world-in-2-hours-inside-alana-s-culture-fest",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Haitian Students Association",
+      "aliases": [
+        "HSA",
+        "Haitian Student Association"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "At Culture Fest April 2026.",
+      "source": "https://cornellsun.com/article/2026/04/around-the-world-in-2-hours-inside-alana-s-culture-fest",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Pakistani Students Association",
+      "aliases": [
+        "PSA",
+        "Pakistani Student Association"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "At Culture Fest April 2026.",
+      "source": "https://cornellsun.com/article/2026/04/around-the-world-in-2-hours-inside-alana-s-culture-fest",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Mexican Students Association",
+      "aliases": [
+        "MSA",
+        "Mexican Student Association"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "At Culture Fest April 2026.",
+      "source": "https://cornellsun.com/article/2026/04/around-the-world-in-2-hours-inside-alana-s-culture-fest",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Indonesian Association at Cornell",
+      "aliases": [
+        "Cornell Indonesian Association",
+        "CIA Indonesian",
+        "Indonesian Association"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "At Culture Fest April 2026.",
+      "source": "https://cornellsun.com/article/2026/04/around-the-world-in-2-hours-inside-alana-s-culture-fest",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Organization for Afghan Students",
+      "aliases": [
+        "Cornell Afghan Students",
+        "Afghan Students Association",
+        "Cornell Organization for Afghan Students"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "At Culture Fest April 2026.",
+      "source": "https://cornellsun.com/article/2026/04/around-the-world-in-2-hours-inside-alana-s-culture-fest",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Anjali",
+      "aliases": [
+        "Cornell Anjali"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "South Asian dance group, at Culture Fest April 2026.",
+      "source": "https://cornellsun.com/article/2026/04/around-the-world-in-2-hours-inside-alana-s-culture-fest",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Project Hope",
+      "aliases": [
+        "Cornell Project Hope"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "At Culture Fest April 2026.",
+      "source": "https://cornellsun.com/article/2026/04/around-the-world-in-2-hours-inside-alana-s-culture-fest",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Chinese Students Association",
+      "aliases": [
+        "CSA",
+        "Cornell CSA",
+        "Cornell Chinese Students Association"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Co-hosted Lunar New Year, Feb 2026.",
+      "source": "https://www.cornellsun.com/article/2026/02/lunar-new-year-celebration-brings-a-sense-of-belonging-to-campus",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Taiwanese American Student Association",
+      "aliases": [
+        "TASA",
+        "Taiwanese American Society",
+        "CTAS",
+        "Cornell Taiwanese American Society"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Co-hosted Lunar New Year, Feb 2026.",
+      "source": "https://www.cornellsun.com/article/2026/02/lunar-new-year-celebration-brings-a-sense-of-belonging-to-campus",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Alpha Phi Alpha",
+      "aliases": [
+        "APhiA",
+        "Alphas",
+        "Alpha Phi Alpha Fraternity"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Black fraternity; cultural Greek. Per Sun Feb 2026.",
+      "source": "https://cornellsun.com/article/2026/02/cornell-settlement-fuels-anxiety-over-dwindling-percentages-of-minority-students",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Black Biomedical and Technical Association",
+      "aliases": [
+        "BBTA",
+        "Black Biomedical Association",
+        "Black Biomedical Tech Association"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Per Sun Feb 2026.",
+      "source": "https://cornellsun.com/article/2026/02/cornell-settlement-fuels-anxiety-over-dwindling-percentages-of-minority-students",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Asociación de Centro Americanos Unidos",
+      "aliases": [
+        "ACAU",
+        "Centro Americanos Unidos"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Central American group per Sun Feb 2026.",
+      "source": "https://cornellsun.com/article/2026/02/cornell-settlement-fuels-anxiety-over-dwindling-percentages-of-minority-students",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "National Society of Black Engineers",
+      "aliases": [
+        "NSBE",
+        "Cornell NSBE",
+        "NSBE-CU"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Founded 1977 at Cornell; own site.",
+      "source": "https://nsbe.engineering.cornell.edu",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Society of Hispanic Professional Engineers",
+      "aliases": [
+        "SHPE",
+        "Cornell SHPE"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Founded 1979; 2025-26 exec board listed.",
+      "source": "https://shpe.cornell.edu/team",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Korean Students Association",
+      "aliases": [
+        "KSA",
+        "Cornell KSA",
+        "Korean Student Association",
+        "Korean American Students Association",
+        "KASA"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "On Cornell Asian American Studies student life page (undated live page); no 2026 article found.",
+      "source": "https://asianamericanstudies.cornell.edu/student-life",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Filipino Association",
+      "aliases": [
+        "CFA",
+        "Filipino Association",
+        "Filipino Association at Cornell"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "On Cornell Asian American Studies student life page (undated live page); no 2026 article found.",
+      "source": "https://asianamericanstudies.cornell.edu/student-life",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Vietnamese Association at Cornell",
+      "aliases": [
+        "VAC",
+        "Cornell Vietnamese Association",
+        "Vietnamese Student Association",
+        "VSA"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "On Cornell Asian American Studies student life page (undated live page); no 2026 article found.",
+      "source": "https://asianamericanstudies.cornell.edu/student-life",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Hindu Student Council",
+      "aliases": [
+        "HSC",
+        "Cornell HSC"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "On Cornell Asian American Studies student life page (undated live page); no 2026 article found.",
+      "source": "https://asianamericanstudies.cornell.edu/student-life",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Sikh Students Association",
+      "aliases": [
+        "Cornell Sikh Students Association",
+        "SSA Sikh",
+        "Sikh Association"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "On Cornell Asian American Studies student life page (undated live page); no 2026 article found.",
+      "source": "https://asianamericanstudies.cornell.edu/student-life",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell India Association",
+      "aliases": [
+        "CIA India",
+        "India Association",
+        "India Association at Cornell"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "On Cornell Asian American Studies student life page (undated live page); no 2026 article found.",
+      "source": "https://asianamericanstudies.cornell.edu/student-life",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Thai Association",
+      "aliases": [
+        "CTA",
+        "Thai Association"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "On Cornell Asian American Studies student life page (undated live page); no 2026 article found.",
+      "source": "https://asianamericanstudies.cornell.edu/student-life",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Chinese Students and Scholars Association",
+      "aliases": [
+        "CSSA"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "On Cornell Asian American Studies student life page (undated live page); no 2026 article found.",
+      "source": "https://asianamericanstudies.cornell.edu/student-life",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Hong Kong Students Association",
+      "aliases": [
+        "HKSA",
+        "Hong Kong Student Association"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "On Cornell Asian American Studies student life page (undated live page); no 2026 article found.",
+      "source": "https://asianamericanstudies.cornell.edu/student-life",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Mainland China Students Association",
+      "aliases": [
+        "MCSA"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "On Cornell Asian American Studies student life page (undated live page); no 2026 article found.",
+      "source": "https://asianamericanstudies.cornell.edu/student-life",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Global China Connection",
+      "aliases": [
+        "GCC",
+        "Cornell GCC"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "On Cornell Asian American Studies student life page (undated live page); no 2026 article found.",
+      "source": "https://asianamericanstudies.cornell.edu/student-life",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Bengali Students Association",
+      "aliases": [
+        "BSA Bengali",
+        "Bangladeshi Students Association",
+        "Bengali Student Association"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "On Cornell Asian American Studies student life page (undated live page); no 2026 article found.",
+      "source": "https://asianamericanstudies.cornell.edu/student-life",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Nepal Association",
+      "aliases": [
+        "Cornell Nepal Association",
+        "Nepalese Students Association"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "On Cornell Asian American Studies student life page (undated live page); no 2026 article found.",
+      "source": "https://asianamericanstudies.cornell.edu/student-life",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Sri Lankan Students Association",
+      "aliases": [
+        "SLSA",
+        "Sri Lankan Student Association"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "On Cornell Asian American Studies student life page (undated live page); no 2026 article found.",
+      "source": "https://asianamericanstudies.cornell.edu/student-life",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Singapore Students Association",
+      "aliases": [
+        "Singapore Student Association"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "On Cornell Asian American Studies student life page (undated live page); no 2026 article found.",
+      "source": "https://asianamericanstudies.cornell.edu/student-life",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Malaysia Students Association",
+      "aliases": [
+        "Malaysian Students Association",
+        "Malaysia Association",
+        "Cornell Malaysian Association"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "On Cornell Asian American Studies student life page (undated live page); no 2026 article found.",
+      "source": "https://asianamericanstudies.cornell.edu/student-life",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Japan United States Association",
+      "aliases": [
+        "JUSA",
+        "Japan US Association"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "On Cornell Asian American Studies student life page (undated live page); no 2026 article found.",
+      "source": "https://asianamericanstudies.cornell.edu/student-life",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Hawaii Club",
+      "aliases": [
+        "Hawaii Club",
+        "Hawaiian Club"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "On Cornell Asian American Studies student life page (undated live page); no 2026 article found.",
+      "source": "https://asianamericanstudies.cornell.edu/student-life",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Asian Pacific Americans for Action",
+      "aliases": [
+        "APAA"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "On Cornell Asian American Studies student life page (undated live page); no 2026 article found.",
+      "source": "https://asianamericanstudies.cornell.edu/student-life",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Asian American InterVarsity",
+      "aliases": [
+        "AAIV",
+        "Asian American Intervarsity Christian Fellowship",
+        "Grace Christian Fellowship"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "On Cornell Asian American Studies student life page (undated live page); no 2026 article found.",
+      "source": "https://asianamericanstudies.cornell.edu/student-life",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Society of Asian Scientists and Engineers",
+      "aliases": [
+        "SASE"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "On Cornell Asian American Studies student life page (undated live page); no 2026 article found.",
+      "source": "https://asianamericanstudies.cornell.edu/student-life",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Society for India",
+      "aliases": [
+        "SI Cornell"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "On Cornell Asian American Studies student life page (undated live page); no 2026 article found.",
+      "source": "https://asianamericanstudies.cornell.edu/student-life",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "International Students Union",
+      "aliases": [
+        "ISU"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "On Cornell Asian American Studies student life page (undated live page); no 2026 article found.",
+      "source": "https://asianamericanstudies.cornell.edu/student-life",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Raas Club",
+      "aliases": [
+        "Raas",
+        "Big Red Raas"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "On Cornell Asian American Studies student life page (undated live page); no 2026 article found.",
+      "source": "https://asianamericanstudies.cornell.edu/student-life",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Bhangra",
+      "aliases": [
+        "Bhangra",
+        "Pao Bhangra"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "On Cornell Asian American Studies student life page (undated live page); no 2026 article found.",
+      "source": "https://asianamericanstudies.cornell.edu/student-life",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Tarana South Asian A Cappella",
+      "aliases": [
+        "Tarana"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "On Cornell Asian American Studies student life page (undated live page); no 2026 article found.",
+      "source": "https://asianamericanstudies.cornell.edu/student-life",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Filipino Rondalla",
+      "aliases": [
+        "14 Strings",
+        "14Strings",
+        "14 Strings Filipino Rondalla"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "On Cornell Asian American Studies student life page (undated live page); no 2026 article found.",
+      "source": "https://asianamericanstudies.cornell.edu/student-life",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Yamatai Cornell Taiko",
+      "aliases": [
+        "Yamatai",
+        "Cornell Taiko"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "On Cornell Asian American Studies student life page (undated live page); no 2026 article found.",
+      "source": "https://asianamericanstudies.cornell.edu/student-life",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Sitara",
+      "aliases": [
+        "Cornell Sitara"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "On Cornell Asian American Studies student life page (undated live page); no 2026 article found.",
+      "source": "https://asianamericanstudies.cornell.edu/student-life",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Tzu Chi Collegiate Youth Association",
+      "aliases": [
+        "Tzu Chi"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "note": "On Cornell Asian American Studies student life page (undated live page); no 2026 article found.",
+      "source": "https://asianamericanstudies.cornell.edu/student-life",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Korean Graduate Students Association",
+      "aliases": [
+        "KGSA"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "note": "On Cornell Asian American Studies student life page (undated live page); no 2026 article found.",
+      "source": "https://asianamericanstudies.cornell.edu/student-life",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Society for Asian American Graduate Affairs",
+      "aliases": [
+        "SAAGA"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "note": "On Cornell Asian American Studies student life page (undated live page); no 2026 article found.",
+      "source": "https://asianamericanstudies.cornell.edu/student-life",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Caribbean Students Association",
+      "aliases": [
+        "CSA Caribbean",
+        "Caribbean Students Association Cornell",
+        "Caribbean Association"
+      ],
+      "tier": "SCHOOLER",
+      "status": "unsure",
+      "note": "Large group on 2022-23 roster; no 2026 article found. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "East African Students Together",
+      "aliases": [
+        "EAST"
+      ],
+      "tier": "GRIZZLY",
+      "status": "unsure",
+      "note": "2022-23 roster. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Ethiopian-Eritrean Student Association",
+      "aliases": [
+        "EESA",
+        "Ethiopian Eritrean Student Association"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "2022-23 roster. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Ghanaians at Cornell",
+      "aliases": [
+        "Ghanaian Students Association"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "2022-23 roster. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Puerto Rican Student Association",
+      "aliases": [
+        "PRSA",
+        "Puerto Rican Students Association"
+      ],
+      "tier": "GRIZZLY",
+      "status": "unsure",
+      "note": "2022-23 roster. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cuban American Student Association",
+      "aliases": [
+        "CASA Cuban",
+        "Cuban Students Association"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "2022-23 roster. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Brazilian Student Association at Cornell",
+      "aliases": [
+        "BRASA",
+        "Brazilian Student Association",
+        "Brazilian Students Association"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "2022-23 roster. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Arab Student Association",
+      "aliases": [
+        "ASA Arab",
+        "Arab Students Association"
+      ],
+      "tier": "GRIZZLY",
+      "status": "unsure",
+      "note": "2022-23 roster. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Persian Students Organization",
+      "aliases": [
+        "PSO",
+        "Persian Student Association",
+        "Iranian Students Association"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "2022-23 roster. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Turkish Student Association at Cornell",
+      "aliases": [
+        "TSA Turkish",
+        "Turkish Students Association",
+        "Cornell Undergraduate Turkish Student Association"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "2022-23 roster. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "The Lebanese Student Association",
+      "aliases": [
+        "Lebanese Students Association"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "2022-23 roster. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Women of MENA",
+      "aliases": [
+        "WoMENA",
+        "Women of Middle East and North Africa"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "unsure",
+      "note": "2022-23 roster. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Hellenic Students Association",
+      "aliases": [
+        "HSA Hellenic",
+        "Greek Students Association",
+        "Hellenic Student Association"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "2022-23 roster. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Armenian Student Organization",
+      "aliases": [
+        "ASO",
+        "Armenian Students Association"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "2022-23 roster. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Ukrainian Club at Cornell",
+      "aliases": [
+        "Ukrainian Club",
+        "Ukrainian Students Association"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "2022-23 roster. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Society of Polish Students",
+      "aliases": [
+        "Polish Students Society",
+        "Polish Club"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "2022-23 roster. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Italiano Club at Cornell",
+      "aliases": [
+        "Italian Club",
+        "Italiano Club"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "2022-23 roster. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Canadian Student Association at Cornell",
+      "aliases": [
+        "Canadian Students Association",
+        "CSA Canadian"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "2022-23 roster. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Myanmar Students Association at Cornell",
+      "aliases": [
+        "Myanmar Students Association",
+        "Burmese Students Association"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "unsure",
+      "note": "2022-23 roster. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Southeast Asian Student Association",
+      "aliases": [
+        "SEASA",
+        "Southeast Asian Students Association"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "2022-23 roster. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Pan-African Muslim Student Association",
+      "aliases": [
+        "PAMSA"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "2022-23 roster. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Black Women's Support Network",
+      "aliases": [
+        "BWSN"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "2022-23 roster. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Students for Black Lives at Cornell",
+      "aliases": [
+        "SBL",
+        "Students for Black Lives"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "2022-23 roster. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Black Student Ensemble",
+      "aliases": [
+        "BSE"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "2022-23 roster. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "African Dance Repertoire",
+      "aliases": [
+        "ADR"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "2022-23 roster. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Sabor Latino Dance Ensemble",
+      "aliases": [
+        "Sabor Latino",
+        "Sabor"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "2022-23 roster. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Hispanic Finance Association",
+      "aliases": [
+        "HFA"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "2022-23 roster. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Latinx Association of Pre-laws",
+      "aliases": [
+        "LAP"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "2022-23 roster. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Black Ivy Pre-Law Society",
+      "aliases": [
+        "BIPLS"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "2022-23 roster. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Black Architects, Artists, and Planners",
+      "aliases": [
+        "BAAP"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "2022-23 roster. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Women Leaders of Color",
+      "aliases": [
+        "WLC"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "2022-23 roster. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Multicultural Greek and Fraternal Council",
+      "aliases": [
+        "MGFC"
+      ],
+      "tier": "GRIZZLY",
+      "status": "unsure",
+      "note": "2022-23 roster. Umbrella for multicultural Greek orgs. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornellians for Israel",
+      "aliases": [
+        "CFI"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "2022-23 roster. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "TAMID Israel Investment Group",
+      "aliases": [
+        "TAMID"
+      ],
+      "tier": "GRIZZLY",
+      "status": "unsure",
+      "note": "2022-23 roster. Israel-focused business group. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Catholic Community at Cornell",
+      "aliases": [
+        "Cornell Catholic Community",
+        "Catholic Community"
+      ],
+      "tier": "SCHOOLER",
+      "status": "unsure",
+      "note": "2022-23 roster. Religious identity group. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Orthodox Christian Fellowship",
+      "aliases": [
+        "OCF"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "2022-23 roster. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Church of Jesus Christ of Latter-day Saints Student Association",
+      "aliases": [
+        "LDS Student Association",
+        "LDSSA",
+        "Latter-day Saints Student Association"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "2022-23 roster. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Hindu YUVA at Cornell",
+      "aliases": [
+        "Hindu YUVA",
+        "YUVA"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "2022-23 roster. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "First Generation Student Union",
+      "aliases": [
+        "FGSU",
+        "First Gen Student Union",
+        "First-Gen Student Union"
+      ],
+      "tier": "SCHOOLER",
+      "status": "unsure",
+      "note": "2022-23 roster. Identity-based (first-generation). Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Society of Women Engineers at Cornell",
+      "aliases": [
+        "SWE",
+        "Cornell SWE"
+      ],
+      "tier": "SCHOOLER",
+      "status": "unsure",
+      "note": "2022-23 roster. Gender-identity professional group. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "American Indian Science and Engineering Society",
+      "aliases": [
+        "AISES"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "2022-23 roster. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Chicanos/Hispanics and Native Americans in Science",
+      "aliases": [
+        "SACNAS",
+        "Chicanos Hispanics and Native Americans in Science"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "2022-23 roster. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Chinese Drama Society at Cornell",
+      "aliases": [
+        "Chinese Drama Society"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "2022-23 roster. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Club of Taiwan at Cornell",
+      "aliases": [
+        "Club of Taiwan"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "2022-23 roster. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Taiwanese Students Association",
+      "aliases": [
+        "TSA Taiwanese",
+        "Taiwanese Student Association at Cornell"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "2022-23 roster; may overlap TASA. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Korean Catholic Community at Cornell",
+      "aliases": [
+        "Korean Catholic Community"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "2022-23 roster. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Albanian Student Association at Cornell",
+      "aliases": [
+        "Albanian Student Association"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "2022-23 roster. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Queer Professional Community",
+      "aliases": [
+        "QPC"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "2022-23 roster. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Black Law Students Association",
+      "aliases": [
+        "BLSA"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "Law school group on 2022-23 roster. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Asian Pacific American Law Students Association",
+      "aliases": [
+        "APALSA"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "Law school group on 2022-23 roster. Could not confirm still active in 2026.",
+      "source": "https://scl.cornell.edu/sites/scl/files/downloads/basic_page/Student%20Orgs%202022-2023.pdf",
+      "checked": "2026-11-30"
+    }
+  ]
+}

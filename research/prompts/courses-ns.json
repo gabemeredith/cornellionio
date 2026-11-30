@@ -1,0 +1,290 @@
+{
+  "id": "courses-ns",
+  "text": "Name a Cornell Nutritional Science course listed in Fall 2026",
+  "refresh_every_days": 120,
+  "checked": "2026-11-30",
+  "where_to_look": [
+    "https://classes.cornell.edu/api/2.0/search/classes.json?roster=FA26&subject=NS (official class roster API; regenerate with node scripts/build-courses.mjs)"
+  ],
+  "notes": "Generated from the official Fall 2026 class roster (NS), undergraduate and 5000-level only. Skipped independent study, research, thesis, TA, internship and colloquium listings. Players can type the number with or without the subject (\"3110\", \"CS 3110\") or the course title. Famous intro courses tiered by hand; the rest by level.",
+  "answers": [
+    {
+      "canonical": "NS 1150",
+      "aliases": [
+        "NS1150",
+        "1150",
+        "Nutrition, Health, and Society"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Nutrition, Health, and Society",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/NS/1150",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "NS 1400",
+      "aliases": [
+        "NS1400",
+        "1400",
+        "Introduction to Human Biology, Health, and Society"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Introduction to Human Biology, Health, and Society",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/NS/1400",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "NS 1600",
+      "aliases": [
+        "NS1600",
+        "1600",
+        "Introduction to Public Health"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Introduction to Public Health",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/NS/1600",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "NS 1800",
+      "aliases": [
+        "NS1800",
+        "1800",
+        "The DNS Experience for CALS First-Years"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "The DNS Experience for CALS First-Years",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/NS/1800",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "NS 2100",
+      "aliases": [
+        "NS2100",
+        "2100",
+        "Controversies in Modern Health"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Controversies in Modern Health",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/NS/2100",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "NS 2450",
+      "aliases": [
+        "NS2450",
+        "2450",
+        "Social Science Perspectives on Food and Nutrition"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Social Science Perspectives on Food and Nutrition",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/NS/2450",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "NS 2470",
+      "aliases": [
+        "NS2470",
+        "2470",
+        "Food for Contemporary Living"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Food for Contemporary Living",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/NS/2470",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "NS 3090",
+      "aliases": [
+        "NS3090",
+        "GDEV 3091",
+        "GDEV3091",
+        "3090",
+        "Global Health Case Studies from Weill Cornell Medicine"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Global Health Case Studies from Weill Cornell Medicine",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/NS/3090",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "NS 3200",
+      "aliases": [
+        "NS3200",
+        "3200",
+        "Introduction to Human Biochemistry"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Introduction to Human Biochemistry",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/NS/3200",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "NS 3320",
+      "aliases": [
+        "NS3320",
+        "3320",
+        "Methods in Nutritional Sciences"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Methods in Nutritional Sciences",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/NS/3320",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "NS 3450",
+      "aliases": [
+        "NS3450",
+        "FDSC 2000",
+        "FDSC2000",
+        "3450",
+        "Introduction to Physiochemical and Biological Aspects of Foods"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Introduction to Physiochemical and Biological Aspects of Foods",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/NS/3450",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "NS 4060",
+      "aliases": [
+        "NS4060",
+        "HE 3301",
+        "HE3301",
+        "4060",
+        "Experiential Learning in Global and Public Health Sciences"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Experiential Learning in Global and Public Health Sciences",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/NS/4060",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "NS 4330",
+      "aliases": [
+        "NS4330",
+        "NS 6330",
+        "NS6330",
+        "4330",
+        "Nutrition and the Brain"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Nutrition and the Brain",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/NS/4330",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "NS 4410",
+      "aliases": [
+        "NS4410",
+        "NS 6410",
+        "NS6410",
+        "4410",
+        "Nutrition and Disease"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Nutrition and Disease",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/NS/4410",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "NS 4420",
+      "aliases": [
+        "NS4420",
+        "4420",
+        "Implementation of Nutrition Care"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Implementation of Nutrition Care",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/NS/4420",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "NS 4430",
+      "aliases": [
+        "NS4430",
+        "4430",
+        "Applied Anatomy and Physiology"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Applied Anatomy and Physiology",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/NS/4430",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "NS 4480",
+      "aliases": [
+        "NS4480",
+        "AEM 4485",
+        "AEM4485",
+        "AEM 6485",
+        "AEM6485",
+        "NS 6480",
+        "NS6480",
+        "4480",
+        "Economics of Food and Malnutrition"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Economics of Food and Malnutrition",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/NS/4480",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "NS 4500",
+      "aliases": [
+        "NS4500",
+        "NS 6500",
+        "NS6500",
+        "4500",
+        "Public Health Nutrition"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Public Health Nutrition",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/NS/4500",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "NS 4600",
+      "aliases": [
+        "NS4600",
+        "4600",
+        "Explorations in Global and Public Health"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Explorations in Global and Public Health",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/NS/4600",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "NS 5550",
+      "aliases": [
+        "NS5550",
+        "5550",
+        "Leadership in Dietetics Practice"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Leadership in Dietetics Practice",
+      "source": "https://classes.cornell.edu/browse/roster/FA26/class/NS/5550",
+      "checked": "2026-11-30"
+    }
+  ]
+}

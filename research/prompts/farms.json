@@ -1,0 +1,430 @@
+{
+  "id": "farms",
+  "text": "Name a farm, orchard, or farm stand near Ithaca",
+  "refresh_every_days": 180,
+  "checked": "2026-11-30",
+  "where_to_look": [
+    "https://ccetompkins.org/agriculture/buy-local (u-pick lists, CSA guide, buylocalfoodny.org)",
+    "Tompkins County Open Farm Day participant list (August)",
+    "Ithaca Farmers Market vendor list at ithacamarket.com",
+    "Tompkins Weekly fall apple and pumpkin guides",
+    "LocalHarvest listings for Ithaca NY"
+  ],
+  "notes": "Built from CCE Tompkins u-pick pages (updated Sept 2026), Open Farm Day 2025, LocalHarvest. Excluded: Ithaca Farmers Market (a market, not a farm). Not listed because unverified: Pick n' Patch (Stanley, far), Giving Ground and Here We Are Farm (Jan 2025 listings only), Lively Run Dairy, Shtayburne, Kingdom Farm (no evidence found). Cornell Orchards marked unsure because its store closed in 2020. Second pass: web search budget ran out early; added Lively Run Dairy, Here We Are Farm, Muddy Fingers Farm. Not added for lack of evidence: Shtayburne, Kingdom Farm, Sweet Land, Northland Sheep Dairy, Six Circles, Plowbreak, Black Diamond, Applewood, Hollenbeck, Cornell Teaching Dairy Barn. ithacamarket.com vendor list via archive blocked.",
+  "answers": [
+    {
+      "canonical": "Indian Creek Farm",
+      "aliases": [
+        "Indian Creek",
+        "Indian Creek Farm Ithaca"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "U-pick and farm stand on Trumansburg Road, cider donuts; 2026 listing.",
+      "source": "https://ccetompkins.org/agriculture/buy-local/u-pick-raspberry-farms",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Orchards",
+      "aliases": [
+        "Cornell Orchard",
+        "Cornell Orchards Store",
+        "Cornell Apple Orchard",
+        "Orchards"
+      ],
+      "tier": "FRESHMAN",
+      "status": "unsure",
+      "note": "Cornell-run research orchard on Dryden Rd, no u-pick. Retail store closed Jan 31, 2020 (Cornell Sun, CALS); no reopening found in 2026. Kept unsure so players are not told RIP for the orchard itself.",
+      "source": "https://cals.cornell.edu/news/2020/01/cornell-orchards-store-close-jan-31",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Littletree Orchards",
+      "aliases": [
+        "Little Tree Orchards",
+        "Littletree",
+        "Little Tree"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Newfield. No u-pick in 2026 but farm stand open weekends Sep 12 to Oct 11, 2026.",
+      "source": "https://ccetompkins.org/agriculture/buy-local/u-pick-apple-farms",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Dilmun Hill Student Farm",
+      "aliases": [
+        "Dilmun Hill",
+        "Dilmun Hill Farm",
+        "Dilmun"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Cornell student-run farm with market stand and CSA; 30th anniversary Sept 2026.",
+      "source": "https://cals.cornell.edu/news/2026/05/celebrating-30-years-of-dilmun-hill-student-farm",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Grisamore Farms",
+      "aliases": [
+        "Grisamore",
+        "Grisamore Farm"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Locke, Cayuga County, about 30 min north. Pumpkins, u-pick; listing updated Sept 2026.",
+      "source": "https://ccetompkins.org/agriculture/buy-local/u-pick-apple-farms",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "West Haven Farm",
+      "aliases": [
+        "West Haven",
+        "West Haven Farm CSA"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Organic CSA farm at EcoVillage Ithaca; vendor at 2026 CCE plant sale.",
+      "source": "https://ccetompkins.org/events/2023/05/19/2023-spring-plant-sale",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Stick and Stone Farm",
+      "aliases": [
+        "Stick & Stone Farm",
+        "Stick and Stone",
+        "Stick & Stone"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "CSA farm on Trumansburg Rd, part of Full Plate Farm Collective. Latest evidence is a Dec 2025 winter pickup listing.",
+      "source": "https://www.localharvest.org/full-plate-farm-collective-M10299",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Remembrance Farm",
+      "aliases": [
+        "Remembrance"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Trumansburg CSA farm, part of Full Plate Farm Collective; winter egg CSA pickup site 2025 to 2026.",
+      "source": "https://www.localharvest.org/full-plate-farm-collective-M10299",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Full Plate Farm Collective",
+      "aliases": [
+        "Full Plate Farm",
+        "Full Plate CSA",
+        "Full Plate"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Multi-farm organic CSA run with Remembrance and Stick and Stone.",
+      "source": "https://www.localharvest.org/full-plate-farm-collective-M10299",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Always Growing Farm",
+      "aliases": [
+        "Always Growing"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Brooktondale u-pick blueberries, 2026 listing.",
+      "source": "https://ccetompkins.org/agriculture/buy-local/u-pick-blueberry-farms",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Under Hill Farm",
+      "aliases": [
+        "Underhill Farm",
+        "Under Hill"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "Dryden blueberries; only a 2024 listing found.",
+      "source": "https://ccetompkins.org/agriculture/buy-local/u-pick-blueberry-farms",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Glenhaven Farm",
+      "aliases": [
+        "Glenhaven",
+        "Glen Haven Farm"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Trumansburg area u-pick blueberries, 2026 listing.",
+      "source": "https://ccetompkins.org/agriculture/buy-local/u-pick-blueberry-farms",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Silver Queen Farm",
+      "aliases": [
+        "Silver Queen"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Trumansburg strawberries, listing updated June 2026.",
+      "source": "https://ccetompkins.org/agriculture/buy-local/u-pick-strawberry-farms",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Hillside Farm and Nursery",
+      "aliases": [
+        "Hillside Farm & Nursery",
+        "Hillside Farm",
+        "Hillside Nursery"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Newfield; 2026 listing says no berries this year, still listed.",
+      "source": "https://ccetompkins.org/agriculture/buy-local/u-pick-strawberry-farms",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Finger Lakes Cider House at Food Life Farm",
+      "aliases": [
+        "Finger Lakes Cider House",
+        "Good Life Farm",
+        "Food Life Farm",
+        "Cider House"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Interlaken (Seneca County) cider house and farm, listing Sept 2026.",
+      "source": "https://ccetompkins.org/agriculture/buy-local/u-pick-apple-farms",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Wolftree Farm",
+      "aliases": [
+        "Wolftree"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Burdett blueberries and farm store, July 2026.",
+      "source": "https://ccetompkins.org/agriculture/buy-local/u-pick-blueberry-farms",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Mangus Farm",
+      "aliases": [
+        "Mangus"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Burdett strawberries and blueberries, farm store; July 2026.",
+      "source": "https://ccetompkins.org/agriculture/buy-local/u-pick-blueberry-farms",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "McKissick Farms",
+      "aliases": [
+        "McKissick Farm",
+        "McKissick"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Groton; limited availability, no apples 2026.",
+      "source": "https://ccetompkins.org/agriculture/buy-local/u-pick-apple-farms",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Thirsty Fruit Farm",
+      "aliases": [
+        "Thirsty Fruit"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Freeville self-serve farm stand; LocalHarvest listing updated Jan 2026.",
+      "source": "https://www.localharvest.org/thirsty-fruit-farm-M85366",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Meadowlark Homestead Farm",
+      "aliases": [
+        "Meadowlark Homestead",
+        "Meadowlark Farm"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Trumansburg farm store open daily per Dec 2025 listing.",
+      "source": "https://www.localharvest.org/meadowlark-homestead-farm-M86268",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Oechsner Farms",
+      "aliases": [
+        "Oechsner Farm",
+        "Oechsner"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Newfield, Tompkins Open Farm Day 2025 participant.",
+      "source": "https://ccetompkins.org/events/2025/08/03/tompkins-county-open-farm-day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Glenwood Farm",
+      "aliases": [
+        "Glenwood"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Ithaca, Open Farm Day 2025 participant.",
+      "source": "https://ccetompkins.org/events/2025/08/03/tompkins-county-open-farm-day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Three Story Farm",
+      "aliases": [
+        "Three Story"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Ithaca, Open Farm Day 2025 participant.",
+      "source": "https://ccetompkins.org/events/2025/08/03/tompkins-county-open-farm-day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Kestrel Perch",
+      "aliases": [
+        "Kestrel Perch Farm",
+        "New Roots Farm"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "New Roots Charter School project, Open Farm Day 2025.",
+      "source": "https://ccetompkins.org/events/2025/08/03/tompkins-county-open-farm-day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Dirtbaby Farm",
+      "aliases": [
+        "Dirt Baby Farm",
+        "Dirtbaby"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "note": "Trumansburg, Open Farm Day 2025 participant.",
+      "source": "https://ccetompkins.org/events/2025/08/03/tompkins-county-open-farm-day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Ramble On Farm",
+      "aliases": [
+        "Ramble On"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Trumansburg, Open Farm Day 2025 participant.",
+      "source": "https://ccetompkins.org/events/2025/08/03/tompkins-county-open-farm-day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Springweather Farm",
+      "aliases": [
+        "Springweather"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Trumansburg, Open Farm Day 2025 participant.",
+      "source": "https://ccetompkins.org/events/2025/08/03/tompkins-county-open-farm-day",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Reisinger's Apple Country",
+      "aliases": [
+        "Reisingers",
+        "Reisinger's",
+        "Reisinger Apple Country"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Watkins Glen (outside Tompkins), u-pick apples and raspberries.",
+      "source": "https://ccetompkins.org/agriculture/buy-local/u-pick-raspberry-farms",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Reisinger's Summer Fruit",
+      "aliases": [
+        "Reisinger Summer Fruit"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Watkins Glen (outside Tompkins), berries; hours posted June 2026.",
+      "source": "https://ccetompkins.org/agriculture/buy-local/u-pick-raspberry-farms",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Bolter Creek Orchard",
+      "aliases": [
+        "Bolter Creek"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "Trumansburg area; no apples in 2025 due to hail, no 2026 info.",
+      "source": "https://ccetompkins.org/agriculture/buy-local/u-pick-apple-farms",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Owen Orchards",
+      "aliases": [
+        "Owen Orchard"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "Listed in 2025 Tompkins Weekly guide; no 2026 confirmation.",
+      "source": "https://tompkinsweekly.com/?p=30367",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cayuga Sunrise Farm",
+      "aliases": [
+        "Cayuga Sunrise"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "Trumansburg pumpkin patch; only an undated article found.",
+      "source": "https://tompkinsweekly.com/articles/cayuga-sunrise-farm-hosts-opening-day-of-its-pumpkin-patch",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Lively Run Dairy",
+      "aliases": [
+        "Lively Run Goat Dairy",
+        "Lively Run"
+      ],
+      "tier": "GRIZZLY",
+      "status": "unsure",
+      "note": "Interlaken goat dairy and cheesemaker since 1982, open to visitors; listings undated, no 2026 confirmation.",
+      "source": "https://www.iloveny.com/listing/lively-run-dairy/2609/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Here We Are Farm",
+      "aliases": [
+        "Here We Are"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "Trumansburg a-la-carte CSA with 24/7 farmstand; LocalHarvest listing updated Jan 2025.",
+      "source": "https://www.localharvest.org/here-we-are-farm-M76097/csa",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Muddy Fingers Farm",
+      "aliases": [
+        "Muddy Fingers"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "unsure",
+      "note": "Hector CSA that sells at the Ithaca market; directory listing only.",
+      "source": "https://www.localharvest.org/ithaca-ny",
+      "checked": "2026-11-30"
+    }
+  ]
+}

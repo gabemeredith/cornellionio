@@ -1,0 +1,658 @@
+{
+  "id": "studyspots",
+  "text": "Name a place on campus to study that isn't a library",
+  "refresh_every_days": 365,
+  "checked": "2026-11-30",
+  "where_to_look": [
+    "https://sds.cornell.edu/node/836",
+    "Cornell Daily Sun study spot features",
+    "https://gradschool.cornell.edu/announcements/grad-tips-writing-spots-on-campus/"
+  ],
+  "notes": "Second pass 2026-11-30. Libraries excluded (research/prompts/libraries.json). Anything a student could plausibly study in that is not a library: building lounges and atria, cafes, dining halls, community centers. Status open only where a source ties the place to studying or lounge seating (Sun 2022/2025, SDS page, Grad School page, A&S column, SCL community center pages); standing buildings with only an existence source are unsure (still accepted). Generic Community Centers entry replaced by specific centers. Web search was unavailable during this pass, so Reddit and Sun roundup sweeps were not done.",
+  "answers": [
+    {
+      "canonical": "Duffield Hall Atrium",
+      "aliases": [
+        "Duffield",
+        "Duffield Atrium",
+        "Duffield Hall"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Engineering students study in the atrium, open 24/7 per library guide.",
+      "source": "https://cornellsun.com/2025/02/04/sunbursts-locked-in/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Gates Hall",
+      "aliases": [
+        "Gates",
+        "Bill and Melinda Gates Hall",
+        "Gates Hall study pods"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Study pods (SDS), quiet and sunny with Gimme Coffee on the ground floor; the Sun calls it a favorite building and a 2025 Sunbursts caption calls it a quiet place to study.",
+      "source": "https://www.cornellsun.com/article/2022/04/what-your-favorite-study-spot-says-about-you",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Willard Straight Hall",
+      "aliases": [
+        "Willard Straight",
+        "WSH",
+        "Straight",
+        "The Straight"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Open spaces for individual study plus reservable rooms.",
+      "source": "https://cornellsun.com/2025/02/04/sunbursts-locked-in/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Klarman Hall",
+      "aliases": [
+        "Klarman",
+        "Klarman Atrium",
+        "Klarman Hall Atrium"
+      ],
+      "tier": "FRESHMAN",
+      "status": "unsure",
+      "note": "Atrium cafe area; the A&S ambassador column places Temple of Zeus in the Klarman atrium but does not call it a study spot.",
+      "source": "https://as.cornell.edu/index%2Ephp/news/ask-ambassador-what-are-best-cafes-campus",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Martha Van Rensselaer Hall",
+      "aliases": [
+        "MVR",
+        "Martha Van",
+        "Martha Van Rensselaer",
+        "MVR Lounges"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "MVR lounges listed as academic-building study space.",
+      "source": "https://sds.cornell.edu/node/836",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Physical Sciences Building",
+      "aliases": [
+        "PSB",
+        "Physical Sciences Building Atrium",
+        "Physical Science Building"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Chairs by Feeney Way; Goldie's inside. Seating limited.",
+      "source": "https://www.cornellsun.com/article/2025/03/ultimate-guide-to-people-watching-on-campus",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Carpenter Hall",
+      "aliases": [
+        "Carpenter",
+        "Carpenter Blue Room",
+        "Blue Room"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Named as a study spot by the Sun; Blue Room computer lab on first floor.",
+      "source": "https://www.cornellsun.com/article/2022/04/what-your-favorite-study-spot-says-about-you",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Big Red Barn",
+      "aliases": [
+        "The Barn",
+        "Red Barn",
+        "Graduate and Professional Student Center"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Grad and professional student center; also an open dining answer in dining.json.",
+      "source": "https://gradschool.cornell.edu/announcements/grad-tips-writing-spots-on-campus/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Zeus Atrium",
+      "aliases": [
+        "Temple of Zeus",
+        "Zeus",
+        "Temple of Zeus Atrium"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Cafe in Goldwin Smith; the Sun says it is loud, but students do study there.",
+      "source": "https://www.cornellsun.com/article/2025/03/ultimate-guide-to-people-watching-on-campus",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Libe Cafe",
+      "aliases": [
+        "Libe Cafe Tables",
+        "Amit Bhatia Libe Cafe",
+        "Libe",
+        "Libe Café"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Side tables overlooking the Arts Quad; cafe attached to Olin Library, not a library room itself.",
+      "source": "https://www.cornellsun.com/article/2025/03/ultimate-guide-to-people-watching-on-campus",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cafe Jennie",
+      "aliases": [
+        "Jennie",
+        "Cafe Jennie Counter",
+        "Cafe Jennie Cornell Store"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Counter seats overlooking the Cornell Store; Sun calls it quiet.",
+      "source": "https://www.cornellsun.com/article/2025/03/ultimate-guide-to-people-watching-on-campus",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Roberts Hall",
+      "aliases": [
+        "Roberts",
+        "Roberts Hall Tables",
+        "Roberts Hall Bailey Courtyard"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Tables overlooking Bailey Hall courtyard, quiet and secluded.",
+      "source": "https://www.cornellsun.com/article/2025/03/ultimate-guide-to-people-watching-on-campus",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Baker Lobby",
+      "aliases": [
+        "Baker Hall Lobby",
+        "Baker Laboratory Lobby",
+        "Baker Lab"
+      ],
+      "tier": "GRIZZLY",
+      "status": "unsure",
+      "note": "Student blog (admissions.cornell.edu) was cited by the first pass for intense studying, but the page returned 403 on recheck 2026-11-30, so not reconfirmed.",
+      "source": "https://admissions.cornell.edu/community/blog/my-favorite-place-to-study-campus",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Computing and Information Science Building",
+      "aliases": [
+        "CIS",
+        "CIS Building",
+        "Bowers CIS",
+        "Bowers"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Study rooms listed by Student Disability Services.",
+      "source": "https://sds.cornell.edu/node/836",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Mattin's Café",
+      "aliases": [
+        "Mattins",
+        "Mattin's",
+        "Mattins Cafe",
+        "Duffield Cafe"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Cafe in Duffield Hall; student ambassador lists cafes for studying.",
+      "source": "https://as.cornell.edu/index%2Ephp/news/ask-ambassador-what-are-best-cafes-campus",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Robert Purcell Community Center",
+      "aliases": [
+        "RPCC",
+        "Robert Purcell",
+        "Purcell",
+        "RPCC Lounge"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "North Campus community center with study spaces; also Esports lounge.",
+      "source": "https://sds.cornell.edu/node/836",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Johnson Museum Fifth Floor",
+      "aliases": [
+        "Johnson Museum",
+        "Herbert F. Johnson Museum of Art",
+        "Johnson Museum Overlook"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Fifth-floor overlook is a people-watching spot, studied at by some students.",
+      "source": "https://www.cornellsun.com/article/2025/03/ultimate-guide-to-people-watching-on-campus",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Goldwin Smith Hall Outdoor Tables",
+      "aliases": [
+        "Goldwin Smith",
+        "Goldwin Smith Tables",
+        "Goldwin Smith Hall"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Outdoor tables, warm months only.",
+      "source": "https://www.cornellsun.com/article/2025/03/ultimate-guide-to-people-watching-on-campus",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Lincoln Hall Practice Rooms",
+      "aliases": [
+        "Lincoln Hall"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Reservation-only music practice rooms listed by SDS; the Music Library there is a library and excluded.",
+      "source": "https://sds.cornell.edu/node/836",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Tatkon Center",
+      "aliases": [
+        "Tatkon Center for New Students",
+        "Tatkon"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "North Campus center for new students, listed as a place to study.",
+      "source": "https://sds.cornell.edu/node/836",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Sage Hall",
+      "aliases": [
+        "Sage",
+        "Sage Atrium"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Home of the Johnson business school and Mattin's cafe; lounge space. Management Library inside is a library.",
+      "source": "https://admissions.cornell.edu/community/blog/my-favorite-study-spots-campus",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Appel Commons",
+      "aliases": [
+        "Appel",
+        "Appel Commons Fireside Lounge",
+        "Fireside Lounge"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "North Campus community center with the Fireside Lounge; the SCL page lists no study rooms, so use is as lounge seating.",
+      "source": "https://scl.cornell.edu/residential-life/housing/community-centers/appel-commons-community-center",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Noyes Community Recreation Center",
+      "aliases": [
+        "Noyes",
+        "Noyes Center",
+        "Noyes Rec Center"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "West Campus; SCL page lists lounge areas with seating and Wi-Fi plus Jansen's coffee shop.",
+      "source": "https://scl.cornell.edu/residential-life/housing/community-centers/noyes-community-recreation-center",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Hasbrouck Community Center",
+      "aliases": [
+        "Hasbrouck",
+        "Hasbrouck Apartments"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "Grad and professional student community center open 24 hours with a multipurpose room; SCL page does not mention study space.",
+      "source": "https://scl.cornell.edu/residential-life/housing/community-centers/hasbrouck-community-center",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Upson Hall",
+      "aliases": [
+        "Upson",
+        "Upson Lounge"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Sun Sunbursts caption says Cornellians collaborate and study here.",
+      "source": "https://cornellsun.com/2025/02/04/sunbursts-locked-in/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Atrium Café",
+      "aliases": [
+        "Atrium Cafe",
+        "Sage Atrium Cafe",
+        "Johnson Atrium Cafe"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Cafe in the Johnson business school's Sage Hall; the A&S ambassador column says it has phenomenal study spots.",
+      "source": "https://as.cornell.edu/index%2Ephp/news/ask-ambassador-what-are-best-cafes-campus",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Green Dragon",
+      "aliases": [
+        "Green Dragon Cafe",
+        "Green Dragon Sibley"
+      ],
+      "tier": "SCHOOLER",
+      "status": "unsure",
+      "note": "Sibley Hall cafe described by A&S as quieter, but the column says it was being renovated; check that it is open.",
+      "source": "https://as.cornell.edu/index%2Ephp/news/ask-ambassador-what-are-best-cafes-campus",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Crossings Café",
+      "aliases": [
+        "Crossings Cafe",
+        "Crossings",
+        "Morrison Crossings"
+      ],
+      "tier": "GRIZZLY",
+      "status": "unsure",
+      "note": "Cafe in Toni Morrison Hall on North Campus; listed by A&S as a cafe, no study mention.",
+      "source": "https://as.cornell.edu/index%2Ephp/news/ask-ambassador-what-are-best-cafes-campus",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Goldie's Café",
+      "aliases": [
+        "Goldies",
+        "Goldie's",
+        "Goldies Cafe"
+      ],
+      "tier": "SCHOOLER",
+      "status": "unsure",
+      "note": "Cafe inside the Physical Sciences Building; on the Cornell Dining cafe list.",
+      "source": "https://scl.cornell.edu/residential-life/dining/eateries-menus/cafes-food-courts-coffeehouses",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Trillium",
+      "aliases": [
+        "Trillium Kennedy Hall",
+        "Kennedy Hall Trillium"
+      ],
+      "tier": "GRIZZLY",
+      "status": "unsure",
+      "note": "Kennedy Hall food court on the Ag Quad; students sit and work there, no study-specific source.",
+      "source": "https://scl.cornell.edu/residential-life/dining/eateries-menus/cafes-food-courts-coffeehouses",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Kennedy Hall",
+      "aliases": [
+        "Kennedy",
+        "Kennedy Hall Atrium"
+      ],
+      "tier": "GRIZZLY",
+      "status": "unsure",
+      "note": "Ag Quad building with Trillium food court seating; building exists per Wikipedia, no study-specific source.",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_buildings",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Okenshields",
+      "aliases": [
+        "Oken",
+        "Okenshield's",
+        "Okie"
+      ],
+      "tier": "SCHOOLER",
+      "status": "unsure",
+      "note": "Dining hall on central campus; students are known to linger and work there off-peak, no study-specific source.",
+      "source": "https://scl.cornell.edu/sub/sub/residential-life/dining/eateries-menus/dining-rooms",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Statler Hotel Lobby",
+      "aliases": [
+        "Statler Lobby",
+        "Statler",
+        "Statler Hall",
+        "Statler Hotel"
+      ],
+      "tier": "SCHOOLER",
+      "status": "unsure",
+      "note": "Public lobby and lounge areas of the hotel school's hotel; no study-specific source found.",
+      "source": "https://en.wikipedia.org/wiki/Statler_Hotel",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Milstein Hall",
+      "aliases": [
+        "Milstein",
+        "Milstein Studios",
+        "AAP Studios"
+      ],
+      "tier": "SCHOOLER",
+      "status": "unsure",
+      "note": "Architecture, art and planning studio building; students work there at all hours, no study-specific source found.",
+      "source": "https://en.wikipedia.org/wiki/Arts_Quad",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Balch Hall Lounge",
+      "aliases": [
+        "Balch",
+        "Balch Hall",
+        "Balch Lounge"
+      ],
+      "tier": "GRIZZLY",
+      "status": "unsure",
+      "note": "North Campus first-year residence hall lounges; no study-specific source found.",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/first-year-undergraduates/residence-halls",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Toni Morrison Hall Lounges",
+      "aliases": [
+        "Toni Morrison Hall",
+        "Morrison Hall Lounge",
+        "Toni Morrison Lounge"
+      ],
+      "tier": "GRIZZLY",
+      "status": "unsure",
+      "note": "Residence hall with Crossings Café; lounges, no study-specific source found.",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Weill Hall",
+      "aliases": [
+        "Weill",
+        "Weill Hall Atrium"
+      ],
+      "tier": "GRIZZLY",
+      "status": "unsure",
+      "note": "Life sciences building on the Ag Quad with an atrium; no study-specific source found.",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_buildings",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Rhodes Hall",
+      "aliases": [
+        "Rhodes",
+        "Rhodes Hall Lounge"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "Engineering building; no study-specific source found.",
+      "source": "https://en.wikipedia.org/wiki/Cornell_University_College_of_Engineering",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Hollister Hall",
+      "aliases": [
+        "Hollister",
+        "Hollister Lounge"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "Civil engineering building with common areas; no study-specific source found.",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_buildings",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Phillips Hall",
+      "aliases": [
+        "Phillips",
+        "Phillips Hall Lounge"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "Electrical and computer engineering building; no study-specific source found.",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_buildings",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Anabel Taylor Hall",
+      "aliases": [
+        "Anabel Taylor",
+        "Anabel",
+        "ATH"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Hosts the Centers for Student Equity, Empowerment, and Belonging, which SDS lists as study space.",
+      "source": "https://sds.cornell.edu/node/836",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Centers for Student Equity, Empowerment, and Belonging",
+      "aliases": [
+        "Student Equity Centers",
+        "SEEB",
+        "Thurston Ave Centers",
+        "626 Thurston"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Listed by SDS as a study space, at 626 Thurston, Anabel Taylor and Willard Straight.",
+      "source": "https://sds.cornell.edu/node/836",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Learning Strategies Center",
+      "aliases": [
+        "LSC",
+        "Learning Strategies Center Sensory Room",
+        "LSC Sensory Room"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "LSC sensory room listed by SDS as a study space.",
+      "source": "https://sds.cornell.edu/node/836",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Sibley Hall",
+      "aliases": [
+        "Sibley",
+        "Sibley Dome"
+      ],
+      "tier": "GRIZZLY",
+      "status": "unsure",
+      "note": "Arts Quad building being renovated into a hub for AAP; Green Dragon cafe is inside.",
+      "source": "https://career.cornell.edu/blog/2024/06/28/renovations-to-revitalize-sibley-dome-as-a-vibrant-hub-for-aap/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Tech Café",
+      "aliases": [
+        "Cornell Tech Cafe",
+        "Cornell Tech",
+        "Tata Innovation Center"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "note": "Named by the Grad School as a writing spot on the Cornell Tech campus in NYC.",
+      "source": "https://gradschool.cornell.edu/announcements/grad-tips-writing-spots-on-campus/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Carl Becker House",
+      "aliases": [
+        "Becker House",
+        "Becker",
+        "Becker Lounge"
+      ],
+      "tier": "GRIZZLY",
+      "status": "unsure",
+      "note": "West Campus house with dining room and lounges; no study-specific source found.",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Alice Cook House",
+      "aliases": [
+        "Cook House",
+        "Alice Cook",
+        "Cook"
+      ],
+      "tier": "GRIZZLY",
+      "status": "unsure",
+      "note": "West Campus house with dining room and lounges; no study-specific source found.",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Flora Rose House",
+      "aliases": [
+        "Rose House",
+        "Flora Rose",
+        "Rose"
+      ],
+      "tier": "GRIZZLY",
+      "status": "unsure",
+      "note": "West Campus house with dining room and lounges; no study-specific source found.",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "William Keeton House",
+      "aliases": [
+        "Keeton House",
+        "Keeton",
+        "Keeton Lounge"
+      ],
+      "tier": "GRIZZLY",
+      "status": "unsure",
+      "note": "West Campus house with dining room and lounges; no study-specific source found.",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Hans Bethe House",
+      "aliases": [
+        "Bethe House",
+        "Bethe",
+        "Jansen's Dining Room"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "West Campus house with Jansen's dining room and lounges; no study-specific source found.",
+      "source": "https://scl.cornell.edu/residential-life/housing/campus-housing/upperlevel-undergraduate-campus-housing",
+      "checked": "2026-11-30"
+    }
+  ]
+}

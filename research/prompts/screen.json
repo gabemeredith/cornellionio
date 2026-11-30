@@ -1,0 +1,227 @@
+{
+  "id": "screen",
+  "text": "Name a movie or TV show that features or mentions Cornell",
+  "refresh_every_days": 365,
+  "checked": "2026-11-30",
+  "where_to_look": [
+    "https://alumni.cornell.edu/cornellians/fictional-cornellians/",
+    "https://cornellsun.com/",
+    "IMDb filming locations Cornell University"
+  ],
+  "notes": "From Cornell Alumni Fictional Cornellians bracket and Cornell Sun 2010 piece. Second pass added Say Anything and The Hoax; unsure means the Cornell link is not stated in any source found. Excluded: Gossip Girl, Greys, Contact, Road Trip (no source).",
+  "answers": [
+    {
+      "canonical": "The Office",
+      "aliases": [
+        "Office",
+        "The Office US"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Andy Bernard constantly touts his Cornell background",
+      "source": "https://alumni.cornell.edu/cornellians/fictional-cornellians/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "The Simpsons",
+      "aliases": [
+        "Simpsons"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Sideshow Mel claims to be a Cornell graduate",
+      "source": "https://cornellsun.com/2010/04/29/the-other-cornell-in-hollywood/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Succession",
+      "aliases": [],
+      "tier": "SCHOOLER",
+      "status": "unsure",
+      "note": "Tom Wambsgans listed in Cornell alumni fictional bracket, but no source found stating his Cornell link",
+      "source": "https://alumni.cornell.edu/cornellians/fictional-cornellians/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Water for Elephants",
+      "aliases": [
+        "Like Water for Elephants"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Jacob Jankowski studies at Cornell vet school; named top fictional Cornell alum",
+      "source": "https://alumni.cornell.edu/cornellians/fictional-cornellians-winner",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Up in the Air",
+      "aliases": [],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Natalie Keener is a recent Cornell graduate",
+      "source": "https://cornellsun.com/2010/04/29/the-other-cornell-in-hollywood/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "The White Lotus",
+      "aliases": [
+        "White Lotus"
+      ],
+      "tier": "GRIZZLY",
+      "status": "unsure",
+      "note": "Shane Patton listed in Cornell alumni fictional bracket, but no source found stating his Cornell link",
+      "source": "https://alumni.cornell.edu/cornellians/fictional-cornellians/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Designated Survivor",
+      "aliases": [],
+      "tier": "GRIZZLY",
+      "status": "unsure",
+      "note": "Tom Kirkman listed in Cornell alumni fictional bracket, but no source found stating his Cornell link",
+      "source": "https://alumni.cornell.edu/cornellians/fictional-cornellians/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Dirty Dancing",
+      "aliases": [],
+      "tier": "GRIZZLY",
+      "status": "unsure",
+      "note": "Neil Kellerman listed in Cornell alumni fictional bracket (hotelie); Cornell link not stated in sources found",
+      "source": "https://alumni.cornell.edu/cornellians/fictional-cornellians/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Love Story",
+      "aliases": [],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Francis LaPierre captains the Cornell hockey team",
+      "source": "https://alumni.cornell.edu/cornellians/fictional-cornellians/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "On the Basis of Sex",
+      "aliases": [],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Ruth Bader Ginsburg's Cornell years in the biopic",
+      "source": "https://alumni.cornell.edu/cornellians/fictional-cornellians-winner",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Ally McBeal",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "Ling Woo; only a reader comment on the alumni page says Cornell",
+      "source": "https://alumni.cornell.edu/cornellians/fictional-cornellians/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Ugly Betty",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Nick Pepper claims to have graduated from Cornell",
+      "source": "https://cornellsun.com/2010/04/29/the-other-cornell-in-hollywood/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Roswell",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Adam Rodriguez's character attended Cornell on a scholarship",
+      "source": "https://cornellsun.com/2010/04/29/the-other-cornell-in-hollywood/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Any Given Sunday",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Christina Pagniacci holds a Cornell MBA",
+      "source": "https://cornellsun.com/2010/04/29/the-other-cornell-in-hollywood/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "American Pie",
+      "aliases": [],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Vicky Lathum is accepted to Cornell",
+      "source": "https://cornellsun.com/2010/04/29/the-other-cornell-in-hollywood/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "28 Days",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "A rehab resident wears a Cornell sweatshirt",
+      "source": "https://cornellsun.com/2010/04/29/the-other-cornell-in-hollywood/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "The Perfect Score",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "A high schooler wants to get into Cornell",
+      "source": "https://cornellsun.com/2010/04/29/the-other-cornell-in-hollywood/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "The Informant!",
+      "aliases": [
+        "The Informant"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Real Cornellian Mark Whitacre (PhD 1983) portrayed by Matt Damon",
+      "source": "https://alumni.cornell.edu/cornellians/fictional-cornellians-winner",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "A Civil Action",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Real Cornellian Jan Schlichtmann (JD 1977) portrayed by John Travolta",
+      "source": "https://alumni.cornell.edu/cornellians/fictional-cornellians-winner",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Citizen Kane",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Kane attends Harvard, Yale, Princeton, Cornell and a Swiss college and is expelled from all (Wikipedia)",
+      "source": "https://en.wikipedia.org/wiki/Charles_Foster_Kane",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Say Anything",
+      "aliases": [
+        "Say Anything..."
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "A character says Ione Skye's character would not be Cornell-bound without her",
+      "source": "https://cornellsun.com/2010/04/29/the-other-cornell-in-hollywood/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "The Hoax",
+      "aliases": [
+        "Hoax"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Clifford Irving (Cornell 1951) played by Richard Gere",
+      "source": "https://alumni.cornell.edu/cornellians/fictional-cornellians-winner",
+      "checked": "2026-11-30"
+    }
+  ]
+}

@@ -1,0 +1,536 @@
+{
+  "id": "projectteams",
+  "text": "Name a Cornell engineering project team",
+  "refresh_every_days": 180,
+  "checked": "2026-11-30",
+  "where_to_look": [
+    "https://www.duffield.cornell.edu/student-project-teams/active-project-teams/",
+    "https://www.duffield.cornell.edu/student-project-teams/",
+    "Each team site (listed on the active teams page)",
+    "Cornell Daily Sun and Cornell Chronicle features",
+    "campusgroups.cornell.edu"
+  ],
+  "notes": "Open answers are the 36 teams on the official Cornell Duffield active project teams page (fetched 2026-11-30). Teams found elsewhere but absent from that page are unsure. No team was confirmed folded.",
+  "answers": [
+    {
+      "canonical": "Cornell University Autonomous Underwater Vehicle",
+      "aliases": [
+        "CUAUV",
+        "AUV",
+        "Cornell AUV",
+        "Autonomous Underwater Vehicle",
+        "Underwater Vehicle"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Listed on the official 2026 active teams page.",
+      "source": "https://www.duffield.cornell.edu/student-project-teams/active-project-teams/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell FSAE Racing",
+      "aliases": [
+        "FSAE",
+        "Formula SAE",
+        "Cornell Racing",
+        "Cornell Formula SAE",
+        "Formula Racing",
+        "Formula SAE Racing",
+        "Cornell FSAE"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://www.duffield.cornell.edu/student-project-teams/active-project-teams/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Baja Racing",
+      "aliases": [
+        "Baja",
+        "Baja SAE",
+        "Cornell Baja",
+        "Baja Racing",
+        "Cornell Baja SAE Racing"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://www.duffield.cornell.edu/student-project-teams/active-project-teams/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Rocketry",
+      "aliases": [
+        "Rocketry",
+        "Cornell Rocketry Team",
+        "CRT",
+        "Rocket Team"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://www.duffield.cornell.edu/student-project-teams/active-project-teams/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Hyperloop",
+      "aliases": [
+        "Hyperloop"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://www.duffield.cornell.edu/student-project-teams/active-project-teams/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "AguaClara Cornell",
+      "aliases": [
+        "AguaClara",
+        "Agua Clara",
+        "AguaClara Cornell Engineering"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://www.duffield.cornell.edu/student-project-teams/active-project-teams/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Mars Rover",
+      "aliases": [
+        "Mars Rover",
+        "CMR",
+        "Cornell Mars Rover Team"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://www.duffield.cornell.edu/student-project-teams/active-project-teams/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Electric Vehicles",
+      "aliases": [
+        "CEV",
+        "Electric Vehicles",
+        "Cornell EV"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://www.duffield.cornell.edu/student-project-teams/active-project-teams/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell iGem",
+      "aliases": [
+        "iGEM",
+        "Cornell iGEM",
+        "International Genetically Engineered Machine"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://www.duffield.cornell.edu/student-project-teams/active-project-teams/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Seismic Design",
+      "aliases": [
+        "Seismic Design",
+        "Seismic",
+        "CUSD Seismic"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://www.duffield.cornell.edu/student-project-teams/active-project-teams/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Steel Bridge",
+      "aliases": [
+        "Steel Bridge",
+        "CU Steel Bridge",
+        "Steel Bridge Team"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://www.duffield.cornell.edu/student-project-teams/active-project-teams/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Concrete Canoe",
+      "aliases": [
+        "Concrete Canoe",
+        "Concrete Canoe Team",
+        "CU Concrete Canoe"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://www.duffield.cornell.edu/student-project-teams/active-project-teams/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Design Build Fly",
+      "aliases": [
+        "DBF",
+        "Design Build Fly",
+        "Design/Build/Fly",
+        "Cornell DBF"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://www.duffield.cornell.edu/student-project-teams/active-project-teams/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Combat Robotics @ Cornell",
+      "aliases": [
+        "Combat Robotics",
+        "Combat Robots",
+        "Cornell Combat Robotics",
+        "CRC",
+        "Battlebots",
+        "Robot Combat"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://www.duffield.cornell.edu/student-project-teams/active-project-teams/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell AppDev",
+      "aliases": [
+        "AppDev",
+        "App Dev",
+        "Cornell App Development",
+        "Cornell App Dev"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://www.duffield.cornell.edu/student-project-teams/active-project-teams/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Digital Tech & Innovation",
+      "aliases": [
+        "DTI",
+        "Cornell DTI",
+        "Digital Tech and Innovation",
+        "Digital Tech Innovation",
+        "Cornell Digital Tech and Innovation"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://www.duffield.cornell.edu/student-project-teams/active-project-teams/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Data Science",
+      "aliases": [
+        "CDS",
+        "Data Science",
+        "Cornell Data Science Team"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://www.duffield.cornell.edu/student-project-teams/active-project-teams/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Hack4Impact Cornell",
+      "aliases": [
+        "Hack4Impact",
+        "H4I",
+        "Hack for Impact",
+        "Hack 4 Impact",
+        "Cornell Hack4Impact"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://www.duffield.cornell.edu/student-project-teams/active-project-teams/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Assistive Technologies",
+      "aliases": [
+        "Cornell Assist",
+        "Assistive Technologies",
+        "Assistive Tech",
+        "CU Assist",
+        "CUAssist"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://www.duffield.cornell.edu/student-project-teams/active-project-teams/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Autonomous Sailboat Team",
+      "aliases": [
+        "CUSail",
+        "CU Sail",
+        "Autonomous Sailboat",
+        "Sailboat Team",
+        "Cornell Sail"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://www.duffield.cornell.edu/student-project-teams/active-project-teams/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell University Biomedical Device",
+      "aliases": [
+        "CUBMD",
+        "BMD",
+        "Biomedical Device",
+        "Cornell Biomedical Device"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://www.duffield.cornell.edu/student-project-teams/active-project-teams/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell ChemE Car",
+      "aliases": [
+        "ChemE Car",
+        "Chem E Car",
+        "CBE Car",
+        "ChemE Car Team"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://www.duffield.cornell.edu/student-project-teams/active-project-teams/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Custom Silicon Systems",
+      "aliases": [
+        "C2S2",
+        "Custom Silicon Systems",
+        "Cornell C2S2",
+        "Chip Design Team"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://www.duffield.cornell.edu/student-project-teams/active-project-teams/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell DEBUT",
+      "aliases": [
+        "DEBUT",
+        "Biomedical Engineering DEBUT",
+        "Design Engineering Biomedical Undergraduate Team"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Biomedical device design challenge team.",
+      "source": "https://www.duffield.cornell.edu/student-project-teams/active-project-teams/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Engineering World Health",
+      "aliases": [
+        "EWH",
+        "Engineering World Health",
+        "Cornell EWH"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://www.duffield.cornell.edu/student-project-teams/active-project-teams/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell University Extended Reality",
+      "aliases": [
+        "CUXR",
+        "Extended Reality",
+        "Cornell XR",
+        "XR Team",
+        "Cornell Extended Reality"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://www.duffield.cornell.edu/student-project-teams/active-project-teams/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Nexus",
+      "aliases": [
+        "Nexus",
+        "Nexus Cornell",
+        "Cornell Nexus Robotics",
+        "Lunar Rover Nexus"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://www.duffield.cornell.edu/student-project-teams/active-project-teams/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CSalt",
+      "aliases": [
+        "Cornell CSalt",
+        "C Salt"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Name as listed on the official page; expansion not confirmed.",
+      "source": "https://www.duffield.cornell.edu/student-project-teams/active-project-teams/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell University Unmanned Air Systems",
+      "aliases": [
+        "CUAir",
+        "CU Air",
+        "Unmanned Air Systems",
+        "Cornell UAS",
+        "Cornell Unmanned Air Systems",
+        "CUAS",
+        "Cornell Drone Team"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://www.duffield.cornell.edu/student-project-teams/active-project-teams/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell AutoBoat",
+      "aliases": [
+        "AutoBoat",
+        "Auto Boat",
+        "Cornell Autoboat Team"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://www.duffield.cornell.edu/student-project-teams/active-project-teams/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CU Autonomous Drone",
+      "aliases": [
+        "CUAD",
+        "Autonomous Drone",
+        "Cornell Autonomous Drone",
+        "Autonomous Drone Team"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://www.duffield.cornell.edu/student-project-teams/active-project-teams/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CU GeoData",
+      "aliases": [
+        "GeoData",
+        "Cornell GeoData",
+        "Geo Data"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://www.duffield.cornell.edu/student-project-teams/active-project-teams/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Engineers for a Sustainable World",
+      "aliases": [
+        "ESW",
+        "Cornell ESW",
+        "Engineers Sustainable World"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://www.duffield.cornell.edu/student-project-teams/active-project-teams/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Engineers in Action",
+      "aliases": [
+        "EiA",
+        "EIA",
+        "Cornell EiA",
+        "Engineers In Action Cornell"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://www.duffield.cornell.edu/student-project-teams/active-project-teams/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Engineers Without Borders",
+      "aliases": [
+        "EWB",
+        "Cornell EWB",
+        "Engineers Without Borders Cornell"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://www.duffield.cornell.edu/student-project-teams/active-project-teams/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "SensTech Cornell",
+      "aliases": [
+        "SensTech",
+        "Sens Tech",
+        "Cornell SensTech",
+        "Sensor Tech"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://www.duffield.cornell.edu/student-project-teams/active-project-teams/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CU Solar Boat",
+      "aliases": [
+        "Solar Boat",
+        "Cornell Solar Boat",
+        "CUSB"
+      ],
+      "tier": "GRIZZLY",
+      "status": "unsure",
+      "note": "Featured by Cornell Engineering in Oct 2024 (that page is gone) and not on the 2026 official active teams page; status unconfirmed.",
+      "source": "https://www.duffield.cornell.edu/student-project-teams/active-project-teams/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Cup Robotics",
+      "aliases": [
+        "Cornell Cup",
+        "Cornell Cup USA",
+        "CCR"
+      ],
+      "tier": "GRIZZLY",
+      "status": "unsure",
+      "note": "Listed by Cornell Engineering under experiential learning, not as an active project team; status unconfirmed.",
+      "source": "https://www.duffield.cornell.edu/student-project-teams/active-project-teams/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "CUSat",
+      "aliases": [
+        "CU Sat",
+        "Cornell Satellite",
+        "Cornell CubeSat",
+        "ALPACA"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "Historic satellite team; not on the 2026 active teams page; status unconfirmed.",
+      "source": "https://www.duffield.cornell.edu/student-project-teams/active-project-teams/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell University Sustainable Design",
+      "aliases": [
+        "CUSD",
+        "Sustainable Design",
+        "CU Sustainable Design"
+      ],
+      "tier": "GRIZZLY",
+      "status": "unsure",
+      "note": "Has its own site (cusd.cornell.edu) but is not on the 2026 active teams page; status unconfirmed.",
+      "source": "https://cusd.cornell.edu/pages/team.html",
+      "checked": "2026-11-30"
+    }
+  ]
+}

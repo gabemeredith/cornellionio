@@ -1,0 +1,273 @@
+{
+  "id": "lecturehalls",
+  "text": "Name a Cornell lecture hall or auditorium",
+  "refresh_every_days": 365,
+  "checked": "2026-11-30",
+  "where_to_look": [
+    "https://mtei.engineering.cornell.edu/classrooms/descriptions",
+    "https://as.cornell.edu/registrar/classroom-scheduling-policies-and-guidelines",
+    "https://registrar.cornell.edu/exams/fall-prelim-exam-schedule",
+    "course syllabi at cs.cornell.edu and pi.math.cornell.edu with prelim rooms",
+    "https://events.cornell.edu/"
+  ],
+  "notes": "Built from Engineering classroom descriptions (seat counts), A&S room guidelines, 2026 course syllabi and the 2026 events calendar. classes.cornell.edu API does not expose rooms, so only rooms with a 2026 or official source are included. Unverified and left out: Malott 228, Warren 150, Biotech G10, Sage Hall Auditorium, Beebe Hall, Willard Straight Theatre (a theater, not a lecture hall).",
+  "answers": [
+    {
+      "canonical": "Bailey Hall",
+      "aliases": [
+        "Bailey Auditorium",
+        "Bailey Hall 101",
+        "Bailey 101"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Cornell largest auditorium, about 1,300 seats; CS 2110 lectures there Fall 2026 (Bailey Hall 101).",
+      "source": "https://www.cs.cornell.edu/courses/cs2110/2026fa/about/syllabus/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Statler Auditorium",
+      "aliases": [
+        "Statler 185",
+        "Statler Hall Auditorium",
+        "Statler Aud"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Statler 185 is the usual evening prelim room (CS 2110 Fall 2026).",
+      "source": "https://www.cs.cornell.edu/courses/cs2110/2026fa/about/syllabus/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Call Auditorium",
+      "aliases": [
+        "Kennedy 116",
+        "Kennedy Hall Auditorium",
+        "Call Aud",
+        "Kennedy Auditorium"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Kennedy Hall 116 (Call Auditorium); CS 3410 lectures there Spring 2026.",
+      "source": "https://www.cs.cornell.edu/courses/cs3410/2026sp/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Uris Auditorium",
+      "aliases": [
+        "Uris G01",
+        "Uris Hall G01",
+        "Uris Hall Auditorium"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Uris Hall G01, 441 seats; used for prelims (CS 3780 Spring 2026) and the Cornell history course.",
+      "source": "https://as.cornell.edu/registrar/classroom-scheduling-policies-and-guidelines",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Baker 200",
+      "aliases": [
+        "Baker Lab 200",
+        "Baker Laboratory 200",
+        "BKL 200",
+        "Meshri Auditorium",
+        "Baker Hall 200"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Baker Laboratory room 200, also called Meshri Auditorium; used for prelims and finals.",
+      "source": "https://www.cs.cornell.edu/courses/cs3780/2026sp/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Olin 155",
+      "aliases": [
+        "Olin Hall 155",
+        "OLH 155"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Olin Hall 155, 294 seats, largest engineering lecture room.",
+      "source": "https://mtei.engineering.cornell.edu/classrooms/descriptions",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Kaufmann Auditorium",
+      "aliases": [
+        "Kaufman Auditorium",
+        "Goldwin Smith G64",
+        "Goldwin Smith Kaufmann",
+        "GSH G64"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Goldwin Smith Hall G64, 145 seats.",
+      "source": "https://events.cornell.edu/calendar/day/2026/4/23/3",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Klarman KG70",
+      "aliases": [
+        "Klarman Auditorium",
+        "Rhodes-Rawlings Auditorium",
+        "Rhodes Rawlings",
+        "Klarman Hall Auditorium"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Klarman Hall KG70, named Rhodes-Rawlings Auditorium.",
+      "source": "https://as.cornell.edu/registrar/classroom-scheduling-policies-and-guidelines",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Hollis E. Cornell Auditorium",
+      "aliases": [
+        "HEC Auditorium",
+        "Hollis Cornell Auditorium",
+        "Goldwin Smith 132",
+        "GSH 132",
+        "Goldwin Smith Auditorium"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Goldwin Smith Hall 132, 210 seats.",
+      "source": "https://as.cornell.edu/registrar/classroom-scheduling-policies-and-guidelines",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Hollister B14",
+      "aliases": [
+        "Hollister Hall B14",
+        "HOL B14"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "203 seats, engineering lecture room.",
+      "source": "https://mtei.engineering.cornell.edu/classrooms/descriptions",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Phillips 101",
+      "aliases": [
+        "Phillips Hall 101",
+        "PHL 101"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "200 seats, ECE/engineering lectures.",
+      "source": "https://mtei.engineering.cornell.edu/classrooms/descriptions",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Kimball B11",
+      "aliases": [
+        "Kimball Hall B11",
+        "Kimball Hall"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "211 seats.",
+      "source": "https://mtei.engineering.cornell.edu/classrooms/descriptions",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Gates G01",
+      "aliases": [
+        "Gates Hall G01",
+        "Gates Hall Auditorium",
+        "Gates Auditorium"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "154 seats, Computer Science lectures.",
+      "source": "https://mtei.engineering.cornell.edu/classrooms/descriptions",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Schwartz Auditorium",
+      "aliases": [
+        "Rockefeller Hall Auditorium",
+        "Rockefeller Auditorium",
+        "Rockefeller 201"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Rockefeller Hall; hosted fall 2026 Kulkarni lectures.",
+      "source": "https://events.cornell.edu/calendar/46",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Lewis Auditorium",
+      "aliases": [
+        "Goldwin Smith G76",
+        "GSH G76",
+        "Lewis Aud"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Goldwin Smith Hall G76, 200 seats.",
+      "source": "https://as.cornell.edu/registrar/classroom-scheduling-policies-and-guidelines",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Olin 255",
+      "aliases": [
+        "Olin Hall 255"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "206 seats.",
+      "source": "https://mtei.engineering.cornell.edu/classrooms/descriptions",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Olin 165",
+      "aliases": [
+        "Olin Hall 165"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "note": "122 seats.",
+      "source": "https://mtei.engineering.cornell.edu/classrooms/descriptions",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Physical Sciences Building 120",
+      "aliases": [
+        "PSB 120",
+        "Physical Sciences 120",
+        "Physical Sciences Building Auditorium"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Lecture room used for 2026 public lectures.",
+      "source": "https://events.cornell.edu/calendar/day/2026/4/23/3",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Goldwin Smith 142",
+      "aliases": [
+        "GSH 142",
+        "Goldwin Smith Hall 142"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Large lecture room, 2026 lecture there.",
+      "source": "https://events.cornell.edu/calendar/day/2026/4/23/3",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Robinson Lecture Hall",
+      "aliases": [
+        "Johnson Museum Lecture Hall",
+        "Johnson Museum Robinson Lecture Hall"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Herbert F. Johnson Museum of Art; Hu Shih lecture there Apr 2026.",
+      "source": "https://events.cornell.edu/calendar/day/2026/4/23/3",
+      "checked": "2026-11-30"
+    }
+  ]
+}

@@ -1,0 +1,989 @@
+{
+  "id": "clubsports",
+  "text": "Name a Cornell club sport",
+  "refresh_every_days": 180,
+  "checked": "2026-11-30",
+  "where_to_look": [
+    "https://scl.cornell.edu/ (Sport Clubs / Club Sports Council pages)",
+    "CampusGroups club pages",
+    "Each club's own site and Instagram",
+    "Cornell Campus Activities club sports risk-category document"
+  ],
+  "notes": "Built from Cornell's 2025-26 club sports risk-category document (97 entries, grouped by sport; merged into one answer per sport). Cornell says nearly 100 club sports. Graduate/professional-school clubs (Johnson, Law, Vet) are excluded. Where a sport also has a varsity team, the club version is the answer; varsity-only sports excluded. No official live directory page was reachable.",
+  "answers": [
+    {
+      "canonical": "Club Ultimate",
+      "aliases": [
+        "Ultimate",
+        "Ultimate Frisbee",
+        "Frisbee",
+        "Cornell Ultimate"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Umbrella for Buds (men's), Wild Roses and Thorny Roses (women's). Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Buds Ultimate",
+      "aliases": [
+        "Buds",
+        "Cornell Buds",
+        "Mens Ultimate",
+        "Mens Club Ultimate"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Men's ultimate team. Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Wild Roses Ultimate Frisbee",
+      "aliases": [
+        "Wild Roses",
+        "Womens Ultimate",
+        "Womens Ultimate Frisbee"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Women's ultimate team. Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Thorny Roses Ultimate",
+      "aliases": [
+        "Thorny Roses",
+        "Womens Ultimate Frisbee Thorny Roses"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Women's ultimate development team. Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Shake Ultimate",
+      "aliases": [
+        "Shake",
+        "Shake Ultimatex"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed as 'Shake Ultimatex'. Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Rugby",
+      "aliases": [
+        "Club Rugby",
+        "Mens Rugby",
+        "Mens Rugby Football Club",
+        "Cornell Rugby"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Men's Rugby Football Club. Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Womens Rugby",
+      "aliases": [
+        "Women's Rugby",
+        "Cornell Womens Rugby"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Club Ice Hockey",
+      "aliases": [
+        "Club Hockey",
+        "Mens Club Ice Hockey",
+        "Mens Club Hockey"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Men's club team (plus a D2 team). Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Club Ice Hockey D2",
+      "aliases": [
+        "Hockey D2",
+        "D2 Hockey"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Womens Club Ice Hockey",
+      "aliases": [
+        "Womens Club Hockey",
+        "Womens Hockey Club",
+        "Womens Ice Hockey Club"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Quidditch",
+      "aliases": [
+        "Quadball",
+        "Cornell Quidditch",
+        "Cornell Quadball"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed as Quidditch at Cornell; the sport is now officially quadball. Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Sailing Club",
+      "aliases": [
+        "Club Sailing",
+        "Sailing"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Cycling Club",
+      "aliases": [
+        "Cycling",
+        "Cornell Cycling",
+        "Club Cycling",
+        "Bike Club"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Triathlon Club",
+      "aliases": [
+        "Triathlon",
+        "Tri Club",
+        "Cornell Triathlon"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Club Rowing",
+      "aliases": [
+        "Rowing Club",
+        "Crew Club",
+        "Club Crew"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Distinct from varsity rowing. Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Water Polo",
+      "aliases": [
+        "Club Water Polo",
+        "Mens Water Polo",
+        "Mens Club Water Polo"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Men's club team. Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Womens Water Polo",
+      "aliases": [
+        "Women's Club Water Polo",
+        "Womens Club Water Polo"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Mens Swim Club",
+      "aliases": [
+        "Club Swimming",
+        "Swim Club",
+        "Mens Club Swim"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Womens Swim Club",
+      "aliases": [
+        "Womens Club Swim"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Badminton",
+      "aliases": [
+        "Badminton Cornell",
+        "Badminton Club"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Table Tennis",
+      "aliases": [
+        "Table Tennis Club",
+        "Ping Pong",
+        "Cornell Table Tennis"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Archery",
+      "aliases": [
+        "Archery Club",
+        "Cornell Archery"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Bowling Club",
+      "aliases": [
+        "Bowling",
+        "Cornell Bowling"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Golf Club",
+      "aliases": [
+        "Cornell Golf Club",
+        "Club Golf"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Not the varsity golf team. Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Disc Golf",
+      "aliases": [
+        "Disc Golf Club",
+        "Cornell Disc Golf Club"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Barbell Club",
+      "aliases": [
+        "Barbell",
+        "Weightlifting",
+        "Powerlifting"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Club Baseball",
+      "aliases": [
+        "Baseball Club"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Distinct from varsity baseball. Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Cheerleading Club",
+      "aliases": [
+        "Club Cheerleading",
+        "Cheer"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Club Volleyball",
+      "aliases": [
+        "Volleyball Club",
+        "Womens Club Volleyball",
+        "Big Red Club Volleyball"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Womens club volleyball. Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Mens Club Volleyball",
+      "aliases": [
+        "Mens Volleyball",
+        "Mens Volleyball Club"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Mens Volleyball Performance and Development Club",
+      "aliases": [
+        "Volleyball Performance and Development",
+        "MVPD"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Pickleball Club",
+      "aliases": [
+        "Pickleball",
+        "Cornell Pickleball"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Cricket Club",
+      "aliases": [
+        "Cricket",
+        "Cornell Cricket"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Gymnastics Club",
+      "aliases": [
+        "Club Gymnastics"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Distinct from varsity gymnastics. Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Roundnet",
+      "aliases": [
+        "Spikeball",
+        "Roundnet Club"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Squash Club",
+      "aliases": [
+        "Club Squash"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Distinct from varsity squash. Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Tennis Club",
+      "aliases": [
+        "Club Tennis",
+        "Cornell Tennis Club"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Distinct from varsity tennis. Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Recreational Tennis Club",
+      "aliases": [
+        "Rec Tennis"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Reserve Tennis Club",
+      "aliases": [
+        "Reserve Tennis"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Womens Club Softball",
+      "aliases": [
+        "Club Softball",
+        "Softball Club"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Chinese Dragon Soccer Club",
+      "aliases": [
+        "Chinese Dragon Soccer",
+        "Dragon Soccer"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Chinese Basketball Club",
+      "aliases": [
+        "Cornell Chinese Basketball"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Cornell Engineering Soccer Club",
+      "aliases": [
+        "Engineering Soccer",
+        "Beginner Soccer Club"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed as Cornell Engineering Beginner and Intermediate Level Soccer Club. Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Indoor Futsal Club",
+      "aliases": [
+        "Futsal",
+        "Cornell Futsal"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Mens Club Basketball",
+      "aliases": [
+        "Club Basketball",
+        "Cornell Club Basketball"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Womens Club Basketball",
+      "aliases": [
+        "Womens Basketball Club"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Cornell United Football Club",
+      "aliases": [
+        "Cornell United",
+        "United FC"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Soccer club. Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Mundial FC",
+      "aliases": [
+        "Mundial",
+        "Mundial Soccer"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Men's club soccer. Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Mens Club Soccer",
+      "aliases": [
+        "Club Soccer"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Womens Club Soccer",
+      "aliases": [
+        "Womens Soccer Club"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Field Hockey Club",
+      "aliases": [
+        "Club Field Hockey"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Distinct from varsity field hockey. Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Footvolley",
+      "aliases": [
+        "Footvolley Club"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Mens Club Lacrosse",
+      "aliases": [
+        "Club Lacrosse",
+        "Club Lax",
+        "Mens Club Lax"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Distinct from varsity lacrosse. Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Womens Club Lacrosse",
+      "aliases": [
+        "Womens Club Lax"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Dressage Club",
+      "aliases": [
+        "Dressage"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Western Equestrian Club",
+      "aliases": [
+        "Western Equestrian",
+        "Western Riding"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Figure Skating Club",
+      "aliases": [
+        "Figure Skating",
+        "Club Figure Skating"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Synchronized Skating Club",
+      "aliases": [
+        "Synchronized Skating",
+        "Synchro Skating",
+        "Synchro"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Track and Field Club",
+      "aliases": [
+        "Club Track",
+        "Club Track and Field"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Distinct from varsity track. Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Ski and Snowboard Club",
+      "aliases": [
+        "Ski Club",
+        "Snowboard Club",
+        "Skiing",
+        "Snowboarding"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Alpine Ski Racing",
+      "aliases": [
+        "Ski Racing",
+        "Mens Alpine Ski Racing",
+        "Womens Alpine Ski Racing",
+        "JV Alpine Ski Racing",
+        "Alpine Skiing"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Men's, women's and JV teams. Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Nordic Ski Racing",
+      "aliases": [
+        "Nordic Skiing",
+        "Nordic Ski"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Cayuga Windsurfing Club",
+      "aliases": [
+        "Windsurfing",
+        "Windsurfing Club"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Club Waterskiing",
+      "aliases": [
+        "Waterskiing",
+        "Water Skiing",
+        "Waterski"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Dragon Boat Club",
+      "aliases": [
+        "Dragon Boat",
+        "Dragon Boating"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Kiteboarding Club",
+      "aliases": [
+        "Kiteboarding",
+        "Kite Surfing"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Aikido Club",
+      "aliases": [
+        "Aikido"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Boxing Club",
+      "aliases": [
+        "Boxing",
+        "Cornell Boxing"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Brazilian Jiu Jitsu Club",
+      "aliases": [
+        "BJJ",
+        "Jiu Jitsu",
+        "Brazilian Jiu-Jitsu"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Wrestling Club",
+      "aliases": [
+        "Club Wrestling",
+        "Coed Wrestling",
+        "Womens Freestyle Wrestling"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Co-ed and women's freestyle clubs; distinct from varsity wrestling. Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Historical European Martial Arts Club",
+      "aliases": [
+        "HEMA",
+        "Historical European Martial Arts"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Judo Club",
+      "aliases": [
+        "Judo"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Kali Club",
+      "aliases": [
+        "Kali",
+        "Filipino Martial Arts"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Karate Club",
+      "aliases": [
+        "Karate"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Kendo Club",
+      "aliases": [
+        "Kendo"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Fencing Club",
+      "aliases": [
+        "Club Fencing",
+        "Mens Fencing Club",
+        "Recreational Fencing Club",
+        "Recreational Fencing"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Distinct from varsity fencing. Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Muay Thai Club",
+      "aliases": [
+        "Muay Thai",
+        "Thai Boxing",
+        "Thai Boxing Club"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "A separate Thai Boxing Club is also listed. Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Taekwondo",
+      "aliases": [
+        "Sport Taekwondo",
+        "Tae Kwon Do",
+        "TKD"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Wushu Club",
+      "aliases": [
+        "Wushu"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Listed in Cornell's 2025-26 club sports risk-category document."
+    },
+    {
+      "canonical": "Rock Climbing Club",
+      "aliases": [
+        "Climbing",
+        "Rock Climbing"
+      ],
+      "tier": "SCHOOLER",
+      "status": "unsure",
+      "source": "https://docs.google.com/document/d/e/2PACX-1vT9zt1Dny_GcCSJDv8hbzLah2SolrCaPtms4AerHZgrZmEtI6eobvnvvTSdoTGa3A/pub",
+      "checked": "2026-11-30",
+      "note": "Named in a risk-category list; not verified against the main doc."
+    }
+  ]
+}

@@ -1,0 +1,434 @@
+{
+  "id": "perfgroups",
+  "text": "Name a Cornell music, theater, or comedy group (not a cappella or dance)",
+  "refresh_every_days": 180,
+  "checked": "2026-11-30",
+  "where_to_look": [
+    "music.cornell.edu/choral-ensembles, instrumental-ensembles, jazz",
+    "cornell.campusgroups.com group pages",
+    "humorussketchcomedy.com, theskits.com, yamatai-taiko.com, cuwinds.com, cuchorus.com",
+    "Cornell Daily Sun arts coverage",
+    "events.cornell.edu"
+  ],
+  "notes": "Department ensembles from official music.cornell.edu pages; student groups from Sun 2025-26 coverage and group sites. Excluded a cappella and dance. Not added because unverified: Chamber Singers, Kaskaden, Cornell Stand-Up, Eastern Music Ensemble, Opera Society. Risley Theatre is mostly a venue but players may type it; kept as closed.",
+  "answers": [
+    {
+      "canonical": "Big Red Marching Band",
+      "aliases": [
+        "BRMB",
+        "Marching Band",
+        "Cornell Marching Band",
+        "Big Red Band",
+        "Big Red Bands"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Plays all home football games; Dragon Day 2026 concert; Sy Katz Parade in NYC Nov 21 2026.",
+      "source": "https://alumni.cornell.edu/cornellians/nyc-parade-hockey-2026/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Big Red Pep Band",
+      "aliases": [
+        "Pep Band",
+        "Cornell Pep Band",
+        "BRPB"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Independent of the marching band since 1986; plays hockey, basketball, lacrosse.",
+      "source": "https://alumni.cornell.edu/cornellians/pep-band",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell University Glee Club",
+      "aliases": [
+        "Glee Club",
+        "Cornell Glee Club",
+        "Glee"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Founded 1868, men's choir, oldest student organization. 2026 Gulf Coast tour.",
+      "source": "https://music.cornell.edu/choral-ensembles",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell University Chorus",
+      "aliases": [
+        "Chorus",
+        "Cornell Chorus",
+        "CU Chorus"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Treble choir, founded 1920. 2026 tour with Glee Club.",
+      "source": "https://music.cornell.edu/choral-ensembles",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell University Chorale",
+      "aliases": [
+        "Chorale",
+        "Cornell Chorale"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Community and student choir; concerts Nov 2025, Feb 2026, Apr 2026.",
+      "source": "https://www.cornellsun.com/article/2026/02/taipei-voices-and-the-cornell-chorale-deliver-a-captivating-cultural-performance",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Chimes",
+      "aliases": [
+        "Chimes",
+        "Chimesmasters",
+        "Cornell Chimesmasters",
+        "McGraw Tower Chimes",
+        "Chimemasters"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Student chimesmasters play the 21 bells of McGraw Tower; tower reopened with new roof.",
+      "source": "https://chimes.cornell.edu",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Symphony Orchestra",
+      "aliases": [
+        "CSO",
+        "Symphony Orchestra",
+        "Cornell Symphony",
+        "Cornell Orchestra",
+        "Cornell University Symphony Orchestra"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Played with Time for Three at Bailey Hall Nov 21 2026.",
+      "source": "https://www.cornellsun.com/article/2026/11/azriqptgfmto",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Chamber Orchestra",
+      "aliases": [
+        "CCO",
+        "Chamber Orchestra"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "MUSIC 4621, listed on the department ensembles page.",
+      "source": "https://music.cornell.edu/instrumental-ensembles",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Wind Symphony",
+      "aliases": [
+        "Wind Symphony",
+        "CWS",
+        "Cornell Winds",
+        "Silver Wind Symphony",
+        "Barbara and Richard T. Silver Wind Symphony"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Concert Dec 5 2026 in Bailey Hall; Spain tour Jan 2027.",
+      "source": "https://www.cuwinds.com/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Jazz Ensemble",
+      "aliases": [
+        "Jazz Ensemble",
+        "Cornell Jazz",
+        "Cornell Big Band",
+        "Jazz Band",
+        "Cornell Jazz Band"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Concert Nov 15 2026 in Bailey Hall.",
+      "source": "https://music.cornell.edu/jazz",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Jazz Combos",
+      "aliases": [
+        "Jazz Combos",
+        "Jazz Combo"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "MUSIC 4616.",
+      "source": "https://music.cornell.edu/jazz",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Neo-Soul Ensemble",
+      "aliases": [
+        "Neo-Soul Ensemble",
+        "Neo Soul",
+        "Cornell Neo Soul"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Student-driven group on the department jazz page.",
+      "source": "https://music.cornell.edu/jazz",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Gamelan Ensemble",
+      "aliases": [
+        "Gamelan",
+        "Cornell Gamelan",
+        "Gamelan Ensemble",
+        "Gamelan Cornell"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Concert Nov 15 2026 in Klarman Hall.",
+      "source": "https://music.cornell.edu/instrumental-ensembles",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Big Red Steel",
+      "aliases": [
+        "Steel Band",
+        "Cornell Steel Band",
+        "Cornell Steel Drum",
+        "Steel Drum Band"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Department steel band (MUSIC 3613). No 2026 concert found, but listed on official page.",
+      "source": "https://music.cornell.edu/instrumental-ensembles",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Percussion Group",
+      "aliases": [
+        "Percussion Group",
+        "Cornell Percussion",
+        "Cornell Percussion Ensemble"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "MUSIC 3634 on the department page.",
+      "source": "https://music.cornell.edu/instrumental-ensembles",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Music Improvisation Ensemble",
+      "aliases": [
+        "Improvisation Ensemble",
+        "Music Improvisation Ensemble"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "MUSIC 3660.",
+      "source": "https://music.cornell.edu/instrumental-ensembles",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Hip Hop Collective",
+      "aliases": [
+        "Hip Hop Collective",
+        "Cornell Hip-Hop Collective",
+        "CHHC"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "MUSIC 3616, rappers, beatmakers and vocalists.",
+      "source": "https://music.cornell.edu/instrumental-ensembles",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Chamber Flute Ensemble",
+      "aliases": [
+        "Chamber Flute Ensemble",
+        "Flute Ensemble"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "MUSIC 4631.",
+      "source": "https://music.cornell.edu/instrumental-ensembles",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Early Music Lab",
+      "aliases": [
+        "Cornell Early Music Lab",
+        "Early Music Ensemble"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "MUSIC 4651.",
+      "source": "https://music.cornell.edu/instrumental-ensembles",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Open Orchestra at Cornell",
+      "aliases": [
+        "Open Orchestra",
+        "COO",
+        "Cornell Open Orchestra"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Non-competitive string group; Spring 2026 rehearsals listed.",
+      "source": "https://cornell.campusgroups.com/COO/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Yamatai",
+      "aliases": [
+        "Cornell Yamatai",
+        "Cornell Taiko",
+        "Taiko",
+        "Taiko at Cornell",
+        "Cornell Taiko Yamatai"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Cornell taiko drumming team, founded 2006; PULSE: Legacy concert Apr 2026.",
+      "source": "https://www.cornellsun.com/article/2026/04/power-passion-and-resonance-at-cornell-yamatai-s-pulse-legacy",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "The Melodramatics",
+      "aliases": [
+        "Melodramatics",
+        "Melodramatics Theatre Company",
+        "Melodramatics Theater Company",
+        "Melos",
+        "Melos Theatre Co"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Musical theater company; Sweeney Todd Nov 2025.",
+      "source": "https://www.cornellsun.com/article/2025/11/the-melodramatics-sweeney-todd-at-the-kiplinger-theater-focused",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cog Dog Theatre Troupe",
+      "aliases": [
+        "Cog Dog",
+        "Cog Dog Theater",
+        "Cog Dog Theatre",
+        "Cog Dog Theater Troupe"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Student-run, founded 2015; Who's Afraid of Virginia Woolf Nov 2025.",
+      "source": "https://www.cornellsun.com/article/2025/11/cog-dog-s-who-s-afraid-of-virginia-woolf-blows-down-the-house",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Shakespeare Troupe",
+      "aliases": [
+        "Shakespeare Troupe",
+        "Cornell Shakespeare",
+        "Shakespeare at Cornell",
+        "Dorm Room Shakespeare"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Henry IV Feb 2026.",
+      "source": "https://www.cornellsun.com/article/2026/02/behind-the-scenes-of-cornell-shakespeare-troupes-henry-iv-a-refreshingly-entertaining-revival",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Whistling Shrimp",
+      "aliases": [
+        "The Whistling Shrimp",
+        "Whistling Shrimp Improv",
+        "Shrimp",
+        "Whistling Shrimp Improv Comedy Troupe",
+        "WS"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Improv troupe, 1984. Displaced from Risley Theater until 2027; campusgroups lists officers.",
+      "source": "https://www.cornellsun.com/article/2026/04/eric-andre-at-cornell-a-masterpiece-of-absurdist-comedy",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "HumorUs!",
+      "aliases": [
+        "Humor Us",
+        "Humor Us Sketch Comedy",
+        "Humorus",
+        "HumorUs Sketch Comedy"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Sketch group since 2006; fall 2026 show Nov 13 2026 in Klarman Hall.",
+      "source": "https://humorussketchcomedy.com/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "The Skits",
+      "aliases": [
+        "Skits",
+        "Skits-O-Phrenics",
+        "Skits O Phrenics",
+        "Skitsophrenics",
+        "Cornell Skits"
+      ],
+      "tier": "SCHOOLER",
+      "status": "unsure",
+      "note": "Original sketch group (1992 split from Shrimp). Site says registered student org but shows no 2025 or 2026 dates.",
+      "source": "https://theskits.com/our-comedy",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Midnight Comedy",
+      "aliases": [
+        "Midnight Comedy Troupe"
+      ],
+      "tier": "GRIZZLY",
+      "status": "unsure",
+      "note": "Dark sketch group; last coverage found 2020, named as a past Risley user in Mar 2026.",
+      "source": "https://www.cornellsun.com/article/2026/03/as-risley-shops-and-theater-closes-for-2026-2027-academic-year-student-groups-seek-transparency",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Grad Student Improv Club",
+      "aliases": [
+        "Grad Improv",
+        "Graduate Improv Club",
+        "Grad Student Improv"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "note": "Registered grad-student improv group, page copyright 2026.",
+      "source": "https://cornell.campusgroups.com/gic/home/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Savoyards",
+      "aliases": [
+        "Savoyards",
+        "Savoyards Ithaca",
+        "Cornell Savoyard"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "Gilbert and Sullivan company since 1953; now Savoyards Ithaca, a nonprofit. No 2025 or 2026 Cornell activity found.",
+      "source": "https://www.cornellsun.com/article/2004/04/students-bring-drama-to-campus",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Risley Theatre",
+      "aliases": [
+        "Risley Theater",
+        "Risley Theatre Group",
+        "Prudence Risley Theatre"
+      ],
+      "tier": "SCHOOLER",
+      "status": "closed",
+      "note": "Venue and student org; closed for rest of spring 2026 and all of 2026-27.",
+      "source": "https://www.cornellsun.com/article/2026/03/as-risley-shops-and-theater-closes-for-2026-2027-academic-year-student-groups-seek-transparency",
+      "checked": "2026-11-30"
+    }
+  ]
+}

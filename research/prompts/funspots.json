@@ -1,0 +1,555 @@
+{
+  "id": "funspots",
+  "text": "Name a place in Ithaca to have fun that isn't a bar, restaurant, or park",
+  "refresh_every_days": 120,
+  "checked": "2026-11-30",
+  "where_to_look": [
+    "https://www.visitithaca.com/things-to-do/",
+    "OpenStreetMap Overpass leisure/amenity=cinema/tourism=museum/sport=climbing in the Ithaca bbox",
+    "Each venue's own site (Cayuga Climbs, Greek Peak, Sciencenter, Cinemapolis)",
+    "https://www.downtownithaca.com/",
+    "https://tompkinsweekly.com/"
+  ],
+  "notes": "Entertainment and activity venues. Seasonal operators (boat tours, rentals, Greek Peak) count as open in season. Bars, restaurants, parks and gyms excluded. Several mall-based venues are unsure for lack of 2026 evidence. Overlaps museums.json and artsvenues.json.",
+  "answers": [
+    {
+      "canonical": "Cinemapolis",
+      "aliases": [
+        "Cinemapolis Ithaca",
+        "Cinemapolis theater",
+        "The Cinemapolis"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Independent cinema on the Commons. Official site fetched 2026-11-30 but showtimes did not load; OSM lists it as a cinema.",
+      "source": "https://www.cinemapolis.org",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Cinema",
+      "aliases": [
+        "Willard Straight Theatre",
+        "Willard Straight Cinema",
+        "Cornell Movies"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Campus film program in Willard Straight Hall.",
+      "source": "https://cinema.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Regal Ithaca Mall",
+      "aliases": [
+        "Regal",
+        "Regal Cinemas",
+        "Regal Ithaca",
+        "Ithaca Mall movie theater",
+        "Ithaca Mall theater",
+        "Regal Ithaca Mall Stadium 14",
+        "Ithaca Mall Cinema"
+      ],
+      "tier": "SCHOOLER",
+      "status": "unsure",
+      "note": "Cornell Sun (Jan 2023) said it was about to close after Regal bankruptcy lease rejections, but later listings show it open with 2026 showtimes, and a Sept 2025 comment says it is on another closure list. Conflicting, so unsure.",
+      "source": "https://feverup.com/movies/en/united-states/movie-theaters/regal-ithaca-mall",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "State Theatre of Ithaca",
+      "aliases": [
+        "State Theatre",
+        "The State Theatre",
+        "State Theater",
+        "State Theater Ithaca"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Concert and film venue on State Street, opened 1928.",
+      "source": "https://www.visitithaca.com/things-to-do/arts-culture/state-theatre-of-ithaca/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Hangar Theatre",
+      "aliases": [
+        "Hangar",
+        "The Hangar"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Professional theatre at Cass Park. Official site (fetched 2026-11-30) lists events through March 2027 and 2027 subscriptions.",
+      "source": "https://www.hangartheatre.org",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Sciencenter",
+      "aliases": [
+        "Science Center",
+        "Ithaca Sciencenter",
+        "Ithaca Science Center"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Hands-on science museum at 601 1st St. Official site fetched 2026-11-30: open Tue to Sun 10 to 5, December 2026 events listed.",
+      "source": "https://www.sciencenter.org",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Museum of the Earth",
+      "aliases": [
+        "Paleontological Research Institution",
+        "PRI",
+        "Museum of Earth",
+        "Museum of the Earth Ithaca",
+        "Mastodon Museum"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Listed as a museum in OpenStreetMap; own site not fetched this run.",
+      "source": "https://www.museumoftheearth.org",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Johnson Museum of Art",
+      "aliases": [
+        "Johnson Museum",
+        "Herbert F. Johnson Museum of Art",
+        "The Johnson",
+        "Johnson Art Museum",
+        "Herbert F Johnson Museum",
+        "Johnson"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Cornell art museum, free admission, top floor view of Cayuga Lake.",
+      "source": "https://museum.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Ithaca Children's Garden",
+      "aliases": [
+        "Childrens Garden",
+        "Children's Garden",
+        "Ithaca Childrens Garden",
+        "ICG"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Free to explore 365 days a year; 2026 leadership news on site.",
+      "source": "https://www.ithacachildrensgarden.org",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cornell Botanic Gardens",
+      "aliases": [
+        "Botanic Gardens",
+        "Cornell Plantations",
+        "Plantations",
+        "Botanical Gardens",
+        "Cornell Botanical Gardens"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Overlaps parks and gardens prompts. Free, open year round.",
+      "source": "https://cornellbotanicgardens.org/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Tompkins Center for History & Culture",
+      "aliases": [
+        "Tompkins Center for History and Culture",
+        "History Center",
+        "Tompkins County History Center",
+        "DeWitt Mall history center"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Listed as a museum in OpenStreetMap.",
+      "source": "https://www.openstreetmap.org/search?query=Tompkins%20Center%20for%20History%20%26%20Culture%20Ithaca%20NY",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Lindseth Climbing Center",
+      "aliases": [
+        "Lindseth",
+        "Lindseth Climbing Wall",
+        "Cornell climbing wall",
+        "Cornell Climbing Center",
+        "Lindseth Wall",
+        "Cornell Climbing Gym"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Cornell Outdoor Education climbing gym in Bartels Hall (554 Campus Rd). A 2022 listing said access was limited to Cornell students.",
+      "source": "https://scl.cornell.edu/coe/lindseth-climbing-center/plan-your-visit/location",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cayuga Climbs",
+      "aliases": [
+        "Cayuga Climbs Ithaca",
+        "Cayuga Climbs Gym",
+        "Ithaca bouldering gym"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Public bouldering gym at 53 Hall Rd; official site lists hours, no closure notice (2026-11-30).",
+      "source": "https://www.cayugaclimbs.com",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Lynah Rink",
+      "aliases": [
+        "Lynah",
+        "Lynah Public Skating",
+        "Lynah Skating",
+        "Cornell ice rink",
+        "Lynah Ice Rink"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Hockey arena with public skating sessions in season.",
+      "source": "https://www.openstreetmap.org/search?query=Lynah%20Rink%20Ithaca%20NY",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cass Park Ice Rink",
+      "aliases": [
+        "Cass Park Rink",
+        "Cass Park Skating",
+        "Cass Park Ice Skating",
+        "Cass Park Arena",
+        "Cass Park"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "City public skating rink. Official page: the '26-27 season opened Oct 14, 2026, with a weekly public skate schedule.",
+      "source": "https://casspark.org/ice-rink.html",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Greek Peak Mountain Resort",
+      "aliases": [
+        "Greek Peak",
+        "Greek Peak Ski",
+        "Greek Peak Skiing",
+        "Greek Peak Ski Resort",
+        "Greek Peak Tubing"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "About 25 miles away in Virgil. Ski, snow tubing, ziplines. Site notes a snowmaking expansion finished Nov 2026.",
+      "source": "https://www.greekpeak.net",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cascades Indoor Waterpark",
+      "aliases": [
+        "Greek Peak Waterpark",
+        "Cascades Waterpark",
+        "Greek Peak Indoor Waterpark"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Year-round indoor waterpark at Greek Peak in Virgil, outside Ithaca.",
+      "source": "https://www.greekpeak.net",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Robert Trent Jones Golf Course",
+      "aliases": [
+        "Robert Trent Jones",
+        "RTJ",
+        "Cornell Golf Course",
+        "Cornell Golf",
+        "Trent Jones Golf Course",
+        "Robert Trent Jones Cornell"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Cornell University golf course.",
+      "source": "https://www.openstreetmap.org/search?query=Robert%20Trent%20Jones%20Golf%20Course%20Ithaca%20NY",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Newman Municipal Golf Course",
+      "aliases": [
+        "Newman Golf Course",
+        "Newman Golf",
+        "Newman Municipal",
+        "Newman"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "City golf course at Cass Park.",
+      "source": "https://www.openstreetmap.org/search?query=Newman%20Municipal%20Golf%20Course%20Ithaca%20NY",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Country Club of Ithaca",
+      "aliases": [
+        "CC of Ithaca",
+        "Ithaca Country Club"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Private golf club.",
+      "source": "https://www.openstreetmap.org/search?query=Country%20Club%20of%20Ithaca%20Golf%20Course%20Ithaca%20NY",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Robison Disc Golf Course",
+      "aliases": [
+        "Robison Disc Golf",
+        "Disc Golf",
+        "Robison"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Disc golf course per OpenStreetMap; own site not checked.",
+      "source": "https://www.openstreetmap.org/search?query=Robison%20Disc%20Golf%20Course%20Ithaca%20NY",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Ithaca Boat Tours",
+      "aliases": [
+        "Cruise Ithaca",
+        "Cruise Ithaca Boat Tours",
+        "Ithaca Cruises",
+        "Patrick T. Kennedy",
+        "MV Patrick T Kennedy",
+        "Cayuga Lake cruise",
+        "Sunset cruise"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Seasonal. Site says the 2026 season has concluded and it returns May 1, 2027.",
+      "source": "https://www.ithacaboattours.com",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Discover Cayuga Lake",
+      "aliases": [
+        "Discover Cayuga Lake Boat Tours",
+        "MV Teal",
+        "Teal Boat",
+        "Cayuga Lake Boat Tour",
+        "Treman Marina boat tour"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Nonprofit cruises and eco-tours on the MV Teal from Treman Marine Park; seasonal.",
+      "source": "https://discovercayugalake.squarespace.com/public-cruises",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Paddle-N-More",
+      "aliases": [
+        "Paddle N More",
+        "Paddle and More",
+        "Stewart Park kayak rental",
+        "Stewart Park paddleboard",
+        "Kayak rental"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Kayak, canoe and paddleboard rentals at Stewart Park (also Myers Point, Taughannock). Seasonal.",
+      "source": "https://business.tompkinschamber.org/list/member/paddle-n-more-13062",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "The Knight's Den",
+      "aliases": [
+        "Knights Den",
+        "Knight's Den Axe Throwing",
+        "Knights Den Axe Throwing",
+        "Axe throwing",
+        "Ithaca axe throwing"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Axe throwing at Eastlake Recreation Center in Lansing, ages 12 and up.",
+      "source": "https://tompkinsweekly.com/articles/knights-den-axe-throwing-to-build-on-lansings-eastlake-recreation-centers-family-fun",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Eastlake Recreation Center",
+      "aliases": [
+        "Eastlake",
+        "Eastlake Rec",
+        "Eastlake Rec Center",
+        "Eastlake Recreation"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Lansing venue: tennis, ball pit, golf simulator, axe throwing.",
+      "source": "https://www.eastlakerecreation.com/the-knights-den",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "K-House Karaoke and Arts Hub",
+      "aliases": [
+        "K-House",
+        "K House",
+        "K-House Karaoke",
+        "K House Karaoke",
+        "Khouse"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Karaoke and arts space; reopened 2026 at 121 W MLK Jr St (Exchange Building). Serves food and drinks but is not mainly a bar.",
+      "source": "https://www.cornellsun.com/article/2026/02/k-house-reopens-in-downtown-ithaca-with-new-queer-space-cafe",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Revive Zone",
+      "aliases": [
+        "Revive Zone Lansing",
+        "Revive Zone VR",
+        "Zero Latency Ithaca"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "unsure",
+      "note": "Golf simulator and VR arena at Cayuga Shopping Center, Lansing. Chamber ribbon cutting listed July 17, 2026; opening not confirmed.",
+      "source": "https://business.tompkinschamber.org/events/details/ribbon-cutting-for-opening-for-revive-zone-194144",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Barski's Xtreme Lazer Tag",
+      "aliases": [
+        "Barskis",
+        "Barski's",
+        "Barskis Lazer Tag",
+        "Laser Tag",
+        "Ithaca laser tag",
+        "Xtreme Lazer Tag",
+        "Lazer Tag"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "Laser tag, mini bowling and arcade listed at the Shops at Ithaca Mall; no 2026 evidence found.",
+      "source": "https://search.inclusiverec.org/agencies/5327",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Entertainment Zone",
+      "aliases": [
+        "Entertainment Zone Arcade",
+        "Ithaca Mall arcade",
+        "Ithaca Mall Arcade",
+        "The Entertainment Zone"
+      ],
+      "tier": "GRIZZLY",
+      "status": "unsure",
+      "note": "Arcade at the Shops at Ithaca Mall, tagged in OpenStreetMap; no 2026 evidence found.",
+      "source": "https://arcade-museum.com/location/New%20York/The-Entertainment-Zone-Arcade---Shops-At-Ithaca-Mall-Ithaca-2917",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Great Escape Adventures",
+      "aliases": [
+        "Great Escape",
+        "Great Escape Ithaca",
+        "Great Escape Adventures Ithaca Mall"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "unsure",
+      "note": "Tagged as an escape game in OpenStreetMap (Ithaca Mall); no 2026 evidence found.",
+      "source": "https://cmon.com/?p=13365",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Escape Ithaca",
+      "aliases": [
+        "Escape Ithaca Escape Room",
+        "Ithaca escape room",
+        "Escape room"
+      ],
+      "tier": "GRIZZLY",
+      "status": "unsure",
+      "note": "Escape rooms on the Commons/State Street; newest evidence found is 2019 and the old website no longer resolves. Unsure.",
+      "source": "https://www.cornellsun.com/article/2019/02/wang-escape-reality",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Atlas Bowl",
+      "aliases": [
+        "Atlas Bowl Trumansburg",
+        "Atlas",
+        "T-burg bowling",
+        "Trumansburg bowling"
+      ],
+      "tier": "GRIZZLY",
+      "status": "unsure",
+      "note": "Seven-lane bowling bar in Trumansburg (about 10 miles from Ithaca). Reopened after the pandemic; no 2026 evidence found.",
+      "source": "https://tompkinsweekly.com/?p=11034",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Bowl-O-Drome",
+      "aliases": [
+        "Bowlodrome",
+        "Bowl O Drome",
+        "Bowl-o-drome Ithaca",
+        "Ithaca bowling alley"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "closed",
+      "note": "Former bowling alley at 401 Third St; building was listed for sale in January 2025. Year bowling ended not found.",
+      "source": "https://maps.roadtrippers.com/us/ithaca-ny/entertainment/bowl-o-drome",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Kitchen Theatre Company",
+      "aliases": [
+        "Kitchen Theatre",
+        "The Kitchen Theatre",
+        "Kitchen Theater"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Professional theatre at 417 W State St. Official site (fetched 2026-11-30) lists Season 36 shows.",
+      "source": "https://www.kitchentheatre.org",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Helen Newman Bowling Lanes",
+      "aliases": [
+        "Helen Newman Hall bowling",
+        "Helen Newman bowling",
+        "Helen Newman",
+        "Cornell bowling"
+      ],
+      "tier": "GRIZZLY",
+      "status": "unsure",
+      "note": "Cornell's Helen Newman Hall has bowling lanes per recollection of campus rec facilities; not confirmed on a current page this run.",
+      "source": "https://scl.cornell.edu/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cayuga Nature Center",
+      "aliases": [
+        "Nature Center",
+        "Cayuga Nature Center Ithaca"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "note": "Nature center run by the Museum of the Earth/PRI on West Hill; no current page fetched this run.",
+      "source": "https://www.cayuganaturecenter.org",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Ithaca Farmers Market",
+      "aliases": [
+        "Farmers Market",
+        "Ithaca Farmers' Market",
+        "Steamboat Landing market"
+      ],
+      "tier": "SCHOOLER",
+      "status": "unsure",
+      "note": "Pavilion market on the inlet (Steamboat Landing) and Cass Park; official site did not load this run. Overlaps farms prompt.",
+      "source": "https://ithacamarket.com",
+      "checked": "2026-11-30"
+    }
+  ]
+}

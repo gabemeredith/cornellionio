@@ -1,0 +1,571 @@
+{
+  "id": "trails",
+  "text": "Name a hiking or biking trail near Ithaca",
+  "refresh_every_days": 365,
+  "checked": "2026-11-30",
+  "where_to_look": [
+    "https://ithacatrails.org/",
+    "https://en.wikipedia.org/wiki/Trails_in_Ithaca,_New_York",
+    "https://parks.ny.gov/",
+    "https://www.fllt.org/",
+    "https://cornellbotanicgardens.org/",
+    "OpenStreetMap highway=path named routes in Ithaca bbox"
+  ],
+  "notes": "Second pass 2026-11-30: sources re-fetched from ithacatrails.org, parks.ny.gov, fllt.org and Wikipedia. Named trails, not parks (overlap with gorges and cityparks intended). Planned or unbuilt trails (East Shore, Varna, Gateway) excluded. Gorge trails at state parks show closed for the season; kept open since they reopen in spring.",
+  "answers": [
+    {
+      "canonical": "Cascadilla Gorge Trail",
+      "aliases": [
+        "Cascadilla Gorge",
+        "Cascadilla Trail",
+        "Cascadilla Creek Trail",
+        "Cascadilla"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Lower gorge section closes in winter; Cornell Botanic Gardens posts closures for repairs. Confirm current status before hiking.",
+      "source": "https://en.wikipedia.org/wiki/Trails_in_Ithaca,_New_York",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Fall Creek Gorge Trail",
+      "aliases": [
+        "Fall Creek Gorge",
+        "Fall Creek Trail",
+        "Fall Creek",
+        "Fall Creek Gorge Natural Area"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Ithaca Trails page (seen 2026-11-30): gorge section west of the suspension bridge to Chi Psi is unstable and closed until further notice; Stewart Ave to 118 McGraw section closed Sep 17 to Nov 30 for the Stewart Avenue Bridge project. Rest of trail open.",
+      "source": "https://ithacatrails.org/trail/fall-creek-gorge-natural-area/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Beebe Lake Trail",
+      "aliases": [
+        "Beebe Lake Loop",
+        "Beebe Lake",
+        "Beebe Trail",
+        "Beebe"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://ithacatrails.org/trail/cayuga-trail/",
+      "checked": "2026-11-30",
+      "note": "Beebe Lake Natural Area is a 1.8-mile easy segment of the Cayuga Trail per ithacatrails.org."
+    },
+    {
+      "canonical": "Plantations Path",
+      "aliases": [
+        "Plantations Trail",
+        "Botanic Gardens Trail",
+        "Cornell Botanic Gardens Trails"
+      ],
+      "tier": "GRIZZLY",
+      "status": "unsure",
+      "source": "https://cornellbotanicgardens.org/",
+      "checked": "2026-11-30",
+      "note": "Name not confirmed on any page fetched; Cornell Botanic Gardens site links on-campus natural areas and gardens. Kept so real players are not penalized."
+    },
+    {
+      "canonical": "Black Diamond Trail",
+      "aliases": [
+        "Black Diamond",
+        "BDT"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "About 8.4 miles, Cass Park to Taughannock Falls State Park (ithacatrails.org). Extension to Trumansburg planned, not open.",
+      "source": "https://ithacatrails.org/trail/black-diamond-trail/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cayuga Waterfront Trail",
+      "aliases": [
+        "Waterfront Trail",
+        "Ithaca Waterfront Trail"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://ithacatrails.org/trail/cayuga-waterfront-trail/",
+      "checked": "2026-11-30",
+      "note": "8-mile paved loop linking Stewart Park, Farmers Market, Cass Park and the Black Diamond Trail."
+    },
+    {
+      "canonical": "South Hill Recreation Way",
+      "aliases": [
+        "South Hill Rec Way",
+        "South Hill Trail",
+        "South Hill Recway",
+        "SHRW"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://ithacatrails.org/trail/south-hill-recreation-way/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "East Ithaca Recreation Way",
+      "aliases": [
+        "East Ithaca Rec Way",
+        "East Hill Recreation Way",
+        "East Hill Rec Way",
+        "East Ithaca Trail"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://ithacatrails.org/trail/east-ithaca-recreation-way/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Vincent and Hannah Pew Trail",
+      "aliases": [
+        "Pew Trail",
+        "Hannah Pew Trail",
+        "Vincent Pew Trail"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Trails_in_Ithaca,_New_York",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Finger Lakes Trail",
+      "aliases": [
+        "FLT",
+        "Finger Lakes Trail System"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Finger_Lakes_Trail",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cayuga Trail",
+      "aliases": [
+        "Cayuga Trails Club Trail"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://ithacatrails.org/trail/cayuga-trail/",
+      "checked": "2026-11-30",
+      "note": "About 10 miles, Cornell campus through the Plantations to Dryden, built by the Cayuga Trails Club from 1964. Sections currently closed per ithacatrails.org alerts (Fall Creek Gorge west of suspension bridge; Stewart Ave bridge project through Nov 30)."
+    },
+    {
+      "canonical": "Gorge Trail at Robert H. Treman State Park",
+      "aliases": [
+        "Treman Gorge Trail",
+        "Treman Gorge",
+        "Enfield Gorge Trail",
+        "Enfield Glen Trail",
+        "Gorge Trail Treman"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "State parks page (seen 2026-11-30) lists Gorge Trail as closed for the season; gorge trails reopen in spring.",
+      "source": "https://parks.ny.gov/parks/135/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Rim Trail at Robert H. Treman State Park",
+      "aliases": [
+        "Treman Rim Trail",
+        "Rim Trail Treman",
+        "Enfield Rim Trail"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Robert_H._Treman_State_Park",
+      "checked": "2026-11-30",
+      "note": "Rim Trail with overlooks of Lucifer Falls per Wikipedia."
+    },
+    {
+      "canonical": "Gorge Trail at Buttermilk Falls State Park",
+      "aliases": [
+        "Buttermilk Gorge Trail",
+        "Buttermilk Falls Gorge Trail",
+        "Buttermilk Gorge",
+        "Gorge Trail Buttermilk"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "State parks page (seen 2026-11-30) lists Gorge Trail as closed for the season; weekday construction closures began Oct 2025.",
+      "source": "https://en.wikipedia.org/wiki/Buttermilk_Falls_State_Park",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Rim Trail at Buttermilk Falls State Park",
+      "aliases": [
+        "Buttermilk Rim Trail",
+        "Rim Trail Buttermilk"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Buttermilk_Falls_State_Park",
+      "checked": "2026-11-30",
+      "note": "About a 1.5-mile loop with the Gorge Trail per Wikipedia."
+    },
+    {
+      "canonical": "Buttermilk Falls Lake Treman Trail",
+      "aliases": [
+        "Buttermilk to Treman Trail",
+        "Buttermilk Lake Treman Trail",
+        "Lake Treman Trail"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://ithacatrails.org/trail/buttermilk-falls-lake-treman-trail",
+      "checked": "2026-11-30",
+      "note": "1.2 miles out and back; east side closes in winter."
+    },
+    {
+      "canonical": "Gorge Trail at Taughannock Falls State Park",
+      "aliases": [
+        "Taughannock Gorge Trail",
+        "Taughannock Falls Gorge Trail",
+        "Gorge Trail Taughannock"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://parks.ny.gov/parks/taughannockfalls/maps.aspx",
+      "checked": "2026-11-30",
+      "note": "Three-quarter mile flat trail to the base of the falls; open all year per Wikipedia."
+    },
+    {
+      "canonical": "Rim Trail at Taughannock Falls State Park",
+      "aliases": [
+        "Taughannock Rim Trail",
+        "Rim Trail Taughannock",
+        "Taughannock Rim Trails"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Taughannock_Falls_State_Park",
+      "checked": "2026-11-30",
+      "note": "Rim trails are closed to the public in winter per Wikipedia."
+    },
+    {
+      "canonical": "Lick Brook Trail",
+      "aliases": [
+        "Lick Brook",
+        "Lick Brook Gorge Trail",
+        "Sweedler Preserve Trail",
+        "Lick Brook Gorge",
+        "Sweedler and Thayer Preserves",
+        "Thayer Preserve"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://ithacatrails.org/trail/lick-brook-finger-lakes-land-trust/",
+      "checked": "2026-11-30",
+      "note": "FLLT notes the whole preserve including the Finger Lakes Trail closes for a gun deer hunt Jan 9 to 31, 2027."
+    },
+    {
+      "canonical": "Abbott Loop",
+      "aliases": [
+        "Abbott Loop Trail",
+        "Abbott Loop West",
+        "Abbott Loop East",
+        "Abbot Loop"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://ithacatrails.org/trail/abbott-loop-west/",
+      "checked": "2026-11-30",
+      "note": "4.5-mile loop in Danby State Forest, part of the Finger Lakes Trail."
+    },
+    {
+      "canonical": "Six Mile Creek Gorge Trail",
+      "aliases": [
+        "Six Mile Creek Trail",
+        "Six Mile Creek Trails",
+        "Sixmile Creek Trail",
+        "Six Mile Creek"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Trails_in_Ithaca,_New_York",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Sapsucker Woods Trails",
+      "aliases": [
+        "Sapsucker Woods",
+        "Sapsucker Woods Loop",
+        "Sapsucker Trail",
+        "Sapsucker Woods Sanctuary Trail",
+        "Sapsucker",
+        "Stadlen Trail"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://ithacatrails.org/site/Sapsucker%20Woods",
+      "checked": "2026-11-30",
+      "note": "Ithaca Trails lists the Sapsucker Woods Stadlen Trail, a short loop near the Cornell Lab of Ornithology."
+    },
+    {
+      "canonical": "Monkey Run Trail",
+      "aliases": [
+        "Monkey Run",
+        "Monkey Run Natural Area",
+        "Monkey Run Trails"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://ithacatrails.org/site/Monkey%20Run%20Natural%20Area",
+      "checked": "2026-11-30",
+      "note": "Cornell Botanic Gardens natural area, about 10-mile loop along Fall Creek."
+    },
+    {
+      "canonical": "Jim Schug Trail",
+      "aliases": [
+        "Jim Schug Dryden Lake Trail",
+        "Dryden Lake Trail",
+        "Dryden Rail Trail",
+        "Schug Trail",
+        "Dryden Lake Park Trail"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Trails_in_Ithaca,_New_York",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Lansing Town Trail",
+      "aliases": [
+        "Lansing Trail",
+        "Lansing Town Trails"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Trails_in_Ithaca,_New_York",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Watkins Glen Gorge Trail",
+      "aliases": [
+        "Watkins Glen Gorge",
+        "Watkins Gorge Trail",
+        "Watkins Glen Trail",
+        "Watkins Glen State Park Trail"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Farther than other answers, about 40 minutes from Ithaca.",
+      "source": "https://parks.ny.gov/parks/watkinsglen/maps.aspx",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Kingsbury Woods Trail",
+      "aliases": [
+        "Kingsbury Woods",
+        "Kingsbury Woods Conservation Area"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "source": "https://www.fllt.org/preserves/kingsbury-woods-conservation-area/",
+      "checked": "2026-11-30",
+      "note": "About 1.1 miles of marked trail."
+    },
+    {
+      "canonical": "Danby State Forest Trails",
+      "aliases": [
+        "Danby State Forest",
+        "Danby Trails",
+        "Chestnut Lean-to Trail"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://ithacatrails.org/trail/danby-state-forest/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Hammond Hill State Forest Trails",
+      "aliases": [
+        "Hammond Hill",
+        "Hammond Hill Trails",
+        "Hammond Hill MTB"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://ithacatrails.org/trail/hammond-hill-state-forest/",
+      "checked": "2026-11-30",
+      "note": "About 16 to 17 miles of multi-use trails near Dryden, popular for mountain biking and hiking."
+    },
+    {
+      "canonical": "Shindagin Hollow State Forest Trails",
+      "aliases": [
+        "Shindagin Hollow",
+        "Shindagin",
+        "Shindagin Trails"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://ithacatrails.org/trail/shindagin-hollow-state-forest/",
+      "checked": "2026-11-30",
+      "note": "About 20 miles of mountain bike trails plus 5.7 miles of the Finger Lakes Trail."
+    },
+    {
+      "canonical": "Lindsay-Parsons Biodiversity Preserve Trails",
+      "aliases": [
+        "Lindsay-Parsons Biodiversity Preserve",
+        "Lindsay Parsons",
+        "Lindsay-Parsons Preserve"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://www.fllt.org/preserves/lindsay-parsons-biodiversity-preserve/",
+      "checked": "2026-11-30",
+      "note": "About 3.8 miles of marked trails in West Danby. Some trails closed Nov 21 to Dec 22 for hunting."
+    },
+    {
+      "canonical": "Bald Hill Natural Area",
+      "aliases": [
+        "Bald Hill",
+        "Bald Hill Trail",
+        "Bald Hill Natural Area Trail"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://ithacatrails.org/trail/bald-hill-natural-area/",
+      "checked": "2026-11-30",
+      "note": "Cornell Botanic Gardens natural area, 0.7-mile trail with mountain laurel."
+    },
+    {
+      "canonical": "Roy H. Park Preserve Trail",
+      "aliases": [
+        "Roy H. Park Preserve",
+        "Park Preserve",
+        "Roy Park Preserve"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://ithacatrails.org/trail/roy-h-park-preserve/",
+      "checked": "2026-11-30",
+      "note": "About 1.5 miles of trails; north entrance was closed for ADA work in 2025, south entrance open."
+    },
+    {
+      "canonical": "Ellis Hollow Nature Preserve Trail",
+      "aliases": [
+        "Ellis Hollow Nature Preserve",
+        "Ellis Hollow Trail"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://www.fllt.org/preserves/ellis-hollow-nature-preserve/",
+      "checked": "2026-11-30",
+      "note": "About 1.9 miles of nested loops."
+    },
+    {
+      "canonical": "Sims-Jennings Preserve Trail",
+      "aliases": [
+        "Sims-Jennings Preserve",
+        "Cayuga Cliffs",
+        "Sims Jennings"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "unsure",
+      "source": "https://www.fllt.org/preserves/simsjennings",
+      "checked": "2026-11-30",
+      "note": "About 1.8 miles of trails on the lake eastern shore. Source page blocks automated checks (403); not re-verified."
+    },
+    {
+      "canonical": "Summerland Farm Preserve Trail",
+      "aliases": [
+        "Summerland Farm Preserve",
+        "Summerland Farm"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://www.fllt.org/preserves/summerland-farm-preserve/",
+      "checked": "2026-11-30",
+      "note": "Finger Lakes Trail to an overlook near Caroline; north section closed Nov 21 to Dec 22."
+    },
+    {
+      "canonical": "Catherine Valley Trail",
+      "aliases": [
+        "Catharine Valley Trail",
+        "Catherine Valley Rail Trail"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://parks.ny.gov/parks/watkinsglen/maps.aspx",
+      "checked": "2026-11-30",
+      "note": "Biking trail listed on the Watkins Glen State Park page."
+    },
+    {
+      "canonical": "North Rim Trail at Taughannock Falls State Park",
+      "aliases": [
+        "Taughannock North Rim Trail",
+        "Taughannock Falls North Rim Trail"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://ithacatrails.org/trail/taughannock-falls-north-rim-trail/",
+      "checked": "2026-11-30",
+      "note": "About 1.5 miles, open year-round per ithacatrails.org."
+    },
+    {
+      "canonical": "South Rim Trail at Taughannock Falls State Park",
+      "aliases": [
+        "Taughannock South Rim Trail",
+        "Taughannock Falls South Rim Trail"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Taughannock_Falls_State_Park",
+      "checked": "2026-11-30",
+      "note": "About 1.2 miles; rim trails closed in winter per Wikipedia."
+    },
+    {
+      "canonical": "Bear Trail at Buttermilk Falls State Park",
+      "aliases": [
+        "Buttermilk Bear Trail"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Buttermilk_Falls_State_Park",
+      "checked": "2026-11-30",
+      "note": "Continues up the creek to Lake Treman per Wikipedia."
+    },
+    {
+      "canonical": "Larch Meadows Trail at Buttermilk Falls State Park",
+      "aliases": [
+        "Larch Trail",
+        "Larch Meadows Trail",
+        "Buttermilk Larch Trail"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://en.wikipedia.org/wiki/Buttermilk_Falls_State_Park",
+      "checked": "2026-11-30",
+      "note": "About one mile around a marsh near the lower parking area."
+    },
+    {
+      "canonical": "Red Pine Trail at Robert H. Treman State Park",
+      "aliases": [
+        "Treman Red Pine Trail",
+        "Red Pine Trail"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "open",
+      "source": "https://parks.ny.gov/parks/135/",
+      "checked": "2026-11-30",
+      "note": "Named on the state parks page; closed for the season at last view."
+    },
+    {
+      "canonical": "F. R. Newman Arboretum Trails",
+      "aliases": [
+        "Newman Arboretum",
+        "Newman Arboretum Trails",
+        "Newman Arboretum Loop"
+      ],
+      "tier": "GRIZZLY",
+      "status": "unsure",
+      "source": "https://cornellbotanicgardens.org/explore/in-f-r-newman-arboretum",
+      "checked": "2026-11-30",
+      "note": "Path network on the Cayuga Trail; page linked from Botanic Gardens site but trail names not read."
+    }
+  ]
+}

@@ -1,0 +1,975 @@
+{
+  "id": "diningdishes",
+  "text": "Name a soup, pasta, or noodle dish from Cornell Dining.",
+  "refresh_every_days": 120,
+  "checked": "2026-11-30",
+  "where_to_look": [
+    "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json (live JSON behind now.dining.cornell.edu; operatingHours[].events[].menu[].items[]; the older now.dining.cornell.edu/api path now returns the web app HTML)",
+    "https://now.dining.cornell.edu/",
+    "https://netnutrition.dining.cornell.edu/NetNutrition/1",
+    "https://scl.cornell.edu/residential-life/dining/eateries-menus/dining-rooms",
+    "Cornell Daily Sun dining coverage"
+  ],
+  "notes": "Pulled the live eateries JSON (admin-now.dining.cornell.edu) on 2026-11-30: 32 eateries, menus for Nov 29 to Dec 6 2026. Menus only existed for the all-you-care-to-eat halls (104West!, Becker, Cook, Jansen's, Keeton, Morrison, North Star, Okenshields, Risley, Rose) and a few others; cafes (Mattin's, Trillium, Bear Necessities, etc.) listed no menu items. Items were grouped by dish; 'Cornell', 'Vegan', 'Kettle Cuisine' prefixes and sauce/side variants are aliases. Stews, chili and congee included as borderline soups. Plain oatmeal, rice, dumplings, pizza and sauces alone excluded. Only one week sampled, so seasonal dishes may be missing. All status open because they appear on current menus, though halls rotate dishes.",
+  "answers": [
+    {
+      "canonical": "Mac and Cheese",
+      "aliases": [
+        "Macaroni and Cheese",
+        "Mac n Cheese",
+        "Mac & Cheese",
+        "Macaroni & Cheese",
+        "Baked Mac and Cheese",
+        "Smoked Gouda Mac and Cheese",
+        "Chipotle Mac and Cheese",
+        "Mac and Cheese Bar",
+        "Macaroni"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Served at 104West!, Jansen's, Okenshields, Morrison, Cook House, North Star (mac and cheese bar), Becker (chipotle); variants grouped. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Chicken Noodle Soup",
+      "aliases": [
+        "Cornell Chicken Noodle Soup"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "104West!, Becker, North Star. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Tomato Bisque",
+      "aliases": [
+        "Vegan Tomato Bisque",
+        "Cornell Vegan Tomato Bisque",
+        "Tomato Basil Bisque"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Most widespread soup, 6 halls across 5 days. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Tomato Soup",
+      "aliases": [
+        "Cream of Tomato Soup",
+        "Cornell Cream of Tomato Soup",
+        "Vegan Chunky Tomato Soup",
+        "Chunky Tomato Soup"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Becker, Jansen's, North Star, Okenshields. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Clam Chowder",
+      "aliases": [
+        "New England Clam Chowder",
+        "Cornell New England Clam Chowder",
+        "Manhattan Clam Chowder",
+        "Chowder",
+        "Kettle Cuisine New England Clam Chowder"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "New England at Jansen's, Okenshields, Risley, Rose; Manhattan at North Star. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Egg Drop Soup",
+      "aliases": [
+        "Cornell Egg Drop Soup"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Six halls, Wok stations. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Hot and Sour Soup",
+      "aliases": [
+        "Hot & Sour Soup"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Keeton, Morrison, Okenshields. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Broccoli Cheddar Soup",
+      "aliases": [
+        "Cornell Broccoli Cheddar Soup",
+        "Broccoli Cheese Soup",
+        "Broccoli Cheddar"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Jansen's, Becker, Morrison. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Minestrone",
+      "aliases": [
+        "Minestrone Soup",
+        "Tuscan Minestrone Soup",
+        "Vegetarian Minestrone Soup",
+        "Cornell Vegetarian Minestrone Soup",
+        "Kettle Cuisine Minestrone Soup"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "104West!, Keeton, Cook House, Rose. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Corn Chowder",
+      "aliases": [
+        "Cornell Corn Chowder"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "104West!, Keeton, Okenshields. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Chicken and Rice Soup",
+      "aliases": [
+        "Cornell Chicken & Rice Soup",
+        "Chicken Rice Soup",
+        "Chicken & Rice Soup"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Becker, North Star, Okenshields. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Lentil Soup",
+      "aliases": [
+        "Cornell Lentil and Tomato Soup",
+        "Lentil and Tomato Soup",
+        "Spiced Lentil Soup",
+        "Moroccan Lentil Soup",
+        "Lebanese Lentil Soup",
+        "Lebanese Lentil Soup with Orzo and Lemon",
+        "Kettle Cuisine Moroccan Lentil Soup"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Becker, North Star, Rose; variants grouped. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Black Bean Soup",
+      "aliases": [
+        "Cuban Black Bean Soup",
+        "Cornell Cuban Black Bean Soup",
+        "Cornell Black Bean Soup"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Cook House, Keeton, 104West!, Becker. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cream of Mushroom Soup",
+      "aliases": [
+        "Cornell Cream of Mushroom Soup",
+        "Mushroom Soup",
+        "Hungarian Mushroom Soup",
+        "Kettle Cuisine Hungarian Mushroom Soup"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "North Star, Rose. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Potato Leek Soup",
+      "aliases": [
+        "Cornell Potato Leek Soup"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "North Star. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Loaded Potato Soup",
+      "aliases": [
+        "Cornell Loaded Potato Soup",
+        "Potato Soup",
+        "Cream of Potato and Cheddar Soup",
+        "Cream of Potato Soup"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "North Star, Jansen's. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Miso Soup",
+      "aliases": [],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Morrison Wok station. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Tom Yum",
+      "aliases": [
+        "Tom Yum Soup",
+        "Tom Yum Thai Hot and Sour Soup",
+        "Thai Hot and Sour Soup"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Becker, Morrison, Okenshields. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Tom Kha Gai",
+      "aliases": [
+        "Tom Kha",
+        "Coconut Chicken Soup",
+        "Tom Kha Gai Coconut Chicken Soup"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Cook House. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Vegetable Soup",
+      "aliases": [
+        "Beef Vegetable Soup",
+        "Tuscan Vegetable Soup",
+        "Vegetable Beef Soup"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Jansen's, Risley, North Star. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Chili",
+      "aliases": [
+        "Beef Chili",
+        "Three Bean Chili",
+        "Vegetarian Chili",
+        "Vegan Chili"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "104West! beef chili, Cook House three bean chili (Soup station). Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Butternut Squash Soup",
+      "aliases": [
+        "Butternut Squash and Ginger Soup",
+        "Roasted Butternut Squash Bisque",
+        "Butternut Squash Bisque"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Becker, 104West!. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Carrot Ginger Soup",
+      "aliases": [
+        "Cornell Carrot Ginger Soup"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Jansen's. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cream of Asparagus Soup",
+      "aliases": [
+        "Asparagus Soup"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Okenshields. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Curried Sweet Potato Bisque",
+      "aliases": [
+        "Sweet Potato Bisque",
+        "Curried Sweet Potato Soup"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Becker. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Chicken Tortilla Soup",
+      "aliases": [
+        "Kettle Cuisine Chicken Tortilla Soup",
+        "Chipotle Chicken Soup",
+        "Chicken Chipotle Soup",
+        "Chipotle Chicken and Corn Soup"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Rose, Risley, Morrison. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Sausage Potato Kale Soup",
+      "aliases": [
+        "Sausage Kale Soup"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "North Star. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Spanish Bean Soup",
+      "aliases": [
+        "Spanish Bean Soup with Bacon"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "North Star. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Chickpea Provencale",
+      "aliases": [
+        "Chickpea Provencal"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "104West! soup station. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Daikon Soup",
+      "aliases": [],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Okenshields Wok. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Kimchi Soup",
+      "aliases": [
+        "Kimchi Jjigae"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Morrison Wok. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Asian Chicken Dumpling Soup",
+      "aliases": [
+        "Chicken Dumpling Soup",
+        "Dumpling Soup"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Morrison Wok. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cambodian Noodle Soup",
+      "aliases": [
+        "Khmer Noodle Soup"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Morrison Global. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Pho",
+      "aliases": [
+        "Vietnamese Pho",
+        "Vietnamese Pho Beef",
+        "Beef Pho",
+        "Vegetable Pho",
+        "Pho Broth"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Becker (Vietnamese Pho Beef) and Risley (vegetable pho broth at the noodle bowl station). Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Ramen",
+      "aliases": [
+        "Birria Ramen",
+        "Birria Ramen Bowl",
+        "Ramen Bowl"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Rose House birria ramen bowl. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Noodle Bowl",
+      "aliases": [
+        "Customized Noodle Bowls",
+        "Noodle Bowls",
+        "Build Your Own Noodle Bowl"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Risley Wok/Asian Station. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cioppino",
+      "aliases": [
+        "Cioppino Seafood Stew"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "North Star. A stew, borderline soup. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Beef Stew",
+      "aliases": [
+        "Red Wine Beef Stew",
+        "Beef and Mushroom Stew"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Keeton, Morrison. A stew, borderline soup; only exact answers if you count stews. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Lo Mein",
+      "aliases": [
+        "Vegetable Lo Mein",
+        "Pork and Vegetable Lo Mein",
+        "Shrimp and Vegetable Lo Mein",
+        "Fiery Pork Lo Mein",
+        "Lo Mein with Napa Cabbage and Eggs",
+        "Breakfast Lo Mein"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "North Star, Becker, Keeton, Jansen's. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Pad Thai",
+      "aliases": [
+        "Tofu Pad Thai",
+        "Vegetarian Pad Thai",
+        "Vegetarian Pad Thai with Egg",
+        "Pad Thai Rice Noodle",
+        "Pad Thai Noodles"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Becker, Morrison, Okenshields. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Udon",
+      "aliases": [
+        "Udon Noodles",
+        "Chicken Udon Stir Fry",
+        "Tofu and Vegetable Udon Noodles"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Jansen's, Okenshields, Morrison. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Mei Fun",
+      "aliases": [
+        "Mei Fun Rice Noodles",
+        "Vegetable and Mei Fun Noodle Stir Fry",
+        "Rice Noodles"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Risley, North Star. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Glass Noodles",
+      "aliases": [
+        "Glass Noodles with Sesame and Edamame",
+        "Glass Noodle",
+        "Sesame Edamame Glass Noodles"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "North Star. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Vegetable Noodle Stir Fry",
+      "aliases": [
+        "Tofu and Vegetable Noodle Stir Fry",
+        "Noodle Stir Fry",
+        "Stir Fry Noodles"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "104West!. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Sesame Noodle Salad",
+      "aliases": [
+        "Asian Sesame Ginger Noodle Salad",
+        "Sesame Ginger Noodle Salad",
+        "Sesame Noodles",
+        "Cold Sesame Noodles"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Becker, Keeton, Rose, Straight from the Market. Cold noodle dish. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Chow Mein Noodle Salad",
+      "aliases": [
+        "Spring Mix Chow Mein Noodle Salad",
+        "Chow Mein"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Keeton. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Congee",
+      "aliases": [
+        "Congee Bar",
+        "Jook"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Morrison, Jansen's. Rice porridge, borderline soup. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Buttered Egg Noodles",
+      "aliases": [
+        "Egg Noodles",
+        "Beef Tips and Egg Noodles",
+        "Braised Beef Tips and Egg Noodles"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Jansen's, Rose, 104West!. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Beef Stroganoff",
+      "aliases": [
+        "Stroganoff",
+        "Vegetable Stroganoff"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Jansen's, Morrison. Served over noodles. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Spaghetti",
+      "aliases": [
+        "Spaghetti Pasta",
+        "Spaghetti and Meatballs",
+        "Spaghetti with Marinara"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Okenshields vegan station, 5 days. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Penne",
+      "aliases": [
+        "Penne Pasta",
+        "Penne Florentine",
+        "Penne with Vegetable Pomodoro and Basil",
+        "Penne with Pomodoro",
+        "Penne Pomodoro"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "104West!, Okenshields, Becker, North Star. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Baked Ziti",
+      "aliases": [
+        "Baked Ziti Marinara",
+        "Ziti"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Okenshields, Rose. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Pasta Alfredo",
+      "aliases": [
+        "Alfredo",
+        "Fettuccine Alfredo",
+        "Chicken Alfredo",
+        "Chicken and Broccoli Alfredo",
+        "Spinach Alfredo",
+        "Spinach Alfredo and Pasta",
+        "Alfredo Pasta",
+        "Alfredo Sauce",
+        "Pasta with Roasted Red Pepper Alfredo"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "North Star, Okenshields, Becker, Cook House, Rose, Jansen's. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Pasta Bolognese",
+      "aliases": [
+        "Bolognese",
+        "Fettuccine Bolognese",
+        "Lentil Bolognese",
+        "Pasta with Lentil Bolognese",
+        "Fettuccine with Lentil Bolognese Sauce",
+        "Classic Bolognese Sauce",
+        "Bolognese Sauce"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "North Star, Morrison, Becker, 104West!. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Pasta with Meat Sauce",
+      "aliases": [
+        "Spaghetti with Meat Sauce",
+        "Pasta and Meat Sauce",
+        "Angus Beef Meat Sauce with Pasta",
+        "Meat Sauce",
+        "Beef and Tomato Pasta Sauce",
+        "Beef and Tomato Pasta Bake",
+        "Meat Sauce Pasta"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "North Star, Morrison, Jansen's. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Pasta Marinara",
+      "aliases": [
+        "Marinara",
+        "Pasta with Marinara",
+        "Pasta with Fresh Marinara",
+        "Marinara Sauce",
+        "Marinara Pasta Sauce",
+        "Fresh Marinara Sauce",
+        "Pasta Pomodoro"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Marinara sauce served with pasta at many halls. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Pasta Carbonara",
+      "aliases": [
+        "Carbonara",
+        "Chicken and Wild Mushroom Pasta Carbonara",
+        "Chicken Carbonara"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "North Star. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Pesto Pasta",
+      "aliases": [
+        "Pasta with Pesto",
+        "Pasta with Arugula Sunflower Seed Pesto",
+        "Arugula Pesto Pasta",
+        "Pesto"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "North Star. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Pasta Bake",
+      "aliases": [
+        "Italian Sausage Pasta Bake",
+        "Sausage Pasta Bake",
+        "Plant Based Pasta Sausage and Mozzarella",
+        "Plant Based Pasta Bake"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "North Star, Becker. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Pasta with Beans and Greens",
+      "aliases": [
+        "Pasta with Beans & Greens",
+        "Beans and Greens Pasta"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "North Star Al Forno. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Pasta with Fennel Cream Sauce",
+      "aliases": [
+        "Fennel Cream Pasta"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "North Star. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cheese Ravioli",
+      "aliases": [
+        "Ravioli",
+        "Jumbo Cheese Ravioli",
+        "Cheese Ravioli with Basil Butter"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Rose, North Star. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Cheese Tortellini",
+      "aliases": [
+        "Tortellini",
+        "Tortellini Brown Butter and Sweet Potato",
+        "Tortellini with Brown Butter and Sweet Potato"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Jansen's, North Star. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Orzo",
+      "aliases": [
+        "Orzo Pasta",
+        "Orzo Pasta with Olive Oil and Herbs",
+        "Baked Orzo with Shrimp Tomatoes and Feta",
+        "Baked Orzo"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "North Star. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Rigatoni",
+      "aliases": [
+        "Cooked Rigatoni Pasta",
+        "Rigatoni Pasta"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Jansen's. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Fusilli",
+      "aliases": [
+        "Fusilli Pasta"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Becker. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Farfalle",
+      "aliases": [
+        "Farfalle Pasta",
+        "Bowtie Pasta"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Okenshields. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Orecchiette",
+      "aliases": [
+        "Orecchiette Pasta"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Becker. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Mediterranean Pasta with Chickpeas",
+      "aliases": [
+        "Mediterranean Pasta",
+        "Pasta with Chickpeas"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Cook House. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "House Made Pasta",
+      "aliases": [
+        "Chef's Choice Pasta",
+        "Chefs Choice Pasta",
+        "Fresh Pasta",
+        "Homemade Pasta"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Morrison House Made Pasta station, 8 days. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Gluten Free Pasta",
+      "aliases": [
+        "GF Pasta"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Risley. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Pasta",
+      "aliases": [
+        "Plain Pasta",
+        "Cooked Pasta"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Generic pasta on grill and sides at Cook House, Rose. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Pasta Salad",
+      "aliases": [
+        "Asparagus and Tomato Pasta Salad",
+        "Macaroni Salad",
+        "Macaroni Salad with Egg",
+        "Cold Pasta Salad"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Jansen's, Okenshields salad bars. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Chef's Choice Soup",
+      "aliases": [
+        "Soup of the Day",
+        "Daily Soup"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "104West!, Becker. Placeholder item, not one dish. Sampled Nov 29 to Dec 6 2026 menus.",
+      "source": "https://admin-now.dining.cornell.edu/api/1.0/dining/eateries.json",
+      "checked": "2026-11-30"
+    }
+  ]
+}

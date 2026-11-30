@@ -1,0 +1,985 @@
+{
+  "id": "greek",
+  "text": "Name a Cornell fraternity or sorority",
+  "refresh_every_days": 120,
+  "checked": "2026-11-30",
+  "where_to_look": [
+    "https://scl.cornell.edu/get-involved/sorority-fraternity-life/ (chapters and Organization Scorecard)",
+    "Cornell Sorority & Fraternity Life semester GPA reports (scl.cornell.edu/sub/sites/scl/files/documents/ ... Grades Report), which list every recognized chapter",
+    "https://hazing.cornell.edu/violations/ (suspensions by academic year)",
+    "Cornell Daily Sun Greek life coverage",
+    "https://www.cornellphc.com/chapters"
+  ],
+  "notes": "Open = on the Spring 2026 SFL GPA report (23 IFC, 11 PHC, 16 MGFC; report compiled 7/7/2026). Fall 2025 chapters missing from it are closed or unsure. Zeta Psi is on the report but suspended from May 2026, so unsure. Closed set limited to chapters lost since about 2008 plus well-known ones. Professional, honor and co-ed societies (Alpha Zeta, Seal and Serpent, Theta Tau, Alpha Kappa Psi etc.) excluded: they are not on the SFL council chapter lists. Cornell also suspended all IFC house social events through the end of 2026-27 (Oct 2026), which does not change recognition.",
+  "answers": [
+    {
+      "canonical": "Alpha Chi Omega",
+      "aliases": [
+        "AXO",
+        "AChiO",
+        "Alpha Chi",
+        "Alpha Chi O"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Alpha Epsilon Phi",
+      "aliases": [
+        "AEPhi",
+        "AEPhi sorority"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Alpha Phi",
+      "aliases": [
+        "APhi",
+        "A Phi",
+        "Alpha Phi sorority"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Alpha Xi Delta",
+      "aliases": [
+        "AXiD",
+        "AZD",
+        "Alpha Xi",
+        "Alpha Zi Delta"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Delta Delta Delta",
+      "aliases": [
+        "Tri Delta",
+        "Tri-Delt",
+        "Tridelt",
+        "DDD",
+        "Delta Delta"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Delta Gamma",
+      "aliases": [
+        "DG",
+        "Dee Gee",
+        "Delta Gam"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Kappa Alpha Theta",
+      "aliases": [
+        "Theta",
+        "KAT",
+        "Kappa Theta"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Kappa Delta",
+      "aliases": [
+        "KD",
+        "Kappa Delta sorority"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Kappa Kappa Gamma",
+      "aliases": [
+        "Kappa",
+        "KKG",
+        "Kappa Kappa",
+        "Kappa Gamma"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Pi Beta Phi",
+      "aliases": [
+        "Pi Phi",
+        "PiPhi",
+        "Pi Beta",
+        "PBP"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Sigma Delta Tau",
+      "aliases": [
+        "SDT",
+        "Sigma Delta",
+        "Sig Delt Tau"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Acacia",
+      "aliases": [
+        "Acacia fraternity",
+        "Acacia house"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Alpha Delta Phi",
+      "aliases": [
+        "AD Phi",
+        "ADPhi",
+        "Alpha Delt",
+        "Alpha Delta",
+        "ADP"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Alpha Gamma Rho",
+      "aliases": [
+        "AGR",
+        "Alpha Gamma",
+        "Alpha Gam Rho"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Alpha Sigma Phi",
+      "aliases": [
+        "Alpha Sig",
+        "ASP",
+        "Alpha Sigma"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Beta Theta Pi",
+      "aliases": [
+        "Beta",
+        "Betas",
+        "BTP",
+        "Beta Theta"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Chi Psi",
+      "aliases": [
+        "Chi Psi Lodge",
+        "XPsi",
+        "Chi Psi fraternity"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Delta Chi",
+      "aliases": [
+        "D Chi",
+        "DChi",
+        "Delta Chi fraternity"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Delta Kappa Epsilon",
+      "aliases": [
+        "DKE",
+        "Deke",
+        "Dekes",
+        "Delta Kappa Ep"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Delta Upsilon",
+      "aliases": [
+        "DU",
+        "D U",
+        "Delta U",
+        "Delta Upsilon fraternity"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Kappa Delta Rho",
+      "aliases": [
+        "KDR",
+        "Kappa Delta Rho fraternity"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Kappa Sigma",
+      "aliases": [
+        "Kappa Sig",
+        "KSig",
+        "K Sig",
+        "Kappa Sigma fraternity"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Lambda Chi Alpha",
+      "aliases": [
+        "Lambda Chi",
+        "LCA",
+        "Lambda Chi Alph"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Phi Gamma Delta",
+      "aliases": [
+        "Fiji",
+        "FIJI",
+        "PGD",
+        "Phi Gam",
+        "Phi Gamma"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Phi Kappa Tau",
+      "aliases": [
+        "Phi Tau",
+        "PKT",
+        "Phi Kap Tau"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Pi Kappa Alpha",
+      "aliases": [
+        "Pike",
+        "Pikes",
+        "PIKE",
+        "PKA",
+        "Pi Kapp Alpha"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Pi Kappa Phi",
+      "aliases": [
+        "Pi Kapp",
+        "Pi Kapps",
+        "PKP",
+        "Pi Kappa"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Sigma Alpha Epsilon",
+      "aliases": [
+        "SAE",
+        "Sigma Alpha Ep",
+        "Sig Alph"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Sigma Alpha Mu",
+      "aliases": [
+        "Sammy",
+        "Sam",
+        "SAMmy",
+        "Sigma Mu"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Sigma Chi",
+      "aliases": [
+        "Sig Chi",
+        "SigChi",
+        "Sigma Chi fraternity"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Sigma Nu",
+      "aliases": [
+        "Sig Nu",
+        "SigNu",
+        "Sigma Nu fraternity"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Sigma Pi",
+      "aliases": [
+        "Sig Pi",
+        "SigPi",
+        "Sigma Pi fraternity"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Zeta Beta Tau",
+      "aliases": [
+        "ZBT",
+        "Zebe",
+        "Zeta Beta",
+        "Zeta Bet Tau"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "note": "Cornell chapter closed once in 2013 and re-established; recognized in Spring 2026.",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Zeta Psi",
+      "aliases": [
+        "Zete",
+        "Zetes",
+        "ZPsi",
+        "Z Psi",
+        "Zeta Psi fraternity"
+      ],
+      "tier": "FRESHMAN",
+      "status": "unsure",
+      "note": "Still on the Spring 2026 recognized list, but Cornell suspended the chapter effective May 15, 2026 through the start of Fall 2027, then deferred suspension through Spring 2028. Verify current recognition.",
+      "source": "https://hazing.cornell.edu/violations/2025-2026-academic-year",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Phi Delta Theta",
+      "aliases": [
+        "Phi Delt",
+        "Phi Delts",
+        "PDT",
+        "Phi Delta",
+        "Phi Dolt"
+      ],
+      "tier": "SCHOOLER",
+      "status": "closed",
+      "note": "University recognition suspended Jan 26, 2026 through end of Fall 2027 (temporary suspension began Sept 5, 2025); eligible to return Spring 2028. Not on the Spring 2026 recognized list.",
+      "source": "https://hazing.cornell.edu/violations/2025-2026-academic-year",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Delta Tau Delta",
+      "aliases": [
+        "Delt",
+        "Delts",
+        "DTD",
+        "Delta Tau",
+        "Delt house"
+      ],
+      "tier": "GRIZZLY",
+      "status": "unsure",
+      "note": "Not on the Spring 2026 recognized chapter report (listed in Fall 2025). A search snippet of the SFL scorecard (March 2026) showed it under IFC unrecognized chapters. Could not read the live scorecard.",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Phi Sigma Kappa",
+      "aliases": [
+        "Phi Sig",
+        "Phi Sigs",
+        "PSK",
+        "Phi Sigma Kap",
+        "Phi Sig Kappa"
+      ],
+      "tier": "GRIZZLY",
+      "status": "unsure",
+      "note": "Listed Fall 2025 but missing from the Spring 2026 recognized chapter report; no news found explaining why.",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Chi Phi",
+      "aliases": [
+        "Chi Phi fraternity",
+        "Xi Chapter",
+        "XPhi"
+      ],
+      "tier": "SCHOOLER",
+      "status": "closed",
+      "note": "Closed/barred from campus since 2024 after a sexual assault allegation (Cornell 7 case); Cornell says it remains barred.",
+      "source": "https://statements.cornell.edu/2026/20260929-faq.cfm",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Sigma Phi",
+      "aliases": [
+        "Sigma Phi Society",
+        "Sig Phi",
+        "SigPhi"
+      ],
+      "tier": "GRIZZLY",
+      "status": "closed",
+      "note": "Not recognized in 2025-2026; Wikipedia list says suspended through at least 2027 (last on Fall 2024 report).",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Theta Delta Chi",
+      "aliases": [
+        "TDX",
+        "Theta Delt",
+        "TDChi",
+        "Theta Delta",
+        "Theta Delta Chi fraternity"
+      ],
+      "tier": "GRIZZLY",
+      "status": "closed",
+      "note": "Recognition withdrawn for at least 3 years starting fall 2023.",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Alpha Epsilon Pi",
+      "aliases": [
+        "AEPi",
+        "AEPi fraternity",
+        "Alpha Epsilon Pi Jewish fraternity",
+        "AEP"
+      ],
+      "tier": "GRIZZLY",
+      "status": "closed",
+      "note": "Recognition withdrawn for at least 3 years starting fall 2023.",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Phi Kappa Psi",
+      "aliases": [
+        "Phi Psi",
+        "Phi Kap Psi",
+        "PKPsi",
+        "Phi Kappa Psi fraternity"
+      ],
+      "tier": "GRIZZLY",
+      "status": "closed",
+      "note": "Recognition revoked indefinitely in September 2020 after a first-year student died.",
+      "source": "https://cornellsun.com/2020/09/30/cornell-indefinitely-revokes-recognition-of-phi-kappa-psi-following-death-of-first-year-antonio-tsialas-23/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Delta Phi",
+      "aliases": [
+        "Llenroc",
+        "Delta Phi fraternity",
+        "Llenroc fraternity",
+        "Delta Phi Llenroc"
+      ],
+      "tier": "GRIZZLY",
+      "status": "closed",
+      "note": "Recognition revoked in 2018; Cornell SFL lists it as not a recognized student organization.",
+      "source": "https://scl.cornell.edu/get-involved/sorority-fraternity-life/chapters-sororities-fraternities",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Psi Upsilon",
+      "aliases": [
+        "Psi U",
+        "PsiU",
+        "Psi Upsilon fraternity",
+        "Psi Upsilon Lodge"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "closed",
+      "note": "Chapter closed 2016.",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Sigma Phi Epsilon",
+      "aliases": [
+        "Sig Ep",
+        "SigEp",
+        "SPE",
+        "Sigma Phi Ep"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "closed",
+      "note": "Closed 2019.",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Tau Kappa Epsilon",
+      "aliases": [
+        "TKE",
+        "Teke",
+        "Tekes",
+        "Tau Kappa Ep",
+        "Tau Kap"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "closed",
+      "note": "Closed 2020.",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Alpha Tau Omega",
+      "aliases": [
+        "ATO",
+        "Alpha Tau",
+        "Alpha Tau O"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "closed",
+      "note": "Charter revoked in June 2013.",
+      "source": "https://news.cornell.edu/node/282097",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Kappa Alpha Society",
+      "aliases": [
+        "Kappa Alpha",
+        "KA Society",
+        "Kappa Alpha fraternity"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "closed",
+      "note": "Closed 2018.",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Tau Epsilon Phi",
+      "aliases": [
+        "TEP",
+        "Tep",
+        "Tau Ep Phi"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "closed",
+      "note": "Closed 2012.",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Alpha Phi Delta",
+      "aliases": [
+        "APD",
+        "Alpha Phi Delt",
+        "Alpha Phi D"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "closed",
+      "note": "Closed 2018.",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Phi Sigma Sigma",
+      "aliases": [
+        "Phi Sig Sig",
+        "Phi Sigma Sigma sorority",
+        "PSS"
+      ],
+      "tier": "GRIZZLY",
+      "status": "closed",
+      "note": "Chapter disbanded after the Spring 2023 semester.",
+      "source": "https://cornellsun.com/article/2024/03/one-year-later-former-phi-sigma-sisters-remain-puzzled-frustrated-by-chapters-disbanding",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Phi Mu",
+      "aliases": [
+        "Phi Mu sorority",
+        "PhiMu",
+        "Phi Mew"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "closed",
+      "note": "Chapter closed 2021.",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Alpha Omicron Pi",
+      "aliases": [
+        "AOPi",
+        "AOII",
+        "AOP",
+        "Alpha O"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "closed",
+      "note": "Chapter closed 2008.",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Chi Omega",
+      "aliases": [
+        "Chi O",
+        "ChiO",
+        "Chi Omega sorority",
+        "XO"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "closed",
+      "note": "Chapter closed 2003.",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Alpha Kappa Alpha Sorority, Inc.",
+      "aliases": [
+        "AKA",
+        "Alpha Kappa Alpha",
+        "A K A",
+        "Alpha Kappa"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "note": "Appears with 48 members in Spring 2026 (Wikipedia list still shows it dormant).",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "alpha Kappa Delta Phi International Sorority, Inc.",
+      "aliases": [
+        "AKDPhi",
+        "aKDPhi",
+        "Alpha Kappa Delta Phi",
+        "AKDP",
+        "Alpha Kappa Delta"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Alpha Phi Alpha Fraternity, Inc.",
+      "aliases": [
+        "APA",
+        "Alpha Phi Alpha",
+        "A Phi A",
+        "APhiA",
+        "Alphas"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Delta Sigma Theta Sorority, Inc.",
+      "aliases": [
+        "DST",
+        "Delta Sigma Theta",
+        "Deltas",
+        "Delta Sig Theta"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Kappa Alpha Psi Fraternity, Inc.",
+      "aliases": [
+        "Kappa Alpha Psi",
+        "KAPsi",
+        "Nupes",
+        "KAY"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Kappa Phi Lambda Sorority, Inc.",
+      "aliases": [
+        "KPhiL",
+        "KPL",
+        "Kappa Phi Lambda",
+        "Kappa Phi Lam"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Lambda Theta Phi Latin Fraternity, Inc.",
+      "aliases": [
+        "Lambda Theta Phi",
+        "LTPhi",
+        "LTP",
+        "Lambdas",
+        "Lambda Theta Phi Latin Fraternity"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Lambda Phi Epsilon International Fraternity, Inc.",
+      "aliases": [
+        "Lambda Phi Epsilon",
+        "LPhiE",
+        "Lambda Phi Ep",
+        "LPE",
+        "Lambda Phi"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Latinas Promoviendo Comunidad/Lambda Pi Chi Sorority, Inc.",
+      "aliases": [
+        "Lambda Pi Chi",
+        "LPC",
+        "Lambda Pi X",
+        "Latinas Promoviendo Comunidad",
+        "Lambda Pi Chi Sorority"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "La Unidad Latina, Lambda Upsilon Lambda Fraternity, Inc.",
+      "aliases": [
+        "Lambda Upsilon Lambda",
+        "LUL",
+        "La Unidad Latina",
+        "Lambda Up Lambda",
+        "LUL fraternity"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Omega Phi Beta Sorority, Inc.",
+      "aliases": [
+        "Omega Phi Beta",
+        "OPhiB",
+        "OPB",
+        "Omega Phi"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Only 2 members in Spring 2026 but still on the recognized list.",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Phi Beta Sigma Fraternity, Inc.",
+      "aliases": [
+        "Phi Beta Sigma",
+        "PBS",
+        "Phi Beta Sig",
+        "Sigmas"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Pi Delta Psi Fraternity, Inc.",
+      "aliases": [
+        "Pi Delta Psi",
+        "PDPsi",
+        "Pi Delta",
+        "PDP",
+        "Pi Delt Psi"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Sigma Gamma Rho Sorority, Inc.",
+      "aliases": [
+        "Sigma Gamma Rho",
+        "SGRho",
+        "SGR",
+        "Sigma Gam Rho",
+        "Sigma Gamma"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Sigma Lambda Upsilon/Señoritas Latinas Unidas Sorority, Inc.",
+      "aliases": [
+        "Sigma Lambda Upsilon",
+        "SLU",
+        "Senoritas Latinas Unidas",
+        "Sigma Lambda Up",
+        "Sigma Lambda"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "note": "Only 2 members in Spring 2026 but still on the recognized list.",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Zeta Phi Beta Sorority, Inc.",
+      "aliases": [
+        "Zeta Phi Beta",
+        "ZPhiB",
+        "ZPB",
+        "Zeta Phi",
+        "Zetas"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://scl.cornell.edu/sub/sites/scl/files/documents/Spring%202026%20Grades%20Report_Formatted_v3.pdf",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Omega Psi Phi Fraternity, Inc.",
+      "aliases": [
+        "Omega Psi Phi",
+        "OPP",
+        "Omegas",
+        "Que Dogs",
+        "Omega Psi"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "closed",
+      "note": "Cornell chapter dormant (listed 1982-2019); not on 2026 report.",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Iota Phi Theta Fraternity, Inc.",
+      "aliases": [
+        "Iota Phi Theta",
+        "IPhiT",
+        "Iotas",
+        "Iota Phi",
+        "Iota"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "closed",
+      "note": "Dormant at Cornell; not on 2026 recognized list.",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Phi Iota Alpha Fraternity, Inc.",
+      "aliases": [
+        "Phi Iota Alpha",
+        "PIA",
+        "Phi Iota",
+        "Phi I A"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "closed",
+      "note": "Dormant at Cornell; not on 2026 recognized list.",
+      "source": "https://en.wikipedia.org/wiki/List_of_Cornell_University_fraternities_and_sororities",
+      "checked": "2026-11-30"
+    }
+  ]
+}

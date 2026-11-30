@@ -1,0 +1,388 @@
+{
+  "id": "tcat",
+  "text": "Name a TCAT bus route",
+  "refresh_every_days": 120,
+  "checked": "2026-11-30",
+  "where_to_look": [
+    "https://tcatbus.com/bus-schedules",
+    "https://tcatbus.com/ (service announcements)",
+    "https://www.14850.com/",
+    "https://cornellsun.com/tag/tcat-service-cuts/",
+    "https://news.cornell.edu/ (TCAT service changes)"
+  ],
+  "notes": "Route list taken from the official TCAT Route Schedules 2026-2027 page (via web.archive.org snapshot, since tcatbus.com blocks bots). 31/31W merged. eRide Ithaca microtransit pilot is not a numbered route and is excluded. Closed/unsure routes: 83, 93.",
+  "answers": [
+    {
+      "canonical": "Route 10",
+      "aliases": [
+        "10",
+        "Rt 10",
+        "Downtown-Cornell Loop",
+        "Cornell Downtown Loop"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://tcatbus.com/bus-schedules",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Route 11",
+      "aliases": [
+        "11",
+        "Rt 11",
+        "South Hill + Ithaca College"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://tcatbus.com/bus-schedules",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Route 11S",
+      "aliases": [
+        "11S",
+        "Rt 11S",
+        "Ithaca College South Hill Shopper"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://tcatbus.com/bus-schedules",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Route 13",
+      "aliases": [
+        "13",
+        "Rt 13",
+        "Fall Creek + Northside"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://tcatbus.com/bus-schedules",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Route 14",
+      "aliases": [
+        "14",
+        "Rt 14",
+        "West Hill + Hospital"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://tcatbus.com/bus-schedules",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Route 14S",
+      "aliases": [
+        "14S",
+        "Rt 14S",
+        "West Hill Shopper",
+        "Route 14 S"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://tcatbus.com/bus-schedules",
+      "checked": "2026-11-30",
+      "note": "Suspended Oct 2023, extended indefinitely Apr 2024; listed on the 2026-27 schedule, so running again"
+    },
+    {
+      "canonical": "Route 15",
+      "aliases": [
+        "15",
+        "Rt 15",
+        "Southside Shopping"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://tcatbus.com/bus-schedules",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Route 17",
+      "aliases": [
+        "17",
+        "Rt 17",
+        "TCAT + Fall Creek + Commons"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://tcatbus.com/bus-schedules",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Route 20",
+      "aliases": [
+        "20",
+        "Rt 20",
+        "Enfield"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://tcatbus.com/bus-schedules",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Route 21",
+      "aliases": [
+        "21",
+        "Rt 21",
+        "Trumansburg"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://tcatbus.com/bus-schedules",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Route 30",
+      "aliases": [
+        "30",
+        "Rt 30",
+        "Ithaca Mall via Cornell",
+        "Ithaca Mall"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://tcatbus.com/bus-schedules",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Route 30W",
+      "aliases": [
+        "30W",
+        "Rt 30W",
+        "Route 30 weekend"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://tcatbus.com/bus-schedules",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Route 31",
+      "aliases": [
+        "31",
+        "Rt 31",
+        "31W",
+        "Route 31W",
+        "Rt 31W"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://tcatbus.com/bus-schedules",
+      "checked": "2026-11-30",
+      "note": "Weekend trips are labeled 31W"
+    },
+    {
+      "canonical": "Route 32",
+      "aliases": [
+        "32",
+        "Rt 32",
+        "Airport via Cornell"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://tcatbus.com/bus-schedules",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Route 36",
+      "aliases": [
+        "36",
+        "Rt 36",
+        "Lansing Shops at Ithaca Mall Campus"
+      ],
+      "tier": "TOUCHDOWN",
+      "status": "open",
+      "source": "https://tcatbus.com/bus-schedules",
+      "checked": "2026-11-30",
+      "note": "Weekday school-oriented route"
+    },
+    {
+      "canonical": "Route 37",
+      "aliases": [
+        "37",
+        "Rt 37",
+        "Lansing via Warren"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://tcatbus.com/bus-schedules",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Route 40",
+      "aliases": [
+        "40",
+        "Rt 40",
+        "Freeville + Groton"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://tcatbus.com/bus-schedules",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Route 43",
+      "aliases": [
+        "43",
+        "Rt 43",
+        "Dryden-TC3"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://tcatbus.com/bus-schedules",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Route 51",
+      "aliases": [
+        "51",
+        "Rt 51",
+        "Eastern Heights via Cornell"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://tcatbus.com/bus-schedules",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Route 52",
+      "aliases": [
+        "52",
+        "Rt 52",
+        "Brooktondale + Slaterville Springs"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://tcatbus.com/bus-schedules",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Route 65",
+      "aliases": [
+        "65",
+        "Rt 65",
+        "Danby"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://tcatbus.com/bus-schedules",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Route 67",
+      "aliases": [
+        "67",
+        "Rt 67",
+        "Newfield"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "source": "https://tcatbus.com/bus-schedules",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Route 81",
+      "aliases": [
+        "81",
+        "Rt 81",
+        "Cornell Campus Circulator",
+        "Cornell Campus Shuttle",
+        "Campus Circulator"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://tcatbus.com/bus-schedules",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Route 82",
+      "aliases": [
+        "82",
+        "Rt 82",
+        "Cornell-East Hill Loop",
+        "East Hill Loop"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://tcatbus.com/bus-schedules",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Route 90",
+      "aliases": [
+        "90",
+        "Rt 90",
+        "Downtown-Cornell Nights",
+        "Cornell Nights"
+      ],
+      "tier": "FRESHMAN",
+      "status": "open",
+      "source": "https://tcatbus.com/bus-schedules",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Route 92",
+      "aliases": [
+        "92",
+        "Rt 92",
+        "Cornell Evening & Night"
+      ],
+      "tier": "SCHOOLER",
+      "status": "open",
+      "source": "https://tcatbus.com/bus-schedules",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Route 22",
+      "aliases": [
+        "22",
+        "Rt 22"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Summer-only parks route; ended for the season, returns summer 2027",
+      "source": "https://tcatbus.com/bus-schedules",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Route 23",
+      "aliases": [
+        "23",
+        "Rt 23"
+      ],
+      "tier": "GRIZZLY",
+      "status": "open",
+      "note": "Summer-only parks route; ended for the season, returns summer 2027",
+      "source": "https://tcatbus.com/bus-schedules",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Route 83",
+      "aliases": [
+        "83",
+        "Rt 83"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "closed",
+      "note": "Suspended Oct 2023 over driver and bus shortages; board extended indefinitely Apr 2024; not on the 2026-27 schedule",
+      "source": "https://cornellsun.com/2024/04/25/facing-operator-and-bus-shortages-tcat-board-prolongs-suspension-of-routes-14s-and-83/",
+      "checked": "2026-11-30"
+    },
+    {
+      "canonical": "Route 93",
+      "aliases": [
+        "93",
+        "Rt 93"
+      ],
+      "tier": "CORNELLIAN",
+      "status": "unsure",
+      "note": "Cornell night route in 2020-2023; not on the 2026-27 schedule, but no cut announcement found",
+      "source": "https://tcatbus.com/bus-schedules",
+      "checked": "2026-11-30"
+    }
+  ]
+}
